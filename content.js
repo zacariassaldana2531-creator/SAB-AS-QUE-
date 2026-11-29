@@ -1,11 +1,11 @@
-/* Lumbrario — Base de contenido v6 (444 contenidos, 516 preguntas).
+/* Lumbrario — Base de contenido v6 (459 contenidos, 533 preguntas).
  * Cada contenido tiene fuentes verificadas automáticamente contra el texto de la fuente.
  * Tipos: "articulo" | "curiosidad" | "mito". Estado: "publicado" | "borrador". Nivel: 1-3.
  * Este archivo lo puede regenerar el panel admin (admin.html → Publicar → Descargar content.js).
  */
 window.SQ_CONTENT = {
  "version": 6,
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "categories": [
   {
    "id": "ciencia",
@@ -42,7 +42,7 @@ window.SQ_CONTENT = {
    "name": "Psicología",
    "icon": "🧠",
    "color": "#e07aa8",
-   "desc": "Cómo piensa, decide y se engaña la mente.",
+   "desc": "Cómo piensa, decide y se engaña la mente, y cómo cuidar la salud mental.",
    "img": "https://upload.wikimedia.org/wikipedia/commons/7/70/Rorschach_blot_01.jpg",
    "imgCredit": {
     "artist": "Hermann Rorschach (died 1922)",
@@ -27321,11 +27321,15 @@ window.SQ_CONTENT = {
     "reviewed": "2026-11-27",
     "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
    },
-   "claim": "debate",
+   "claim": "hipotesis",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-11-28",
+     "note": "Etiqueta corregida: «hipótesis» en lugar de «debate filosófico»"
     }
    ]
   },
@@ -27619,11 +27623,15 @@ window.SQ_CONTENT = {
     "reviewed": "2026-11-27",
     "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
    },
-   "claim": "debate",
+   "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-11-28",
+     "note": "Etiqueta corregida: se usaba «debate filosófico» en un contenido que no es de filosofía"
     }
    ]
   },
@@ -27953,11 +27961,15 @@ window.SQ_CONTENT = {
     "reviewed": "2026-11-27",
     "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
    },
-   "claim": "debate",
+   "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-11-28",
+     "note": "Etiqueta corregida: se usaba «debate filosófico» en un contenido que no es de filosofía"
     }
    ]
   },
@@ -28065,11 +28077,15 @@ window.SQ_CONTENT = {
     "reviewed": "2026-11-27",
     "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
    },
-   "claim": "debate",
+   "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-11-28",
+     "note": "Etiqueta corregida: se usaba «debate filosófico» en un contenido que no es de filosofía"
     }
    ]
   },
@@ -28509,11 +28525,15 @@ window.SQ_CONTENT = {
     "reviewed": "2026-11-27",
     "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
    },
-   "claim": "debate",
+   "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-11-28",
+     "note": "Etiqueta corregida: se usaba «debate filosófico» en un contenido que no es de filosofía"
     }
    ]
   },
@@ -28732,11 +28752,15 @@ window.SQ_CONTENT = {
     "reviewed": "2026-11-27",
     "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
    },
-   "claim": "debate",
+   "claim": "leyenda",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-11-28",
+     "note": "Etiqueta corregida: se usaba «debate filosófico» en un contenido que no es de filosofía"
     }
    ]
   },
@@ -28958,6 +28982,725 @@ window.SQ_CONTENT = {
    "history": [
     {
      "date": "2026-11-27",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "a-depresion",
+   "type": "articulo",
+   "status": "publicado",
+   "date": "2026-11-28",
+   "level": 1,
+   "cat": "psicologia",
+   "sub": "Salud mental",
+   "title": "La depresión no es estar triste: qué es, cómo se reconoce y cómo se trata",
+   "desc": "Según la OMS, afecta a alrededor del 5 % de los adultos del mundo. Es frecuente, tiene tratamientos eficaces y no es una falta de voluntad.",
+   "intro": "Todos pasamos días tristes. La depresión es otra cosa: un trastorno de salud frecuente, que puede afectar a cualquiera y que tiene tratamiento. Conocer sus señales ayuda a pedir ayuda a tiempo, para uno mismo o para alguien cercano.",
+   "sections": [
+    {
+     "h": "Qué la diferencia de la tristeza",
+     "p": [
+      "Según la Organización Mundial de la Salud (OMS), durante un episodio depresivo la persona tiene el ánimo bajo, se siente triste, irritable o vacía, o pierde el interés y el placer por las cosas que antes disfrutaba. La diferencia con los altibajos normales es la duración: los síntomas están presentes la mayor parte del día, casi todos los días, durante al menos dos semanas.",
+      "Además del ánimo bajo suelen aparecer otros síntomas: dificultad para concentrarse, culpa excesiva o sensación de no valer nada, falta de esperanza en el futuro, sueño alterado, cambios en el apetito o en el peso y un cansancio persistente. Algunas personas tienen pensamientos de muerte."
+     ]
+    },
+    {
+     "h": "Qué tan frecuente es",
+     "p": [
+      "La OMS estima que alrededor del 5 % de los adultos del mundo tiene depresión, y que las mujeres la sufren aproximadamente 1,5 veces más que los hombres. Más del 10 % de las mujeres embarazadas o que acaban de dar a luz la padecen. Es más probable en personas que han vivido abusos, pérdidas graves u otras situaciones de mucho estrés.",
+      "Está muy relacionada con la salud física: la falta de actividad física o el consumo nocivo de alcohol son factores de riesgo tanto de la depresión como de enfermedades del corazón, la diabetes o el cáncer, y quienes viven con esas enfermedades también tienen más riesgo de deprimirse."
+     ]
+    },
+    {
+     "h": "Tiene tratamiento",
+     "p": [
+      "Hay tratamientos eficaces. La OMS señala como primera opción los tratamientos psicológicos, como la activación conductual, la terapia cognitivo-conductual, la psicoterapia interpersonal o la terapia de resolución de problemas. En la depresión moderada o grave pueden combinarse con antidepresivos, que siempre debe indicar y vigilar un profesional; en los casos leves no suelen ser necesarios.",
+      "Aun así, la mayoría de las personas no recibe atención: según la OMS, incluso en los países de ingresos altos solo alrededor de un tercio de quienes tienen depresión recibe tratamiento de salud mental. El estigma, la falta de profesionales y la poca inversión son las principales barreras."
+     ]
+    },
+    {
+     "h": "Lo que ayuda en el día a día",
+     "p": [
+      "La OMS recomienda, como apoyo y no como sustituto del tratamiento, seguir haciendo actividades que se disfrutaban, mantener el contacto con amigos y familia, moverse con regularidad aunque sea poco, mantener horarios de comida y sueño, y limitar el alcohol. Hablar con alguien de confianza es un primer paso importante."
+     ]
+    }
+   ],
+   "facts": [
+    "La depresión se asocia a un mayor riesgo de suicidio, por eso es importante tomarse en serio sus señales.",
+    "Si tú o alguien cercano piensa en hacerse daño, hay que hablar hoy mismo con una persona de confianza o un profesional; ante un peligro inmediato, llama al número de emergencias de tu país (en República Dominicana, el 9-1-1)."
+   ],
+   "conclusion": "La depresión no es debilidad ni flojera: es un problema de salud común que tiene tratamiento. Reconocerla es el primer paso para buscar ayuda.",
+   "sources": [
+    {
+     "t": "Organización Mundial de la Salud (OMS) — Depressive disorder (depression) — nota descriptiva",
+     "org": "Organización Mundial de la Salud (OMS)",
+     "title": "Depressive disorder (depression) — nota descriptiva",
+     "u": "https://www.who.int/news-room/fact-sheets/detail/depression",
+     "kind": "institucional",
+     "accessed": "2026-11-28"
+    },
+    {
+     "t": "Organización Mundial de la Salud (OMS) — Mental disorders — nota descriptiva",
+     "org": "Organización Mundial de la Salud (OMS)",
+     "title": "Mental disorders — nota descriptiva",
+     "u": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders",
+     "kind": "institucional",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "institucional",
+    "reviewed": "2026-11-28",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-28",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "a-terapia-cognitivo-conductual",
+   "type": "articulo",
+   "status": "publicado",
+   "date": "2026-11-28",
+   "level": 2,
+   "cat": "psicologia",
+   "sub": "Salud mental",
+   "title": "Terapia cognitivo-conductual: la psicoterapia con más estudios a sus espaldas",
+   "desc": "Nació entre los años 50 y 60 con Albert Ellis y Aaron Beck. Trabaja con pensamientos y conductas, y tiene respaldo para la depresión y la ansiedad.",
+   "intro": "Cuando se habla de «ir al psicólogo», mucha gente imagina un diván y horas hablando del pasado. Una de las terapias más usadas hoy funciona de otra manera: es breve, se centra en problemas concretos del presente y el paciente participa activamente, incluso con tareas para casa.",
+   "sections": [
+    {
+     "h": "Qué es",
+     "p": [
+      "La terapia cognitivo-conductual, o TCC, combina ideas de la psicología cognitiva y del conductismo. Parte de que la forma en que interpretamos lo que nos pasa influye en cómo nos sentimos y actuamos. Su objetivo es reducir los síntomas identificando y cuestionando pensamientos distorsionados y entrenando conductas más útiles."
+     ]
+    },
+    {
+     "h": "De dónde viene",
+     "p": [
+      "Tiene raíces antiguas: algunos ven precedentes en la filosofía estoica. El psicólogo Albert Ellis presentó en 1956 su terapia racional emotiva, y el psiquiatra Aaron Beck desarrolló a finales de los años cincuenta la terapia cognitiva, sobre la que publicó en 1967. Sus enfoques se fusionaron con la terapia de conducta y dieron lugar a la TCC clásica. Más tarde surgieron variantes basadas en la atención plena y la aceptación."
+     ]
+    },
+    {
+     "h": "Cómo es una terapia",
+     "p": [
+      "Un tratamiento típico tiene entre unas 6 y 18 sesiones de alrededor de una hora, separadas por una a tres semanas. Puede hacerse en persona, en grupo, en línea o como autoayuda guiada. Entre sus técnicas están la reestructuración cognitiva, que examina con preguntas si un pensamiento se sostiene; la exposición gradual a situaciones temidas; el entrenamiento en habilidades y relajación, y las tareas entre sesiones, que son una parte central del método."
+     ]
+    },
+    {
+     "h": "Para qué sirve",
+     "p": [
+      "Nació para tratar la depresión y tiene respaldo en trastornos de ansiedad como la ansiedad generalizada, la ansiedad social o el pánico, en el trastorno obsesivo-compulsivo, el estrés postraumático, el insomnio y algunos trastornos de la conducta alimentaria. La OMS la menciona entre los tratamientos psicológicos recomendados para la depresión y como la base de las intervenciones con más evidencia para la ansiedad."
+     ]
+    },
+    {
+     "h": "Sus límites",
+     "p": [
+      "No es una solución universal. Muchos estudios no pueden hacerse «a ciegas», porque paciente y terapeuta saben qué tratamiento se aplica; en algunos trastornos, como la esquizofrenia, las revisiones encuentran beneficios modestos, y hay críticos que señalan que se centra en los síntomas más que en sus causas profundas. Como cualquier tratamiento, debe aplicarla un profesional formado."
+     ]
+    }
+   ],
+   "facts": [
+    "Las tareas para casa, como registrar pensamientos o practicar una actividad temida, son una de las señas de identidad de la TCC.",
+    "Además de la TCC, la OMS menciona otros tratamientos psicológicos eficaces para la depresión, como la psicoterapia interpersonal y la terapia de resolución de problemas."
+   ],
+   "conclusion": "La TCC muestra que la psicoterapia puede estudiarse con el mismo rigor que un medicamento, y que aprender a examinar los propios pensamientos es una habilidad que se puede entrenar.",
+   "sources": [
+    {
+     "t": "Wikipedia — Cognitive behavioral therapy",
+     "org": "Wikipedia en inglés",
+     "title": "Cognitive behavioral therapy",
+     "u": "https://en.wikipedia.org/wiki/Cognitive_behavioral_therapy",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-28",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Organización Mundial de la Salud (OMS) — Anxiety disorders — nota descriptiva",
+     "org": "Organización Mundial de la Salud (OMS)",
+     "title": "Anxiety disorders — nota descriptiva",
+     "u": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders",
+     "kind": "institucional",
+     "accessed": "2026-11-28"
+    },
+    {
+     "t": "Organización Mundial de la Salud (OMS) — Depressive disorder (depression) — nota descriptiva",
+     "org": "Organización Mundial de la Salud (OMS)",
+     "title": "Depressive disorder (depression) — nota descriptiva",
+     "u": "https://www.who.int/news-room/fact-sheets/detail/depression",
+     "kind": "institucional",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "institucional",
+    "reviewed": "2026-11-28",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-28",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ansiedad-comun",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-28",
+   "level": 1,
+   "cat": "psicologia",
+   "sub": "Salud mental",
+   "title": "Los trastornos de ansiedad son los problemas de salud mental más comunes del mundo",
+   "desc": "Según la OMS, afectaban a unos 470 millones de personas en 2023, y solo 1 de cada 4 recibe tratamiento.",
+   "body": "Sentir ansiedad de vez en cuando es normal y hasta útil: nos prepara para un examen o nos alerta ante un peligro. Un trastorno de ansiedad es distinto. Según la Organización Mundial de la Salud (OMS), quienes lo padecen sienten un miedo y una preocupación intensos y excesivos, a menudo durante meses, que les llevan a evitar situaciones y que interfieren en la familia, los estudios o el trabajo. La OMS estima que en 2023 unos 470 millones de personas vivían con un trastorno de ansiedad, alrededor del 5,8 % de la población mundial, lo que los convierte en los trastornos mentales más frecuentes. Son más comunes en mujeres y niñas, y suelen empezar en la infancia o la adolescencia.\n\nExisten varios tipos: la ansiedad generalizada, el trastorno de pánico, la ansiedad social, la agorafobia, la ansiedad por separación, las fobias específicas y el mutismo selectivo. Además de la preocupación, pueden aparecer palpitaciones, sudor, temblores, náuseas, problemas de sueño o la sensación de que va a ocurrir algo terrible.",
+   "deep": "La buena noticia es que hay tratamientos muy eficaces. Según la OMS, las intervenciones psicológicas con más respaldo se basan en la terapia cognitivo-conductual, incluida la exposición gradual a lo que se teme, y pueden hacerse en persona, en grupo, en línea o con materiales de autoayuda. En adultos también pueden ayudar algunos antidepresivos indicados por un profesional; en cambio, las benzodiacepinas no se recomiendan en general por el riesgo de dependencia. El problema es el acceso: solo alrededor de 1 de cada 4 personas que lo necesitan recibe algún tratamiento, por falta de servicios, de profesionales y por el estigma. Como apoyo, la OMS sugiere moverse a diario, mantener horarios de sueño y comida, reducir el alcohol y practicar respiración lenta o relajación.",
+   "sources": [
+    {
+     "t": "Organización Mundial de la Salud (OMS) — Anxiety disorders — nota descriptiva",
+     "org": "Organización Mundial de la Salud (OMS)",
+     "title": "Anxiety disorders — nota descriptiva",
+     "u": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders",
+     "kind": "institucional",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "institucional",
+    "reviewed": "2026-11-28",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-28",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-uno-de-cada-siete",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-28",
+   "level": 1,
+   "cat": "psicologia",
+   "sub": "Salud mental",
+   "title": "Casi 1 de cada 7 personas en el mundo vive con un trastorno mental",
+   "desc": "Son unos 1.200 millones de personas, según la OMS. La mayoría no recibe la atención que necesita.",
+   "body": "Los trastornos mentales son mucho más frecuentes de lo que se suele pensar. Según la Organización Mundial de la Salud (OMS), en 2023 casi 1 de cada 7 personas del mundo, alrededor de 1.200 millones, vivía con alguno. La OMS los define como alteraciones clínicamente importantes en el pensamiento, la regulación de las emociones o la conducta, que suelen causar malestar o dificultades en áreas importantes de la vida. Los más comunes son los trastornos de ansiedad y la depresión.\n\nQue sean frecuentes no significa que sean leves ni que haya que resignarse. Existen formas eficaces de prevenirlos y tratarlos, pero la mayoría de las personas afectadas no tiene acceso a una atención eficaz. Según la OMS, solo alrededor del 40 % de las personas con psicosis y aproximadamente un tercio de las personas con depresión reciben atención formal de salud mental. Muchas, además, sufren estigma, discriminación y violaciones de sus derechos humanos.",
+   "deep": "Entre los trastornos que recoge la OMS están el trastorno bipolar, que afectaba a unos 36 millones de personas en 2023, y la esquizofrenia, con unos 27 millones, alrededor de 1 de cada 300 personas. Quienes viven con esquizofrenia mueren de media unos nueve años antes que el resto de la población. Hablar de ella con naturalidad ayuda a reducir el estigma, que es una de las razones por las que tantas personas no piden ayuda.",
+   "sources": [
+    {
+     "t": "Organización Mundial de la Salud (OMS) — Mental disorders — nota descriptiva",
+     "org": "Organización Mundial de la Salud (OMS)",
+     "title": "Mental disorders — nota descriptiva",
+     "u": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders",
+     "kind": "institucional",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "institucional",
+    "reviewed": "2026-11-28",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-28",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-depresion-voluntad",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-28",
+   "level": 1,
+   "cat": "psicologia",
+   "sub": "Salud mental",
+   "verdict": "falso",
+   "title": "«La depresión se cura con fuerza de voluntad»",
+   "desc": "Falso. Es un trastorno de salud, no una falta de ganas. Tiene tratamientos eficaces, y animarse solo no basta.",
+   "body": "Frases como «échale ganas», «sal de la cama y ya» o «eso es flojera» se dicen a menudo con buena intención, pero parten de una idea equivocada. La depresión no es una tristeza pasajera que se pueda apagar a voluntad: la Organización Mundial de la Salud (OMS) la describe como un trastorno mental frecuente, en el que el ánimo bajo o la pérdida de interés duran la mayor parte del día, casi todos los días, durante al menos dos semanas, y van acompañados de otros síntomas como cansancio, problemas de sueño, dificultad para concentrarse o sentimientos de culpa.\n\nPrecisamente uno de sus síntomas es la falta de energía y de motivación, por eso exigirle a alguien que «ponga de su parte» puede aumentar su culpa. Puede afectar a cualquier persona, y es más probable tras pérdidas, abusos u otras situaciones de mucho estrés.",
+   "deep": "Lo que sí funciona es el tratamiento. La OMS recomienda como primera opción los tratamientos psicológicos, como la terapia cognitivo-conductual o la psicoterapia interpersonal, y en los casos moderados o graves pueden añadirse antidepresivos, siempre indicados por un profesional. Los hábitos importan, pero como apoyo: moverse, mantener horarios de sueño y comida, limitar el alcohol y no aislarse. Si alguien cercano está deprimido, ayuda más escucharlo sin juzgar, acompañarlo a buscar ayuda y no minimizar lo que siente. Y si menciona la idea de hacerse daño, hay que tomarlo en serio y buscar ayuda profesional ese mismo día; ante un peligro inmediato, se debe llamar a emergencias.",
+   "sources": [
+    {
+     "t": "Organización Mundial de la Salud (OMS) — Depressive disorder (depression) — nota descriptiva",
+     "org": "Organización Mundial de la Salud (OMS)",
+     "title": "Depressive disorder (depression) — nota descriptiva",
+     "u": "https://www.who.int/news-room/fact-sheets/detail/depression",
+     "kind": "institucional",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "institucional",
+    "reviewed": "2026-11-28",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-28",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-esquizofrenia-personalidad",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-28",
+   "level": 2,
+   "cat": "psicologia",
+   "sub": "Salud mental",
+   "verdict": "falso",
+   "title": "«Tener esquizofrenia es tener doble personalidad»",
+   "desc": "Falso. La confusión viene del nombre, que significa «mente dividida». La esquizofrenia es otra cosa: alucinaciones, delirios y pensamiento desorganizado.",
+   "body": "En el lenguaje de la calle se usa «esquizofrénico» para hablar de alguien que cambia de personalidad o que dice una cosa y hace otra. Es un error. La esquizofrenia no consiste en tener varias personalidades. Según la Organización Mundial de la Salud (OMS), sus síntomas pueden incluir delirios persistentes, alucinaciones, pensamiento desorganizado, conducta muy desorganizada o agitación extrema, y algunas personas tienen además dificultades cognitivas duraderas. Afecta a unos 27 millones de personas, alrededor de 1 de cada 300 en el mundo.\n\nLa confusión viene del propio nombre. Lo propuso en 1908 el psiquiatra suizo Eugen Bleuler, a partir de las palabras griegas «schizein», dividir, y «phren», mente. Bleuler quería describir una separación entre funciones como el pensamiento, la memoria y la percepción, no una división en varias personas. Ese malentendido estaba tan extendido que en 2002 Japón cambió el nombre oficial del trastorno, en parte para reducir el estigma y la confusión con las «personalidades múltiples».",
+   "deep": "La existencia de varias identidades en una misma persona corresponde a un diagnóstico completamente distinto, el trastorno de identidad disociativo, que no tiene relación con la esquizofrenia. El cine y la televisión han contribuido a mezclar ambas ideas. Otro estereotipo frecuente es el de la peligrosidad: según la literatura científica, la mayoría de las personas con esquizofrenia no son agresivas, y es más probable que sean víctimas de violencia que agresoras; el riesgo aumenta sobre todo cuando hay consumo de sustancias, en especial alcohol. Con tratamiento, que suele combinar medicación, apoyo psicológico y social, muchas personas pueden llevar una vida estable. Según la OMS, solo alrededor del 40 % de las personas con psicosis recibe atención formal de salud mental.",
+   "sources": [
+    {
+     "t": "Organización Mundial de la Salud (OMS) — Mental disorders — nota descriptiva",
+     "org": "Organización Mundial de la Salud (OMS)",
+     "title": "Mental disorders — nota descriptiva",
+     "u": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders",
+     "kind": "institucional",
+     "accessed": "2026-11-28"
+    },
+    {
+     "t": "Wikipedia — Schizophrenia",
+     "org": "Wikipedia en inglés",
+     "title": "Schizophrenia",
+     "u": "https://en.wikipedia.org/wiki/Schizophrenia",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-28",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "institucional",
+    "reviewed": "2026-11-28",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-28",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-trastorno-mental-violencia",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-28",
+   "level": 2,
+   "cat": "psicologia",
+   "sub": "Salud mental",
+   "verdict": "falso",
+   "title": "«Las personas con enfermedades mentales son peligrosas»",
+   "desc": "Falso como regla general. Los estudios muestran que es mucho más probable que sean víctimas de violencia que agresores.",
+   "body": "Cuando una noticia relaciona un crimen con un problema de salud mental, se refuerza la idea de que estas personas son peligrosas. Los datos cuentan otra historia. Un estudio de la Universidad Northwestern, publicado en 2005, encontró que más de una cuarta parte de las personas con enfermedades mentales graves había sido víctima de un delito violento en un año, una tasa 11 veces mayor que la de la población general. Tenían ocho veces más probabilidades de sufrir un robo y quince veces más de ser agredidas.\n\nEn 2014, un estudio publicado en la revista American Journal of Public Health, con datos de 4.480 adultos con enfermedades mentales, llegó a la misma conclusión: en un periodo de seis meses, alrededor del 31 % había sido víctima de violencia, frente a un 24 % que había cometido algún acto violento, en su mayoría en casa y no en lugares públicos.",
+   "deep": "Eso no significa que el riesgo sea siempre cero. Los mismos estudios señalan que la violencia está más relacionada con otros factores, como el consumo de alcohol y drogas o haber sido víctima de violencia: en el estudio de 2014, quienes habían sufrido violencia tenían 11 veces más probabilidades de cometerla. En el caso de la esquizofrenia, la literatura científica indica que la mayoría de las personas no son agresivas y que el riesgo se concentra en subgrupos, sobre todo cuando hay consumo de sustancias. El estereotipo tiene consecuencias reales: según la Organización Mundial de la Salud, muchas personas con trastornos mentales sufren estigma, discriminación y violaciones de sus derechos humanos, y el miedo a ser señalado es una de las razones por las que muchas personas no buscan ayuda.",
+   "sources": [
+    {
+     "t": "PubMed Central (Biblioteca Nacional de Medicina de EE. UU.) — Community Violence Perpetration and Victimization Among Adults With Mental Illnesses (Desmarais et al., 2014)",
+     "org": "PubMed Central (Biblioteca Nacional de Medicina de EE. UU.)",
+     "title": "Community Violence Perpetration and Victimization Among Adults With Mental Illnesses (Desmarais et al., 2014)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4133297",
+     "kind": "institucional",
+     "accessed": "2026-11-28"
+    },
+    {
+     "t": "Psychiatric News (Asociación Estadounidense de Psiquiatría) — People With Mental Illness More Often Crime Victims",
+     "org": "Psychiatric News (Asociación Estadounidense de Psiquiatría)",
+     "title": "People With Mental Illness More Often Crime Victims",
+     "u": "https://psychnews.psychiatryonline.org/doi/10.1176/pn.40.17.00400016",
+     "kind": "institucional",
+     "accessed": "2026-11-28"
+    },
+    {
+     "t": "Wikipedia — Schizophrenia",
+     "org": "Wikipedia en inglés",
+     "title": "Schizophrenia",
+     "u": "https://en.wikipedia.org/wiki/Schizophrenia",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-28",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "institucional",
+    "reviewed": "2026-11-28",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-28",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-bipolar-cambios-humor",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-28",
+   "level": 2,
+   "cat": "psicologia",
+   "sub": "Salud mental",
+   "verdict": "falso",
+   "title": "«Ser bipolar es cambiar de humor varias veces al día»",
+   "desc": "Falso. El trastorno bipolar no son los altibajos de un día: son episodios de manía y de depresión que duran días, semanas o meses.",
+   "body": "Es común oír «hoy estoy bipolar» para describir a alguien que pasa de reír a enfadarse en una tarde. Pero el trastorno bipolar es algo muy distinto de los cambios de humor cotidianos. Según la Organización Mundial de la Salud (OMS), consiste en la alternancia de episodios depresivos con periodos de síntomas maníacos: ánimo eufórico o irritable, mucha más energía, pensamientos acelerados, menos necesidad de dormir y conductas impulsivas o arriesgadas. Afectaba a unos 36 millones de personas en 2023.\n\nLa clave está en la duración. Según los criterios diagnósticos más usados, un episodio de manía dura al menos una semana, y uno de hipomanía, una forma más leve, al menos cuatro días seguidos. Los episodios depresivos pueden durar días, semanas o incluso meses. No son cambios de ánimo que van y vienen en horas.",
+   "deep": "Los cambios de humor bruscos y de corta duración pueden tener muchas otras causas, y algunos trastornos, como el trastorno límite de la personalidad, se caracterizan precisamente por variaciones repentinas y breves. Por eso el diagnóstico debe hacerlo un profesional. El trastorno bipolar es serio, y la OMS señala que aumenta el riesgo de suicidio, pero tiene tratamiento. El litio es el medicamento con más evidencia para prevenir recaídas, y se usan también otros estabilizadores del ánimo; la psicoterapia, la educación sobre la enfermedad y mantener rutinas regulares de sueño mejoran su evolución. Usar la palabra «bipolar» como adjetivo para cualquier cambio de humor banaliza una enfermedad real y puede hacer que quienes la padecen se sientan incomprendidos.",
+   "sources": [
+    {
+     "t": "Organización Mundial de la Salud (OMS) — Mental disorders — nota descriptiva",
+     "org": "Organización Mundial de la Salud (OMS)",
+     "title": "Mental disorders — nota descriptiva",
+     "u": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders",
+     "kind": "institucional",
+     "accessed": "2026-11-28"
+    },
+    {
+     "t": "Wikipedia — Bipolar disorder",
+     "org": "Wikipedia en inglés",
+     "title": "Bipolar disorder",
+     "u": "https://en.wikipedia.org/wiki/Bipolar_disorder",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-28",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "institucional",
+    "reviewed": "2026-11-28",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-28",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-soledad-salud",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-28",
+   "level": 1,
+   "cat": "psicologia",
+   "sub": "Salud mental",
+   "title": "La soledad se relaciona con unas 871.000 muertes al año, según la OMS",
+   "desc": "Es el equivalente a unas 100 muertes cada hora. En 2025, la OMS pidió tratar la conexión social como una prioridad de salud pública.",
+   "body": "Sentirse solo no es solo un mal momento emocional: también afecta a la salud. El 30 de junio de 2025, la Comisión sobre Conexión Social de la Organización Mundial de la Salud (OMS) presentó un informe según el cual la soledad está relacionada con unas 871.000 muertes al año en el mundo, alrededor de 100 cada hora. El informe estima además que 1 de cada 6 personas en el mundo se siente sola.\n\nLa OMS explica que el aislamiento social y la soledad perjudican tanto la salud física, con un mayor riesgo de enfermedades del corazón y de diabetes de tipo 2, como la salud mental, con más depresión y ansiedad. Las tasas son especialmente altas entre los jóvenes y en los países de ingresos bajos.",
+   "deep": "La soledad no es lo mismo que estar solo: es la sensación dolorosa de que las relaciones que uno tiene no son suficientes, y puede sentirse incluso rodeado de gente. El aislamiento social, en cambio, se refiere a tener pocos contactos. La OMS define la conexión social como las formas en que las personas se relacionan e interactúan entre sí. El informe se publicó un mes después de que la Asamblea Mundial de la Salud aprobara, en mayo de 2025, su primera resolución sobre conexión social, que pide a los países desarrollar políticas basadas en la evidencia. La comisión, presidida en parte por el exdirector de salud pública de Estados Unidos Vivek Murthy, también advierte sobre el uso excesivo de pantallas y las interacciones dañinas en internet, especialmente entre los jóvenes. La parte positiva es que las conexiones sociales fuertes se asocian a mejor salud y a una vida más larga.",
+   "sources": [
+    {
+     "t": "Organización Mundial de la Salud (OMS) — Social connection linked to improved health and reduced risk of early death",
+     "org": "Organización Mundial de la Salud (OMS)",
+     "title": "Social connection linked to improved health and reduced risk of early death",
+     "u": "https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death",
+     "kind": "institucional",
+     "accessed": "2026-11-28"
+    },
+    {
+     "t": "Organización Mundial de la Salud (OMS) — Social connection — preguntas y respuestas",
+     "org": "Organización Mundial de la Salud (OMS)",
+     "title": "Social connection — preguntas y respuestas",
+     "u": "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+     "kind": "institucional",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "institucional",
+    "reviewed": "2026-11-28",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-28",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ejercicio-depresion",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-28",
+   "level": 2,
+   "cat": "psicologia",
+   "sub": "Salud mental",
+   "title": "Caminar, correr, hacer yoga o pesas ayuda a tratar la depresión",
+   "desc": "Un gran análisis publicado en The BMJ en 2024, con 218 estudios, concluyó que el ejercicio es un tratamiento eficaz para la depresión.",
+   "body": "Que el ejercicio «sienta bien» es una idea antigua, pero la pregunta científica era más concreta: ¿sirve como tratamiento para personas con depresión diagnosticada? En febrero de 2024, un equipo dirigido por el psicólogo Michael Noetel, de la Universidad de Queensland, publicó en la revista médica The BMJ un metaanálisis en red, un método que compara muchos tratamientos a la vez, con 218 ensayos clínicos aleatorizados.\n\nLa conclusión fue que el ejercicio es un tratamiento eficaz para la depresión, y que caminar o correr, el yoga y el entrenamiento de fuerza figuraban entre las formas más eficaces, sobre todo cuando se practicaban con más intensidad. El yoga y las pesas, además, fueron bien tolerados. El efecto apareció tanto en personas con otras enfermedades como sin ellas, y con distintos niveles iniciales de depresión.",
+   "deep": "Hay matices importantes. Los propios autores advierten que la calidad de la evidencia es baja para caminar o correr y muy baja para otros tipos de ejercicio, porque solo uno de los estudios analizados cumplía los criterios más estrictos de bajo riesgo de sesgo. Por eso, el ejercicio se plantea como una opción que puede sumarse a la psicoterapia o a los medicamentos, no como un sustituto que haya que imponer a nadie. La Organización Mundial de la Salud también recomienda moverse con regularidad, aunque sea con paseos cortos, como parte del autocuidado en la depresión y la ansiedad, y señala que los programas de ejercicio para personas mayores pueden ayudar a prevenir la depresión. Para quien está deprimido, empezar con poco y en compañía suele ser más fácil, y cualquier plan debe hablarse con el profesional que lo atiende.",
+   "sources": [
+    {
+     "t": "The BMJ — Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials (Noetel et al., 2024)",
+     "org": "The BMJ",
+     "title": "Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials (Noetel et al., 2024)",
+     "u": "https://www.bmj.com/content/384/bmj-2023-075847",
+     "kind": "institucional",
+     "accessed": "2026-11-28"
+    },
+    {
+     "t": "Organización Mundial de la Salud (OMS) — Depressive disorder (depression) — nota descriptiva",
+     "org": "Organización Mundial de la Salud (OMS)",
+     "title": "Depressive disorder (depression) — nota descriptiva",
+     "u": "https://www.who.int/news-room/fact-sheets/detail/depression",
+     "kind": "institucional",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "institucional",
+    "reviewed": "2026-11-28",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-28",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-naturaleza-120-minutos",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-28",
+   "level": 1,
+   "cat": "psicologia",
+   "sub": "Salud mental",
+   "title": "Dos horas a la semana en la naturaleza se asocian con mejor salud y bienestar",
+   "desc": "Un estudio con casi 20.000 personas en Inglaterra encontró ese umbral de 120 minutos, ya sea en una sola visita o repartidos.",
+   "body": "¿Cuánto tiempo al aire libre hace falta para notar beneficios? En 2019, un equipo dirigido por el psicólogo ambiental Mathew White, de la Universidad de Exeter, publicó en la revista Scientific Reports un estudio con 19.806 adultos de Inglaterra. Les preguntaron cuánto tiempo habían pasado la semana anterior en entornos naturales, como parques, bosques o playas, sin contar su propio jardín, y cómo valoraban su salud y su bienestar.\n\nQuienes habían pasado al menos 120 minutos en la naturaleza tenían más probabilidades de declarar buena salud y un bienestar alto que quienes no habían tenido ningún contacto. Por debajo de ese tiempo no se observaron diferencias claras, y los beneficios dejaban de crecer a partir de unas tres a cinco horas. Daba igual si las dos horas se hacían de una vez o en varias salidas cortas.",
+   "deep": "El patrón se repetía en distintos grupos, incluidas las personas mayores y quienes tenían enfermedades de larga duración. Los autores lo proponen como un primer paso hacia recomendaciones de salud pública parecidas a las de actividad física. Pero conviene leerlo con cuidado: es un estudio transversal, que mide a la vez el tiempo en la naturaleza y la salud declarada por las propias personas, así que muestra una asociación y no demuestra que la naturaleza sea la causa. Es posible, por ejemplo, que las personas más sanas salgan más. Aun así, coincide con muchas otras investigaciones sobre los beneficios de los espacios verdes, y entre las razones que proponen los investigadores están la reducción del estrés y la oportunidad de tomar distancia de los problemas.",
+   "sources": [
+    {
+     "t": "Scientific Reports (Nature) — Spending at least 120 minutes a week in nature is associated with good health and wellbeing (White et al., 2019)",
+     "org": "Scientific Reports (Nature)",
+     "title": "Spending at least 120 minutes a week in nature is associated with good health and wellbeing (White et al., 2019)",
+     "u": "https://doi.org/10.1038/s41598-019-44097-3",
+     "kind": "institucional",
+     "accessed": "2026-11-28"
+    },
+    {
+     "t": "ScienceDaily (Universidad de Exeter) — Two hours a week is key dose of nature for health and wellbeing",
+     "org": "ScienceDaily (Universidad de Exeter)",
+     "title": "Two hours a week is key dose of nature for health and wellbeing",
+     "u": "https://www.sciencedaily.com/releases/2019/06/190613095227.htm",
+     "kind": "institucional",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "institucional",
+    "reviewed": "2026-11-28",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-28",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-dia-salud-mental",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-28",
+   "level": 1,
+   "cat": "psicologia",
+   "sub": "Salud mental",
+   "title": "El 10 de octubre es el Día Mundial de la Salud Mental desde 1992",
+   "desc": "Lo impulsó la Federación Mundial para la Salud Mental. Desde 1994, cada año tiene un tema distinto.",
+   "body": "Cada 10 de octubre se celebra el Día Mundial de la Salud Mental. Se celebró por primera vez en 1992, por iniciativa de la Federación Mundial para la Salud Mental, una organización internacional dedicada a la promoción de la salud mental; la idea se atribuye a su secretario general adjunto, Richard Hunter. Los primeros años no tenía un tema concreto. En 1994, a propuesta del entonces secretario general, Eugene Brody, empezó a dedicarse cada año a un asunto distinto, para centrar la atención pública y política en un problema concreto.\n\nLos temas recientes muestran hacia dónde se mueve el debate: en 2023 fue «La salud mental es un derecho humano universal»; en 2024, la salud mental en el trabajo, y en 2025, el acceso a los servicios de salud mental en catástrofes y emergencias.",
+   "deep": "El día se apoya en una realidad que recogen los datos de la Organización Mundial de la Salud: casi 1 de cada 7 personas en el mundo vive con un trastorno mental, y la mayoría no tiene acceso a una atención eficaz. Muchas sufren además estigma y discriminación, lo que hace que retrasen o eviten pedir ayuda. Por eso, buena parte de las campañas de ese día buscan que se hable de la salud mental con la misma naturalidad que de la salud física. En muchos países, incluida la República Dominicana, organismos públicos, universidades y organizaciones como UNICEF aprovechan la fecha para difundir información y recordar dónde se puede pedir ayuda.",
+   "sources": [
+    {
+     "t": "Wikipedia — World Mental Health Day",
+     "org": "Wikipedia en inglés",
+     "title": "World Mental Health Day",
+     "u": "https://en.wikipedia.org/wiki/World_Mental_Health_Day",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-28",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Organización Mundial de la Salud (OMS) — Mental disorders — nota descriptiva",
+     "org": "Organización Mundial de la Salud (OMS)",
+     "title": "Mental disorders — nota descriptiva",
+     "u": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders",
+     "kind": "institucional",
+     "accessed": "2026-11-28"
+    },
+    {
+     "t": "UNICEF República Dominicana — Urge priorizar la salud mental de la infancia",
+     "org": "UNICEF República Dominicana",
+     "title": "Urge priorizar la salud mental de la infancia",
+     "u": "https://www.unicef.org/dominicanrepublic/comunicados-prensa/urge-priorizar-la-salud-mental-de-la-infancia-1-de-cada-10-ninos-en-el-mundo",
+     "kind": "institucional",
+     "accessed": "2026-11-28"
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "institucional",
+    "reviewed": "2026-11-28",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-28",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-efecto-mozart",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-28",
+   "level": 2,
+   "cat": "psicologia",
+   "sub": "Mitos de la mente",
+   "verdict": "falso",
+   "title": "«Escuchar a Mozart hace más inteligentes a los bebés»",
+   "desc": "Falso. El estudio original de 1993 midió un efecto pequeño y pasajero en universitarios, y los análisis posteriores no lo respaldan.",
+   "body": "En 1993, los investigadores Frances Rauscher, Gordon Shaw y Katherine Ky publicaron en la revista Nature un breve estudio con 36 estudiantes universitarios. Tras escuchar una sonata para dos pianos de Mozart, obtenían mejores resultados en ciertas tareas de razonamiento espacial que tras escuchar instrucciones de relajación o estar en silencio. El efecto duraba unos 15 minutos y nunca se midió el cociente intelectual.\n\nLa prensa convirtió aquel resultado en «Mozart te hace más listo», y la idea se aplicó a los niños. En 1997, el libro «El efecto Mozart», de Don Campbell, recomendaba música clásica para los bebés, y surgió todo un negocio de discos y videos. En 1998, el gobernador del estado de Georgia, Zell Miller, propuso regalar un disco de música clásica a cada recién nacido.",
+   "deep": "La ciencia fue mucho más prudente. En 1999, un metaanálisis de Christopher Chabris concluyó que cualquier mejora era pequeña, que no suponía un aumento de la inteligencia general y que podía explicarse por la activación y el buen ánimo que produce una música agradable. En 2010, un análisis de 39 estudios, de Pietschnig, Voracek y Formann, encontró pocas pruebas del efecto y señales claras de sesgo de publicación: los estudios ligados a los autores originales daban efectos más de tres veces mayores. Otros experimentos mostraron que cualquier música enérgica que guste, o incluso un relato de Stephen King, puede producir mejoras parecidas en quien lo disfruta. Escuchar música es valioso por sí mismo, y aprender a tocar un instrumento es otra cuestión distinta, pero no existe un atajo para hacer más inteligente a un bebé con Mozart.",
+   "sources": [
+    {
+     "t": "Wikipedia — Mozart effect",
+     "org": "Wikipedia en inglés",
+     "title": "Mozart effect",
+     "u": "https://en.wikipedia.org/wiki/Mozart_effect",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-28",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-28",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-28",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-prueba-malvavisco",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-28",
+   "level": 2,
+   "cat": "psicologia",
+   "sub": "Experimentos famosos",
+   "title": "La famosa prueba del malvavisco predice mucho menos de lo que se creía",
+   "desc": "Se hizo famosa por vincular la paciencia infantil con el éxito futuro. Las réplicas recientes muestran que pesa más el entorno familiar.",
+   "body": "A comienzos de los años setenta, el psicólogo Walter Mischel y su equipo de la Universidad Stanford hicieron una serie de experimentos con niños en edad preescolar. Se les ofrecía elegir entre una recompensa pequeña inmediata, como un malvavisco o una galleta, o una mayor si esperaban unos 15 minutos a que volviera el investigador. El estudio que suele llamarse «prueba del malvavisco» es de 1972.\n\nLa fama llegó con los seguimientos: un trabajo de 1990 relacionó el tiempo que los niños habían esperado con mejores puntuaciones en el examen de acceso a la universidad de Estados Unidos, y otros, con más éxito educativo. De ahí nació la idea popular de que el autocontrol medido a los cuatro años predice el éxito en la vida.",
+   "deep": "En 2018, Tyler Watts, Greg Duncan y Haonan Quan publicaron una réplica conceptual con una muestra más grande y diversa. Encontraron una relación con las pruebas de rendimiento a los 15 años, pero mucho menor que en el estudio original, y que se reducía todavía más al tener en cuenta la capacidad cognitiva temprana, el entorno familiar y el hogar. Con problemas de conducta, la relación casi desaparecía. En 2024, otro estudio del mismo grupo de investigadores concluyó que la prueba no predice de forma fiable cómo le irá a una persona en la edad adulta. Además, otro trabajo de 2020 mostró que los niños esperaban casi el doble si se les decía que su maestra sabría cuánto habían aguantado, lo que indica que el contexto influye mucho. La lección no es que el autocontrol no importe, sino que un solo experimento con preescolares no basta para predecir el destino de nadie.",
+   "sources": [
+    {
+     "t": "Wikipedia — Stanford marshmallow experiment",
+     "org": "Wikipedia en inglés",
+     "title": "Stanford marshmallow experiment",
+     "u": "https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-28",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-28",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-28",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-postura-de-poder",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-28",
+   "level": 2,
+   "cat": "psicologia",
+   "sub": "Mitos de la mente",
+   "verdict": "matizado",
+   "title": "«Adoptar una postura de poder cambia tus hormonas y te hace más seguro»",
+   "desc": "Verdad a medias. Puede hacerte sentir algo más seguro, pero no se ha comprobado que cambie las hormonas ni tu conducta.",
+   "body": "En 2010, las investigadoras Dana Carney, Amy Cuddy y Andy Yap publicaron un estudio con 42 participantes según el cual mantener durante unos minutos posturas expansivas, como las manos en la cintura o los brazos abiertos, aumentaba la testosterona, reducía el cortisol, la hormona asociada al estrés, y hacía a las personas más dispuestas a asumir riesgos. En 2012, la charla TED de Cuddy sobre las «posturas de poder» se convirtió en un fenómeno: hacia 2017 sumaba unos 47 millones de visualizaciones.\n\nLos problemas llegaron al intentar repetirlo. En 2015, un equipo dirigido por Eva Ranehill hizo el experimento con una muestra mucho mayor: confirmó que las personas se sentían algo más poderosas, pero no encontró ningún cambio en las hormonas ni en la conducta.",
+   "deep": "En 2016, la propia Dana Carney, primera autora del estudio original, declaró públicamente que ya no creía que las posturas de poder tuvieran esos efectos. El debate siguió: un número especial de una revista científica en 2017 no encontró efectos replicables sobre la conducta, mientras que Cuddy y sus colegas defendieron que sí hay efectos sobre las emociones. Un metaanálisis de 2022, con 128 estudios, concluyó que la postura tiene efectos fiables sobre pensamientos y sentimientos, como el ánimo o la autoestima, pero ninguno sobre medidas fisiológicas como las hormonas, y que los efectos sobre la conducta siguen sin estar claros. En resumen: ponerse derecho antes de una entrevista puede ayudarte a sentirte mejor, pero no cambia tu química corporal. El caso se convirtió en un ejemplo de la llamada crisis de replicación de la psicología.",
+   "sources": [
+    {
+     "t": "Wikipedia — Power posing",
+     "org": "Wikipedia en inglés",
+     "title": "Power posing",
+     "u": "https://en.wikipedia.org/wiki/Power_posing",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-28",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-28",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-28",
      "note": "Publicación, con datos verificados contra las fuentes"
     }
    ]
@@ -37276,6 +38019,278 @@ window.SQ_CONTENT = {
    ],
    "a": 0,
    "exp": "Cristina Fernández Cubas es la séptima mujer en recibirlo; las otras tres opciones lo ganaron antes."
+  },
+  {
+   "id": "q517",
+   "cat": "psicologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "a-depresion",
+   "q": "Según la OMS, ¿cuánto deben durar como mínimo los síntomas de un episodio depresivo?",
+   "o": [
+    "Un día",
+    "Al menos dos semanas",
+    "Un año",
+    "Una hora"
+   ],
+   "a": 1,
+   "exp": "Los síntomas están presentes la mayor parte del día, casi todos los días, durante al menos dos semanas."
+  },
+  {
+   "id": "q518",
+   "cat": "psicologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "a-depresion",
+   "q": "¿Cuál es, según la OMS, la primera opción de tratamiento para la depresión?",
+   "o": [
+    "Los tratamientos psicológicos",
+    "Solo descansar",
+    "Los antibióticos",
+    "Esperar a que pase sola"
+   ],
+   "a": 0,
+   "exp": "La OMS señala los tratamientos psicológicos como primera opción; en casos moderados o graves pueden combinarse con antidepresivos."
+  },
+  {
+   "id": "q519",
+   "cat": "psicologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "a-terapia-cognitivo-conductual",
+   "q": "¿Qué tiene de característico la terapia cognitivo-conductual?",
+   "o": [
+    "Que dura toda la vida",
+    "Que trabaja con pensamientos y conductas del presente, con tareas entre sesiones",
+    "Que solo usa medicamentos",
+    "Que se basa en interpretar sueños"
+   ],
+   "a": 1,
+   "exp": "Es breve, centrada en problemas actuales, y el paciente practica entre sesiones."
+  },
+  {
+   "id": "q520",
+   "cat": "psicologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "a-terapia-cognitivo-conductual",
+   "q": "¿Quién desarrolló la terapia cognitiva, base de la TCC?",
+   "o": [
+    "Sigmund Freud",
+    "Aaron Beck",
+    "Iván Pávlov",
+    "Carl Jung"
+   ],
+   "a": 1,
+   "exp": "Aaron Beck la desarrolló a finales de los años cincuenta y publicó sobre ella en 1967."
+  },
+  {
+   "id": "q521",
+   "cat": "psicologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-ansiedad-comun",
+   "q": "Según la OMS, ¿cuál es el trastorno mental más común del mundo?",
+   "o": [
+    "La esquizofrenia",
+    "Los trastornos de ansiedad",
+    "El trastorno bipolar",
+    "El autismo"
+   ],
+   "a": 1,
+   "exp": "Los trastornos de ansiedad afectaban a unos 470 millones de personas en 2023."
+  },
+  {
+   "id": "q522",
+   "cat": "psicologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-uno-de-cada-siete",
+   "q": "Según la OMS, ¿qué proporción de la población mundial vive con un trastorno mental?",
+   "o": [
+    "1 de cada 1.000",
+    "Casi 1 de cada 7",
+    "La mitad",
+    "1 de cada 100"
+   ],
+   "a": 1,
+   "exp": "En 2023 eran unos 1.200 millones de personas, casi 1 de cada 7."
+  },
+  {
+   "id": "q523",
+   "cat": "psicologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-depresion-voluntad",
+   "q": "¿Se cura la depresión solo con fuerza de voluntad?",
+   "o": [
+    "Sí, basta con querer",
+    "No: es un trastorno de salud que tiene tratamientos eficaces",
+    "Solo en invierno",
+    "Sí, si se duerme mucho"
+   ],
+   "a": 1,
+   "exp": "La falta de energía es uno de sus síntomas; lo eficaz son los tratamientos psicológicos y, en algunos casos, los medicamentos."
+  },
+  {
+   "id": "q524",
+   "cat": "psicologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "m-esquizofrenia-personalidad",
+   "q": "¿Qué significa realmente tener esquizofrenia?",
+   "o": [
+    "Tener varias personalidades",
+    "Un trastorno que puede incluir alucinaciones, delirios y pensamiento desorganizado",
+    "Cambiar de opinión a menudo",
+    "Tener mala memoria"
+   ],
+   "a": 1,
+   "exp": "Las personalidades múltiples son otro diagnóstico, el trastorno de identidad disociativo."
+  },
+  {
+   "id": "q525",
+   "cat": "psicologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "m-trastorno-mental-violencia",
+   "q": "¿Qué muestran los estudios sobre las personas con enfermedades mentales graves y la violencia?",
+   "o": [
+    "Que casi siempre son agresoras",
+    "Que es mucho más probable que sean víctimas",
+    "Que nunca sufren violencia",
+    "Que no hay ningún estudio"
+   ],
+   "a": 1,
+   "exp": "Un estudio de 2005 encontró una tasa de victimización 11 veces mayor que la de la población general."
+  },
+  {
+   "id": "q526",
+   "cat": "psicologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "m-bipolar-cambios-humor",
+   "q": "¿Cuánto dura como mínimo un episodio de manía, según los criterios diagnósticos?",
+   "o": [
+    "Unos minutos",
+    "Una hora",
+    "Al menos una semana",
+    "Un año"
+   ],
+   "a": 2,
+   "exp": "La hipomanía, más leve, dura al menos cuatro días; los cambios de humor de unas horas no son trastorno bipolar."
+  },
+  {
+   "id": "q527",
+   "cat": "psicologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-soledad-salud",
+   "q": "Según la OMS, ¿con cuántas muertes al año se relaciona la soledad?",
+   "o": [
+    "Unas 8.700",
+    "Unas 871.000",
+    "Unos 87 millones",
+    "Ninguna"
+   ],
+   "a": 1,
+   "exp": "Son unas 100 muertes cada hora, según el informe de 2025 de la Comisión sobre Conexión Social."
+  },
+  {
+   "id": "q528",
+   "cat": "psicologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-ejercicio-depresion",
+   "q": "Según el metaanálisis publicado en The BMJ en 2024, ¿qué ejercicios figuraban entre los más eficaces contra la depresión?",
+   "o": [
+    "Ninguno",
+    "Caminar o correr, yoga y entrenamiento de fuerza",
+    "Solo la natación",
+    "Solo los deportes de equipo"
+   ],
+   "a": 1,
+   "exp": "El análisis de 218 ensayos concluyó que el ejercicio es eficaz, aunque la calidad de la evidencia es baja."
+  },
+  {
+   "id": "q529",
+   "cat": "psicologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-naturaleza-120-minutos",
+   "q": "Según un estudio de 2019, ¿cuánto tiempo semanal en la naturaleza se asocia con mejor salud y bienestar?",
+   "o": [
+    "10 minutos",
+    "Al menos 120 minutos",
+    "20 horas",
+    "Un día entero"
+   ],
+   "a": 1,
+   "exp": "Daba igual si se hacía en una visita o en varias; el estudio muestra una asociación, no una causa."
+  },
+  {
+   "id": "q530",
+   "cat": "psicologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-dia-salud-mental",
+   "q": "¿Qué día se celebra el Día Mundial de la Salud Mental?",
+   "o": [
+    "El 1 de enero",
+    "El 10 de octubre",
+    "El 7 de abril",
+    "El 25 de diciembre"
+   ],
+   "a": 1,
+   "exp": "Se celebra desde 1992 por iniciativa de la Federación Mundial para la Salud Mental."
+  },
+  {
+   "id": "q531",
+   "cat": "psicologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "m-efecto-mozart",
+   "q": "¿Qué encontró realmente el estudio de 1993 sobre el «efecto Mozart»?",
+   "o": [
+    "Que los bebés aumentaban su cociente intelectual",
+    "Una pequeña mejora pasajera en tareas espaciales en universitarios",
+    "Que Mozart cura la depresión",
+    "Que la música daña la memoria"
+   ],
+   "a": 1,
+   "exp": "Duraba unos 15 minutos y no midió la inteligencia; análisis posteriores no respaldan el efecto."
+  },
+  {
+   "id": "q532",
+   "cat": "psicologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-prueba-malvavisco",
+   "q": "¿Qué mostró la réplica de 2018 de la prueba del malvavisco?",
+   "o": [
+    "Que la prueba predice el éxito con total precisión",
+    "Que su relación con el rendimiento era mucho menor y dependía del entorno familiar",
+    "Que los niños nunca esperan",
+    "Que solo funciona con galletas"
+   ],
+   "a": 1,
+   "exp": "El efecto se reducía al tener en cuenta la capacidad cognitiva temprana y el entorno familiar."
+  },
+  {
+   "id": "q533",
+   "cat": "psicologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "m-postura-de-poder",
+   "q": "¿Qué concluyó un metaanálisis de 2022 sobre las «posturas de poder»?",
+   "o": [
+    "Que cambian mucho las hormonas",
+    "Que pueden influir en cómo te sientes, pero no en las hormonas",
+    "Que son peligrosas",
+    "Que no tienen ningún efecto en nada"
+   ],
+   "a": 1,
+   "exp": "Encontró efectos sobre el ánimo y la autoestima, pero ninguno sobre medidas fisiológicas."
   }
  ],
  "series": [

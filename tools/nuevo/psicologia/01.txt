@@ -1,0 +1,98 @@
+@a-depresion
+cat: psicologia
+type: articulo
+sub: Salud mental
+level: 1
+claim: hecho
+title: La depresión no es estar triste: qué es, cómo se reconoce y cómo se trata
+desc: Según la OMS, afecta a alrededor del 5 % de los adultos del mundo. Es frecuente, tiene tratamientos eficaces y no es una falta de voluntad.
+intro: Todos pasamos días tristes. La depresión es otra cosa: un trastorno de salud frecuente, que puede afectar a cualquiera y que tiene tratamiento. Conocer sus señales ayuda a pedir ayuda a tiempo, para uno mismo o para alguien cercano.
+h: Qué la diferencia de la tristeza
+p: Según la Organización Mundial de la Salud (OMS), durante un episodio depresivo la persona tiene el ánimo bajo, se siente triste, irritable o vacía, o pierde el interés y el placer por las cosas que antes disfrutaba. La diferencia con los altibajos normales es la duración: los síntomas están presentes la mayor parte del día, casi todos los días, durante al menos dos semanas.
+p: Además del ánimo bajo suelen aparecer otros síntomas: dificultad para concentrarse, culpa excesiva o sensación de no valer nada, falta de esperanza en el futuro, sueño alterado, cambios en el apetito o en el peso y un cansancio persistente. Algunas personas tienen pensamientos de muerte.
+h: Qué tan frecuente es
+p: La OMS estima que alrededor del 5 % de los adultos del mundo tiene depresión, y que las mujeres la sufren aproximadamente 1,5 veces más que los hombres. Más del 10 % de las mujeres embarazadas o que acaban de dar a luz la padecen. Es más probable en personas que han vivido abusos, pérdidas graves u otras situaciones de mucho estrés.
+p: Está muy relacionada con la salud física: la falta de actividad física o el consumo nocivo de alcohol son factores de riesgo tanto de la depresión como de enfermedades del corazón, la diabetes o el cáncer, y quienes viven con esas enfermedades también tienen más riesgo de deprimirse.
+h: Tiene tratamiento
+p: Hay tratamientos eficaces. La OMS señala como primera opción los tratamientos psicológicos, como la activación conductual, la terapia cognitivo-conductual, la psicoterapia interpersonal o la terapia de resolución de problemas. En la depresión moderada o grave pueden combinarse con antidepresivos, que siempre debe indicar y vigilar un profesional; en los casos leves no suelen ser necesarios.
+p: Aun así, la mayoría de las personas no recibe atención: según la OMS, incluso en los países de ingresos altos solo alrededor de un tercio de quienes tienen depresión recibe tratamiento de salud mental. El estigma, la falta de profesionales y la poca inversión son las principales barreras.
+h: Lo que ayuda en el día a día
+p: La OMS recomienda, como apoyo y no como sustituto del tratamiento, seguir haciendo actividades que se disfrutaban, mantener el contacto con amigos y familia, moverse con regularidad aunque sea poco, mantener horarios de comida y sueño, y limitar el alcohol. Hablar con alguien de confianza es un primer paso importante.
+f: La depresión se asocia a un mayor riesgo de suicidio, por eso es importante tomarse en serio sus señales.
+f: Si tú o alguien cercano piensa en hacerse daño, hay que hablar hoy mismo con una persona de confianza o un profesional; ante un peligro inmediato, llama al número de emergencias de tu país (en República Dominicana, el 9-1-1).
+conclusion: La depresión no es debilidad ni flojera: es un problema de salud común que tiene tratamiento. Reconocerla es el primer paso para buscar ayuda.
+src: https://www.who.int/news-room/fact-sheets/detail/depression | Organización Mundial de la Salud (OMS) | Depressive disorder (depression) — nota descriptiva
+src: https://www.who.int/news-room/fact-sheets/detail/mental-disorders | Organización Mundial de la Salud (OMS) | Mental disorders — nota descriptiva
+q: Según la OMS, ¿cuánto deben durar como mínimo los síntomas de un episodio depresivo? | Un día ; Al menos dos semanas ; Un año ; Una hora | 1 | Los síntomas están presentes la mayor parte del día, casi todos los días, durante al menos dos semanas.
+q: ¿Cuál es, según la OMS, la primera opción de tratamiento para la depresión? | Los tratamientos psicológicos ; Solo descansar ; Los antibióticos ; Esperar a que pase sola | 0 | La OMS señala los tratamientos psicológicos como primera opción; en casos moderados o graves pueden combinarse con antidepresivos.
+
+@a-terapia-cognitivo-conductual
+cat: psicologia
+type: articulo
+sub: Salud mental
+level: 2
+claim: hecho
+title: Terapia cognitivo-conductual: la psicoterapia con más estudios a sus espaldas
+desc: Nació entre los años 50 y 60 con Albert Ellis y Aaron Beck. Trabaja con pensamientos y conductas, y tiene respaldo para la depresión y la ansiedad.
+intro: Cuando se habla de «ir al psicólogo», mucha gente imagina un diván y horas hablando del pasado. Una de las terapias más usadas hoy funciona de otra manera: es breve, se centra en problemas concretos del presente y el paciente participa activamente, incluso con tareas para casa.
+h: Qué es
+p: La terapia cognitivo-conductual, o TCC, combina ideas de la psicología cognitiva y del conductismo. Parte de que la forma en que interpretamos lo que nos pasa influye en cómo nos sentimos y actuamos. Su objetivo es reducir los síntomas identificando y cuestionando pensamientos distorsionados y entrenando conductas más útiles.
+h: De dónde viene
+p: Tiene raíces antiguas: algunos ven precedentes en la filosofía estoica. El psicólogo Albert Ellis presentó en 1956 su terapia racional emotiva, y el psiquiatra Aaron Beck desarrolló a finales de los años cincuenta la terapia cognitiva, sobre la que publicó en 1967. Sus enfoques se fusionaron con la terapia de conducta y dieron lugar a la TCC clásica. Más tarde surgieron variantes basadas en la atención plena y la aceptación.
+h: Cómo es una terapia
+p: Un tratamiento típico tiene entre unas 6 y 18 sesiones de alrededor de una hora, separadas por una a tres semanas. Puede hacerse en persona, en grupo, en línea o como autoayuda guiada. Entre sus técnicas están la reestructuración cognitiva, que examina con preguntas si un pensamiento se sostiene; la exposición gradual a situaciones temidas; el entrenamiento en habilidades y relajación, y las tareas entre sesiones, que son una parte central del método.
+h: Para qué sirve
+p: Nació para tratar la depresión y tiene respaldo en trastornos de ansiedad como la ansiedad generalizada, la ansiedad social o el pánico, en el trastorno obsesivo-compulsivo, el estrés postraumático, el insomnio y algunos trastornos de la conducta alimentaria. La OMS la menciona entre los tratamientos psicológicos recomendados para la depresión y como la base de las intervenciones con más evidencia para la ansiedad.
+h: Sus límites
+p: No es una solución universal. Muchos estudios no pueden hacerse «a ciegas», porque paciente y terapeuta saben qué tratamiento se aplica; en algunos trastornos, como la esquizofrenia, las revisiones encuentran beneficios modestos, y hay críticos que señalan que se centra en los síntomas más que en sus causas profundas. Como cualquier tratamiento, debe aplicarla un profesional formado.
+f: Las tareas para casa, como registrar pensamientos o practicar una actividad temida, son una de las señas de identidad de la TCC.
+f: Además de la TCC, la OMS menciona otros tratamientos psicológicos eficaces para la depresión, como la psicoterapia interpersonal y la terapia de resolución de problemas.
+conclusion: La TCC muestra que la psicoterapia puede estudiarse con el mismo rigor que un medicamento, y que aprender a examinar los propios pensamientos es una habilidad que se puede entrenar.
+src: https://en.wikipedia.org/wiki/Cognitive_behavioral_therapy | Wikipedia en inglés | Cognitive behavioral therapy
+src: https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders | Organización Mundial de la Salud (OMS) | Anxiety disorders — nota descriptiva
+src: https://www.who.int/news-room/fact-sheets/detail/depression | Organización Mundial de la Salud (OMS) | Depressive disorder (depression) — nota descriptiva
+q: ¿Qué tiene de característico la terapia cognitivo-conductual? | Que dura toda la vida ; Que trabaja con pensamientos y conductas del presente, con tareas entre sesiones ; Que solo usa medicamentos ; Que se basa en interpretar sueños | 1 | Es breve, centrada en problemas actuales, y el paciente practica entre sesiones.
+q: ¿Quién desarrolló la terapia cognitiva, base de la TCC? | Sigmund Freud ; Aaron Beck ; Iván Pávlov ; Carl Jung | 1 | Aaron Beck la desarrolló a finales de los años cincuenta y publicó sobre ella en 1967.
+
+@c-ansiedad-comun
+cat: psicologia
+type: curiosidad
+sub: Salud mental
+level: 1
+claim: hecho
+title: Los trastornos de ansiedad son los problemas de salud mental más comunes del mundo
+desc: Según la OMS, afectaban a unos 470 millones de personas en 2023, y solo 1 de cada 4 recibe tratamiento.
+b: Sentir ansiedad de vez en cuando es normal y hasta útil: nos prepara para un examen o nos alerta ante un peligro. Un trastorno de ansiedad es distinto. Según la Organización Mundial de la Salud (OMS), quienes lo padecen sienten un miedo y una preocupación intensos y excesivos, a menudo durante meses, que les llevan a evitar situaciones y que interfieren en la familia, los estudios o el trabajo. La OMS estima que en 2023 unos 470 millones de personas vivían con un trastorno de ansiedad, alrededor del 5,8 % de la población mundial, lo que los convierte en los trastornos mentales más frecuentes. Son más comunes en mujeres y niñas, y suelen empezar en la infancia o la adolescencia.
+b: Existen varios tipos: la ansiedad generalizada, el trastorno de pánico, la ansiedad social, la agorafobia, la ansiedad por separación, las fobias específicas y el mutismo selectivo. Además de la preocupación, pueden aparecer palpitaciones, sudor, temblores, náuseas, problemas de sueño o la sensación de que va a ocurrir algo terrible.
+d: La buena noticia es que hay tratamientos muy eficaces. Según la OMS, las intervenciones psicológicas con más respaldo se basan en la terapia cognitivo-conductual, incluida la exposición gradual a lo que se teme, y pueden hacerse en persona, en grupo, en línea o con materiales de autoayuda. En adultos también pueden ayudar algunos antidepresivos indicados por un profesional; en cambio, las benzodiacepinas no se recomiendan en general por el riesgo de dependencia. El problema es el acceso: solo alrededor de 1 de cada 4 personas que lo necesitan recibe algún tratamiento, por falta de servicios, de profesionales y por el estigma. Como apoyo, la OMS sugiere moverse a diario, mantener horarios de sueño y comida, reducir el alcohol y practicar respiración lenta o relajación.
+src: https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders | Organización Mundial de la Salud (OMS) | Anxiety disorders — nota descriptiva
+q: Según la OMS, ¿cuál es el trastorno mental más común del mundo? | La esquizofrenia ; Los trastornos de ansiedad ; El trastorno bipolar ; El autismo | 1 | Los trastornos de ansiedad afectaban a unos 470 millones de personas en 2023.
+
+@c-uno-de-cada-siete
+cat: psicologia
+type: curiosidad
+sub: Salud mental
+level: 1
+claim: hecho
+title: Casi 1 de cada 7 personas en el mundo vive con un trastorno mental
+desc: Son unos 1.200 millones de personas, según la OMS. La mayoría no recibe la atención que necesita.
+b: Los trastornos mentales son mucho más frecuentes de lo que se suele pensar. Según la Organización Mundial de la Salud (OMS), en 2023 casi 1 de cada 7 personas del mundo, alrededor de 1.200 millones, vivía con alguno. La OMS los define como alteraciones clínicamente importantes en el pensamiento, la regulación de las emociones o la conducta, que suelen causar malestar o dificultades en áreas importantes de la vida. Los más comunes son los trastornos de ansiedad y la depresión.
+b: Que sean frecuentes no significa que sean leves ni que haya que resignarse. Existen formas eficaces de prevenirlos y tratarlos, pero la mayoría de las personas afectadas no tiene acceso a una atención eficaz. Según la OMS, solo alrededor del 40 % de las personas con psicosis y aproximadamente un tercio de las personas con depresión reciben atención formal de salud mental. Muchas, además, sufren estigma, discriminación y violaciones de sus derechos humanos.
+d: Entre los trastornos que recoge la OMS están el trastorno bipolar, que afectaba a unos 36 millones de personas en 2023, y la esquizofrenia, con unos 27 millones, alrededor de 1 de cada 300 personas. Quienes viven con esquizofrenia mueren de media unos nueve años antes que el resto de la población. Hablar de ella con naturalidad ayuda a reducir el estigma, que es una de las razones por las que tantas personas no piden ayuda.
+src: https://www.who.int/news-room/fact-sheets/detail/mental-disorders | Organización Mundial de la Salud (OMS) | Mental disorders — nota descriptiva
+q: Según la OMS, ¿qué proporción de la población mundial vive con un trastorno mental? | 1 de cada 1.000 ; Casi 1 de cada 7 ; La mitad ; 1 de cada 100 | 1 | En 2023 eran unos 1.200 millones de personas, casi 1 de cada 7.
+
+@m-depresion-voluntad
+cat: psicologia
+type: mito
+verdict: falso
+sub: Salud mental
+level: 1
+claim: hecho
+title: «La depresión se cura con fuerza de voluntad»
+desc: Falso. Es un trastorno de salud, no una falta de ganas. Tiene tratamientos eficaces, y animarse solo no basta.
+b: Frases como «échale ganas», «sal de la cama y ya» o «eso es flojera» se dicen a menudo con buena intención, pero parten de una idea equivocada. La depresión no es una tristeza pasajera que se pueda apagar a voluntad: la Organización Mundial de la Salud (OMS) la describe como un trastorno mental frecuente, en el que el ánimo bajo o la pérdida de interés duran la mayor parte del día, casi todos los días, durante al menos dos semanas, y van acompañados de otros síntomas como cansancio, problemas de sueño, dificultad para concentrarse o sentimientos de culpa.
+b: Precisamente uno de sus síntomas es la falta de energía y de motivación, por eso exigirle a alguien que «ponga de su parte» puede aumentar su culpa. Puede afectar a cualquier persona, y es más probable tras pérdidas, abusos u otras situaciones de mucho estrés.
+d: Lo que sí funciona es el tratamiento. La OMS recomienda como primera opción los tratamientos psicológicos, como la terapia cognitivo-conductual o la psicoterapia interpersonal, y en los casos moderados o graves pueden añadirse antidepresivos, siempre indicados por un profesional. Los hábitos importan, pero como apoyo: moverse, mantener horarios de sueño y comida, limitar el alcohol y no aislarse. Si alguien cercano está deprimido, ayuda más escucharlo sin juzgar, acompañarlo a buscar ayuda y no minimizar lo que siente. Y si menciona la idea de hacerse daño, hay que tomarlo en serio y buscar ayuda profesional ese mismo día; ante un peligro inmediato, se debe llamar a emergencias.
+src: https://www.who.int/news-room/fact-sheets/detail/depression | Organización Mundial de la Salud (OMS) | Depressive disorder (depression) — nota descriptiva
+q: ¿Se cura la depresión solo con fuerza de voluntad? | Sí, basta con querer ; No: es un trastorno de salud que tiene tratamientos eficaces ; Solo en invierno ; Sí, si se duerme mucho | 1 | La falta de energía es uno de sus síntomas; lo eficaz son los tratamientos psicológicos y, en algunos casos, los medicamentos.

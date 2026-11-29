@@ -2,7 +2,7 @@
 const fs = require('fs'), path = require('path');
 const REPO = '/home/claude/sab-as-que-', FILE = REPO + '/content.js';
 global.window = {}; require(FILE); const C = window.SQ_CONTENT;
-const TODAY = '2026-11-27';
+const TODAY = process.env.TODAY || '2026-11-27';
 const dir = process.argv[2], addCat = process.argv.includes('--cat-oceanos');
 const ids = new Set(C.items.map(i => i.id));
 const items = [], qs = [];

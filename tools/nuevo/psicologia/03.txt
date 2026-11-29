@@ -1,0 +1,89 @@
+@c-ejercicio-depresion
+cat: psicologia
+type: curiosidad
+sub: Salud mental
+level: 2
+claim: hecho
+title: Caminar, correr, hacer yoga o pesas ayuda a tratar la depresión
+desc: Un gran análisis publicado en The BMJ en 2024, con 218 estudios, concluyó que el ejercicio es un tratamiento eficaz para la depresión.
+b: Que el ejercicio «sienta bien» es una idea antigua, pero la pregunta científica era más concreta: ¿sirve como tratamiento para personas con depresión diagnosticada? En febrero de 2024, un equipo dirigido por el psicólogo Michael Noetel, de la Universidad de Queensland, publicó en la revista médica The BMJ un metaanálisis en red, un método que compara muchos tratamientos a la vez, con 218 ensayos clínicos aleatorizados.
+b: La conclusión fue que el ejercicio es un tratamiento eficaz para la depresión, y que caminar o correr, el yoga y el entrenamiento de fuerza figuraban entre las formas más eficaces, sobre todo cuando se practicaban con más intensidad. El yoga y las pesas, además, fueron bien tolerados. El efecto apareció tanto en personas con otras enfermedades como sin ellas, y con distintos niveles iniciales de depresión.
+d: Hay matices importantes. Los propios autores advierten que la calidad de la evidencia es baja para caminar o correr y muy baja para otros tipos de ejercicio, porque solo uno de los estudios analizados cumplía los criterios más estrictos de bajo riesgo de sesgo. Por eso, el ejercicio se plantea como una opción que puede sumarse a la psicoterapia o a los medicamentos, no como un sustituto que haya que imponer a nadie. La Organización Mundial de la Salud también recomienda moverse con regularidad, aunque sea con paseos cortos, como parte del autocuidado en la depresión y la ansiedad, y señala que los programas de ejercicio para personas mayores pueden ayudar a prevenir la depresión. Para quien está deprimido, empezar con poco y en compañía suele ser más fácil, y cualquier plan debe hablarse con el profesional que lo atiende.
+src: https://www.bmj.com/content/384/bmj-2023-075847 | The BMJ | Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials (Noetel et al., 2024)
+src: https://www.who.int/news-room/fact-sheets/detail/depression | Organización Mundial de la Salud (OMS) | Depressive disorder (depression) — nota descriptiva
+q: Según el metaanálisis publicado en The BMJ en 2024, ¿qué ejercicios figuraban entre los más eficaces contra la depresión? | Ninguno ; Caminar o correr, yoga y entrenamiento de fuerza ; Solo la natación ; Solo los deportes de equipo | 1 | El análisis de 218 ensayos concluyó que el ejercicio es eficaz, aunque la calidad de la evidencia es baja.
+
+@c-naturaleza-120-minutos
+cat: psicologia
+type: curiosidad
+sub: Salud mental
+level: 1
+claim: hecho
+title: Dos horas a la semana en la naturaleza se asocian con mejor salud y bienestar
+desc: Un estudio con casi 20.000 personas en Inglaterra encontró ese umbral de 120 minutos, ya sea en una sola visita o repartidos.
+b: ¿Cuánto tiempo al aire libre hace falta para notar beneficios? En 2019, un equipo dirigido por el psicólogo ambiental Mathew White, de la Universidad de Exeter, publicó en la revista Scientific Reports un estudio con 19.806 adultos de Inglaterra. Les preguntaron cuánto tiempo habían pasado la semana anterior en entornos naturales, como parques, bosques o playas, sin contar su propio jardín, y cómo valoraban su salud y su bienestar.
+b: Quienes habían pasado al menos 120 minutos en la naturaleza tenían más probabilidades de declarar buena salud y un bienestar alto que quienes no habían tenido ningún contacto. Por debajo de ese tiempo no se observaron diferencias claras, y los beneficios dejaban de crecer a partir de unas tres a cinco horas. Daba igual si las dos horas se hacían de una vez o en varias salidas cortas.
+d: El patrón se repetía en distintos grupos, incluidas las personas mayores y quienes tenían enfermedades de larga duración. Los autores lo proponen como un primer paso hacia recomendaciones de salud pública parecidas a las de actividad física. Pero conviene leerlo con cuidado: es un estudio transversal, que mide a la vez el tiempo en la naturaleza y la salud declarada por las propias personas, así que muestra una asociación y no demuestra que la naturaleza sea la causa. Es posible, por ejemplo, que las personas más sanas salgan más. Aun así, coincide con muchas otras investigaciones sobre los beneficios de los espacios verdes, y entre las razones que proponen los investigadores están la reducción del estrés y la oportunidad de tomar distancia de los problemas.
+src: https://doi.org/10.1038/s41598-019-44097-3 | Scientific Reports (Nature) | Spending at least 120 minutes a week in nature is associated with good health and wellbeing (White et al., 2019)
+src: https://www.sciencedaily.com/releases/2019/06/190613095227.htm | ScienceDaily (Universidad de Exeter) | Two hours a week is key dose of nature for health and wellbeing
+q: Según un estudio de 2019, ¿cuánto tiempo semanal en la naturaleza se asocia con mejor salud y bienestar? | 10 minutos ; Al menos 120 minutos ; 20 horas ; Un día entero | 1 | Daba igual si se hacía en una visita o en varias; el estudio muestra una asociación, no una causa.
+
+@c-dia-salud-mental
+cat: psicologia
+type: curiosidad
+sub: Salud mental
+level: 1
+claim: hecho
+title: El 10 de octubre es el Día Mundial de la Salud Mental desde 1992
+desc: Lo impulsó la Federación Mundial para la Salud Mental. Desde 1994, cada año tiene un tema distinto.
+b: Cada 10 de octubre se celebra el Día Mundial de la Salud Mental. Se celebró por primera vez en 1992, por iniciativa de la Federación Mundial para la Salud Mental, una organización internacional dedicada a la promoción de la salud mental; la idea se atribuye a su secretario general adjunto, Richard Hunter. Los primeros años no tenía un tema concreto. En 1994, a propuesta del entonces secretario general, Eugene Brody, empezó a dedicarse cada año a un asunto distinto, para centrar la atención pública y política en un problema concreto.
+b: Los temas recientes muestran hacia dónde se mueve el debate: en 2023 fue «La salud mental es un derecho humano universal»; en 2024, la salud mental en el trabajo, y en 2025, el acceso a los servicios de salud mental en catástrofes y emergencias.
+d: El día se apoya en una realidad que recogen los datos de la Organización Mundial de la Salud: casi 1 de cada 7 personas en el mundo vive con un trastorno mental, y la mayoría no tiene acceso a una atención eficaz. Muchas sufren además estigma y discriminación, lo que hace que retrasen o eviten pedir ayuda. Por eso, buena parte de las campañas de ese día buscan que se hable de la salud mental con la misma naturalidad que de la salud física. En muchos países, incluida la República Dominicana, organismos públicos, universidades y organizaciones como UNICEF aprovechan la fecha para difundir información y recordar dónde se puede pedir ayuda.
+src: https://en.wikipedia.org/wiki/World_Mental_Health_Day | Wikipedia en inglés | World Mental Health Day
+src: https://www.who.int/news-room/fact-sheets/detail/mental-disorders | Organización Mundial de la Salud (OMS) | Mental disorders — nota descriptiva
+src: https://www.unicef.org/dominicanrepublic/comunicados-prensa/urge-priorizar-la-salud-mental-de-la-infancia-1-de-cada-10-ninos-en-el-mundo | UNICEF República Dominicana | Urge priorizar la salud mental de la infancia
+q: ¿Qué día se celebra el Día Mundial de la Salud Mental? | El 1 de enero ; El 10 de octubre ; El 7 de abril ; El 25 de diciembre | 1 | Se celebra desde 1992 por iniciativa de la Federación Mundial para la Salud Mental.
+
+@m-efecto-mozart
+cat: psicologia
+type: mito
+verdict: falso
+sub: Mitos de la mente
+level: 2
+claim: hecho
+title: «Escuchar a Mozart hace más inteligentes a los bebés»
+desc: Falso. El estudio original de 1993 midió un efecto pequeño y pasajero en universitarios, y los análisis posteriores no lo respaldan.
+b: En 1993, los investigadores Frances Rauscher, Gordon Shaw y Katherine Ky publicaron en la revista Nature un breve estudio con 36 estudiantes universitarios. Tras escuchar una sonata para dos pianos de Mozart, obtenían mejores resultados en ciertas tareas de razonamiento espacial que tras escuchar instrucciones de relajación o estar en silencio. El efecto duraba unos 15 minutos y nunca se midió el cociente intelectual.
+b: La prensa convirtió aquel resultado en «Mozart te hace más listo», y la idea se aplicó a los niños. En 1997, el libro «El efecto Mozart», de Don Campbell, recomendaba música clásica para los bebés, y surgió todo un negocio de discos y videos. En 1998, el gobernador del estado de Georgia, Zell Miller, propuso regalar un disco de música clásica a cada recién nacido.
+d: La ciencia fue mucho más prudente. En 1999, un metaanálisis de Christopher Chabris concluyó que cualquier mejora era pequeña, que no suponía un aumento de la inteligencia general y que podía explicarse por la activación y el buen ánimo que produce una música agradable. En 2010, un análisis de 39 estudios, de Pietschnig, Voracek y Formann, encontró pocas pruebas del efecto y señales claras de sesgo de publicación: los estudios ligados a los autores originales daban efectos más de tres veces mayores. Otros experimentos mostraron que cualquier música enérgica que guste, o incluso un relato de Stephen King, puede producir mejoras parecidas en quien lo disfruta. Escuchar música es valioso por sí mismo, y aprender a tocar un instrumento es otra cuestión distinta, pero no existe un atajo para hacer más inteligente a un bebé con Mozart.
+src: https://en.wikipedia.org/wiki/Mozart_effect | Wikipedia en inglés | Mozart effect
+q: ¿Qué encontró realmente el estudio de 1993 sobre el «efecto Mozart»? | Que los bebés aumentaban su cociente intelectual ; Una pequeña mejora pasajera en tareas espaciales en universitarios ; Que Mozart cura la depresión ; Que la música daña la memoria | 1 | Duraba unos 15 minutos y no midió la inteligencia; análisis posteriores no respaldan el efecto.
+
+@c-prueba-malvavisco
+cat: psicologia
+type: curiosidad
+sub: Experimentos famosos
+level: 2
+claim: hecho
+title: La famosa prueba del malvavisco predice mucho menos de lo que se creía
+desc: Se hizo famosa por vincular la paciencia infantil con el éxito futuro. Las réplicas recientes muestran que pesa más el entorno familiar.
+b: A comienzos de los años setenta, el psicólogo Walter Mischel y su equipo de la Universidad Stanford hicieron una serie de experimentos con niños en edad preescolar. Se les ofrecía elegir entre una recompensa pequeña inmediata, como un malvavisco o una galleta, o una mayor si esperaban unos 15 minutos a que volviera el investigador. El estudio que suele llamarse «prueba del malvavisco» es de 1972.
+b: La fama llegó con los seguimientos: un trabajo de 1990 relacionó el tiempo que los niños habían esperado con mejores puntuaciones en el examen de acceso a la universidad de Estados Unidos, y otros, con más éxito educativo. De ahí nació la idea popular de que el autocontrol medido a los cuatro años predice el éxito en la vida.
+d: En 2018, Tyler Watts, Greg Duncan y Haonan Quan publicaron una réplica conceptual con una muestra más grande y diversa. Encontraron una relación con las pruebas de rendimiento a los 15 años, pero mucho menor que en el estudio original, y que se reducía todavía más al tener en cuenta la capacidad cognitiva temprana, el entorno familiar y el hogar. Con problemas de conducta, la relación casi desaparecía. En 2024, otro estudio del mismo grupo de investigadores concluyó que la prueba no predice de forma fiable cómo le irá a una persona en la edad adulta. Además, otro trabajo de 2020 mostró que los niños esperaban casi el doble si se les decía que su maestra sabría cuánto habían aguantado, lo que indica que el contexto influye mucho. La lección no es que el autocontrol no importe, sino que un solo experimento con preescolares no basta para predecir el destino de nadie.
+src: https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment | Wikipedia en inglés | Stanford marshmallow experiment
+q: ¿Qué mostró la réplica de 2018 de la prueba del malvavisco? | Que la prueba predice el éxito con total precisión ; Que su relación con el rendimiento era mucho menor y dependía del entorno familiar ; Que los niños nunca esperan ; Que solo funciona con galletas | 1 | El efecto se reducía al tener en cuenta la capacidad cognitiva temprana y el entorno familiar.
+
+@m-postura-de-poder
+cat: psicologia
+type: mito
+verdict: matizado
+sub: Mitos de la mente
+level: 2
+claim: hecho
+title: «Adoptar una postura de poder cambia tus hormonas y te hace más seguro»
+desc: Verdad a medias. Puede hacerte sentir algo más seguro, pero no se ha comprobado que cambie las hormonas ni tu conducta.
+b: En 2010, las investigadoras Dana Carney, Amy Cuddy y Andy Yap publicaron un estudio con 42 participantes según el cual mantener durante unos minutos posturas expansivas, como las manos en la cintura o los brazos abiertos, aumentaba la testosterona, reducía el cortisol, la hormona asociada al estrés, y hacía a las personas más dispuestas a asumir riesgos. En 2012, la charla TED de Cuddy sobre las «posturas de poder» se convirtió en un fenómeno: hacia 2017 sumaba unos 47 millones de visualizaciones.
+b: Los problemas llegaron al intentar repetirlo. En 2015, un equipo dirigido por Eva Ranehill hizo el experimento con una muestra mucho mayor: confirmó que las personas se sentían algo más poderosas, pero no encontró ningún cambio en las hormonas ni en la conducta.
+d: En 2016, la propia Dana Carney, primera autora del estudio original, declaró públicamente que ya no creía que las posturas de poder tuvieran esos efectos. El debate siguió: un número especial de una revista científica en 2017 no encontró efectos replicables sobre la conducta, mientras que Cuddy y sus colegas defendieron que sí hay efectos sobre las emociones. Un metaanálisis de 2022, con 128 estudios, concluyó que la postura tiene efectos fiables sobre pensamientos y sentimientos, como el ánimo o la autoestima, pero ninguno sobre medidas fisiológicas como las hormonas, y que los efectos sobre la conducta siguen sin estar claros. En resumen: ponerse derecho antes de una entrevista puede ayudarte a sentirte mejor, pero no cambia tu química corporal. El caso se convirtió en un ejemplo de la llamada crisis de replicación de la psicología.
+src: https://en.wikipedia.org/wiki/Power_posing | Wikipedia en inglés | Power posing
+q: ¿Qué concluyó un metaanálisis de 2022 sobre las «posturas de poder»? | Que cambian mucho las hormonas ; Que pueden influir en cómo te sientes, pero no en las hormonas ; Que son peligrosas ; Que no tienen ningún efecto en nada | 1 | Encontró efectos sobre el ánimo y la autoestima, pero ninguno sobre medidas fisiológicas.
