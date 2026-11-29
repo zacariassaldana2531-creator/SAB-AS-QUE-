@@ -307,9 +307,9 @@ const readText = i => [i.title, i.subtitle || i.desc, i.intro, ...(i.sections ||
 const toolBtns = (id, extra = '') => `<div class="art-actions">${favBtn(id)}<button class="btn sm" data-act="share" data-id="${id}">${ICON.share}<span>Compartir</span></button><button class="btn sm" data-act="card" data-id="${id}">${ICON.image}<span>Imagen</span></button><button class="btn sm" data-act="listen" data-id="${id}">${ICON.sound}<span>Escuchar</span></button><button class="btn sm" data-act="cite" data-id="${id}">${ICON.quote}<span>Citar</span></button>${extra}</div>`;
 const getAny = id => String(id).startsWith('pais-') ? Countries.get(id) : String(id).startsWith('anat-') ? Anatomy.get(id) : /^(elem|quim)-/.test(String(id)) ? Chem.get(id) : String(id).startsWith('gob-') ? Gov.get(id) : ContentRepo.get(id);
 
-function toast(msg) {
+function toast(msg, ms = 2200) {
   const t = $('#toast'); t.textContent = msg; t.classList.add('on');
-  clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove('on'), 2200);
+  clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove('on'), ms);
 }
 
 async function share(i) {
@@ -1422,21 +1422,94 @@ Views.errata = () => {
   ${footNote()}</article>`;
 };
 
-/* Lectura en voz alta (Web Speech API, sin coste ni servidor) */
+/* Lectura en voz alta (Web Speech API, sin coste ni servidor).
+ * Narrador: elige la mejor voz masculina en español del dispositivo, habla un poco más
+ * despacio y más grave, y hace pausas reales entre frases, párrafos y apartados. */
+const readBlocks = i => {
+  const B = [], add = (t, gap = 650, before = 0) => { t = String(t || '').trim(); if (t) B.push({ t, gap, before }); };
+  add(i.title, 1100); add(i.subtitle || i.desc, 900); add(i.intro);
+  (i.sections || []).forEach(s => { add(s.h, 750, 500); (s.p || []).forEach(p => add(p)); s.example && add('Ejemplo. ' + s.example); });
+  (i.timeline || []).forEach(e => add(`${typeof e.y === 'number' && e.y < 0 ? -e.y + ' antes de Cristo' : e.y}. ${e.t}`, 550));
+  if (i.facts && i.facts.length) { add('Datos complementarios.', 650, 500); i.facts.forEach(f => add(f, 550)); }
+  add(i.conclusion, 700, 300);
+  String(i.body || '').split(/\n\s*\n/).forEach(p => add(p));
+  i.deep && add('A fondo.', 650, 500); add(i.deep);
+  add(i.lead); add(i.name_origin); add(i.history); i.where && add('Dónde está. ' + i.where); i.what !== i.desc && add(i.what);
+  (i.functions || []).forEach(f => add(f, 500)); (Array.isArray(i.curious) ? i.curious : [i.curious]).forEach(c => add(c));
+  i.uses && add('Para qué sirve. ' + i.uses.join('. ')); add(i.disc); add(i.origin);
+  return B;
+};
+// Prepara el texto para que suene natural: sin comillas, paréntesis como incisos, cifras legibles.
+const speakable = t => String(t)
+  .replace(/[«»"“”]/g, '').replace(/\s*\(([^)]{1,120})\)\s*/g, ', $1, ').replace(/\s*[—–]\s*/g, ', ')
+  .replace(/(\d)\.(\d{3})/g, '$1$2').replace(/\s*%/g, ' por ciento').replace(/°C/g, ' grados').replace(/\bkm²/g, 'kilómetros cuadrados')
+  .replace(/\bkm\b/g, 'kilómetros').replace(/\ba\. ?C\./g, 'antes de Cristo').replace(/\bd\. ?C\./g, 'después de Cristo').replace(/\bEE\. ?UU\./g, 'Estados Unidos')
+  .replace(/,\s*,/g, ',').replace(/\s+([,.;:])/g, '$1').replace(/\s{2,}/g, ' ').trim();
 const Speech = {
-  id: null,
+  id: null, run: 0, voices: [],
   supported: () => 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined',
+  MALE: /\b(jorge|juan|diego|carlos|pablo|ra[uú]l|enrique|emilio|alvaro|álvaro|alonso|gerardo|jorge|dario|darío|tom[aá]s|andr[eé]s|lorenzo|federico|gonzalo|rodrigo|arnau|jordi|mateo|santiago|sebasti[aá]n|eddy|reed|rocko|male|hombre|masculin)/i,
+  FEMALE: /\b(m[oó]nica|paulina|marisol|sabina|helena|laura|elvira|dalia|ramona|ana|isabela|ang[eé]lica|francisca|luc[ií]a|paloma|elena|camila|valentina|catalina|salom[eé]|marta|montserrat|soledad|karla|female|mujer|femen|sandy|shelley|flo|grandma)/i,
+  NOVELTY: /\b(bahh|bells|boing|bubbles|wobble|zarvox|trinoids|whisper|grandpa|grandma|albert|jester|organ|cellos|superstar|bad news|good news)\b/i,
+  loadVoices() { if (this.supported()) this.voices = speechSynthesis.getVoices().filter(v => /^es([-_]|$)/i.test(v.lang)); return this.voices; },
+  score(v) {
+    let s = 0; const n = v.name;
+    if (this.NOVELTY.test(n)) return -100;
+    if (this.MALE.test(n)) s += 50; if (this.FEMALE.test(n)) s -= 60;
+    if (/natural|neural|premium|enhanced|mejorada|online|siri/i.test(n)) s += 25;
+    if (/^(eddy|reed|rocko)/i.test(n)) s -= 20; // voces sintéticas más robóticas
+    if (/DO/i.test(v.lang)) s += 8; else if (/(US|MX|419|CO|PR)/i.test(v.lang)) s += 5; else if (/ES/i.test(v.lang)) s += 3;
+    if (v.localService) s += 2;
+    return s;
+  },
+  pick() {
+    const list = this.voices.length ? this.voices : this.loadVoices(), saved = Storage.get('sq_voice', '');
+    return list.find(v => v.voiceURI === saved) || [...list].sort((a, b) => this.score(b) - this.score(a))[0] || null;
+  },
   start(i) {
     if (!this.supported()) return toast('Tu navegador no puede leer en voz alta');
     speechSynthesis.cancel();
-    const voices = speechSynthesis.getVoices(), voice = voices.find(v => /^es(-|_)(DO|US|MX|419)/i.test(v.lang)) || voices.find(v => /^es/i.test(v.lang));
-    const parts = readText(i).match(/[^.!?]+[.!?]*/g) || [];
-    parts.forEach((t, k) => { const u = new SpeechSynthesisUtterance(t.trim()); u.lang = voice ? voice.lang : 'es-ES'; if (voice) u.voice = voice; u.rate = 1; if (k === parts.length - 1) u.onend = () => this.stop(); speechSynthesis.speak(u); });
+    const voice = this.pick(), run = ++this.run;
+    // Cola de frases, cada una con su pausa: más corta entre frases, más larga entre párrafos y apartados.
+    const q = [];
+    readBlocks(i).forEach(b => {
+      const sents = speakable(b.t).replace(/([.!?;:])\s+/g, '$1\u0001').split('\u0001');
+      sents.forEach((t, k) => { t = t.trim(); if (!t) return; const end = k === sents.length - 1; q.push({ t, before: k === 0 ? b.before : 0, gap: end ? b.gap : /[;:]$/.test(t) ? 300 : 420 }); });
+    });
+    const next = n => {
+      if (run !== this.run) return;
+      if (n >= q.length) return this.stop();
+      const it = q[n], u = new SpeechSynthesisUtterance(it.t);
+      u.lang = voice ? voice.lang : 'es-ES'; if (voice) u.voice = voice;
+      u.rate = 0.9; u.pitch = 0.92; u.volume = 1;
+      let done = false; const go = () => { if (done) return; done = true; setTimeout(() => next(n + 1), it.gap); };
+      u.onend = go; u.onerror = e => { if (e && e.error === 'interrupted' || e && e.error === 'canceled') return; go(); };
+      speechSynthesis.speak(u);
+    };
     this.id = i.id; this.paint();
+    if (!voice || !this.MALE.test(voice.name)) toast('Tu teléfono no tiene una voz de hombre en español. Descárgala en Ajustes › Accesibilidad › Contenido leído › Voces › Español.', 7000);
+    q.length ? (q[0].before ? setTimeout(() => next(0), q[0].before) : next(0)) : this.stop();
   },
-  stop() { if (this.supported()) speechSynthesis.cancel(); this.id = null; this.paint(); },
-  paint() { $$('[data-act="listen"]').forEach(b => { const on = b.dataset.id === this.id; b.setAttribute('aria-pressed', on); b.innerHTML = (on ? ICON.stop : ICON.sound) + `<span>${on ? 'Detener' : 'Escuchar'}</span>`; }); }
+  stop() { this.run++; if (this.supported()) speechSynthesis.cancel(); this.id = null; this.paint(); },
+  voicePanel() {
+    const list = [...this.loadVoices()].sort((a, b) => this.score(b) - this.score(a)), cur = this.pick();
+    if (!list.length) return '';
+    return `<label class="voice-bar"><span>Voz del narrador</span><select data-act="voice">${list.map(v => `<option value="${esc(v.voiceURI)}"${cur && v.voiceURI === cur.voiceURI ? ' selected' : ''}>${esc(v.name)} · ${esc(v.lang)}</option>`).join('')}</select></label>`;
+  },
+  paint() {
+    $$('.voice-bar').forEach(e => e.remove());
+    $$('[data-act="listen"]').forEach(b => {
+      const on = b.dataset.id === this.id; b.setAttribute('aria-pressed', on); b.innerHTML = (on ? ICON.stop : ICON.sound) + `<span>${on ? 'Detener' : 'Escuchar'}</span>`;
+      if (on) { const bar = b.closest('.art-actions'); bar && bar.insertAdjacentHTML('afterend', this.voicePanel()); }
+    });
+  }
 };
+if ('speechSynthesis' in window) { try { Speech.loadVoices(); speechSynthesis.addEventListener ? speechSynthesis.addEventListener('voiceschanged', () => Speech.loadVoices()) : (speechSynthesis.onvoiceschanged = () => Speech.loadVoices()); } catch { } }
+document.addEventListener('change', e => {
+  const t = e.target; if (!t || t.dataset.act !== 'voice') return;
+  Storage.set('sq_voice', t.value); const i = Speech.id && getAny(Speech.id);
+  if (i) { Speech.start(i); toast('Voz cambiada'); }
+});
 
 /* Imagen para redes (1080×1350) generada en el teléfono con canvas */
 async function makeCard(i) {

@@ -744,3 +744,6 @@ input{font:inherit;color:inherit}
 .gov-cover i{top:12px;left:14px}
 .gov-kvs .kv{padding:11px 13px}.gov-kvs .kv b{font-size:14.5px}
 .gov-jump{background:none;border:0;padding:0;font:inherit;font-weight:650;cursor:pointer}
+
+.voice-bar{display:flex;align-items:center;gap:10px;margin:10px 0 4px;font-size:.85rem;color:var(--muted,#9aa)}
+.voice-bar select{flex:1;min-width:0;max-width:100%;background:var(--card,#14161c);color:inherit;border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:8px 10px;font:inherit}
