@@ -1,0 +1,94 @@
+@m-trescientos-espartanos
+cat: conflictos
+type: mito
+verdict: matizado
+sub: Mitos de la guerra
+level: 1
+claim: hecho
+title: «En las Termópilas, 300 espartanos frenaron solos al ejército persa»
+desc: Verdad a medias. Los espartanos eran 300, pero los griegos que defendieron el paso eran unos 7.000. Y el ejército persa no tenía millones de soldados.
+b: En el año 480 a. C., el rey persa Jerjes invadió Grecia, y un ejército griego intentó cerrarle el paso en el desfiladero de las Termópilas. La historia se ha contado tantas veces, cómic y película incluidos, que muchos creen que solo 300 espartanos se enfrentaron a los persas. En realidad, la fuerza griega estaba formada por unos 7.000 hombres de distintas ciudades, entre ellos los 300 espartanos del rey Leónidas. Esta cifra es una reconstrucción moderna; el historiador griego Heródoto daba una cifra algo menor.
+b: Tampoco el ejército persa era tan gigantesco como cuenta la tradición. Heródoto habló de unos 2,6 millones de combatientes, una cifra que los historiadores actuales rechazan; las estimaciones modernas lo sitúan, en general, entre 120.000 y 300.000 hombres.
+d: El enfrentamiento duró siete días, tres de ellos de combate directo. Tras el segundo día, un griego del lugar llamado Efialtes mostró a los persas un sendero de montaña que permitía rodear a los defensores. Al saberlo, Leónidas envió de vuelta a la mayor parte del ejército y se quedó con sus 300 espartanos, 700 soldados de la ciudad de Tespias y 400 tebanos; con ellos pudo haber también hasta 900 ilotas, los siervos de los espartanos. La mayoría de los tebanos se rindió y el resto luchó hasta morir. Fue una derrota: los persas cruzaron el paso y llegaron a tomar Atenas. Pero la resistencia permitió que el grueso del ejército griego se retirara, y la batalla se convirtió en un símbolo de sacrificio. El mito de los 300 borra a los miles de griegos de otras ciudades que también combatieron, y a los tespios que murieron junto a Leónidas.
+src: https://en.wikipedia.org/wiki/Battle_of_Thermopylae | Wikipedia en inglés | Battle of Thermopylae
+q: ¿Cuántos griegos defendieron aproximadamente el paso de las Termópilas? | Solo 300 ; Unos 7.000 ; Un millón ; 30 | 1 | Los 300 eran los espartanos de Leónidas; al final se quedaron con ellos 700 tespios y 400 tebanos.
+
+@c-anibal-alpes
+cat: conflictos
+type: curiosidad
+sub: Antigüedad y Edad Media
+level: 1
+claim: hecho
+title: Aníbal cruzó los Alpes con elefantes para atacar Roma
+desc: En el año 218 a. C. empezó la travesía con más de 70.000 hombres. Llegó a Italia con menos de 35.000.
+b: Durante la Segunda Guerra Púnica, el general cartaginés Aníbal Barca tomó una decisión que todavía asombra. En lugar de atacar a Roma por mar, donde los romanos dominaban, o de enfrentarse a sus guarniciones en tierra, en el año 218 a. C. partió desde Hispania, la actual península ibérica, y llevó su ejército por tierra, cruzando los Pirineos y después los Alpes, para invadir Italia por el norte. Con él iban elefantes de guerra, que su ejército logró pasar incluso a través del río Ródano.
+b: La travesía de los Alpes, a finales del verano y en otoño, fue durísima: frío, desprendimientos, emboscadas de los pueblos de montaña y senderos tan estrechos que hubo que reparar caminos durante días para que pasaran los elefantes hambrientos. Según las fuentes, el ejército empezó el cruce con más de 70.000 hombres y llegó a Italia con menos de 35.000.
+d: Nadie sabe con certeza por qué paso cruzó. Los historiadores han propuesto varios, como el Pequeño San Bernardo, el Col de Clapier, el Col de la Traversette o el Montgenèvre, y algunos expertos creen que las fuentes antiguas no son lo bastante fiables para resolverlo. Lo que sí está claro es que la jugada sorprendió a Roma: Aníbal pasó años en Italia y ganó grandes batallas, como la de Cannas en el 216 a. C., una de las peores derrotas de la historia romana. Sin embargo, nunca llegó a tomar Roma. Al final, la guerra se decidió en África, donde el general romano Escipión lo derrotó en la batalla de Zama, en el 202 a. C. La hazaña de los Alpes convirtió a Aníbal en uno de los estrategas más estudiados de todos los tiempos.
+src: https://en.wikipedia.org/wiki/Hannibal%27s_crossing_of_the_Alps | Wikipedia en inglés | Hannibal's crossing of the Alps
+q: ¿Qué cordillera cruzó Aníbal con elefantes para atacar Roma? | Los Alpes ; Los Andes ; El Himalaya ; Los Urales | 0 | Fue en el 218 a. C.; empezó el cruce con más de 70.000 hombres y llegó a Italia con menos de 35.000.
+
+@a-cruzadas
+cat: conflictos
+type: articulo
+sub: Antigüedad y Edad Media
+level: 2
+claim: hecho
+title: Las Cruzadas: dos siglos de guerras por Tierra Santa
+desc: Entre 1095 y 1291, ejércitos cristianos de Europa lucharon por Jerusalén. Hubo conquistas, matanzas y hasta el saqueo de una ciudad cristiana.
+intro: Las Cruzadas fueron una serie de guerras religiosas promovidas por el papado en la Edad Media. Las más conocidas tuvieron como objetivo Jerusalén y Tierra Santa, pero el movimiento cruzado se extendió mucho más allá, en el espacio y en el tiempo.
+h: El llamamiento
+p: En noviembre de 1095, en el concilio de Clermont, en Francia, el papa Urbano II proclamó la Primera Cruzada. Miles de caballeros y de personas comunes partieron hacia Oriente. En julio de 1099 tomaron Jerusalén y mataron a gran parte de su población. De aquella expedición surgieron cuatro estados cruzados: el reino de Jerusalén, el principado de Antioquía y los condados de Trípoli y de Edesa.
+h: Saladino
+p: Los estados cruzados vivieron en guerra casi constante. En 1187, el sultán Saladino derrotó al ejército cruzado en la batalla de Hattin, y en octubre de ese año Jerusalén se le rindió. Las cruzadas posteriores intentaron recuperarla, con resultados muy limitados.
+h: Cuando los cruzados atacaron a otros cristianos
+p: La Cuarta Cruzada terminó de forma inesperada. En 1204, en lugar de llegar a Tierra Santa, los cruzados saquearon Constantinopla, la capital del Imperio bizantino, que era cristiano, y fundaron allí el llamado Imperio latino. El episodio profundizó la división entre los cristianos de Occidente y de Oriente.
+h: Mucho más que Jerusalén
+p: Al mismo tiempo hubo cruzadas en la península ibérica, dentro de la Reconquista, donde la batalla de las Navas de Tolosa, en 1212, supuso un golpe decisivo a los almohades, y en la región del Báltico, contra pueblos paganos. El movimiento cruzado se prolongó hasta el siglo XVIII y se dirigió también contra disidentes cristianos y otros enemigos del papado.
+h: El final en Oriente
+p: En 1291, los mamelucos tomaron los últimos bastiones cruzados en tierra firme, como Acre, y terminó la presencia cruzada en el Levante.
+f: La llamada «Cruzada de los Niños», de 1212, mezcla hechos y leyendas: las fuentes se contradicen, y ninguno de sus participantes llegó a Tierra Santa.
+f: La palabra «cruzada» viene de la cruz que los participantes llevaban cosida en la ropa.
+conclusion: Las Cruzadas marcaron durante siglos las relaciones entre Europa, el mundo islámico y Bizancio, y su recuerdo sigue presente en el lenguaje y la memoria política de hoy.
+src: https://en.wikipedia.org/wiki/Crusades | Wikipedia en inglés | Crusades
+q: ¿Qué ciudad cristiana saquearon los cruzados en 1204? | Constantinopla ; Roma ; París ; Toledo | 0 | La Cuarta Cruzada, en lugar de ir a Tierra Santa, saqueó la capital del Imperio bizantino.
+q: ¿Quién recuperó Jerusalén para los musulmanes en 1187? | Saladino ; Gengis Kan ; Aníbal ; Solimán el Magnífico | 0 | Derrotó a los cruzados en Hattin y Jerusalén se le rindió en octubre de 1187.
+
+@c-guerra-treinta-anos
+cat: conflictos
+type: curiosidad
+sub: Antigüedad y Edad Media
+level: 2
+claim: hecho
+title: La Guerra de los Treinta Años empezó con tres hombres arrojados por una ventana
+desc: En 1618, unos nobles protestantes lanzaron por la ventana a dos representantes del rey en Praga. Los tres sobrevivieron, pero la guerra que siguió mató a millones.
+b: En mayo de 1618, un grupo de nobles protestantes de Bohemia, encabezados por el conde Thurn, irrumpió en el castillo de Praga y arrojó por la ventana a dos representantes del rey, que era católico, y a su secretario. Los tres sobrevivieron a la caída. El episodio, conocido como la Tercera Defenestración de Praga, desató la rebelión de Bohemia y, con ella, una de las guerras más destructivas de la historia de Europa, que duró del 23 de mayo de 1618 al 24 de octubre de 1648.
+b: Se suele presentar como una guerra entre católicos y protestantes, y la religión pesó, pero el conflicto se extendió sobre todo por rivalidades políticas: la lucha entre Francia y los Habsburgo, la rebelión de los Países Bajos contra España, las ambiciones dinásticas y la competencia por el comercio del Báltico.
+d: El coste humano fue terrible. Las estimaciones van de 4,5 a 8 millones de muertos, entre soldados y civiles, y la mayoría no murió en batalla, sino por hambre, enfermedades y desplazamientos. En el conjunto de los territorios alemanes, la población cayó alrededor de un 40 %, y algunas regiones perdieron más de la mitad de sus habitantes. La guerra terminó con la Paz de Westfalia, firmada en 1648 en las ciudades de Münster y Osnabrück. Confirmó la independencia de los Países Bajos respecto de España, amplió los territorios de Suecia y Francia y reconoció el calvinismo. Muchos historiadores la vinculan con el principio de «soberanía westfaliana», la idea de que otros Estados no deben intervenir en los asuntos internos de un país, aunque otros especialistas discuten esa interpretación.
+src: https://en.wikipedia.org/wiki/Thirty_Years%27_War | Wikipedia en inglés | Thirty Years' War
+q: ¿Qué hecho desencadenó la Guerra de los Treinta Años en 1618? | La Defenestración de Praga ; La caída de Constantinopla ; El descubrimiento de América ; La Revolución francesa | 0 | Nobles protestantes arrojaron por la ventana a dos representantes del rey y a su secretario; los tres sobrevivieron.
+
+@a-guerra-secesion
+cat: conflictos
+type: articulo
+sub: Siglo XIX
+level: 1
+claim: hecho
+title: La guerra de Secesión: la guerra que acabó con la esclavitud en Estados Unidos
+desc: Entre 1861 y 1865, once estados del sur se separaron para defender la esclavitud. Murieron alrededor de 700.000 soldados.
+intro: La guerra civil estadounidense es el conflicto más mortífero de la historia de Estados Unidos. Enfrentó a los estados del norte, la Unión, con once estados del sur que formaron la Confederación, y terminó con la abolición de la esclavitud en todo el país.
+h: La causa: la esclavitud
+p: Tras la victoria de Abraham Lincoln en las elecciones de 1860, siete estados del sur se separaron de la Unión para preservar la esclavitud, y otros cuatro se les unieron después de que empezara la guerra. El 12 de abril de 1861, las fuerzas confederadas abrieron fuego contra el fuerte Sumter, en Carolina del Sur, y comenzó la guerra.
+h: La proclamación de emancipación
+p: El 1 de enero de 1863 entró en vigor la Proclamación de Emancipación de Lincoln, que declaró libres a las personas esclavizadas en los territorios rebeldes. La guerra pasó a ser también, abiertamente, una guerra contra la esclavitud.
+h: El punto de inflexión
+p: Del 1 al 3 de julio de 1863 se libró la batalla de Gettysburg, en Pensilvania, considerada el punto de inflexión de la guerra. Meses después, Lincoln pronunció allí su famoso discurso sobre un Gobierno «del pueblo, por el pueblo y para el pueblo».
+h: El final
+p: El general confederado Robert E. Lee se rindió en Appomattox el 9 de abril de 1865. Cinco días después, el 14 de abril, Lincoln recibió un disparo en un teatro de Washington y murió al día siguiente. La Decimotercera Enmienda a la Constitución abolió la esclavitud en todo el país.
+h: El precio
+p: Se estima que murieron alrededor de 700.000 soldados, más que en cualquier otra guerra de la historia de Estados Unidos. Muchos murieron por enfermedades, más que por las heridas de combate.
+f: La guerra empezó en el fuerte Sumter, en Carolina del Sur, el 12 de abril de 1861.
+f: Las últimas unidades confederadas se rindieron semanas después de Appomattox; se suele dar el 26 de mayo de 1865 como fecha final.
+conclusion: La guerra de Secesión salvó la unión del país y acabó con la esclavitud, aunque la lucha por la igualdad de derechos de los afroamericanos continuó durante más de un siglo.
+src: https://en.wikipedia.org/wiki/American_Civil_War | Wikipedia en inglés | American Civil War
+q: ¿Cuál fue la causa principal de la guerra de Secesión estadounidense? | La esclavitud ; Los impuestos sobre el té ; Una disputa con México ; La religión | 0 | Los estados del sur se separaron para preservarla tras la elección de Lincoln en 1860.
+q: ¿Qué abolió la Decimotercera Enmienda de la Constitución de Estados Unidos? | La esclavitud ; La monarquía ; El voto femenino ; La pena de muerte | 0 | Fue aprobada al final de la guerra de Secesión.

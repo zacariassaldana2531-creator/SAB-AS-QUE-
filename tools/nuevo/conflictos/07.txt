@@ -1,0 +1,84 @@
+@c-guerra-pacifico-bolivia
+cat: conflictos
+type: curiosidad
+sub: América Latina y el Caribe
+level: 1
+claim: hecho
+title: Bolivia perdió su salida al mar en una guerra que empezó por un impuesto de diez centavos
+desc: En la guerra del Pacífico (1879-1884), Chile venció a Bolivia y Perú y se quedó con sus territorios ricos en salitre.
+b: En la segunda mitad del siglo XIX, el desierto de Atacama valía oro, o más bien salitre, un mineral muy demandado como fertilizante y para fabricar explosivos. Un tratado de 1874 entre Bolivia y Chile limitaba los impuestos que Bolivia podía cobrar a las empresas chilenas en su territorio. En 1878, Bolivia subió un impuesto de diez centavos sobre una compañía salitrera chilena, Chile consideró que violaba el tratado y Bolivia confiscó los bienes de la empresa. El 14 de febrero de 1879, tropas chilenas ocuparon el puerto de Antofagasta.
+b: Perú se vio arrastrado al conflicto por una alianza secreta firmada con Bolivia en 1873. La guerra duró del 1 de marzo de 1879 al 4 de abril de 1884, y en enero de 1881 las fuerzas chilenas ocuparon Lima, la capital peruana. Los historiadores señalan que, además del impuesto, pesaron rivalidades económicas y geopolíticas más profundas.
+d: Las consecuencias siguen presentes. Por el Tratado de Ancón, de 1883, Perú cedió la región de Tarapacá a Chile. Bolivia firmó una tregua en 1884 y, con el Tratado de Paz y Amistad de 1904, cedió definitivamente la región de Antofagasta, su único litoral. Desde entonces es un país sin salida al mar, y la recuperación de un acceso soberano al océano Pacífico se convirtió en una reivindicación nacional permanente, que llevó incluso ante la Corte Internacional de Justicia. En Bolivia se recuerda cada año la pérdida del litoral y se sigue celebrando un día dedicado al mar, y su armada continúa existiendo, con patrullas en el lago Titicaca y en los ríos del país.
+src: https://en.wikipedia.org/wiki/War_of_the_Pacific | Wikipedia en inglés | War of the Pacific
+q: ¿Qué perdió Bolivia en la guerra del Pacífico? | Su salida al mar ; El lago Titicaca ; Su capital ; La selva amazónica | 0 | Chile se quedó con la región de Antofagasta, rica en salitre; Bolivia es desde entonces un país sin litoral.
+
+@c-guerra-triple-alianza
+cat: conflictos
+type: curiosidad
+sub: América Latina y el Caribe
+level: 2
+claim: hecho
+title: En la guerra de la Triple Alianza, Paraguay pudo perder más de la mitad de su población
+desc: Entre 1864 y 1870, Paraguay se enfrentó a Brasil, Argentina y Uruguay. Las cifras son discutidas, pero la catástrofe demográfica fue enorme.
+b: La guerra de la Triple Alianza, también llamada guerra del Paraguay o Guerra Grande, empezó a finales de 1864, cuando el Paraguay de Francisco Solano López rompió relaciones con Brasil y entró en guerra con él. Argentina y Uruguay se unieron a Brasil en 1865 y formalizaron su alianza en el Tratado de la Triple Alianza. Paraguay quedó solo frente a tres países mucho más grandes y poblados.
+b: La guerra duró hasta 1870 y fue, para Paraguay, una catástrofe. Solano López murió a manos de tropas brasileñas en la batalla de Cerro Corá, el 1 de marzo de 1870. El país perdió sus reclamaciones sobre territorios en disputa, entre el 30 y el 40 % de lo que reivindicaba antes de la guerra: Brasil se quedó con tierras que hoy forman parte de Mato Grosso do Sul, y Argentina, con Misiones y tierras de la actual provincia de Formosa.
+d: El número de muertos es uno de los grandes debates de la historia de Sudamérica. Los historiadores Thomas Whigham y Barbara Potthast estimaron, a partir de un censo de 1870-1871, que murió entre el 60 y el 70 % de la población anterior a la guerra: quedaban entre 150.000 y 160.000 habitantes, de los que solo unos 28.000 eran hombres adultos. Otras estimaciones hablan de unos 300.000 muertos sobre una población de algo más de medio millón, y hay quien da cifras mucho menores. Se ha llegado a afirmar que murió el 90 % de los hombres, pero esa cifra no tiene un respaldo sólido. Lo que nadie discute es que Paraguay tardó décadas en recuperarse, y que la guerra marcó la identidad del país, donde el 1 de marzo se recuerda como Día de los Héroes.
+src: https://en.wikipedia.org/wiki/Paraguayan_War | Wikipedia en inglés | Paraguayan War
+q: ¿Contra qué países luchó Paraguay en la guerra de la Triple Alianza? | Brasil, Argentina y Uruguay ; Chile, Perú y Bolivia ; España, Francia e Inglaterra ; México, Cuba y Colombia | 0 | La guerra (1864-1870) fue una catástrofe demográfica para Paraguay, aunque las cifras se discuten.
+
+@c-guerra-pasteles
+cat: conflictos
+type: curiosidad
+sub: Curiosidades de la guerra
+level: 1
+claim: hecho
+title: Francia atacó México por la deuda de un pastelero: la «guerra de los Pasteles»
+desc: Un pastelero francés reclamaba 60.000 pesos por su tienda saqueada, que valía menos de 1.000. En el conflicto, Santa Anna perdió una pierna.
+b: En 1832, la tienda de un pastelero francés llamado Remontel, en Tacubaya, cerca de la Ciudad de México, fue saqueada durante unos disturbios. Años después, Remontel reclamó al Gobierno mexicano 60.000 pesos como indemnización, aunque su negocio valía menos de 1.000. Su queja se sumó a muchas otras reclamaciones de ciudadanos franceses que Francia exigía a México, y que el Gobierno mexicano no pagaba.
+b: Francia decidió cobrar por la fuerza. El 27 de noviembre de 1838, la flota del contraalmirante Charles Baudin bloqueó los puertos mexicanos del golfo y tomó la fortaleza de San Juan de Ulúa y la ciudad de Veracruz. Por la reclamación del pastelero, el conflicto pasó a la historia con un nombre casi cómico: la guerra de los Pasteles.
+d: Uno de sus episodios más famosos tuvo como protagonista a Antonio López de Santa Anna, el general que dominó la política mexicana durante décadas. Durante los combates en Veracruz, una descarga de metralla francesa le hirió en una pierna, que hubo que amputarle. Años más tarde, siendo presidente, organizó un entierro solemne para la pierna. La paz llegó gracias a la mediación británica: el tratado obligaba a México a pagar 600.000 pesos a los ciudadanos franceses, y las fuerzas francesas se retiraron el 9 de marzo de 1839. Según algunas fuentes, aquel dinero nunca llegó a pagarse. Fue el primero de varios choques entre ambos países: dos décadas después, Francia invadió México y llegó a imponer como emperador a Maximiliano de Habsburgo.
+src: https://en.wikipedia.org/wiki/Pastry_War | Wikipedia en inglés | Pastry War
+q: ¿Por qué se llama «guerra de los Pasteles» al conflicto de 1838 entre Francia y México? | Por la reclamación de un pastelero francés ; Porque se lanzaron pasteles ; Porque se libró en una pastelería ; Porque terminó con un banquete | 0 | Remontel pedía 60.000 pesos por una tienda que valía menos de 1.000.
+
+@c-oreja-jenkins
+cat: conflictos
+type: curiosidad
+sub: Curiosidades de la guerra
+level: 2
+claim: hecho
+title: Una oreja cortada sirvió de excusa para una guerra entre Gran Bretaña y España
+desc: El capitán Robert Jenkins dijo que un guardacostas español le cortó la oreja en 1731. Años después, en 1739, estalló la guerra.
+b: En 1731, guardacostas españoles registraron en el Caribe el bergantín británico Rebecca, del capitán Robert Jenkins, en busca de azúcar de contrabando. Jenkins contó después que, durante el registro, los españoles le cortaron parte de una oreja. El incidente quedó casi olvidado hasta 1738, cuando la oposición política británica lo usó para presionar al Gobierno del primer ministro Robert Walpole y llevó a Jenkins ante la Cámara de los Comunes, lo que dio gran publicidad al caso.
+b: La oreja fue el pretexto, no la causa. Gran Bretaña quería acceder a los mercados de la América española, incluido el «asiento», el monopolio del suministro de personas esclavizadas, y el contrabando estaba muy extendido. A España le preocupaba, además, la expansión británica en Norteamérica. La guerra se declaró el 22 de octubre de 1739 y duró hasta 1748.
+d: El episodio más famoso fue el ataque británico contra Cartagena de Indias, en la actual Colombia, en 1741. El almirante Edward Vernon llegó con una flota enorme, de unos 186 barcos y alrededor de 27.000 hombres. La ciudad estaba defendida por el almirante español Blas de Lezo, que había perdido en combates anteriores una pierna, un ojo y el uso de un brazo. El asalto británico fracasó, y Vernon levantó el sitio el 9 de mayo. La fiebre amarilla mató a más soldados británicos que los combates. Blas de Lezo murió poco después, probablemente por enfermedad, y hoy es una figura muy recordada en España y en Colombia, donde una estatua suya se alza frente al castillo de San Felipe de Barajas, en Cartagena.
+src: https://en.wikipedia.org/wiki/War_of_Jenkins%27_Ear | Wikipedia en inglés | War of Jenkins' Ear
+q: ¿Qué ciudad defendió con éxito Blas de Lezo en 1741? | Cartagena de Indias ; Santo Domingo ; La Habana ; Veracruz | 0 | La enorme flota británica de Edward Vernon tuvo que levantar el sitio; la fiebre amarilla causó más bajas que los combates.
+
+@m-liechtenstein-81
+cat: conflictos
+type: mito
+verdict: matizado
+sub: Curiosidades de la guerra
+level: 1
+claim: leyenda
+title: «Liechtenstein mandó 80 soldados a la guerra y volvieron 81»
+desc: Es una leyenda popular, no un hecho comprobado. Lo que sí es cierto es que poco después Liechtenstein disolvió su ejército, en 1868.
+b: Es una de las anécdotas bélicas más repetidas en internet. En 1866, durante la guerra entre Austria y Prusia, el pequeño principado de Liechtenstein, aliado de Austria, envió un contingente de soldados. Según la historia, partieron 80 hombres, no hubo ninguna baja y regresaron 81, porque se les habría unido alguien por el camino.
+b: La historia es simpática, pero es una leyenda popular. Ni siquiera hay acuerdo sobre quién sería el soldado número 81: unas versiones dicen que era un oficial de enlace austriaco y otras, que un campesino italiano. Lo que sí está documentado es que el contingente de Liechtenstein, al mando de Peter Rheinberger, custodió el paso alpino del Stelvio, en la frontera con Italia, y que en el castillo de Vaduz quedó una reserva de dos hombres. El ejército del principado había sido ampliado a 82 hombres en 1859.
+d: Lo más llamativo de la historia es lo que pasó después. La guerra había sido impopular en el principado y mantener un ejército resultaba caro, así que el 12 de febrero de 1868 Liechtenstein disolvió su ejército de 80 hombres y declaró su neutralidad permanente. Desde entonces no tiene fuerzas armadas. El orden interno lo mantiene la Policía Nacional, con unos 125 empleados, aunque su Constitución establece que los ciudadanos deben defender el país ante una amenaza exterior y que el ejército podría volver a crearse si fuera necesario. Es uno de los pocos países del mundo sin ejército, como Costa Rica, que abolió el suyo en 1948.
+src: https://en.wikipedia.org/wiki/Military_of_Liechtenstein | Wikipedia en inglés | Military of Liechtenstein
+q: ¿Qué hizo Liechtenstein con su ejército en 1868? | Lo disolvió y declaró la neutralidad ; Lo multiplicó por diez ; Lo envió a América ; Lo unió al de Francia | 0 | Desde entonces no tiene fuerzas armadas; la historia de los «80 que volvieron 81» es una leyenda.
+
+@c-revolucion-mexicana
+cat: conflictos
+type: curiosidad
+sub: América Latina y el Caribe
+level: 1
+claim: hecho
+title: La Revolución mexicana costó alrededor de un millón de vidas
+desc: Empezó el 20 de noviembre de 1910 contra Porfirio Díaz. De ella salieron Pancho Villa, Emiliano Zapata y la Constitución de 1917.
+b: Porfirio Díaz llevaba más de tres décadas gobernando México cuando Francisco I. Madero publicó, en octubre de 1910, el Plan de San Luis Potosí, que llamaba a levantarse en armas contra él a partir del 20 de noviembre de ese año. Esa fecha marca el inicio de la Revolución mexicana, considerada el acontecimiento que definió la historia moderna del país, y hoy es fiesta nacional en México.
+b: Lo que empezó como una rebelión contra Díaz se convirtió en una larga guerra entre facciones. En el norte destacó Pancho Villa, que encabezó la División del Norte. En el sur, Emiliano Zapata dirigió una rebelión campesina bajo el lema de la tierra para quien la trabaja, recogido en su Plan de Ayala. Venustiano Carranza lideró a los constitucionalistas y llegó a la presidencia, y el general Álvaro Obregón derrotó a Villa en la batalla de Celaya, en 1915.
+d: Los propios revolucionarios acabaron enfrentándose entre sí. Zapata fue asesinado en 1919 por orden de Carranza, y Carranza fue derrocado y muerto en 1920; Obregón fue elegido presidente ese mismo año. En febrero de 1917 se promulgó una nueva Constitución, muy avanzada para su época: estableció derechos de los trabajadores, la reforma agraria, la separación entre Iglesia y Estado y el control nacional de los recursos del subsuelo. Sigue vigente hoy, con reformas. No hay consenso sobre cuándo terminó la revolución: se suele dar 1920 como fecha, pero muchos historiadores incluyen los años veinte y treinta en el proceso revolucionario. Se calcula que murieron alrededor de un millón de personas, en su mayoría no combatientes.
+src: https://en.wikipedia.org/wiki/Mexican_Revolution | Wikipedia en inglés | Mexican Revolution
+q: ¿Contra quién se inició la Revolución mexicana en 1910? | Porfirio Díaz ; Benito Juárez ; Maximiliano de Habsburgo ; Hernán Cortés | 0 | Madero llamó a la rebelión con el Plan de San Luis Potosí; empezó el 20 de noviembre de 1910.

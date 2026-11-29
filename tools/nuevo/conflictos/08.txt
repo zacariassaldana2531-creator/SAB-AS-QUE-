@@ -1,0 +1,96 @@
+@a-guerra-civil-espanola
+cat: conflictos
+type: articulo
+sub: Siglo XX
+level: 1
+claim: hecho
+title: La guerra civil española: el ensayo general de la Segunda Guerra Mundial
+desc: De 1936 a 1939, republicanos y sublevados se enfrentaron en España. Alemania e Italia apoyaron a Franco, y la Unión Soviética, a la República.
+intro: La guerra civil española dividió a un país entero y atrajo la atención del mundo. Potencias extranjeras probaron en ella armas y tácticas que poco después se usarían en la Segunda Guerra Mundial, y su desenlace dio paso a casi cuatro décadas de dictadura.
+h: Los bandos
+p: La guerra empezó el 17 de julio de 1936 con un golpe militar contra el Gobierno de la Segunda República, del Frente Popular, de izquierdas. El golpe fracasó en buena parte del país y se convirtió en una guerra entre los republicanos, que defendían al Gobierno, y los sublevados o nacionales, encabezados por el general Francisco Franco.
+h: Una guerra internacional
+p: La Alemania nazi y la Italia fascista apoyaron a Franco: Alemania envió la Legión Cóndor, y Italia, el Cuerpo de Tropas Voluntarias. La Unión Soviética proporcionó a la República la mayor parte de su armamento pesado, y México también la apoyó. Decenas de miles de voluntarios de muchos países, entre 32.000 y 40.000 según las fuentes, se unieron a las Brigadas Internacionales para luchar por la República.
+h: Guernica
+p: El 26 de abril de 1937, la Legión Cóndor alemana bombardeó la villa vasca de Guernica. Se estima que murieron entre 200 y 300 civiles. El ataque inspiró el famoso cuadro de Pablo Picasso y se convirtió en un símbolo mundial de los horrores de los bombardeos contra la población civil.
+h: El coste
+p: Murieron cientos de miles de personas, en combate y en la represión de ambos bandos. Las estimaciones incluyen unos 200.000 combatientes muertos y decenas de miles de civiles asesinados en cada zona. Al final de la guerra, cientos de miles de republicanos huyeron, sobre todo a Francia, donde muchos acabaron en campos de refugiados.
+h: El final
+p: La guerra terminó el 1 de abril de 1939 con la victoria de Franco, que gobernó España como dictador hasta su muerte, en noviembre de 1975. Muchas de las personas que se quedaron en el país sufrieron persecución.
+f: Muchos exiliados republicanos encontraron refugio en América Latina, entre otros países en México y en la República Dominicana.
+f: Cinco meses después del final de la guerra civil española empezó la Segunda Guerra Mundial.
+conclusion: La guerra civil española sigue siendo una herida abierta en la memoria de España y un ejemplo de cómo un conflicto nacional puede convertirse en campo de pruebas para las potencias del mundo.
+src: https://en.wikipedia.org/wiki/Spanish_Civil_War | Wikipedia en inglés | Spanish Civil War
+q: ¿Qué villa vasca fue bombardeada por la Legión Cóndor en 1937? | Guernica ; Bilbao ; Toledo ; Granada | 0 | El ataque, del 26 de abril de 1937, inspiró el cuadro de Picasso.
+q: ¿Quién ganó la guerra civil española? | Los sublevados de Franco ; La República ; Nadie, terminó en empate ; Francia | 0 | Terminó el 1 de abril de 1939; Franco gobernó como dictador hasta 1975.
+
+@c-malvinas
+cat: conflictos
+type: curiosidad
+sub: América Latina y el Caribe
+level: 1
+claim: hecho
+title: La guerra de las Malvinas duró 74 días
+desc: En 1982, Argentina y el Reino Unido se enfrentaron por las islas. Murieron 649 militares argentinos, 255 británicos y 3 isleños.
+b: El 2 de abril de 1982, la junta militar que gobernaba Argentina, encabezada por Leopoldo Galtieri, ordenó invadir las islas Malvinas, llamadas Falkland por los británicos, un territorio del Reino Unido en el Atlántico Sur que Argentina reclama como propio. En parte, la junta buscaba despertar el apoyo patriótico en un país golpeado por la crisis económica y las denuncias de violaciones de los derechos humanos.
+b: El Reino Unido respondió enviando, el 5 de abril, una fuerza naval que viajó miles de kilómetros. Tras semanas de combates por mar, aire y tierra, las fuerzas argentinas se rindieron el 14 de junio. La guerra duró 74 días. Murieron 649 militares argentinos, 255 militares británicos y 3 habitantes de las islas.
+d: El episodio más polémico fue el hundimiento del crucero argentino General Belgrano, el 2 de mayo, por un submarino británico: murieron 323 personas, 321 tripulantes y dos civiles, casi la mitad de todas las bajas argentinas de la guerra. Después de aquello, la marina argentina dejó de ser una amenaza. Las consecuencias políticas fueron enormes en los dos países. En Argentina, la derrota avivó las protestas que precipitaron la caída de la junta militar y el regreso a la democracia, en 1983. En el Reino Unido, el Gobierno de Margaret Thatcher salió reforzado y fue reelegido ese mismo año con una mayoría mayor. Los dos países restablecieron relaciones diplomáticas en 1989, pero la disputa de fondo sigue abierta: Argentina continúa reclamando las islas, que siguen siendo un territorio británico de ultramar con autogobierno.
+src: https://en.wikipedia.org/wiki/Falklands_War | Wikipedia en inglés | Falklands War
+q: ¿Cuántos días duró la guerra de las Malvinas? | 74 ; 7 ; 740 ; 30 | 0 | Fue del 2 de abril al 14 de junio de 1982.
+
+@c-particion-india
+cat: conflictos
+type: curiosidad
+sub: Siglo XX
+level: 2
+claim: hecho
+title: La partición de la India provocó una de las mayores migraciones de la historia
+desc: En 1947 nacieron India y Pakistán. Entre 12 y 20 millones de personas se desplazaron y alrededor de un millón murió.
+b: El 14 y el 15 de agosto de 1947, la India británica se independizó dividida en dos países: Pakistán, de mayoría musulmana, y la India, de mayoría hindú. Las provincias de Bengala y Panyab se partieron en dos, y Pakistán nació formado por dos territorios separados por la India: Pakistán Occidental y Pakistán Oriental, que en 1971 se convertiría en Bangladés.
+b: La frontera la trazó una comisión presidida por el abogado británico Cyril Radcliffe, con muy poco tiempo y escaso conocimiento del terreno. La llamada línea Radcliffe no se hizo pública hasta el 17 de agosto, dos días después de la independencia, de modo que millones de personas no sabían en qué país quedaba su casa.
+d: Lo que siguió fue una de las mayores migraciones forzadas de la historia. Entre 12 y 20 millones de personas se desplazaron: musulmanes hacia Pakistán, e hindúes y sijs hacia la India; se calcula que unos 14,5 millones cruzaron las nuevas fronteras. La violencia entre comunidades fue brutal. Las estimaciones de muertos van de 200.000 a 2 millones, y la mayoría de los especialistas acepta una cifra de alrededor de un millón. Hubo masacres de trenes llenos de refugiados, secuestros y violencia sexual. La partición dejó además un conflicto sin resolver: la disputa por Cachemira, que ha enfrentado a India y Pakistán en varias guerras y que en mayo de 2025 volvió a provocar combates entre los dos países, ambos con armas nucleares.
+src: https://en.wikipedia.org/wiki/Partition_of_India | Wikipedia en inglés | Partition of India
+q: ¿Qué dos países nacieron de la partición de la India británica en 1947? | India y Pakistán ; India y Nepal ; Pakistán y Afganistán ; India y Sri Lanka | 0 | Entre 12 y 20 millones de personas se desplazaron; Pakistán Oriental se convirtió en Bangladés en 1971.
+
+@c-seis-dias
+cat: conflictos
+type: curiosidad
+sub: Siglo XX
+level: 2
+claim: hecho
+title: En la guerra de los Seis Días, el mapa de Oriente Próximo cambió en menos de una semana
+desc: Del 5 al 10 de junio de 1967, Israel venció a Egipto, Siria y Jordania y ocupó el Sinaí, Gaza, Cisjordania y los Altos del Golán.
+b: En junio de 1967, tras semanas de tensión creciente, estalló la guerra entre Israel y una coalición encabezada por Egipto, Siria y Jordania, con participación de Irak y una implicación menor del Líbano. Duró solo seis días, del 5 al 10 de junio. En ese tiempo, Israel tomó unos 70.000 kilómetros cuadrados: los Altos del Golán a Siria; Cisjordania, incluida Jerusalén Este, a Jordania, y la Franja de Gaza y la península del Sinaí a Egipto.
+b: Las bajas fueron muy desiguales. Israel tuvo entre 776 y 983 muertos. Egipto, entre 9.800 y 15.000 muertos o desaparecidos; Siria, entre 1.000 y 2.500, y Jordania, alrededor de 700. También murieron 15 cascos azules de la ONU y 34 militares estadounidenses en el ataque israelí contra el buque USS Liberty.
+d: Las consecuencias de aquella semana siguen marcando la región casi seis décadas después. Tras la guerra, el Consejo de Seguridad de la ONU aprobó la Resolución 242, basada en el principio de «territorios a cambio de paz», que se convirtió en la referencia de muchas negociaciones posteriores. Egipto recuperó el Sinaí tras el acuerdo de paz con Israel de 1979, y la retirada israelí se completó en 1982. Israel se retiró de Gaza en 2005, pero Cisjordania, Jerusalén Este y los Altos del Golán siguen siendo objeto de disputa, y la ocupación de los territorios palestinos es uno de los núcleos del conflicto israelí-palestino. Para muchos palestinos, la guerra se recuerda como la «Naksa», el revés.
+src: https://en.wikipedia.org/wiki/Six-Day_War | Wikipedia en inglés | Six-Day War
+q: ¿Cuánto duró la guerra de 1967 entre Israel y sus vecinos? | Seis días ; Seis meses ; Seis años ; Seis horas | 0 | Del 5 al 10 de junio de 1967; Israel ocupó el Sinaí, Gaza, Cisjordania y el Golán.
+
+@c-pozos-kuwait
+cat: conflictos
+type: curiosidad
+sub: Siglo XX
+level: 1
+claim: hecho
+title: En 1991, más de 600 pozos de petróleo ardieron a la vez en Kuwait
+desc: Las tropas iraquíes los incendiaron al retirarse. Apagar el último llevó hasta noviembre de 1991.
+b: En agosto de 1990, el Irak de Sadam Husein invadió Kuwait, y a comienzos de 1991 una coalición internacional encabezada por Estados Unidos lanzó la guerra del Golfo para expulsarlo. Mientras se retiraban, las fuerzas iraquíes sabotearon e incendiaron los pozos petroleros kuwaitíes. Los incendios empezaron en enero y febrero de 1991 y alcanzaron su máximo entre el 22 y el 24 de febrero. Se calcula que ardieron entre 605 y 732 pozos.
+b: El espectáculo era apocalíptico: columnas de humo negro que oscurecían el cielo durante el día. Se perdían unos 5 millones de barriles de petróleo diarios, y en total ardió alrededor de mil millones de barriles, algo menos del 1 % de las reservas de Kuwait.
+d: Apagar los incendios fue una hazaña técnica. Los trabajos empezaron en abril de 1991 con empresas especializadas de varios países, como la del famoso bombero petrolero estadounidense Red Adair. Usaron agua de mar bombeada por oleoductos invertidos y explosivos para separar las llamas de las bocas de los pozos. Un equipo húngaro empleó un tanque con motores de avión a reacción, llamado «Big Wind», que apagó nueve incendios en 43 días. El último pozo se cerró el 6 de noviembre de 1991, y la operación le costó a Kuwait unos 1.500 millones de dólares. Las consecuencias ambientales fueron graves: se formaron unos 300 lagos de petróleo y una costra de arena y crudo cubrió alrededor del 5 % del país. En cambio, el temido «invierno nuclear» global que algunos predijeron por el humo nunca se produjo.
+src: https://en.wikipedia.org/wiki/Kuwaiti_oil_fires | Wikipedia en inglés | Kuwaiti oil fires
+q: ¿Quién incendió los pozos petroleros de Kuwait en 1991? | Las fuerzas iraquíes al retirarse ; Un rayo ; Los propios kuwaitíes ; Un terremoto | 0 | Ardieron entre 605 y 732 pozos; el último se apagó en noviembre de 1991.
+
+@c-colombia-paz
+cat: conflictos
+type: curiosidad
+sub: América Latina y el Caribe
+level: 2
+claim: hecho
+title: Colombia firmó la paz con las FARC después de que su pueblo rechazara el primer acuerdo
+desc: En 2016, el «no» ganó el plebiscito por un 50,2 %. Semanas después se firmó un acuerdo revisado que puso fin a más de 50 años de conflicto con la guerrilla.
+b: El conflicto armado de Colombia comenzó oficialmente en 1964 con la fundación de las guerrillas de las FARC y del ELN, y durante más de medio siglo enfrentó al Estado con guerrillas, grupos paramilitares y narcotraficantes. En 2012, el Gobierno del presidente Juan Manuel Santos y las FARC iniciaron negociaciones de paz, abiertas formalmente en Oslo y desarrolladas en La Habana, Cuba. El acuerdo final se anunció el 24 de agosto de 2016.
+b: Entonces llegó la sorpresa. El 2 de octubre de 2016, en un plebiscito con una participación de solo el 37,4 %, los colombianos rechazaron el acuerdo por un margen mínimo: 50,2 % contra 49,8 %. Pocos días después, el 7 de octubre, Santos recibió el Premio Nobel de la Paz por sus esfuerzos para poner fin a la guerra.
+d: El Gobierno y las FARC renegociaron el texto teniendo en cuenta parte de las críticas, y el 24 de noviembre de 2016 firmaron un acuerdo revisado. Esta vez no hubo plebiscito: el Congreso lo aprobó por unanimidad de los presentes el 30 de noviembre. Según el acuerdo, los guerrilleros se concentraron en zonas de transición y entregaron sus armas a una misión de la ONU, y las FARC pudieron convertirse en un partido político. El acuerdo puso fin al conflicto con la mayor guerrilla del país, pero no a toda la violencia: el ELN, grupos disidentes de las FARC que no aceptaron el acuerdo y organizaciones criminales siguen activos en varias regiones, y la aplicación de lo pactado ha sido lenta e irregular.
+src: https://en.wikipedia.org/wiki/Colombian_peace_process | Wikipedia en inglés | Colombian peace process
+src: https://www.nobelprize.org/prizes/peace/2016/summary/ | The Nobel Prize | The Nobel Peace Prize 2016
+q: ¿Qué resultado tuvo el plebiscito colombiano de 2016 sobre el acuerdo de paz con las FARC? | Ganó el «no» por un margen mínimo ; Ganó el «sí» por amplia mayoría ; Se suspendió ; Nadie votó | 0 | El «no» obtuvo el 50,2 %; luego se firmó un acuerdo revisado que aprobó el Congreso.

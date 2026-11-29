@@ -1,4 +1,4 @@
-/* Lumbrario — Base de contenido v6 (488 contenidos, 564 preguntas).
+/* Lumbrario — Base de contenido v6 (512 contenidos, 591 preguntas).
  * Cada contenido tiene fuentes verificadas automáticamente contra el texto de la fuente.
  * Tipos: "articulo" | "curiosidad" | "mito". Estado: "publicado" | "borrador". Nivel: 1-3.
  * Este archivo lo puede regenerar el panel admin (admin.html → Publicar → Descargar content.js).
@@ -31053,6 +31053,1013 @@ window.SQ_CONTENT = {
      "note": "Publicación, con datos verificados contra las fuentes"
     }
    ]
+  },
+  {
+   "id": "m-trescientos-espartanos",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Mitos de la guerra",
+   "verdict": "matizado",
+   "title": "«En las Termópilas, 300 espartanos frenaron solos al ejército persa»",
+   "desc": "Verdad a medias. Los espartanos eran 300, pero los griegos que defendieron el paso eran unos 7.000. Y el ejército persa no tenía millones de soldados.",
+   "body": "En el año 480 a. C., el rey persa Jerjes invadió Grecia, y un ejército griego intentó cerrarle el paso en el desfiladero de las Termópilas. La historia se ha contado tantas veces, cómic y película incluidos, que muchos creen que solo 300 espartanos se enfrentaron a los persas. En realidad, la fuerza griega estaba formada por unos 7.000 hombres de distintas ciudades, entre ellos los 300 espartanos del rey Leónidas. Esta cifra es una reconstrucción moderna; el historiador griego Heródoto daba una cifra algo menor.\n\nTampoco el ejército persa era tan gigantesco como cuenta la tradición. Heródoto habló de unos 2,6 millones de combatientes, una cifra que los historiadores actuales rechazan; las estimaciones modernas lo sitúan, en general, entre 120.000 y 300.000 hombres.",
+   "deep": "El enfrentamiento duró siete días, tres de ellos de combate directo. Tras el segundo día, un griego del lugar llamado Efialtes mostró a los persas un sendero de montaña que permitía rodear a los defensores. Al saberlo, Leónidas envió de vuelta a la mayor parte del ejército y se quedó con sus 300 espartanos, 700 soldados de la ciudad de Tespias y 400 tebanos; con ellos pudo haber también hasta 900 ilotas, los siervos de los espartanos. La mayoría de los tebanos se rindió y el resto luchó hasta morir. Fue una derrota: los persas cruzaron el paso y llegaron a tomar Atenas. Pero la resistencia permitió que el grueso del ejército griego se retirara, y la batalla se convirtió en un símbolo de sacrificio. El mito de los 300 borra a los miles de griegos de otras ciudades que también combatieron, y a los tespios que murieron junto a Leónidas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Battle of Thermopylae",
+     "org": "Wikipedia en inglés",
+     "title": "Battle of Thermopylae",
+     "u": "https://en.wikipedia.org/wiki/Battle_of_Thermopylae",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-anibal-alpes",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Antigüedad y Edad Media",
+   "title": "Aníbal cruzó los Alpes con elefantes para atacar Roma",
+   "desc": "En el año 218 a. C. empezó la travesía con más de 70.000 hombres. Llegó a Italia con menos de 35.000.",
+   "body": "Durante la Segunda Guerra Púnica, el general cartaginés Aníbal Barca tomó una decisión que todavía asombra. En lugar de atacar a Roma por mar, donde los romanos dominaban, o de enfrentarse a sus guarniciones en tierra, en el año 218 a. C. partió desde Hispania, la actual península ibérica, y llevó su ejército por tierra, cruzando los Pirineos y después los Alpes, para invadir Italia por el norte. Con él iban elefantes de guerra, que su ejército logró pasar incluso a través del río Ródano.\n\nLa travesía de los Alpes, a finales del verano y en otoño, fue durísima: frío, desprendimientos, emboscadas de los pueblos de montaña y senderos tan estrechos que hubo que reparar caminos durante días para que pasaran los elefantes hambrientos. Según las fuentes, el ejército empezó el cruce con más de 70.000 hombres y llegó a Italia con menos de 35.000.",
+   "deep": "Nadie sabe con certeza por qué paso cruzó. Los historiadores han propuesto varios, como el Pequeño San Bernardo, el Col de Clapier, el Col de la Traversette o el Montgenèvre, y algunos expertos creen que las fuentes antiguas no son lo bastante fiables para resolverlo. Lo que sí está claro es que la jugada sorprendió a Roma: Aníbal pasó años en Italia y ganó grandes batallas, como la de Cannas en el 216 a. C., una de las peores derrotas de la historia romana. Sin embargo, nunca llegó a tomar Roma. Al final, la guerra se decidió en África, donde el general romano Escipión lo derrotó en la batalla de Zama, en el 202 a. C. La hazaña de los Alpes convirtió a Aníbal en uno de los estrategas más estudiados de todos los tiempos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Hannibal's crossing of the Alps",
+     "org": "Wikipedia en inglés",
+     "title": "Hannibal's crossing of the Alps",
+     "u": "https://en.wikipedia.org/wiki/Hannibal%27s_crossing_of_the_Alps",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "a-cruzadas",
+   "type": "articulo",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Antigüedad y Edad Media",
+   "title": "Las Cruzadas: dos siglos de guerras por Tierra Santa",
+   "desc": "Entre 1095 y 1291, ejércitos cristianos de Europa lucharon por Jerusalén. Hubo conquistas, matanzas y hasta el saqueo de una ciudad cristiana.",
+   "intro": "Las Cruzadas fueron una serie de guerras religiosas promovidas por el papado en la Edad Media. Las más conocidas tuvieron como objetivo Jerusalén y Tierra Santa, pero el movimiento cruzado se extendió mucho más allá, en el espacio y en el tiempo.",
+   "sections": [
+    {
+     "h": "El llamamiento",
+     "p": [
+      "En noviembre de 1095, en el concilio de Clermont, en Francia, el papa Urbano II proclamó la Primera Cruzada. Miles de caballeros y de personas comunes partieron hacia Oriente. En julio de 1099 tomaron Jerusalén y mataron a gran parte de su población. De aquella expedición surgieron cuatro estados cruzados: el reino de Jerusalén, el principado de Antioquía y los condados de Trípoli y de Edesa."
+     ]
+    },
+    {
+     "h": "Saladino",
+     "p": [
+      "Los estados cruzados vivieron en guerra casi constante. En 1187, el sultán Saladino derrotó al ejército cruzado en la batalla de Hattin, y en octubre de ese año Jerusalén se le rindió. Las cruzadas posteriores intentaron recuperarla, con resultados muy limitados."
+     ]
+    },
+    {
+     "h": "Cuando los cruzados atacaron a otros cristianos",
+     "p": [
+      "La Cuarta Cruzada terminó de forma inesperada. En 1204, en lugar de llegar a Tierra Santa, los cruzados saquearon Constantinopla, la capital del Imperio bizantino, que era cristiano, y fundaron allí el llamado Imperio latino. El episodio profundizó la división entre los cristianos de Occidente y de Oriente."
+     ]
+    },
+    {
+     "h": "Mucho más que Jerusalén",
+     "p": [
+      "Al mismo tiempo hubo cruzadas en la península ibérica, dentro de la Reconquista, donde la batalla de las Navas de Tolosa, en 1212, supuso un golpe decisivo a los almohades, y en la región del Báltico, contra pueblos paganos. El movimiento cruzado se prolongó hasta el siglo XVIII y se dirigió también contra disidentes cristianos y otros enemigos del papado."
+     ]
+    },
+    {
+     "h": "El final en Oriente",
+     "p": [
+      "En 1291, los mamelucos tomaron los últimos bastiones cruzados en tierra firme, como Acre, y terminó la presencia cruzada en el Levante."
+     ]
+    }
+   ],
+   "facts": [
+    "La llamada «Cruzada de los Niños», de 1212, mezcla hechos y leyendas: las fuentes se contradicen, y ninguno de sus participantes llegó a Tierra Santa.",
+    "La palabra «cruzada» viene de la cruz que los participantes llevaban cosida en la ropa."
+   ],
+   "conclusion": "Las Cruzadas marcaron durante siglos las relaciones entre Europa, el mundo islámico y Bizancio, y su recuerdo sigue presente en el lenguaje y la memoria política de hoy.",
+   "sources": [
+    {
+     "t": "Wikipedia — Crusades",
+     "org": "Wikipedia en inglés",
+     "title": "Crusades",
+     "u": "https://en.wikipedia.org/wiki/Crusades",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-guerra-treinta-anos",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Antigüedad y Edad Media",
+   "title": "La Guerra de los Treinta Años empezó con tres hombres arrojados por una ventana",
+   "desc": "En 1618, unos nobles protestantes lanzaron por la ventana a dos representantes del rey en Praga. Los tres sobrevivieron, pero la guerra que siguió mató a millones.",
+   "body": "En mayo de 1618, un grupo de nobles protestantes de Bohemia, encabezados por el conde Thurn, irrumpió en el castillo de Praga y arrojó por la ventana a dos representantes del rey, que era católico, y a su secretario. Los tres sobrevivieron a la caída. El episodio, conocido como la Tercera Defenestración de Praga, desató la rebelión de Bohemia y, con ella, una de las guerras más destructivas de la historia de Europa, que duró del 23 de mayo de 1618 al 24 de octubre de 1648.\n\nSe suele presentar como una guerra entre católicos y protestantes, y la religión pesó, pero el conflicto se extendió sobre todo por rivalidades políticas: la lucha entre Francia y los Habsburgo, la rebelión de los Países Bajos contra España, las ambiciones dinásticas y la competencia por el comercio del Báltico.",
+   "deep": "El coste humano fue terrible. Las estimaciones van de 4,5 a 8 millones de muertos, entre soldados y civiles, y la mayoría no murió en batalla, sino por hambre, enfermedades y desplazamientos. En el conjunto de los territorios alemanes, la población cayó alrededor de un 40 %, y algunas regiones perdieron más de la mitad de sus habitantes. La guerra terminó con la Paz de Westfalia, firmada en 1648 en las ciudades de Münster y Osnabrück. Confirmó la independencia de los Países Bajos respecto de España, amplió los territorios de Suecia y Francia y reconoció el calvinismo. Muchos historiadores la vinculan con el principio de «soberanía westfaliana», la idea de que otros Estados no deben intervenir en los asuntos internos de un país, aunque otros especialistas discuten esa interpretación.",
+   "sources": [
+    {
+     "t": "Wikipedia — Thirty Years' War",
+     "org": "Wikipedia en inglés",
+     "title": "Thirty Years' War",
+     "u": "https://en.wikipedia.org/wiki/Thirty_Years%27_War",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "a-guerra-secesion",
+   "type": "articulo",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Siglo XIX",
+   "title": "La guerra de Secesión: la guerra que acabó con la esclavitud en Estados Unidos",
+   "desc": "Entre 1861 y 1865, once estados del sur se separaron para defender la esclavitud. Murieron alrededor de 700.000 soldados.",
+   "intro": "La guerra civil estadounidense es el conflicto más mortífero de la historia de Estados Unidos. Enfrentó a los estados del norte, la Unión, con once estados del sur que formaron la Confederación, y terminó con la abolición de la esclavitud en todo el país.",
+   "sections": [
+    {
+     "h": "La causa: la esclavitud",
+     "p": [
+      "Tras la victoria de Abraham Lincoln en las elecciones de 1860, siete estados del sur se separaron de la Unión para preservar la esclavitud, y otros cuatro se les unieron después de que empezara la guerra. El 12 de abril de 1861, las fuerzas confederadas abrieron fuego contra el fuerte Sumter, en Carolina del Sur, y comenzó la guerra."
+     ]
+    },
+    {
+     "h": "La proclamación de emancipación",
+     "p": [
+      "El 1 de enero de 1863 entró en vigor la Proclamación de Emancipación de Lincoln, que declaró libres a las personas esclavizadas en los territorios rebeldes. La guerra pasó a ser también, abiertamente, una guerra contra la esclavitud."
+     ]
+    },
+    {
+     "h": "El punto de inflexión",
+     "p": [
+      "Del 1 al 3 de julio de 1863 se libró la batalla de Gettysburg, en Pensilvania, considerada el punto de inflexión de la guerra. Meses después, Lincoln pronunció allí su famoso discurso sobre un Gobierno «del pueblo, por el pueblo y para el pueblo»."
+     ]
+    },
+    {
+     "h": "El final",
+     "p": [
+      "El general confederado Robert E. Lee se rindió en Appomattox el 9 de abril de 1865. Cinco días después, el 14 de abril, Lincoln recibió un disparo en un teatro de Washington y murió al día siguiente. La Decimotercera Enmienda a la Constitución abolió la esclavitud en todo el país."
+     ]
+    },
+    {
+     "h": "El precio",
+     "p": [
+      "Se estima que murieron alrededor de 700.000 soldados, más que en cualquier otra guerra de la historia de Estados Unidos. Muchos murieron por enfermedades, más que por las heridas de combate."
+     ]
+    }
+   ],
+   "facts": [
+    "La guerra empezó en el fuerte Sumter, en Carolina del Sur, el 12 de abril de 1861.",
+    "Las últimas unidades confederadas se rindieron semanas después de Appomattox; se suele dar el 26 de mayo de 1865 como fecha final."
+   ],
+   "conclusion": "La guerra de Secesión salvó la unión del país y acabó con la esclavitud, aunque la lucha por la igualdad de derechos de los afroamericanos continuó durante más de un siglo.",
+   "sources": [
+    {
+     "t": "Wikipedia — American Civil War",
+     "org": "Wikipedia en inglés",
+     "title": "American Civil War",
+     "u": "https://en.wikipedia.org/wiki/American_Civil_War",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-guerra-pacifico-bolivia",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "América Latina y el Caribe",
+   "title": "Bolivia perdió su salida al mar en una guerra que empezó por un impuesto de diez centavos",
+   "desc": "En la guerra del Pacífico (1879-1884), Chile venció a Bolivia y Perú y se quedó con sus territorios ricos en salitre.",
+   "body": "En la segunda mitad del siglo XIX, el desierto de Atacama valía oro, o más bien salitre, un mineral muy demandado como fertilizante y para fabricar explosivos. Un tratado de 1874 entre Bolivia y Chile limitaba los impuestos que Bolivia podía cobrar a las empresas chilenas en su territorio. En 1878, Bolivia subió un impuesto de diez centavos sobre una compañía salitrera chilena, Chile consideró que violaba el tratado y Bolivia confiscó los bienes de la empresa. El 14 de febrero de 1879, tropas chilenas ocuparon el puerto de Antofagasta.\n\nPerú se vio arrastrado al conflicto por una alianza secreta firmada con Bolivia en 1873. La guerra duró del 1 de marzo de 1879 al 4 de abril de 1884, y en enero de 1881 las fuerzas chilenas ocuparon Lima, la capital peruana. Los historiadores señalan que, además del impuesto, pesaron rivalidades económicas y geopolíticas más profundas.",
+   "deep": "Las consecuencias siguen presentes. Por el Tratado de Ancón, de 1883, Perú cedió la región de Tarapacá a Chile. Bolivia firmó una tregua en 1884 y, con el Tratado de Paz y Amistad de 1904, cedió definitivamente la región de Antofagasta, su único litoral. Desde entonces es un país sin salida al mar, y la recuperación de un acceso soberano al océano Pacífico se convirtió en una reivindicación nacional permanente, que llevó incluso ante la Corte Internacional de Justicia. En Bolivia se recuerda cada año la pérdida del litoral y se sigue celebrando un día dedicado al mar, y su armada continúa existiendo, con patrullas en el lago Titicaca y en los ríos del país.",
+   "sources": [
+    {
+     "t": "Wikipedia — War of the Pacific",
+     "org": "Wikipedia en inglés",
+     "title": "War of the Pacific",
+     "u": "https://en.wikipedia.org/wiki/War_of_the_Pacific",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-guerra-triple-alianza",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "América Latina y el Caribe",
+   "title": "En la guerra de la Triple Alianza, Paraguay pudo perder más de la mitad de su población",
+   "desc": "Entre 1864 y 1870, Paraguay se enfrentó a Brasil, Argentina y Uruguay. Las cifras son discutidas, pero la catástrofe demográfica fue enorme.",
+   "body": "La guerra de la Triple Alianza, también llamada guerra del Paraguay o Guerra Grande, empezó a finales de 1864, cuando el Paraguay de Francisco Solano López rompió relaciones con Brasil y entró en guerra con él. Argentina y Uruguay se unieron a Brasil en 1865 y formalizaron su alianza en el Tratado de la Triple Alianza. Paraguay quedó solo frente a tres países mucho más grandes y poblados.\n\nLa guerra duró hasta 1870 y fue, para Paraguay, una catástrofe. Solano López murió a manos de tropas brasileñas en la batalla de Cerro Corá, el 1 de marzo de 1870. El país perdió sus reclamaciones sobre territorios en disputa, entre el 30 y el 40 % de lo que reivindicaba antes de la guerra: Brasil se quedó con tierras que hoy forman parte de Mato Grosso do Sul, y Argentina, con Misiones y tierras de la actual provincia de Formosa.",
+   "deep": "El número de muertos es uno de los grandes debates de la historia de Sudamérica. Los historiadores Thomas Whigham y Barbara Potthast estimaron, a partir de un censo de 1870-1871, que murió entre el 60 y el 70 % de la población anterior a la guerra: quedaban entre 150.000 y 160.000 habitantes, de los que solo unos 28.000 eran hombres adultos. Otras estimaciones hablan de unos 300.000 muertos sobre una población de algo más de medio millón, y hay quien da cifras mucho menores. Se ha llegado a afirmar que murió el 90 % de los hombres, pero esa cifra no tiene un respaldo sólido. Lo que nadie discute es que Paraguay tardó décadas en recuperarse, y que la guerra marcó la identidad del país, donde el 1 de marzo se recuerda como Día de los Héroes.",
+   "sources": [
+    {
+     "t": "Wikipedia — Paraguayan War",
+     "org": "Wikipedia en inglés",
+     "title": "Paraguayan War",
+     "u": "https://en.wikipedia.org/wiki/Paraguayan_War",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-guerra-pasteles",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Curiosidades de la guerra",
+   "title": "Francia atacó México por la deuda de un pastelero: la «guerra de los Pasteles»",
+   "desc": "Un pastelero francés reclamaba 60.000 pesos por su tienda saqueada, que valía menos de 1.000. En el conflicto, Santa Anna perdió una pierna.",
+   "body": "En 1832, la tienda de un pastelero francés llamado Remontel, en Tacubaya, cerca de la Ciudad de México, fue saqueada durante unos disturbios. Años después, Remontel reclamó al Gobierno mexicano 60.000 pesos como indemnización, aunque su negocio valía menos de 1.000. Su queja se sumó a muchas otras reclamaciones de ciudadanos franceses que Francia exigía a México, y que el Gobierno mexicano no pagaba.\n\nFrancia decidió cobrar por la fuerza. El 27 de noviembre de 1838, la flota del contraalmirante Charles Baudin bloqueó los puertos mexicanos del golfo y tomó la fortaleza de San Juan de Ulúa y la ciudad de Veracruz. Por la reclamación del pastelero, el conflicto pasó a la historia con un nombre casi cómico: la guerra de los Pasteles.",
+   "deep": "Uno de sus episodios más famosos tuvo como protagonista a Antonio López de Santa Anna, el general que dominó la política mexicana durante décadas. Durante los combates en Veracruz, una descarga de metralla francesa le hirió en una pierna, que hubo que amputarle. Años más tarde, siendo presidente, organizó un entierro solemne para la pierna. La paz llegó gracias a la mediación británica: el tratado obligaba a México a pagar 600.000 pesos a los ciudadanos franceses, y las fuerzas francesas se retiraron el 9 de marzo de 1839. Según algunas fuentes, aquel dinero nunca llegó a pagarse. Fue el primero de varios choques entre ambos países: dos décadas después, Francia invadió México y llegó a imponer como emperador a Maximiliano de Habsburgo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Pastry War",
+     "org": "Wikipedia en inglés",
+     "title": "Pastry War",
+     "u": "https://en.wikipedia.org/wiki/Pastry_War",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-oreja-jenkins",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Curiosidades de la guerra",
+   "title": "Una oreja cortada sirvió de excusa para una guerra entre Gran Bretaña y España",
+   "desc": "El capitán Robert Jenkins dijo que un guardacostas español le cortó la oreja en 1731. Años después, en 1739, estalló la guerra.",
+   "body": "En 1731, guardacostas españoles registraron en el Caribe el bergantín británico Rebecca, del capitán Robert Jenkins, en busca de azúcar de contrabando. Jenkins contó después que, durante el registro, los españoles le cortaron parte de una oreja. El incidente quedó casi olvidado hasta 1738, cuando la oposición política británica lo usó para presionar al Gobierno del primer ministro Robert Walpole y llevó a Jenkins ante la Cámara de los Comunes, lo que dio gran publicidad al caso.\n\nLa oreja fue el pretexto, no la causa. Gran Bretaña quería acceder a los mercados de la América española, incluido el «asiento», el monopolio del suministro de personas esclavizadas, y el contrabando estaba muy extendido. A España le preocupaba, además, la expansión británica en Norteamérica. La guerra se declaró el 22 de octubre de 1739 y duró hasta 1748.",
+   "deep": "El episodio más famoso fue el ataque británico contra Cartagena de Indias, en la actual Colombia, en 1741. El almirante Edward Vernon llegó con una flota enorme, de unos 186 barcos y alrededor de 27.000 hombres. La ciudad estaba defendida por el almirante español Blas de Lezo, que había perdido en combates anteriores una pierna, un ojo y el uso de un brazo. El asalto británico fracasó, y Vernon levantó el sitio el 9 de mayo. La fiebre amarilla mató a más soldados británicos que los combates. Blas de Lezo murió poco después, probablemente por enfermedad, y hoy es una figura muy recordada en España y en Colombia, donde una estatua suya se alza frente al castillo de San Felipe de Barajas, en Cartagena.",
+   "sources": [
+    {
+     "t": "Wikipedia — War of Jenkins' Ear",
+     "org": "Wikipedia en inglés",
+     "title": "War of Jenkins' Ear",
+     "u": "https://en.wikipedia.org/wiki/War_of_Jenkins%27_Ear",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-liechtenstein-81",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Curiosidades de la guerra",
+   "verdict": "matizado",
+   "title": "«Liechtenstein mandó 80 soldados a la guerra y volvieron 81»",
+   "desc": "Es una leyenda popular, no un hecho comprobado. Lo que sí es cierto es que poco después Liechtenstein disolvió su ejército, en 1868.",
+   "body": "Es una de las anécdotas bélicas más repetidas en internet. En 1866, durante la guerra entre Austria y Prusia, el pequeño principado de Liechtenstein, aliado de Austria, envió un contingente de soldados. Según la historia, partieron 80 hombres, no hubo ninguna baja y regresaron 81, porque se les habría unido alguien por el camino.\n\nLa historia es simpática, pero es una leyenda popular. Ni siquiera hay acuerdo sobre quién sería el soldado número 81: unas versiones dicen que era un oficial de enlace austriaco y otras, que un campesino italiano. Lo que sí está documentado es que el contingente de Liechtenstein, al mando de Peter Rheinberger, custodió el paso alpino del Stelvio, en la frontera con Italia, y que en el castillo de Vaduz quedó una reserva de dos hombres. El ejército del principado había sido ampliado a 82 hombres en 1859.",
+   "deep": "Lo más llamativo de la historia es lo que pasó después. La guerra había sido impopular en el principado y mantener un ejército resultaba caro, así que el 12 de febrero de 1868 Liechtenstein disolvió su ejército de 80 hombres y declaró su neutralidad permanente. Desde entonces no tiene fuerzas armadas. El orden interno lo mantiene la Policía Nacional, con unos 125 empleados, aunque su Constitución establece que los ciudadanos deben defender el país ante una amenaza exterior y que el ejército podría volver a crearse si fuera necesario. Es uno de los pocos países del mundo sin ejército, como Costa Rica, que abolió el suyo en 1948.",
+   "sources": [
+    {
+     "t": "Wikipedia — Military of Liechtenstein",
+     "org": "Wikipedia en inglés",
+     "title": "Military of Liechtenstein",
+     "u": "https://en.wikipedia.org/wiki/Military_of_Liechtenstein",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "leyenda",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-revolucion-mexicana",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "América Latina y el Caribe",
+   "title": "La Revolución mexicana costó alrededor de un millón de vidas",
+   "desc": "Empezó el 20 de noviembre de 1910 contra Porfirio Díaz. De ella salieron Pancho Villa, Emiliano Zapata y la Constitución de 1917.",
+   "body": "Porfirio Díaz llevaba más de tres décadas gobernando México cuando Francisco I. Madero publicó, en octubre de 1910, el Plan de San Luis Potosí, que llamaba a levantarse en armas contra él a partir del 20 de noviembre de ese año. Esa fecha marca el inicio de la Revolución mexicana, considerada el acontecimiento que definió la historia moderna del país, y hoy es fiesta nacional en México.\n\nLo que empezó como una rebelión contra Díaz se convirtió en una larga guerra entre facciones. En el norte destacó Pancho Villa, que encabezó la División del Norte. En el sur, Emiliano Zapata dirigió una rebelión campesina bajo el lema de la tierra para quien la trabaja, recogido en su Plan de Ayala. Venustiano Carranza lideró a los constitucionalistas y llegó a la presidencia, y el general Álvaro Obregón derrotó a Villa en la batalla de Celaya, en 1915.",
+   "deep": "Los propios revolucionarios acabaron enfrentándose entre sí. Zapata fue asesinado en 1919 por orden de Carranza, y Carranza fue derrocado y muerto en 1920; Obregón fue elegido presidente ese mismo año. En febrero de 1917 se promulgó una nueva Constitución, muy avanzada para su época: estableció derechos de los trabajadores, la reforma agraria, la separación entre Iglesia y Estado y el control nacional de los recursos del subsuelo. Sigue vigente hoy, con reformas. No hay consenso sobre cuándo terminó la revolución: se suele dar 1920 como fecha, pero muchos historiadores incluyen los años veinte y treinta en el proceso revolucionario. Se calcula que murieron alrededor de un millón de personas, en su mayoría no combatientes.",
+   "sources": [
+    {
+     "t": "Wikipedia — Mexican Revolution",
+     "org": "Wikipedia en inglés",
+     "title": "Mexican Revolution",
+     "u": "https://en.wikipedia.org/wiki/Mexican_Revolution",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "a-guerra-civil-espanola",
+   "type": "articulo",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Siglo XX",
+   "title": "La guerra civil española: el ensayo general de la Segunda Guerra Mundial",
+   "desc": "De 1936 a 1939, republicanos y sublevados se enfrentaron en España. Alemania e Italia apoyaron a Franco, y la Unión Soviética, a la República.",
+   "intro": "La guerra civil española dividió a un país entero y atrajo la atención del mundo. Potencias extranjeras probaron en ella armas y tácticas que poco después se usarían en la Segunda Guerra Mundial, y su desenlace dio paso a casi cuatro décadas de dictadura.",
+   "sections": [
+    {
+     "h": "Los bandos",
+     "p": [
+      "La guerra empezó el 17 de julio de 1936 con un golpe militar contra el Gobierno de la Segunda República, del Frente Popular, de izquierdas. El golpe fracasó en buena parte del país y se convirtió en una guerra entre los republicanos, que defendían al Gobierno, y los sublevados o nacionales, encabezados por el general Francisco Franco."
+     ]
+    },
+    {
+     "h": "Una guerra internacional",
+     "p": [
+      "La Alemania nazi y la Italia fascista apoyaron a Franco: Alemania envió la Legión Cóndor, y Italia, el Cuerpo de Tropas Voluntarias. La Unión Soviética proporcionó a la República la mayor parte de su armamento pesado, y México también la apoyó. Decenas de miles de voluntarios de muchos países, entre 32.000 y 40.000 según las fuentes, se unieron a las Brigadas Internacionales para luchar por la República."
+     ]
+    },
+    {
+     "h": "Guernica",
+     "p": [
+      "El 26 de abril de 1937, la Legión Cóndor alemana bombardeó la villa vasca de Guernica. Se estima que murieron entre 200 y 300 civiles. El ataque inspiró el famoso cuadro de Pablo Picasso y se convirtió en un símbolo mundial de los horrores de los bombardeos contra la población civil."
+     ]
+    },
+    {
+     "h": "El coste",
+     "p": [
+      "Murieron cientos de miles de personas, en combate y en la represión de ambos bandos. Las estimaciones incluyen unos 200.000 combatientes muertos y decenas de miles de civiles asesinados en cada zona. Al final de la guerra, cientos de miles de republicanos huyeron, sobre todo a Francia, donde muchos acabaron en campos de refugiados."
+     ]
+    },
+    {
+     "h": "El final",
+     "p": [
+      "La guerra terminó el 1 de abril de 1939 con la victoria de Franco, que gobernó España como dictador hasta su muerte, en noviembre de 1975. Muchas de las personas que se quedaron en el país sufrieron persecución."
+     ]
+    }
+   ],
+   "facts": [
+    "Muchos exiliados republicanos encontraron refugio en América Latina, entre otros países en México y en la República Dominicana.",
+    "Cinco meses después del final de la guerra civil española empezó la Segunda Guerra Mundial."
+   ],
+   "conclusion": "La guerra civil española sigue siendo una herida abierta en la memoria de España y un ejemplo de cómo un conflicto nacional puede convertirse en campo de pruebas para las potencias del mundo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Spanish Civil War",
+     "org": "Wikipedia en inglés",
+     "title": "Spanish Civil War",
+     "u": "https://en.wikipedia.org/wiki/Spanish_Civil_War",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-malvinas",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "América Latina y el Caribe",
+   "title": "La guerra de las Malvinas duró 74 días",
+   "desc": "En 1982, Argentina y el Reino Unido se enfrentaron por las islas. Murieron 649 militares argentinos, 255 británicos y 3 isleños.",
+   "body": "El 2 de abril de 1982, la junta militar que gobernaba Argentina, encabezada por Leopoldo Galtieri, ordenó invadir las islas Malvinas, llamadas Falkland por los británicos, un territorio del Reino Unido en el Atlántico Sur que Argentina reclama como propio. En parte, la junta buscaba despertar el apoyo patriótico en un país golpeado por la crisis económica y las denuncias de violaciones de los derechos humanos.\n\nEl Reino Unido respondió enviando, el 5 de abril, una fuerza naval que viajó miles de kilómetros. Tras semanas de combates por mar, aire y tierra, las fuerzas argentinas se rindieron el 14 de junio. La guerra duró 74 días. Murieron 649 militares argentinos, 255 militares británicos y 3 habitantes de las islas.",
+   "deep": "El episodio más polémico fue el hundimiento del crucero argentino General Belgrano, el 2 de mayo, por un submarino británico: murieron 323 personas, 321 tripulantes y dos civiles, casi la mitad de todas las bajas argentinas de la guerra. Después de aquello, la marina argentina dejó de ser una amenaza. Las consecuencias políticas fueron enormes en los dos países. En Argentina, la derrota avivó las protestas que precipitaron la caída de la junta militar y el regreso a la democracia, en 1983. En el Reino Unido, el Gobierno de Margaret Thatcher salió reforzado y fue reelegido ese mismo año con una mayoría mayor. Los dos países restablecieron relaciones diplomáticas en 1989, pero la disputa de fondo sigue abierta: Argentina continúa reclamando las islas, que siguen siendo un territorio británico de ultramar con autogobierno.",
+   "sources": [
+    {
+     "t": "Wikipedia — Falklands War",
+     "org": "Wikipedia en inglés",
+     "title": "Falklands War",
+     "u": "https://en.wikipedia.org/wiki/Falklands_War",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-particion-india",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Siglo XX",
+   "title": "La partición de la India provocó una de las mayores migraciones de la historia",
+   "desc": "En 1947 nacieron India y Pakistán. Entre 12 y 20 millones de personas se desplazaron y alrededor de un millón murió.",
+   "body": "El 14 y el 15 de agosto de 1947, la India británica se independizó dividida en dos países: Pakistán, de mayoría musulmana, y la India, de mayoría hindú. Las provincias de Bengala y Panyab se partieron en dos, y Pakistán nació formado por dos territorios separados por la India: Pakistán Occidental y Pakistán Oriental, que en 1971 se convertiría en Bangladés.\n\nLa frontera la trazó una comisión presidida por el abogado británico Cyril Radcliffe, con muy poco tiempo y escaso conocimiento del terreno. La llamada línea Radcliffe no se hizo pública hasta el 17 de agosto, dos días después de la independencia, de modo que millones de personas no sabían en qué país quedaba su casa.",
+   "deep": "Lo que siguió fue una de las mayores migraciones forzadas de la historia. Entre 12 y 20 millones de personas se desplazaron: musulmanes hacia Pakistán, e hindúes y sijs hacia la India; se calcula que unos 14,5 millones cruzaron las nuevas fronteras. La violencia entre comunidades fue brutal. Las estimaciones de muertos van de 200.000 a 2 millones, y la mayoría de los especialistas acepta una cifra de alrededor de un millón. Hubo masacres de trenes llenos de refugiados, secuestros y violencia sexual. La partición dejó además un conflicto sin resolver: la disputa por Cachemira, que ha enfrentado a India y Pakistán en varias guerras y que en mayo de 2025 volvió a provocar combates entre los dos países, ambos con armas nucleares.",
+   "sources": [
+    {
+     "t": "Wikipedia — Partition of India",
+     "org": "Wikipedia en inglés",
+     "title": "Partition of India",
+     "u": "https://en.wikipedia.org/wiki/Partition_of_India",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-seis-dias",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Siglo XX",
+   "title": "En la guerra de los Seis Días, el mapa de Oriente Próximo cambió en menos de una semana",
+   "desc": "Del 5 al 10 de junio de 1967, Israel venció a Egipto, Siria y Jordania y ocupó el Sinaí, Gaza, Cisjordania y los Altos del Golán.",
+   "body": "En junio de 1967, tras semanas de tensión creciente, estalló la guerra entre Israel y una coalición encabezada por Egipto, Siria y Jordania, con participación de Irak y una implicación menor del Líbano. Duró solo seis días, del 5 al 10 de junio. En ese tiempo, Israel tomó unos 70.000 kilómetros cuadrados: los Altos del Golán a Siria; Cisjordania, incluida Jerusalén Este, a Jordania, y la Franja de Gaza y la península del Sinaí a Egipto.\n\nLas bajas fueron muy desiguales. Israel tuvo entre 776 y 983 muertos. Egipto, entre 9.800 y 15.000 muertos o desaparecidos; Siria, entre 1.000 y 2.500, y Jordania, alrededor de 700. También murieron 15 cascos azules de la ONU y 34 militares estadounidenses en el ataque israelí contra el buque USS Liberty.",
+   "deep": "Las consecuencias de aquella semana siguen marcando la región casi seis décadas después. Tras la guerra, el Consejo de Seguridad de la ONU aprobó la Resolución 242, basada en el principio de «territorios a cambio de paz», que se convirtió en la referencia de muchas negociaciones posteriores. Egipto recuperó el Sinaí tras el acuerdo de paz con Israel de 1979, y la retirada israelí se completó en 1982. Israel se retiró de Gaza en 2005, pero Cisjordania, Jerusalén Este y los Altos del Golán siguen siendo objeto de disputa, y la ocupación de los territorios palestinos es uno de los núcleos del conflicto israelí-palestino. Para muchos palestinos, la guerra se recuerda como la «Naksa», el revés.",
+   "sources": [
+    {
+     "t": "Wikipedia — Six-Day War",
+     "org": "Wikipedia en inglés",
+     "title": "Six-Day War",
+     "u": "https://en.wikipedia.org/wiki/Six-Day_War",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-pozos-kuwait",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Siglo XX",
+   "title": "En 1991, más de 600 pozos de petróleo ardieron a la vez en Kuwait",
+   "desc": "Las tropas iraquíes los incendiaron al retirarse. Apagar el último llevó hasta noviembre de 1991.",
+   "body": "En agosto de 1990, el Irak de Sadam Husein invadió Kuwait, y a comienzos de 1991 una coalición internacional encabezada por Estados Unidos lanzó la guerra del Golfo para expulsarlo. Mientras se retiraban, las fuerzas iraquíes sabotearon e incendiaron los pozos petroleros kuwaitíes. Los incendios empezaron en enero y febrero de 1991 y alcanzaron su máximo entre el 22 y el 24 de febrero. Se calcula que ardieron entre 605 y 732 pozos.\n\nEl espectáculo era apocalíptico: columnas de humo negro que oscurecían el cielo durante el día. Se perdían unos 5 millones de barriles de petróleo diarios, y en total ardió alrededor de mil millones de barriles, algo menos del 1 % de las reservas de Kuwait.",
+   "deep": "Apagar los incendios fue una hazaña técnica. Los trabajos empezaron en abril de 1991 con empresas especializadas de varios países, como la del famoso bombero petrolero estadounidense Red Adair. Usaron agua de mar bombeada por oleoductos invertidos y explosivos para separar las llamas de las bocas de los pozos. Un equipo húngaro empleó un tanque con motores de avión a reacción, llamado «Big Wind», que apagó nueve incendios en 43 días. El último pozo se cerró el 6 de noviembre de 1991, y la operación le costó a Kuwait unos 1.500 millones de dólares. Las consecuencias ambientales fueron graves: se formaron unos 300 lagos de petróleo y una costra de arena y crudo cubrió alrededor del 5 % del país. En cambio, el temido «invierno nuclear» global que algunos predijeron por el humo nunca se produjo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Kuwaiti oil fires",
+     "org": "Wikipedia en inglés",
+     "title": "Kuwaiti oil fires",
+     "u": "https://en.wikipedia.org/wiki/Kuwaiti_oil_fires",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-colombia-paz",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "América Latina y el Caribe",
+   "title": "Colombia firmó la paz con las FARC después de que su pueblo rechazara el primer acuerdo",
+   "desc": "En 2016, el «no» ganó el plebiscito por un 50,2 %. Semanas después se firmó un acuerdo revisado que puso fin a más de 50 años de conflicto con la guerrilla.",
+   "body": "El conflicto armado de Colombia comenzó oficialmente en 1964 con la fundación de las guerrillas de las FARC y del ELN, y durante más de medio siglo enfrentó al Estado con guerrillas, grupos paramilitares y narcotraficantes. En 2012, el Gobierno del presidente Juan Manuel Santos y las FARC iniciaron negociaciones de paz, abiertas formalmente en Oslo y desarrolladas en La Habana, Cuba. El acuerdo final se anunció el 24 de agosto de 2016.\n\nEntonces llegó la sorpresa. El 2 de octubre de 2016, en un plebiscito con una participación de solo el 37,4 %, los colombianos rechazaron el acuerdo por un margen mínimo: 50,2 % contra 49,8 %. Pocos días después, el 7 de octubre, Santos recibió el Premio Nobel de la Paz por sus esfuerzos para poner fin a la guerra.",
+   "deep": "El Gobierno y las FARC renegociaron el texto teniendo en cuenta parte de las críticas, y el 24 de noviembre de 2016 firmaron un acuerdo revisado. Esta vez no hubo plebiscito: el Congreso lo aprobó por unanimidad de los presentes el 30 de noviembre. Según el acuerdo, los guerrilleros se concentraron en zonas de transición y entregaron sus armas a una misión de la ONU, y las FARC pudieron convertirse en un partido político. El acuerdo puso fin al conflicto con la mayor guerrilla del país, pero no a toda la violencia: el ELN, grupos disidentes de las FARC que no aceptaron el acuerdo y organizaciones criminales siguen activos en varias regiones, y la aplicación de lo pactado ha sido lenta e irregular.",
+   "sources": [
+    {
+     "t": "Wikipedia — Colombian peace process",
+     "org": "Wikipedia en inglés",
+     "title": "Colombian peace process",
+     "u": "https://en.wikipedia.org/wiki/Colombian_peace_process",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "The Nobel Prize — The Nobel Peace Prize 2016",
+     "org": "The Nobel Prize",
+     "title": "The Nobel Peace Prize 2016",
+     "u": "https://www.nobelprize.org/prizes/peace/2016/summary/",
+     "kind": "institucional",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "institucional",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-afganistan-guerra",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Siglo XXI",
+   "title": "La guerra de Afganistán fue la más larga de la historia de Estados Unidos",
+   "desc": "Empezó en 2001, tras los atentados del 11 de septiembre, y terminó en 2021 con los talibanes de nuevo en el poder.",
+   "body": "El 7 de octubre de 2001, menos de un mes después de los atentados del 11 de septiembre, una coalición liderada por Estados Unidos invadió Afganistán para derrocar al régimen talibán, que daba refugio a la red terrorista Al Qaeda. Los talibanes cayeron rápidamente, y en diciembre de 2001 la ONU autorizó una fuerza internacional de seguridad, que la OTAN pasó a dirigir en 2003.\n\nPero la guerra se prolongó durante casi veinte años. Los talibanes se reorganizaron y lanzaron una insurgencia que nunca pudo ser derrotada. Fue la guerra más larga de la historia militar de Estados Unidos, seis meses más que la de Vietnam. Se calcula que murieron entre 176.000 y más de 212.000 personas, entre ellas más de 46.000 civiles.",
+   "deep": "En 2020, Estados Unidos y los talibanes firmaron un acuerdo que fijaba la retirada de todas las tropas estadounidenses para 2021, a cambio de que los talibanes impidieran que grupos armados atacaran desde Afganistán a Estados Unidos y sus aliados. El Gobierno afgano no participó en ese acuerdo y rechazó sus términos. Cuando la retirada estaba en marcha, los talibanes avanzaron a una velocidad que sorprendió al mundo: el 15 de agosto de 2021 entraron en Kabul, el presidente Ashraf Ghani huyó del país y los talibanes se declararon vencedores. El último avión militar estadounidense despegó de Kabul el 30 de agosto de 2021, en medio de escenas caóticas en el aeropuerto, donde miles de afganos intentaban salir del país. Desde entonces, los talibanes gobiernan Afganistán y han impuesto fuertes restricciones a las mujeres, entre ellas la prohibición de estudiar en secundaria y en la universidad.",
+   "sources": [
+    {
+     "t": "Wikipedia — War in Afghanistan (2001–2021)",
+     "org": "Wikipedia en inglés",
+     "title": "War in Afghanistan (2001–2021)",
+     "u": "https://en.wikipedia.org/wiki/War_in_Afghanistan_(2001%E2%80%932021)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-irak-armas-destruccion",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Mitos de la guerra",
+   "verdict": "falso",
+   "title": "«Irak tenía arsenales de armas de destrucción masiva en 2003»",
+   "desc": "Falso. Fue la principal justificación de la invasión, pero los inspectores estadounidenses concluyeron en 2004 que Irak no las fabricaba ni almacenaba desde 1991.",
+   "body": "La razón principal que dio Estados Unidos para invadir Irak en 2003 fue que el régimen de Sadam Husein poseía armas de destrucción masiva. En febrero de 2003, el secretario de Estado estadounidense, Colin Powell, aseguró ante el Consejo de Seguridad de la ONU que tenían descripciones de primera mano de «fábricas de armas biológicas sobre ruedas y sobre raíles». También circularon historias sobre tubos de aluminio que supuestamente servirían para un programa nuclear.\n\nDespués de la invasión, esas armas no aparecieron. Un equipo del Pentágono comprobó que los remolques capturados no tenían relación con armas biológicas, y los tubos de aluminio resultaron estar destinados a cohetes de artillería. En 2004, el Grupo de Inspección de Irak, creado por el propio Gobierno estadounidense, concluyó que no había pruebas de que Irak hubiera producido o almacenado armas de destrucción masiva después de 1991, aunque Sadam quería reconstruir esa capacidad si se levantaban las sanciones.",
+   "deep": "Ese mismo año, un informe del Senado de Estados Unidos señaló que los servicios de inteligencia habían escuchado a fuentes poco fiables, lo que llevó a afirmaciones exageradas. Algunos críticos sostienen que las armas fueron un pretexto deliberado para la guerra. Hay que distinguir dos cosas: Irak sí había tenido y usado armas químicas en el pasado, por ejemplo en el ataque contra la ciudad kurda de Halabja, en 1988, que mató a miles de personas, y durante la guerra contra Irán. Entre 2003 y 2006, las tropas de la coalición encontraron unas 500 municiones químicas viejas, en su mayoría muy corroídas y de la época de esa guerra, que los expertos no consideraron armas de destrucción masiva con valor militar. Lo que no existía en 2003 eran los arsenales activos que se usaron para justificar la invasión.",
+   "sources": [
+    {
+     "t": "Wikipedia — Iraq and weapons of mass destruction",
+     "org": "Wikipedia en inglés",
+     "title": "Iraq and weapons of mass destruction",
+     "u": "https://en.wikipedia.org/wiki/Iraq_and_weapons_of_mass_destruction",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-guerra-tigray",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Conflictos actuales",
+   "title": "La guerra de Tigray pudo matar a cientos de miles de personas en dos años, casi sin cámaras",
+   "desc": "Entre 2020 y 2022, el Gobierno de Etiopía y Eritrea lucharon contra el Frente Popular de Liberación de Tigray. El mediador de la Unión Africana habló de unos 600.000 muertos.",
+   "body": "El 3 de noviembre de 2020 estalló la guerra en la región de Tigray, en el norte de Etiopía. De un lado estaba el Gobierno federal etíope, aliado con la vecina Eritrea; del otro, el Frente Popular de Liberación de Tigray, el partido que había dominado la política del país durante décadas. Las comunicaciones con la región quedaron cortadas durante buena parte del conflicto, lo que dificultó saber qué ocurría.\n\nLas estimaciones de muertos van de 100.000 a 600.000. El expresidente nigeriano Olusegun Obasanjo, mediador de la Unión Africana, dio públicamente la cifra de unos 600.000. Muchas muertes se debieron al hambre: la violencia y el bloqueo del acceso a Tigray provocaron una hambruna generalizada, y en el verano de 2022 unos 13 millones de personas necesitaban ayuda alimentaria.",
+   "deep": "El 2 de noviembre de 2022, tras negociaciones en Pretoria, Sudáfrica, con la mediación de la Unión Africana, las partes firmaron un acuerdo de cese de hostilidades que entró en vigor al día siguiente, seguido de un acuerdo sobre ayuda humanitaria. Pero la paz quedó incompleta. El oeste de Tigray siguió bajo control de la región vecina de Amhara, Eritrea mantuvo tropas en partes de Tigray, y en octubre de 2025 se publicó un informe de una investigación sobre posibles actos de genocidio. A comienzos de 2026 volvieron los combates y el Gobierno etíope lanzó una nueva ofensiva, en medio de un fuerte deterioro de sus relaciones con Eritrea, a la que acusa de apoyar a grupos rebeldes. Es uno de los conflictos más mortíferos del siglo XXI y uno de los menos conocidos fuera de África.",
+   "sources": [
+    {
+     "t": "Wikipedia — Tigray war",
+     "org": "Wikipedia en inglés",
+     "title": "Tigray war",
+     "u": "https://en.wikipedia.org/wiki/Tigray_war",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-nagorno-karabaj",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Conflictos actuales",
+   "title": "El conflicto de Nagorno Karabaj terminó con la huida de más de 100.000 armenios",
+   "desc": "Armenia y Azerbaiyán se disputaron el enclave durante 35 años. En 2023, Azerbaiyán tomó el control total, y en 2025 ambos países pactaron un acuerdo de paz.",
+   "body": "Nagorno Karabaj es una región montañosa del Cáucaso, de mayoría armenia, que en la época soviética pertenecía a Azerbaiyán. El 20 de febrero de 1988, su parlamento votó unirse a Armenia, y siguió una ola de violencia. Cuando la Unión Soviética se desintegró, estalló la guerra: entre 1992 y 1994, las fuerzas armenias tomaron casi todo el enclave y territorios de alrededor. Murieron entre 28.000 y 38.000 personas y cientos de miles fueron desplazadas en ambos bandos, hasta que un alto el fuego negociado por Rusia entró en vigor en mayo de 1994.\n\nEl conflicto quedó congelado durante 26 años. El 27 de septiembre de 2020, Azerbaiyán lanzó una ofensiva y, en 44 días de guerra, recuperó los distritos de alrededor y un tercio del propio enclave, incluida la ciudad de Shusha, hasta un nuevo alto el fuego negociado por Rusia el 10 de noviembre.",
+   "deep": "El desenlace llegó en 2023. Azerbaiyán bloqueaba desde diciembre de 2022 el corredor de Lachín, la única carretera que unía la región con Armenia. En septiembre de 2023 lanzó una ofensiva militar, y más de 100.000 armenios, prácticamente toda la población, huyeron de la región. La autoproclamada República de Artsaj se disolvió formalmente el 1 de enero de 2024. En agosto de 2025, Armenia y Azerbaiyán alcanzaron en Washington un acuerdo de paz, con mediación estadounidense, para normalizar sus relaciones y reabrir rutas de transporte, aunque quedan obstáculos, como el derecho al regreso de los armenios desplazados, que Azerbaiyán rechaza, y los prisioneros armenios que siguen detenidos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Nagorno-Karabakh conflict",
+     "org": "Wikipedia en inglés",
+     "title": "Nagorno-Karabakh conflict",
+     "u": "https://en.wikipedia.org/wiki/Nagorno-Karabakh_conflict",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-guerra-doce-dias",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Conflictos actuales",
+   "title": "En junio de 2025, Israel e Irán libraron una guerra de doce días",
+   "desc": "Israel atacó instalaciones nucleares iraníes, Irán respondió con más de 550 misiles balísticos y Estados Unidos bombardeó tres centrales nucleares.",
+   "body": "El 13 de junio de 2025, Israel lanzó un ataque por sorpresa contra instalaciones militares y nucleares de Irán, entre ellas la de Natanz, y mató a altos mandos militares y científicos nucleares. Israel justificó el ataque afirmando que el programa nuclear iraní era una amenaza para su existencia. Irán respondió disparando contra Israel más de 550 misiles balísticos y más de 1.000 drones. La mayoría fueron interceptados, pero una parte alcanzó ciudades, un hospital e instalaciones militares y gubernamentales.\n\nEl 22 de junio, Estados Unidos entró en el conflicto y bombardeó tres instalaciones nucleares iraníes: Fordo, Natanz e Isfahán. Irán respondió con misiles contra la base estadounidense de Al Udeid, en Catar, que fueron interceptados sin causar víctimas.",
+   "deep": "El presidente estadounidense Donald Trump anunció un alto el fuego el 23 de junio, que entró en vigor el 24, de ahí el nombre de guerra de los Doce Días. Al principio ambas partes lo violaron, pero después se mantuvo en general. Según las estimaciones, en Irán murieron entre 1.060 y 1.190 personas y decenas de miles fueron desplazadas; en Israel murieron 32 civiles y un soldado fuera de servicio, y más de 3.200 personas resultaron heridas. Fue el primer enfrentamiento directo y abierto a gran escala entre los dos países, que durante décadas se habían enfrentado de forma indirecta a través de aliados y grupos armados en la región. Hasta dónde se retrasó realmente el programa nuclear iraní sigue siendo objeto de debate.",
+   "sources": [
+    {
+     "t": "Wikipedia — Iran–Israel war",
+     "org": "Wikipedia en inglés",
+     "title": "Iran–Israel war",
+     "u": "https://en.wikipedia.org/wiki/Iran%E2%80%93Israel_war",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-india-pakistan-2025",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Conflictos actuales",
+   "title": "En 2025, India y Pakistán libraron la primera batalla de drones entre dos potencias nucleares",
+   "desc": "Tras un atentado en Cachemira, los dos países se atacaron durante cuatro días en mayo de 2025. Un alto el fuego detuvo la escalada.",
+   "body": "El 22 de abril de 2025, cinco hombres armados atacaron a turistas cerca de Pahalgam, en la Cachemira administrada por la India, y mataron a 26 civiles, en su mayoría turistas hindúes. India acusó a Pakistán de apoyar el terrorismo transfronterizo, algo que Pakistán negó, y suspendió el Tratado de las Aguas del Indo, el acuerdo de 1960 que reparte los ríos que ambos países comparten.\n\nEl 7 de mayo, India lanzó la Operación Sindoor, con ataques contra lo que describió como infraestructura terrorista en Pakistán y en la Cachemira administrada por Pakistán. Pakistán afirmó que los ataques alcanzaron zonas civiles, incluidas mezquitas y viviendas. Durante los cuatro días siguientes, los dos países intercambiaron fuego de artillería, ataques con drones y misiles, incluso contra bases aéreas, y combates aéreos en los que cada parte discute las pérdidas de la otra.",
+   "deep": "Fue la primera batalla de drones entre dos países con armas nucleares, lo que alarmó a la comunidad internacional. El 10 de mayo, después de una llamada por la línea directa entre los responsables de operaciones militares de ambos ejércitos, entró en vigor un alto el fuego, facilitado por Estados Unidos y otros países. Los dos países se declararon vencedores. Según las cifras oficiales, que son discutidas, murieron 21 civiles y 8 militares en la India, y 40 civiles y 13 militares en Pakistán. Los responsables de ambos lados aseguraron que las armas nucleares nunca se consideraron. El conflicto hunde sus raíces en la disputa por Cachemira, que arrastran desde la partición de 1947.",
+   "sources": [
+    {
+     "t": "Wikipedia — 2025 India–Pakistan conflict",
+     "org": "Wikipedia en inglés",
+     "title": "2025 India–Pakistan conflict",
+     "u": "https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-yemen-guerra",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Conflictos actuales",
+   "title": "En Yemen, la guerra ha matado más por hambre y enfermedades que por las balas",
+   "desc": "Desde 2014 se enfrentan los hutíes y el Gobierno, apoyado por una coalición liderada por Arabia Saudí. Más de 227.000 muertes se atribuyen al hambre y la falta de atención sanitaria.",
+   "body": "En septiembre de 2014, los rebeldes hutíes tomaron Saná, la capital de Yemen, en pocos días, y se hicieron con buena parte del Estado. En marzo de 2015, una coalición liderada por Arabia Saudí empezó a bombardear para apoyar al Gobierno del presidente Hadi, con apoyo de inteligencia y logística de Estados Unidos. Desde entonces, Yemen, ya antes el país más pobre del mundo árabe, vive una de las peores crisis humanitarias del planeta.\n\nSegún la ONU, más de 150.000 personas han muerto por la violencia, y otras estimaciones atribuyen más de 227.000 muertes al hambre y a la falta de atención sanitaria. En 2017 rebrotó una epidemia de cólera: a finales de junio de ese año, UNICEF y la OMS contabilizaban más de 200.000 casos.",
+   "deep": "En abril de 2022, la ONU logró una tregua nacional de dos meses que se prolongó y, aunque expiró oficialmente en octubre de ese año, en gran medida se siguió respetando. La guerra de Yemen se mezcló además con la de Gaza: desde finales de 2023, los hutíes atacaron barcos en el mar Rojo, una de las rutas comerciales más importantes del mundo, lo que provocó ataques aéreos de Estados Unidos, el Reino Unido e Israel. A finales de 2026, los hutíes controlan Saná y la mayor parte del antiguo Yemen del Norte. En julio de 2026, la tensión con Arabia Saudí se disparó: los hutíes declararon un bloqueo de los puertos saudíes y atacaron objetivos en el país, Arabia Saudí bombardeó el puerto de Hodeida y la tregua de 2022 quedó en peligro.",
+   "sources": [
+    {
+     "t": "Wikipedia — Yemeni civil war (2014–present)",
+     "org": "Wikipedia en inglés",
+     "title": "Yemeni civil war (2014–present)",
+     "u": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
   }
  ],
  "questions": [
@@ -40136,6 +41143,438 @@ window.SQ_CONTENT = {
    ],
    "a": 0,
    "exp": "Clasifica 121 de 1.763 guerras como religiosas; las causas más comunes son el territorio, el poder y los recursos."
+  },
+  {
+   "id": "q565",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-trescientos-espartanos",
+   "q": "¿Cuántos griegos defendieron aproximadamente el paso de las Termópilas?",
+   "o": [
+    "Solo 300",
+    "Unos 7.000",
+    "Un millón",
+    "30"
+   ],
+   "a": 1,
+   "exp": "Los 300 eran los espartanos de Leónidas; al final se quedaron con ellos 700 tespios y 400 tebanos."
+  },
+  {
+   "id": "q566",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-anibal-alpes",
+   "q": "¿Qué cordillera cruzó Aníbal con elefantes para atacar Roma?",
+   "o": [
+    "Los Alpes",
+    "Los Andes",
+    "El Himalaya",
+    "Los Urales"
+   ],
+   "a": 0,
+   "exp": "Fue en el 218 a. C.; empezó el cruce con más de 70.000 hombres y llegó a Italia con menos de 35.000."
+  },
+  {
+   "id": "q567",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "a-cruzadas",
+   "q": "¿Qué ciudad cristiana saquearon los cruzados en 1204?",
+   "o": [
+    "Constantinopla",
+    "Roma",
+    "París",
+    "Toledo"
+   ],
+   "a": 0,
+   "exp": "La Cuarta Cruzada, en lugar de ir a Tierra Santa, saqueó la capital del Imperio bizantino."
+  },
+  {
+   "id": "q568",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "a-cruzadas",
+   "q": "¿Quién recuperó Jerusalén para los musulmanes en 1187?",
+   "o": [
+    "Saladino",
+    "Gengis Kan",
+    "Aníbal",
+    "Solimán el Magnífico"
+   ],
+   "a": 0,
+   "exp": "Derrotó a los cruzados en Hattin y Jerusalén se le rindió en octubre de 1187."
+  },
+  {
+   "id": "q569",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-guerra-treinta-anos",
+   "q": "¿Qué hecho desencadenó la Guerra de los Treinta Años en 1618?",
+   "o": [
+    "La Defenestración de Praga",
+    "La caída de Constantinopla",
+    "El descubrimiento de América",
+    "La Revolución francesa"
+   ],
+   "a": 0,
+   "exp": "Nobles protestantes arrojaron por la ventana a dos representantes del rey y a su secretario; los tres sobrevivieron."
+  },
+  {
+   "id": "q570",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "a-guerra-secesion",
+   "q": "¿Cuál fue la causa principal de la guerra de Secesión estadounidense?",
+   "o": [
+    "La esclavitud",
+    "Los impuestos sobre el té",
+    "Una disputa con México",
+    "La religión"
+   ],
+   "a": 0,
+   "exp": "Los estados del sur se separaron para preservarla tras la elección de Lincoln en 1860."
+  },
+  {
+   "id": "q571",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "a-guerra-secesion",
+   "q": "¿Qué abolió la Decimotercera Enmienda de la Constitución de Estados Unidos?",
+   "o": [
+    "La esclavitud",
+    "La monarquía",
+    "El voto femenino",
+    "La pena de muerte"
+   ],
+   "a": 0,
+   "exp": "Fue aprobada al final de la guerra de Secesión."
+  },
+  {
+   "id": "q572",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-guerra-pacifico-bolivia",
+   "q": "¿Qué perdió Bolivia en la guerra del Pacífico?",
+   "o": [
+    "Su salida al mar",
+    "El lago Titicaca",
+    "Su capital",
+    "La selva amazónica"
+   ],
+   "a": 0,
+   "exp": "Chile se quedó con la región de Antofagasta, rica en salitre; Bolivia es desde entonces un país sin litoral."
+  },
+  {
+   "id": "q573",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-guerra-triple-alianza",
+   "q": "¿Contra qué países luchó Paraguay en la guerra de la Triple Alianza?",
+   "o": [
+    "Brasil, Argentina y Uruguay",
+    "Chile, Perú y Bolivia",
+    "España, Francia e Inglaterra",
+    "México, Cuba y Colombia"
+   ],
+   "a": 0,
+   "exp": "La guerra (1864-1870) fue una catástrofe demográfica para Paraguay, aunque las cifras se discuten."
+  },
+  {
+   "id": "q574",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-guerra-pasteles",
+   "q": "¿Por qué se llama «guerra de los Pasteles» al conflicto de 1838 entre Francia y México?",
+   "o": [
+    "Por la reclamación de un pastelero francés",
+    "Porque se lanzaron pasteles",
+    "Porque se libró en una pastelería",
+    "Porque terminó con un banquete"
+   ],
+   "a": 0,
+   "exp": "Remontel pedía 60.000 pesos por una tienda que valía menos de 1.000."
+  },
+  {
+   "id": "q575",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-oreja-jenkins",
+   "q": "¿Qué ciudad defendió con éxito Blas de Lezo en 1741?",
+   "o": [
+    "Cartagena de Indias",
+    "Santo Domingo",
+    "La Habana",
+    "Veracruz"
+   ],
+   "a": 0,
+   "exp": "La enorme flota británica de Edward Vernon tuvo que levantar el sitio; la fiebre amarilla causó más bajas que los combates."
+  },
+  {
+   "id": "q576",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-liechtenstein-81",
+   "q": "¿Qué hizo Liechtenstein con su ejército en 1868?",
+   "o": [
+    "Lo disolvió y declaró la neutralidad",
+    "Lo multiplicó por diez",
+    "Lo envió a América",
+    "Lo unió al de Francia"
+   ],
+   "a": 0,
+   "exp": "Desde entonces no tiene fuerzas armadas; la historia de los «80 que volvieron 81» es una leyenda."
+  },
+  {
+   "id": "q577",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-revolucion-mexicana",
+   "q": "¿Contra quién se inició la Revolución mexicana en 1910?",
+   "o": [
+    "Porfirio Díaz",
+    "Benito Juárez",
+    "Maximiliano de Habsburgo",
+    "Hernán Cortés"
+   ],
+   "a": 0,
+   "exp": "Madero llamó a la rebelión con el Plan de San Luis Potosí; empezó el 20 de noviembre de 1910."
+  },
+  {
+   "id": "q578",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "a-guerra-civil-espanola",
+   "q": "¿Qué villa vasca fue bombardeada por la Legión Cóndor en 1937?",
+   "o": [
+    "Guernica",
+    "Bilbao",
+    "Toledo",
+    "Granada"
+   ],
+   "a": 0,
+   "exp": "El ataque, del 26 de abril de 1937, inspiró el cuadro de Picasso."
+  },
+  {
+   "id": "q579",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "a-guerra-civil-espanola",
+   "q": "¿Quién ganó la guerra civil española?",
+   "o": [
+    "Los sublevados de Franco",
+    "La República",
+    "Nadie, terminó en empate",
+    "Francia"
+   ],
+   "a": 0,
+   "exp": "Terminó el 1 de abril de 1939; Franco gobernó como dictador hasta 1975."
+  },
+  {
+   "id": "q580",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-malvinas",
+   "q": "¿Cuántos días duró la guerra de las Malvinas?",
+   "o": [
+    "74",
+    "7",
+    "740",
+    "30"
+   ],
+   "a": 0,
+   "exp": "Fue del 2 de abril al 14 de junio de 1982."
+  },
+  {
+   "id": "q581",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-particion-india",
+   "q": "¿Qué dos países nacieron de la partición de la India británica en 1947?",
+   "o": [
+    "India y Pakistán",
+    "India y Nepal",
+    "Pakistán y Afganistán",
+    "India y Sri Lanka"
+   ],
+   "a": 0,
+   "exp": "Entre 12 y 20 millones de personas se desplazaron; Pakistán Oriental se convirtió en Bangladés en 1971."
+  },
+  {
+   "id": "q582",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-seis-dias",
+   "q": "¿Cuánto duró la guerra de 1967 entre Israel y sus vecinos?",
+   "o": [
+    "Seis días",
+    "Seis meses",
+    "Seis años",
+    "Seis horas"
+   ],
+   "a": 0,
+   "exp": "Del 5 al 10 de junio de 1967; Israel ocupó el Sinaí, Gaza, Cisjordania y el Golán."
+  },
+  {
+   "id": "q583",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-pozos-kuwait",
+   "q": "¿Quién incendió los pozos petroleros de Kuwait en 1991?",
+   "o": [
+    "Las fuerzas iraquíes al retirarse",
+    "Un rayo",
+    "Los propios kuwaitíes",
+    "Un terremoto"
+   ],
+   "a": 0,
+   "exp": "Ardieron entre 605 y 732 pozos; el último se apagó en noviembre de 1991."
+  },
+  {
+   "id": "q584",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-colombia-paz",
+   "q": "¿Qué resultado tuvo el plebiscito colombiano de 2016 sobre el acuerdo de paz con las FARC?",
+   "o": [
+    "Ganó el «no» por un margen mínimo",
+    "Ganó el «sí» por amplia mayoría",
+    "Se suspendió",
+    "Nadie votó"
+   ],
+   "a": 0,
+   "exp": "El «no» obtuvo el 50,2 %; luego se firmó un acuerdo revisado que aprobó el Congreso."
+  },
+  {
+   "id": "q585",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-afganistan-guerra",
+   "q": "¿Cuándo volvieron los talibanes a tomar Kabul?",
+   "o": [
+    "El 15 de agosto de 2021",
+    "El 11 de septiembre de 2001",
+    "En 1989",
+    "En 2014"
+   ],
+   "a": 0,
+   "exp": "Fue durante la retirada estadounidense; el último avión militar de EE. UU. salió el 30 de agosto de 2021."
+  },
+  {
+   "id": "q586",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "m-irak-armas-destruccion",
+   "q": "¿Qué concluyó en 2004 el Grupo de Inspección de Irak sobre las armas de destrucción masiva?",
+   "o": [
+    "Que Irak no las producía ni almacenaba desde 1991",
+    "Que Irak tenía miles de misiles nucleares",
+    "Que las armas estaban escondidas en Siria",
+    "Que nunca había tenido armas químicas"
+   ],
+   "a": 0,
+   "exp": "Irak sí las había usado antes, como en Halabja en 1988, pero no tenía arsenales activos en 2003."
+  },
+  {
+   "id": "q587",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-guerra-tigray",
+   "q": "¿En qué país se libró la guerra de Tigray (2020-2022)?",
+   "o": [
+    "Etiopía",
+    "Sudán",
+    "Kenia",
+    "Somalia"
+   ],
+   "a": 0,
+   "exp": "Enfrentó al Gobierno etíope y a Eritrea con el Frente Popular de Liberación de Tigray."
+  },
+  {
+   "id": "q588",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-nagorno-karabaj",
+   "q": "¿Qué país tomó el control total de Nagorno Karabaj en 2023?",
+   "o": [
+    "Azerbaiyán",
+    "Armenia",
+    "Rusia",
+    "Turquía"
+   ],
+   "a": 0,
+   "exp": "Más de 100.000 armenios huyeron y la República de Artsaj se disolvió el 1 de enero de 2024."
+  },
+  {
+   "id": "q589",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-guerra-doce-dias",
+   "q": "¿Cuántos días duró la guerra entre Israel e Irán de junio de 2025?",
+   "o": [
+    "Doce",
+    "Seis",
+    "Cien",
+    "Dos"
+   ],
+   "a": 0,
+   "exp": "Del 13 al 24 de junio de 2025; Estados Unidos bombardeó tres instalaciones nucleares iraníes el día 22."
+  },
+  {
+   "id": "q590",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-india-pakistan-2025",
+   "q": "¿Qué región disputan India y Pakistán desde 1947?",
+   "o": [
+    "Cachemira",
+    "El Tíbet",
+    "Bengala",
+    "Afganistán"
+   ],
+   "a": 0,
+   "exp": "En mayo de 2025 volvieron a enfrentarse tras un atentado en Pahalgam, en la Cachemira administrada por la India."
+  },
+  {
+   "id": "q591",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-yemen-guerra",
+   "q": "¿Qué grupo tomó la capital de Yemen, Saná, en 2014?",
+   "o": [
+    "Los hutíes",
+    "Al Qaeda",
+    "El ejército saudí",
+    "Los talibanes"
+   ],
+   "a": 0,
+   "exp": "Desde 2015, una coalición liderada por Arabia Saudí apoya al Gobierno; es una de las peores crisis humanitarias del mundo."
   }
  ],
  "series": [
@@ -40528,6 +41967,11 @@ window.SQ_CONTENT = {
    "desc": "De las guerras mundiales a los conflictos de hoy: causas, cifras verificadas y lo que dejaron.",
    "intro": "Un recorrido por las guerras y conflictos que marcaron la historia y los que siguen abiertos, de Sarajevo a Sudán, pasando por la Guerra Fría y el Caribe. Los conflictos actuales recogen la situación hasta noviembre de 2026.",
    "ids": [
+    "m-trescientos-espartanos",
+    "c-anibal-alpes",
+    "a-cruzadas",
+    "c-guerra-treinta-anos",
+    "c-oreja-jenkins",
     "c-guerra-cien-anos",
     "a-primera-guerra-mundial",
     "c-sarajevo-giro",
@@ -40564,7 +42008,26 @@ window.SQ_CONTENT = {
     "c-guerra-chaco",
     "m-guerra-futbol",
     "m-guerras-religion",
-    "m-napoleon"
+    "m-napoleon",
+    "a-guerra-secesion",
+    "c-guerra-pacifico-bolivia",
+    "c-guerra-triple-alianza",
+    "c-guerra-pasteles",
+    "m-liechtenstein-81",
+    "c-revolucion-mexicana",
+    "a-guerra-civil-espanola",
+    "c-malvinas",
+    "c-particion-india",
+    "c-seis-dias",
+    "c-pozos-kuwait",
+    "c-colombia-paz",
+    "c-afganistan-guerra",
+    "m-irak-armas-destruccion",
+    "c-guerra-tigray",
+    "c-nagorno-karabaj",
+    "c-guerra-doce-dias",
+    "c-india-pakistan-2025",
+    "c-yemen-guerra"
    ]
   }
  ]
