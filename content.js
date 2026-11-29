@@ -1,11 +1,11 @@
-/* Lumbrario — Base de contenido v6 (459 contenidos, 533 preguntas).
+/* Lumbrario — Base de contenido v6 (488 contenidos, 564 preguntas).
  * Cada contenido tiene fuentes verificadas automáticamente contra el texto de la fuente.
  * Tipos: "articulo" | "curiosidad" | "mito". Estado: "publicado" | "borrador". Nivel: 1-3.
  * Este archivo lo puede regenerar el panel admin (admin.html → Publicar → Descargar content.js).
  */
 window.SQ_CONTENT = {
  "version": 6,
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "categories": [
   {
    "id": "ciencia",
@@ -36,6 +36,13 @@ window.SQ_CONTENT = {
     "page": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
     "file": "The_Parthenon_in_Athens.jpg"
    }
+  },
+  {
+   "id": "conflictos",
+   "name": "Conflictos y guerras",
+   "icon": "🕊️",
+   "color": "#c75b5b",
+   "desc": "Guerras del pasado y conflictos actuales: causas, consecuencias y datos verificados."
   },
   {
    "id": "psicologia",
@@ -29704,6 +29711,1348 @@ window.SQ_CONTENT = {
      "note": "Publicación, con datos verificados contra las fuentes"
     }
    ]
+  },
+  {
+   "id": "a-primera-guerra-mundial",
+   "type": "articulo",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Guerras mundiales",
+   "title": "La Primera Guerra Mundial: el conflicto que derribó cuatro imperios",
+   "desc": "Entre 1914 y 1918 murieron entre 15 y 22 millones de personas. Empezó con un atentado en Sarajevo y acabó con el mapa de Europa rehecho.",
+   "intro": "Durante cuatro años, las grandes potencias del mundo se enfrentaron en una guerra de una escala nunca vista. Cuando terminó, cuatro imperios habían desaparecido y el mundo había conocido la guerra industrial: ametralladoras, gas y tanques.",
+   "sections": [
+    {
+     "h": "La chispa: Sarajevo",
+     "p": [
+      "El 28 de junio de 1914, Gavrilo Princip, un joven serbio de Bosnia, asesinó en Sarajevo al archiduque Francisco Fernando, heredero del trono austrohúngaro, y a su esposa, Sofía. El atentado desató la llamada crisis de julio: Austria-Hungría lanzó un ultimátum a Serbia y, tras su rechazo parcial, le declaró la guerra el 28 de julio. La movilización rusa arrastró al resto de las grandes potencias, atadas por un sistema de alianzas."
+     ]
+    },
+    {
+     "h": "Dos bloques",
+     "p": [
+      "De un lado estaban los Aliados o la Entente: Francia, el Reino Unido y su imperio, Rusia hasta 1917, Italia desde 1915, Estados Unidos desde 1917, Japón y otros países. Del otro, las Potencias Centrales: Alemania, Austria-Hungría, el Imperio otomano y, desde 1915, Bulgaria."
+     ]
+    },
+    {
+     "h": "Una guerra nueva",
+     "p": [
+      "En el frente occidental, la guerra se estancó en un laberinto de trincheras. Las ametralladoras y la artillería convertían cualquier ataque en una matanza, y aparecieron armas nuevas: el gas venenoso, los aviones de combate y los tanques. Se calcula que murieron entre 15 y 22 millones de personas, entre militares y civiles, incluidas las víctimas de crímenes de guerra y genocidios. Además, el movimiento de tropas ayudó a propagar la pandemia de gripe de 1918."
+     ]
+    },
+    {
+     "h": "El final",
+     "p": [
+      "Los combates terminaron con el armisticio del 11 de noviembre de 1918. El Tratado de Versalles, firmado el 28 de junio de 1919, exactamente cinco años después del atentado de Sarajevo, impuso duras condiciones a Alemania. Los imperios alemán, austrohúngaro, otomano y ruso se derrumbaron, y de sus restos nacieron nuevos países."
+     ]
+    }
+   ],
+   "facts": [
+    "La guerra comenzó oficialmente el 28 de julio de 1914, un mes exacto después del atentado de Sarajevo.",
+    "Muchos historiadores ven en las condiciones impuestas tras la guerra una de las raíces de la Segunda Guerra Mundial."
+   ],
+   "conclusion": "La Gran Guerra, como se la llamó entonces, enseñó al mundo el poder destructivo de la industria aplicada a la guerra y dejó un orden internacional frágil que no sobrevivió dos décadas.",
+   "sources": [
+    {
+     "t": "Wikipedia — World War I",
+     "org": "Wikipedia en inglés",
+     "title": "World War I",
+     "u": "https://en.wikipedia.org/wiki/World_War_I",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Wikipedia — Assassination of Archduke Franz Ferdinand",
+     "org": "Wikipedia en inglés",
+     "title": "Assassination of Archduke Franz Ferdinand",
+     "u": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "a-segunda-guerra-mundial",
+   "type": "articulo",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Guerras mundiales",
+   "title": "La Segunda Guerra Mundial: el conflicto más mortífero de la historia",
+   "desc": "Entre 1939 y 1945 murieron entre 60 y 75 millones de personas. Casi todos los países del mundo participaron.",
+   "intro": "Ninguna guerra ha matado a tanta gente. Durante seis años, la Segunda Guerra Mundial se extendió por Europa, Asia, África y los océanos, e incluyó el Holocausto y el único uso de bombas atómicas contra ciudades.",
+   "sections": [
+    {
+     "h": "Cómo empezó",
+     "p": [
+      "El 1 de septiembre de 1939, la Alemania nazi invadió Polonia. Dos días después, el Reino Unido y Francia le declararon la guerra. En los años siguientes, Alemania ocupó gran parte de Europa, invadió la Unión Soviética en 1941, y Japón atacó a Estados Unidos en Pearl Harbor ese mismo año, lo que convirtió el conflicto en una guerra verdaderamente mundial."
+     ]
+    },
+    {
+     "h": "Los grandes giros",
+     "p": [
+      "La batalla de Midway, en junio de 1942, frenó el avance japonés en el Pacífico. La derrota del Eje en Stalingrado, a comienzos de 1943, cambió el rumbo en el frente oriental. Y el 6 de junio de 1944, los Aliados desembarcaron en Normandía y abrieron un nuevo frente en Europa occidental."
+     ]
+    },
+    {
+     "h": "El precio humano",
+     "p": [
+      "Se estima que murieron entre 60 y 75 millones de personas, entre militares y civiles. La guerra incluyó genocidios, entre ellos el Holocausto, el exterminio sistemático de los judíos de Europa por parte del régimen nazi. Ciudades enteras fueron arrasadas por los bombardeos."
+     ]
+    },
+    {
+     "h": "El final",
+     "p": [
+      "Alemania se rindió sin condiciones el 8 de mayo de 1945. Estados Unidos lanzó bombas atómicas sobre Hiroshima el 6 de agosto y sobre Nagasaki el 9 de agosto. Japón anunció su rendición el 15 de agosto y firmó el documento oficial el 2 de septiembre de 1945, la fecha que marca el final de la guerra."
+     ]
+    },
+    {
+     "h": "Lo que dejó",
+     "p": [
+      "Para evitar otra guerra así se creó la Organización de las Naciones Unidas, en 1945. El mundo quedó dividido entre dos superpotencias, Estados Unidos y la Unión Soviética, que pronto se enfrentarían en la Guerra Fría."
+     ]
+    }
+   ],
+   "facts": [
+    "Casi todos los países del mundo participaron de alguna forma en la guerra.",
+    "Hiroshima y Nagasaki siguen siendo los únicos ataques con armas nucleares contra ciudades."
+   ],
+   "conclusion": "La Segunda Guerra Mundial redefinió las fronteras, la tecnología y el derecho internacional, y su recuerdo sigue siendo la gran advertencia sobre lo que puede llegar a hacer la guerra.",
+   "sources": [
+    {
+     "t": "Wikipedia — World War II",
+     "org": "Wikipedia en inglés",
+     "title": "World War II",
+     "u": "https://en.wikipedia.org/wiki/World_War_II",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Wikipedia — Atomic bombings of Hiroshima and Nagasaki",
+     "org": "Wikipedia en inglés",
+     "title": "Atomic bombings of Hiroshima and Nagasaki",
+     "u": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "a-guerra-fria",
+   "type": "articulo",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Guerra Fría",
+   "title": "La Guerra Fría: casi medio siglo al borde de la guerra nuclear",
+   "desc": "Estados Unidos y la Unión Soviética nunca se enfrentaron directamente, pero se disputaron el mundo entre 1947 y 1991.",
+   "intro": "Tras la Segunda Guerra Mundial, las dos grandes potencias vencedoras pasaron de aliadas a rivales. Durante más de cuatro décadas compitieron en armas, ideología, economía y hasta en la carrera espacial, sin llegar nunca a una guerra directa entre ellas.",
+   "sections": [
+    {
+     "h": "Por qué «fría»",
+     "p": [
+      "Se llama así porque Estados Unidos y la Unión Soviética nunca se combatieron directamente, aunque apoyaron a bandos opuestos en muchos conflictos regionales. El escritor George Orwell usó la expresión «guerra fría» en un ensayo de octubre de 1945 sobre la bomba atómica, y el financiero estadounidense Bernard Baruch la aplicó por primera vez a la rivalidad entre las dos potencias en un discurso del 16 de abril de 1947."
+     ]
+    },
+    {
+     "h": "Guerras por delegación",
+     "p": [
+      "Aunque no se enfrentaron cara a cara, las superpotencias se midieron en guerras «por delegación», en las que apoyaban a uno de los bandos. Las más conocidas son la Guerra de Corea, de 1950 a 1953, que terminó en un empate, y la de Vietnam, de 1955 a 1975, que acabó con la victoria de Vietnam del Norte."
+     ]
+    },
+    {
+     "h": "Armas y cohetes",
+     "p": [
+      "Ambos bandos acumularon enormes arsenales convencionales y nucleares. El momento más peligroso fue la crisis de los misiles de Cuba, en octubre de 1962. La rivalidad llegó también al espacio: la Unión Soviética lanzó el Sputnik 1 en octubre de 1957, y Estados Unidos llevó astronautas a la Luna a partir de 1969."
+     ]
+    },
+    {
+     "h": "El final",
+     "p": [
+      "Las reformas de Mijaíl Gorbachov contribuyeron a las revoluciones de 1989 en Europa del Este, incluida la caída del muro de Berlín. La Unión Soviética se disolvió en 1991, lo que puso fin a la Guerra Fría."
+     ]
+    }
+   ],
+   "facts": [
+    "La Guerra Fría duró alrededor de 44 años, desde el final de la Segunda Guerra Mundial hasta 1991.",
+    "Europa quedó dividida por el llamado «telón de acero» entre el bloque occidental y el soviético."
+   ],
+   "conclusion": "La Guerra Fría mostró que dos potencias pueden competir durante décadas sin enfrentarse directamente, pero también lo cerca que estuvo el mundo de una catástrofe nuclear.",
+   "sources": [
+    {
+     "t": "Wikipedia — Cold War",
+     "org": "Wikipedia en inglés",
+     "title": "Cold War",
+     "u": "https://en.wikipedia.org/wiki/Cold_War",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "a-guerra-ucrania",
+   "type": "articulo",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Conflictos actuales",
+   "title": "La guerra en Ucrania: la mayor guerra en Europa desde 1945",
+   "desc": "Rusia invadió Ucrania el 24 de febrero de 2022. A finales de 2026, ocupa alrededor del 20 % del país y las negociaciones siguen sin acuerdo.",
+   "intro": "La invasión rusa de Ucrania es el mayor conflicto armado en Europa desde la Segunda Guerra Mundial. Ha causado cientos de miles de bajas militares, decenas de miles de víctimas civiles y millones de desplazados. Este resumen recoge la situación hasta noviembre de 2026; la guerra sigue en curso y los datos pueden cambiar.",
+   "sections": [
+    {
+     "h": "Los antecedentes",
+     "p": [
+      "El conflicto empezó en 2014. En marzo de ese año, Rusia se anexionó la península ucraniana de Crimea tras un referéndum celebrado bajo ocupación y que la mayoría de la comunidad internacional no reconoce. En abril, separatistas apoyados por Rusia tomaron partes de las regiones de Donetsk y Lugansk, en el Donbás, y comenzó una guerra en el este del país."
+     ]
+    },
+    {
+     "h": "La invasión de 2022",
+     "p": [
+      "El 24 de febrero de 2022, Rusia lanzó una invasión a gran escala. El 30 de septiembre de ese año, el presidente ruso, Vladímir Putin, anunció la anexión de cuatro regiones ucranianas: Donetsk, Lugansk, Jersón y Zaporiyia. Ucrania, Estados Unidos, la Unión Europea y las Naciones Unidas la denunciaron como ilegal. La Corte Penal Internacional emitió órdenes de detención contra Putin y otros cinco altos cargos rusos."
+     ]
+    },
+    {
+     "h": "El coste humano",
+     "p": [
+      "De una población de unos 41 millones antes de la guerra, entre 6 y 7 millones de personas han huido al extranjero y unos 8 millones se han desplazado dentro del país. Las bajas militares se cuentan por cientos de miles, aunque las cifras varían mucho según la fuente. La ONU informó de que en octubre de 2026 murieron al menos 372 civiles ucranianos, casi el doble que un año antes."
+     ]
+    },
+    {
+     "h": "La situación en noviembre de 2026",
+     "p": [
+      "A mediados de 2026, las tropas rusas ocupaban alrededor del 20 % del territorio ucraniano. En noviembre de 2026, delegaciones de Ucrania, Rusia y Estados Unidos se reunieron en Abu Dabi, en la primera ronda de negociación a tres bandas desde febrero. Rusia mantuvo su exigencia de que Ucrania le entregue las partes de las cuatro regiones que todavía no controla, mientras Ucrania y sus aliados insisten en garantías de seguridad para después de la guerra. Los ataques con drones y misiles contra ciudades e infraestructuras energéticas continuaban."
+     ]
+    }
+   ],
+   "facts": [
+    "Antes de la guerra, Ucrania tenía unos 41 millones de habitantes.",
+    "La guerra comenzó en 2014 con la anexión de Crimea, ocho años antes de la invasión a gran escala."
+   ],
+   "conclusion": "La guerra en Ucrania ha cambiado la seguridad europea, ha obligado a millones de personas a huir y, a finales de 2026, seguía sin una solución negociada.",
+   "sources": [
+    {
+     "t": "Wikipedia — Russian invasion of Ukraine",
+     "org": "Wikipedia en inglés",
+     "title": "Russian invasion of Ukraine",
+     "u": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Institute for the Study of War — Russian Offensive Campaign Assessment, November 18, 2026",
+     "org": "Institute for the Study of War",
+     "title": "Russian Offensive Campaign Assessment, November 18, 2026",
+     "u": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-18-2026",
+     "kind": "institucional",
+     "accessed": "2026-11-29"
+    },
+    {
+     "t": "Al Jazeera — Russia’s demands come from different reality as war efforts stagnate",
+     "org": "Al Jazeera",
+     "title": "Russia’s demands come from different reality as war efforts stagnate",
+     "u": "https://aljazeera.com/news/2026/11/13/russias-demands-come-from-different-reality-as-war-efforts-stagnates",
+     "kind": "institucional",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "institucional",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "a-guerra-gaza",
+   "type": "articulo",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Conflictos actuales",
+   "title": "La guerra de Gaza: del 7 de octubre a un alto el fuego frágil",
+   "desc": "Empezó con el ataque de Hamás contra Israel en octubre de 2023. Un alto el fuego rige desde octubre de 2025, pero la violencia no ha cesado.",
+   "intro": "La guerra entre Israel y Hamás en la Franja de Gaza es uno de los conflictos más devastadores y debatidos de los últimos años. Este resumen presenta los hechos documentados y las principales posturas, con la situación hasta noviembre de 2026.",
+   "sections": [
+    {
+     "h": "El ataque del 7 de octubre",
+     "p": [
+      "El 7 de octubre de 2023, un ataque dirigido por Hamás contra el sur de Israel mató a 1.195 personas, entre israelíes y extranjeros, y 251 personas fueron llevadas como rehenes a Gaza. Israel respondió con una ofensiva militar sobre la Franja."
+     ]
+    },
+    {
+     "h": "El coste en Gaza",
+     "p": [
+      "Según el Ministerio de Salud de Gaza, controlado por Hamás, al menos 75.225 palestinos habían muerto hasta el 27 de septiembre de 2026; varios estudios publicados en la revista The Lancet sugieren que la cifra oficial podría estar por debajo de la real. Casi todos los 2,3 millones de habitantes de Gaza han sido desplazados por la fuerza, y en junio de 2026 la ONU estimaba que el 82 % de las estructuras estaban dañadas. En agosto de 2025, la Clasificación Integrada de la Seguridad Alimentaria confirmó hambruna en partes de Gaza; en diciembre de 2025 indicó que ya no se daban esas condiciones, aunque la situación seguía siendo frágil."
+     ]
+    },
+    {
+     "h": "Los tribunales",
+     "p": [
+      "En diciembre de 2023, Sudáfrica demandó a Israel ante la Corte Internacional de Justicia acusándolo de genocidio; el caso sigue en estudio. En noviembre de 2024, la Corte Penal Internacional emitió órdenes de detención contra el primer ministro israelí, Benjamín Netanyahu, su exministro de Defensa Yoav Gallant y el jefe militar de Hamás Mohamed Deif, cuya orden se anuló tras su muerte. En septiembre de 2025, una comisión de investigación de la ONU concluyó que en Gaza se habían cometido actos de genocidio. Israel y sus aliados, entre ellos Estados Unidos, lo niegan."
+     ]
+    },
+    {
+     "h": "El alto el fuego",
+     "p": [
+      "El 29 de septiembre de 2025, el presidente estadounidense Donald Trump propuso un plan de 20 puntos. El alto el fuego entró en vigor el 10 de octubre de 2025. Hamás liberó a los 20 rehenes vivos que quedaban, e Israel liberó a cerca de 2.000 presos y detenidos palestinos. El cuerpo del último rehén fallecido se recuperó el 26 de enero de 2026."
+     ]
+    },
+    {
+     "h": "La situación en noviembre de 2026",
+     "p": [
+      "La segunda fase del plan, que incluye el desarme de Hamás, la retirada israelí y la reconstrucción, sigue bloqueada. Los ataques no han cesado: según las autoridades sanitarias de Gaza, más de 1.400 palestinos murieron en el primer año de alto el fuego. En noviembre de 2026, la Junta de Paz creada para supervisar el acuerdo advirtió de que el alto el fuego corría riesgo de colapsar."
+     ]
+    }
+   ],
+   "facts": [
+    "Los rehenes vivos fueron liberados en los días posteriores a la cumbre de Sharm el Sheij, celebrada el 13 de octubre de 2025.",
+    "Las cifras de víctimas en Gaza proceden del Ministerio de Salud local y no pueden verificarse de forma independiente sobre el terreno."
+   ],
+   "conclusion": "La guerra de Gaza ha provocado una crisis humanitaria enorme, divisiones profundas en todo el mundo y un debate jurídico que los tribunales internacionales todavía deben resolver.",
+   "sources": [
+    {
+     "t": "Wikipedia — Gaza war",
+     "org": "Wikipedia en inglés",
+     "title": "Gaza war",
+     "u": "https://en.wikipedia.org/wiki/Gaza_war",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Al Jazeera — Board of Peace warns Gaza ceasefire faces imminent collapse without action",
+     "org": "Al Jazeera",
+     "title": "Board of Peace warns Gaza ceasefire faces imminent collapse without action",
+     "u": "https://www.aljazeera.com/news/2026/11/18/board-of-peace-warns-gaza-ceasefire-faces-imminent-collapse-without-action",
+     "kind": "institucional",
+     "accessed": "2026-11-29"
+    },
+    {
+     "t": "Associated Press (vía The Philadelphia Inquirer) — Gaza ceasefire anniversary",
+     "org": "Associated Press (vía The Philadelphia Inquirer)",
+     "title": "Gaza ceasefire anniversary",
+     "u": "https://www.inquirer.com/news/nation-world/gaza-ceasefire-anniversary-more-dead-israeli-strikes-continue-rebuilding-hamas-trump-netanyahu-20261010.html",
+     "kind": "institucional",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "institucional",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "a-guerra-sudan",
+   "type": "articulo",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Conflictos actuales",
+   "title": "La guerra de Sudán: la mayor crisis de desplazamiento del mundo",
+   "desc": "Desde abril de 2023, el ejército y las Fuerzas de Apoyo Rápido se disputan el país. Más de 14 millones de personas han tenido que huir.",
+   "intro": "Es una de las guerras más mortíferas y menos seguidas del mundo. En Sudán, dos fuerzas armadas que antes gobernaban juntas luchan por el control del país, con consecuencias devastadoras para la población. Este resumen recoge la situación hasta noviembre de 2026.",
+   "sections": [
+    {
+     "h": "Cómo empezó",
+     "p": [
+      "El 15 de abril de 2023 estallaron los combates entre las Fuerzas Armadas de Sudán, dirigidas por el general Abdel Fattah al Burhan, y las Fuerzas de Apoyo Rápido (RSF), un grupo paramilitar dirigido por el general Mohamed Hamdan Dagalo, conocido como Hemedti. Ambos habían compartido el poder tras el golpe de Estado de 2021. La disputa clave era cómo integrar a las RSF en el ejército: las RSF querían un plazo de diez años y el ejército, de dos."
+     ]
+    },
+    {
+     "h": "Las cifras",
+     "p": [
+      "El número de muertos es muy incierto. En noviembre de 2024, el diario Le Monde informó de que podrían haber muerto más de 150.000 civiles, y la cifra real podría ser mayor. La guerra ha desplazado a más de 14 millones de personas, unos 4,5 millones de ellas como refugiadas en otros países, y unos 25 millones sufren inseguridad alimentaria grave. Se ha confirmado hambruna en varias regiones."
+     ]
+    },
+    {
+     "h": "Las atrocidades",
+     "p": [
+      "El 7 de enero de 2025, el Gobierno de Estados Unidos determinó oficialmente que las RSF y sus milicias aliadas habían cometido genocidio. El 26 de octubre de 2025, las RSF tomaron la ciudad de El Fasher, en Darfur, tras un asedio de un año y medio, y la caída fue seguida de matanzas masivas."
+     ]
+    },
+    {
+     "h": "La situación en noviembre de 2026",
+     "p": [
+      "El ejército recuperó la capital, Jartum, en marzo de 2025, y el Gobierno regresó a ella en enero de 2026. Las RSF controlan casi todo Darfur, en el oeste. Los combates se concentran en la región de Kordofán, donde los ataques con drones han causado muchas víctimas civiles. En octubre de 2026, el general al Burhan rechazó negociar y prometió recuperar todo el territorio."
+     ]
+    }
+   ],
+   "facts": [
+    "Sudán ya había vivido la guerra de Darfur a partir de 2003, de la que surgieron las milicias que dieron origen a las RSF.",
+    "El país se dividió en 2011, cuando Sudán del Sur se independizó."
+   ],
+   "conclusion": "Sin un acuerdo de paz a la vista, la guerra de Sudán sigue siendo una de las mayores emergencias humanitarias del planeta.",
+   "sources": [
+    {
+     "t": "Wikipedia — Sudanese civil war (2023–present)",
+     "org": "Wikipedia en inglés",
+     "title": "Sudanese civil war (2023–present)",
+     "u": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Al Jazeera — Sudan’s al-Burhan rejects talks, vows to retake all territory from RSF",
+     "org": "Al Jazeera",
+     "title": "Sudan’s al-Burhan rejects talks, vows to retake all territory from RSF",
+     "u": "https://www.aljazeera.com/news/2026/10/7/sudans-al-burhan-rejects-talks-vows-to-retake-all-territory-from-rsf",
+     "kind": "institucional",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "institucional",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-sarajevo-giro",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Guerras mundiales",
+   "title": "Un giro equivocado del chófer facilitó el atentado que desencadenó la Primera Guerra Mundial",
+   "desc": "Esa misma mañana, el archiduque había sobrevivido a una bomba. Horas después, su coche se detuvo justo delante del joven que lo mató.",
+   "body": "El 28 de junio de 1914, el archiduque Francisco Fernando, heredero del trono de Austria-Hungría, visitaba Sarajevo con su esposa, Sofía. Hacia las 10:10 de la mañana, Nedeljko Čabrinović, uno de los conspiradores, lanzó una bomba contra su coche descapotable. El artefacto rebotó en la capota plegada y estalló bajo el vehículo siguiente, hiriendo a entre 16 y 20 personas. Čabrinović intentó suicidarse con una cápsula de cianuro y saltando al río Miljacka, pero sobrevivió: el veneno estaba viejo y el río era poco profundo.\n\nTras la recepción en el ayuntamiento, se decidió cambiar la ruta para evitar el centro, pero nadie avisó a los conductores. Al llegar al Puente Latino, el chófer del archiduque, Leopold Lojka, giró a la derecha siguiendo a los coches de delante. Cuando el gobernador Potiorek le gritó que se detuviera, el motor se caló muy cerca de donde estaba Gavrilo Princip, que disparó a quemarropa contra el archiduque y su esposa.",
+   "deep": "Princip pertenecía a la Joven Bosnia, un movimiento que buscaba acabar con el dominio austrohúngaro, y el grupo recibió armas de la Mano Negra, una sociedad secreta nacionalista serbia: uno de sus miembros, Vojislav Tankosić, les entregó las bombas y las pistolas. Princip fue declarado culpable de asesinato y alta traición, pero como el tribunal concluyó que tenía menos de 20 años, no podía ser condenado a muerte según la ley austrohúngara y recibió la pena máxima para su edad: 20 años de prisión. El atentado desató la crisis de julio: Austria-Hungría envió un ultimátum a Serbia el 23 de julio, le declaró la guerra el 28 de julio y la movilización rusa arrastró a las demás potencias a la Primera Guerra Mundial.",
+   "sources": [
+    {
+     "t": "Wikipedia — Assassination of Archduke Franz Ferdinand",
+     "org": "Wikipedia en inglés",
+     "title": "Assassination of Archduke Franz Ferdinand",
+     "u": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-tregua-navidad",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Guerras mundiales",
+   "title": "En la Navidad de 1914, soldados enemigos dejaron de luchar y cantaron juntos",
+   "desc": "Unos 100.000 soldados británicos y alemanes participaron en treguas espontáneas. Se intercambiaron comida, enterraron a sus muertos y, en algunos lugares, jugaron al fútbol.",
+   "body": "En diciembre de 1914, cinco meses después del comienzo de la Primera Guerra Mundial, ocurrió algo que los mandos no habían previsto. En Nochebuena y el día de Navidad, en varios puntos del frente occidental, los soldados alemanes pusieron velas en sus trincheras y en árboles y cantaron villancicos. Los británicos respondieron con los suyos. Poco después, hombres de ambos bandos salieron a la tierra de nadie para darse la mano.\n\nSe calcula que participaron unos 100.000 soldados británicos y alemanes. Intercambiaron comida, tabaco, alcohol y recuerdos como botones y gorras; la artillería calló, se recuperaron y enterraron los cuerpos de los caídos y hubo servicios religiosos conjuntos. En algunos sectores la tregua duró hasta el día de Año Nuevo.",
+   "deep": "¿Hubo partidos de fútbol? Es la parte más discutida. Los historiadores Malcolm Brown y Shirley Seaton concluyeron en 1984 que los partidos organizados probablemente no llegaron a celebrarse por el estado del terreno, y que muchos relatos eran rumores o simples peloteos improvisados. En 2011, el investigador Mike Dash encontró pruebas de que se jugó al fútbol en al menos tres o cuatro lugares. A los mandos no les gustó nada. El general británico Horace Smith-Dorrien prohibió la comunicación amistosa con el enemigo, y una orden alemana del 29 de diciembre de 1914 advirtió de que acercarse al enemigo se castigaría como traición. El papa Benedicto XV había pedido una tregua oficial, pero ambos bandos la rechazaron. En las Navidades siguientes, los comandantes ordenaron ataques y bombardeos para impedir que se repitiera, y apenas hubo algunas treguas breves.",
+   "sources": [
+    {
+     "t": "Wikipedia — Christmas truce",
+     "org": "Wikipedia en inglés",
+     "title": "Christmas truce",
+     "u": "https://en.wikipedia.org/wiki/Christmas_truce",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-dia-d",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Guerras mundiales",
+   "title": "El Día D, más de 150.000 soldados cruzaron el canal de la Mancha en un solo día",
+   "desc": "El 6 de junio de 1944, casi 7.000 barcos y más de 9.500 aviones apoyaron el desembarco en cinco playas de Normandía.",
+   "body": "El 6 de junio de 1944, los Aliados lanzaron la mayor invasión anfibia de la historia en la costa de Normandía, en Francia. Según la estimación de la historia oficial británica, ese día desembarcaron 156.115 soldados. La flota estaba formada por 6.939 embarcaciones, y sobre Normandía volaron 9.543 aviones aliados. La operación anfibia se llamó Neptuno y era la primera fase de la Operación Overlord, la invasión de Europa occidental.\n\nLas tropas llegaron a cinco playas con nombres en clave: Utah y Omaha, asignadas a los estadounidenses; Gold y Sword, a los británicos, y Juno, a los canadienses. Las bajas aliadas de ese día fueron al menos 10.000, con 4.414 muertos confirmados.",
+   "deep": "Una parte clave del éxito fue un gigantesco engaño. Con la Operación Fortaleza, los Aliados hicieron creer a los alemanes que el ataque principal llegaría por otro sitio. Una parte del plan usó tráfico de radio falso para sugerir una invasión de Noruega. La otra creó un grupo de ejércitos ficticio bajo el mando del general estadounidense George S. Patton, para que los alemanes esperaran el golpe en Calais, el punto donde el canal es más estrecho. El desembarco abrió un frente en el oeste de Europa que, junto con el avance soviético por el este, llevó a la rendición de Alemania menos de un año después, el 8 de mayo de 1945. La expresión «Día D» es un término militar que se usa para designar el día en que empieza una operación.",
+   "sources": [
+    {
+     "t": "Wikipedia — Normandy landings",
+     "org": "Wikipedia en inglés",
+     "title": "Normandy landings",
+     "u": "https://en.wikipedia.org/wiki/Normandy_landings",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-hiroshima-nagasaki",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Guerras mundiales",
+   "title": "Hiroshima y Nagasaki: los únicos ataques nucleares contra ciudades",
+   "desc": "En agosto de 1945, dos bombas mataron a entre 150.000 y 246.000 personas antes de que terminara ese año.",
+   "body": "El 6 de agosto de 1945, el bombardero estadounidense B-29 Enola Gay, pilotado por Paul Tibbets, lanzó sobre la ciudad japonesa de Hiroshima una bomba atómica llamada Little Boy. Tres días después, el 9 de agosto, otro B-29, el Bockscar, lanzó la bomba Fat Man sobre Nagasaki. Son los dos únicos ataques con armas nucleares contra ciudades de la historia.\n\nSe estima que, hasta finales de 1945, murieron entre 90.000 y 166.000 personas en Hiroshima y entre 60.000 y 80.000 en Nagasaki: entre 150.000 y 246.000 en total. Muchas murieron en el instante; otras, en los días y meses siguientes, por las quemaduras, las heridas y la radiación.",
+   "deep": "El emperador Hirohito grabó el anuncio de la rendición de Japón el 14 de agosto, y se emitió por radio al pueblo japonés el 15 de agosto de 1945. Los supervivientes de las bombas se llaman «hibakusha». El Gobierno japonés ha reconocido como tales a unas 650.000 personas, y a 31 de marzo de 2026 seguían vivas 91.105, la mayoría en Japón. Muchos han dedicado su vida a contar lo que vivieron para que no vuelva a ocurrir: en 2024, la organización de supervivientes Nihon Hidankyo recibió el Premio Nobel de la Paz por sus esfuerzos para lograr un mundo libre de armas nucleares. Si las bombas eran necesarias para acabar la guerra sigue siendo uno de los grandes debates de la historia del siglo XX.",
+   "sources": [
+    {
+     "t": "Wikipedia — Atomic bombings of Hiroshima and Nagasaki",
+     "org": "Wikipedia en inglés",
+     "title": "Atomic bombings of Hiroshima and Nagasaki",
+     "u": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "The Nobel Prize — The Nobel Peace Prize 2024",
+     "org": "The Nobel Prize",
+     "title": "The Nobel Peace Prize 2024",
+     "u": "https://www.nobelprize.org/prizes/peace/2024/summary/",
+     "kind": "institucional",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "institucional",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-crisis-misiles",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Guerra Fría",
+   "title": "Durante la crisis de los misiles, un oficial soviético evitó el lanzamiento de un torpedo nuclear",
+   "desc": "En octubre de 1962, el mundo vivió 13 días al borde de una guerra nuclear. Lo que pasó en un submarino se supo 40 años después.",
+   "body": "El 14 de octubre de 1962, un avión espía estadounidense U-2 fotografió en Cuba bases para misiles nucleares soviéticos. Los analistas lo confirmaron al día siguiente, y del 16 al 28 de octubre se vivió la crisis más peligrosa de la Guerra Fría. El 22 de octubre, el presidente John F. Kennedy ordenó un bloqueo naval de la isla, al que llamó «cuarentena» para evitar las implicaciones legales de un estado de guerra.\n\nEn medio de la tensión, buques estadounidenses lanzaron cargas de profundidad cerca del submarino soviético B-59, que llevaba un torpedo con carga nuclear. Su capitán, Valentín Savitski, propuso dispararlo. Pero Vasili Arjípov, el jefe de la flotilla que iba a bordo, se negó a dar su consentimiento, y el torpedo no se lanzó. Estos hechos no se hicieron públicos hasta 2002.",
+   "deep": "La crisis terminó cuando el líder soviético Nikita Jruschov aceptó retirar los misiles de Cuba bajo verificación de la ONU. A cambio, Estados Unidos se comprometió públicamente a no invadir la isla y, en secreto, aceptó retirar sus misiles Júpiter de Turquía. La experiencia demostró lo peligroso que era que las dos superpotencias no pudieran hablar directamente en una emergencia, y de ahí nació la línea directa entre Moscú y Washington, el famoso «teléfono rojo», que en realidad nunca fue un teléfono rojo, sino un enlace de teletipo y, más tarde, de otros sistemas de comunicación. La crisis sigue considerándose el momento en que el mundo estuvo más cerca de una guerra nuclear.",
+   "sources": [
+    {
+     "t": "Wikipedia — Cuban Missile Crisis",
+     "org": "Wikipedia en inglés",
+     "title": "Cuban Missile Crisis",
+     "u": "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-petrov",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Guerra Fría",
+   "title": "En 1983, un oficial soviético desconfió de una alerta de ataque nuclear… y acertó",
+   "desc": "Los satélites indicaban que Estados Unidos había lanzado cinco misiles. Stanislav Petrov decidió que era una falsa alarma.",
+   "body": "Poco después de la medianoche del 26 de septiembre de 1983, el teniente coronel Stanislav Petrov estaba de guardia en el búnker Serpujov-15, cerca de Moscú, el centro de mando de los satélites soviéticos de alerta temprana. De pronto, el sistema informó de que un misil balístico intercontinental se dirigía hacia la Unión Soviética desde Estados Unidos. Después aparecieron cuatro más: cinco en total.\n\nPetrov razonó que un primer ataque estadounidense de verdad incluiría cientos de lanzamientos a la vez, no cinco. Además, sabía que la fiabilidad del sistema se había puesto en duda antes, y los radares de tierra no confirmaban nada, ni siquiera después de varios minutos. Lo informó como una falsa alarma.",
+   "deep": "Tenía razón. La causa fue una rara alineación de la luz del Sol sobre nubes a gran altura con las órbitas de los satélites, y el error se corrigió más tarde cruzando los datos con un satélite geoestacionario. El momento era especialmente tenso: ese mismo mes, la Unión Soviética había derribado un avión de pasajeros surcoreano, y las relaciones entre las superpotencias estaban en uno de sus peores momentos. Al principio, el general Yuri Votintsev elogió a Petrov y le prometió una recompensa, pero nunca la recibió. En cambio, fue reprendido por cuestiones de papeleo, trasladado a un puesto menos importante y se jubiló anticipadamente. El incidente se mantuvo en secreto durante años. Petrov murió en 2017, a los 77 años.",
+   "sources": [
+    {
+     "t": "Wikipedia — 1983 Soviet nuclear false alarm incident",
+     "org": "Wikipedia en inglés",
+     "title": "1983 Soviet nuclear false alarm incident",
+     "u": "https://en.wikipedia.org/wiki/1983_Soviet_nuclear_false_alarm_incident",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-caida-muro-berlin",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Guerra Fría",
+   "title": "El muro de Berlín cayó por un error en una rueda de prensa",
+   "desc": "Dividió la ciudad durante 28 años, de 1961 a 1989. Al menos 140 personas murieron intentando cruzarlo.",
+   "body": "El 13 de agosto de 1961, las autoridades de la Alemania Oriental empezaron a cerrar la frontera con Berlín Occidental. Antes de que se levantara el muro, unos 3,5 millones de alemanes del este se habían marchado al oeste. La barrera llegó a rodear Berlín Occidental a lo largo de unos 155 kilómetros, de los que 43 separaban directamente las dos mitades de la ciudad.\n\nDurante sus 28 años de existencia, unas 5.000 personas lograron escapar por encima, por debajo o a través del muro. Muchas otras no lo consiguieron: según las investigaciones del Centro de Historia Contemporánea de Potsdam, al menos 140 personas murieron allí, aunque otras estimaciones van de 136 a más de 200.",
+   "deep": "Su caída, el 9 de noviembre de 1989, tuvo algo de accidente. En plena ola de protestas en Europa del Este, el portavoz del Gobierno de Alemania Oriental, Günter Schabowski, anunció en una rueda de prensa nuevas normas de viaje. Nadie le había avisado de que debían aplicarse más tarde, y cuando un periodista le preguntó desde cuándo regían, respondió de forma confusa que de inmediato. Esa noche, miles de berlineses se agolparon en los pasos fronterizos y los guardias, desbordados, terminaron abriéndolos. La imagen de la gente subida al muro con martillos dio la vuelta al mundo. Menos de un año después, el 3 de octubre de 1990, Alemania se reunificó. Hoy, algunos tramos del muro se conservan como monumento y memorial.",
+   "sources": [
+    {
+     "t": "Wikipedia — Berlin Wall",
+     "org": "Wikipedia en inglés",
+     "title": "Berlin Wall",
+     "u": "https://en.wikipedia.org/wiki/Berlin_Wall",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-corea-sin-paz",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Guerra Fría",
+   "title": "La guerra de Corea nunca terminó oficialmente",
+   "desc": "En 1953 se firmó un armisticio, no un tratado de paz. Desde entonces, una franja de unos 4 km separa a las dos Coreas.",
+   "body": "La guerra de Corea enfrentó, entre 1950 y 1953, a Corea del Norte, apoyada por China y la Unión Soviética, contra Corea del Sur, respaldada por Estados Unidos y una coalición de la ONU. El 27 de julio de 1953 se firmó en Panmunjom un acuerdo de armisticio. Lo firmaron el Mando de las Naciones Unidas, el Ejército Popular de Corea y el Ejército de Voluntarios del Pueblo Chino. Corea del Sur no lo firmó: su presidente, Syngman Rhee, lo rechazó porque no había logrado unificar el país por la fuerza.\n\nUn armisticio es un cese de los combates, no un acuerdo que ponga fin a la guerra y normalice las relaciones. Nunca se firmó un tratado de paz, así que, técnicamente, las dos Coreas siguen en guerra más de 70 años después.",
+   "deep": "El armisticio creó la Zona Desmilitarizada de Corea, una franja fortificada de unos 4 kilómetros de ancho que cruza la península y separa a los dos países. A pesar de su nombre, es una de las fronteras más vigiladas del mundo. Panmunjom, la aldea donde se firmó el acuerdo, se convirtió en el lugar de reuniones entre ambos lados. La guerra de Corea fue uno de los primeros grandes enfrentamientos «por delegación» de la Guerra Fría: las superpotencias no lucharon directamente entre sí, sino a través de sus aliados. El resultado fue un empate que dejó la frontera casi donde estaba al empezar.",
+   "sources": [
+    {
+     "t": "Wikipedia — Korean Armistice Agreement",
+     "org": "Wikipedia en inglés",
+     "title": "Korean Armistice Agreement",
+     "u": "https://en.wikipedia.org/wiki/Korean_Armistice_Agreement",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Wikipedia — Cold War",
+     "org": "Wikipedia en inglés",
+     "title": "Cold War",
+     "u": "https://en.wikipedia.org/wiki/Cold_War",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-vietnam",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Guerra Fría",
+   "title": "En la guerra de Vietnam se roció con herbicidas tóxicos una quinta parte de la selva de Vietnam del Sur",
+   "desc": "Duró dos décadas, de 1955 a 1975. Murieron entre 970.000 y 3 millones de vietnamitas y más de 58.000 estadounidenses.",
+   "body": "La guerra de Vietnam enfrentó a Vietnam del Norte, apoyado por la Unión Soviética y China, con Vietnam del Sur, respaldado por Estados Unidos y otros países anticomunistas. Fue a la vez una guerra civil y un conflicto por delegación de la Guerra Fría. Estados Unidos llegó a tener más de 540.000 soldados en el país en 1969, y murieron más de 58.000 de ellos. Las estimaciones de muertos vietnamitas, entre soldados y civiles, van de 970.000 a 3 millones.\n\nUno de sus legados más duraderos fue el uso de herbicidas como el agente naranja. Alrededor del 20 % de la selva de Vietnam del Sur fue rociada con productos tóxicos para eliminar la vegetación que ocultaba al enemigo, y eso causó graves problemas de salud.",
+   "deep": "En enero de 1968, más de 85.000 combatientes comunistas atacaron más de 100 ciudades en la llamada ofensiva del Tet. Militarmente, la mayoría de las posiciones se recuperaron en semanas, pero el ataque aumentó la oposición a la guerra en Estados Unidos. Los Acuerdos de Paz de París, firmados el 27 de enero de 1973, pusieron fin a la participación directa estadounidense, y en marzo de ese año ya no quedaban tropas estadounidenses en el país. Los combates entre el norte y el sur continuaron hasta que Saigón cayó en manos de Vietnam del Norte el 30 de abril de 1975. En 1976, el país se reunificó oficialmente como República Socialista de Vietnam, y Saigón pasó a llamarse Ciudad Ho Chi Minh.",
+   "sources": [
+    {
+     "t": "Wikipedia — Vietnam War",
+     "org": "Wikipedia en inglés",
+     "title": "Vietnam War",
+     "u": "https://en.wikipedia.org/wiki/Vietnam_War",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-iran-irak",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Siglo XX",
+   "title": "La guerra entre Irán e Irak duró ocho años y terminó sin cambiar ninguna frontera",
+   "desc": "Entre 1980 y 1988 murieron unas 500.000 personas. Hubo trincheras y armas químicas, y al final todo quedó como al principio.",
+   "body": "El 22 de septiembre de 1980, el Irak de Sadam Husein invadió Irán. Sadam quería frenar la expansión de la revolución islámica del ayatolá Jomeini, que podía inspirar a la mayoría chií de Irak, gobernada por un régimen suní. También buscaba dominar el golfo Pérsico y revertir el Acuerdo de Argel de 1975, que había concedido a Irán la orilla oriental del Shatt al Arab, el río que marca parte de la frontera. Pensó que Irán estaba debilitado por las purgas y deserciones tras la revolución de 1979.\n\nSe equivocó. La guerra se estancó en una lucha de trincheras, con tanques enterrados en posiciones fijas, y se prolongó ocho años. Irak usó armas químicas contra las fuerzas iraníes y, desde 1987, también contra objetivos civiles.",
+   "deep": "Se calcula que la guerra causó alrededor de 500.000 muertes, y se considera la guerra convencional más mortífera librada entre ejércitos regulares de países en desarrollo. Las estimaciones de militares muertos varían mucho: de 200.000 a 600.000 en el lado iraní y de 105.000 a 500.000 en el iraquí. El 20 de agosto de 1988 entró en vigor un alto el fuego negociado por la ONU, después de que Irán aceptara la Resolución 598 del Consejo de Seguridad. El resultado fue el llamado statu quo ante bellum: las fronteras quedaron como estaban antes de la guerra y ninguno de los dos países recibió reparaciones. Ambos salieron con enormes pérdidas económicas. Dos años después, en 1990, Irak invadió Kuwait, lo que desencadenó la guerra del Golfo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Iran–Iraq War",
+     "org": "Wikipedia en inglés",
+     "title": "Iran–Iraq War",
+     "u": "https://en.wikipedia.org/wiki/Iran%E2%80%93Iraq_War",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-genocidio-ruanda",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Siglo XX",
+   "title": "En 100 días de 1994, cientos de miles de tutsis fueron asesinados en Ruanda",
+   "desc": "Fue uno de los genocidios más rápidos de la historia. Una radio llamaba «cucarachas» a las víctimas y alentaba las matanzas.",
+   "body": "El 6 de abril de 1994, el avión que llevaba al presidente de Ruanda, Juvénal Habyarimana, fue derribado cuando se aproximaba a la capital, Kigali. Quién lo derribó sigue siendo objeto de disputa, pero su muerte fue el detonante de una matanza planificada. Desde el 7 de abril hasta el 19 de julio de 1994, unos 100 días, extremistas hutus asesinaron a la población tutsi. La mayoría de los estudios estiman entre 500.000 y 662.000 tutsis muertos, además de miles de twas y de hutus moderados u opositores.\n\nLa radio tuvo un papel siniestro. La emisora Radio Televisión Libre de las Mil Colinas difundía propaganda contra los tutsis, a los que llamaba «inyenzi», cucarachas, y se ganó el apodo de «Radio Machete».",
+   "deep": "La comunidad internacional no lo impidió. El comandante de la misión de la ONU, el general canadiense Roméo Dallaire, alertó a la sede de la organización en enero de 1994, pero se le negó permiso para incautar depósitos de armas. Su misión no tenía mandato para intervenir militarmente, Bélgica retiró sus tropas y el propio Dallaire la calificó después de «fracaso»; su principal aporte fue proteger a refugiados, por ejemplo en el estadio Amahoro. El genocidio terminó cuando el Frente Patriótico Ruandés, dirigido por Paul Kagame, derrotó a las fuerzas del Gobierno: tomó Kigali el 4 de julio y Gisenyi el 18 de julio. Después, un tribunal penal internacional de la ONU juzgó a varios responsables. Ruanda recuerda cada año a las víctimas a partir del 7 de abril.",
+   "sources": [
+    {
+     "t": "Wikipedia — Rwandan genocide",
+     "org": "Wikipedia en inglés",
+     "title": "Rwandan genocide",
+     "u": "https://en.wikipedia.org/wiki/Rwandan_genocide",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-srebrenica",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Siglo XX",
+   "title": "En Srebrenica, una «zona segura» de la ONU fue escenario de un genocidio en 1995",
+   "desc": "Más de 8.000 hombres y niños bosnios musulmanes fueron asesinados en julio de 1995. Dos tribunales internacionales lo calificaron de genocidio.",
+   "body": "Durante la guerra de Bosnia, que siguió a la desintegración de Yugoslavia, la ONU declaró la ciudad de Srebrenica «zona segura». Allí se refugiaban miles de bosnios musulmanes, protegidos por un pequeño contingente de cascos azules neerlandeses con armamento ligero. En julio de 1995, las fuerzas serbobosnias del Ejército de la República Srpska, al mando de Ratko Mladić, tomaron la ciudad.\n\nDel 11 al 22 de julio de 1995, en Srebrenica y sus alrededores, más de 8.000 hombres y niños bosnios musulmanes fueron asesinados. Otros 25.000 a 30.000, en su mayoría mujeres y niños, fueron expulsados de la zona. Los cascos azules no pudieron impedir ni la caída de la ciudad ni las matanzas.",
+   "deep": "La justicia internacional calificó los hechos de genocidio: lo hizo la Sala de Apelaciones del Tribunal Penal Internacional para la ex-Yugoslavia en 2004 y la Corte Internacional de Justicia en 2007. Fue la peor matanza en Europa desde la Segunda Guerra Mundial, y el fracaso de la «zona segura» se convirtió en una lección dolorosa para las misiones de paz de la ONU. En mayo de 2024, la Asamblea General de la ONU declaró el 11 de julio como día anual de reflexión y conmemoración del genocidio de Srebrenica. Cada año siguen identificándose y enterrando restos de víctimas en el memorial de Potočari, cerca de la ciudad.",
+   "sources": [
+    {
+     "t": "Wikipedia — Srebrenica massacre",
+     "org": "Wikipedia en inglés",
+     "title": "Srebrenica massacre",
+     "u": "https://en.wikipedia.org/wiki/Srebrenica_massacre",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-onu-nacimiento",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Paz y derecho",
+   "title": "La ONU nació en 1945 para evitar otra guerra mundial",
+   "desc": "Su Carta se firmó en San Francisco el 26 de junio de 1945. Empezó con 51 países y hoy tiene 193.",
+   "body": "Tras la Segunda Guerra Mundial, los países vencedores quisieron crear una organización que fomentara la cooperación internacional y evitara nuevos conflictos. La Carta de las Naciones Unidas se firmó el 26 de junio de 1945 en la conferencia de San Francisco, y la organización nació oficialmente el 24 de octubre de 1945, cuando la ratificaron los cinco miembros permanentes del Consejo de Seguridad y la mayoría de los demás firmantes. Por eso, el 24 de octubre se celebra el Día de las Naciones Unidas.\n\nEn las primeras reuniones de la Asamblea General, en enero de 1946, estuvieron representados 51 países, entre ellos la República Dominicana. Hoy la ONU tiene 193 Estados miembros, más dos Estados observadores: la Santa Sede y Palestina.",
+   "deep": "La ONU sustituyó a la Sociedad de Naciones, creada en 1920 tras la Primera Guerra Mundial, que no logró evitar la Segunda. Su órgano más poderoso es el Consejo de Seguridad, con cinco miembros permanentes con derecho a veto: China, Estados Unidos, Francia, el Reino Unido y Rusia. Para aprobar una resolución hacen falta nueve votos de los quince miembros y que ninguno de los cinco permanentes la vete, lo que a menudo bloquea las decisiones en los grandes conflictos. La organización despliega misiones de paz: los observadores de la ONU están en Oriente Próximo desde 1948, en la misión activa más antigua, y la primera fuerza de paz armada se creó en 1956 para poner fin a la crisis de Suez.",
+   "sources": [
+    {
+     "t": "Wikipedia — United Nations",
+     "org": "Wikipedia en inglés",
+     "title": "United Nations",
+     "u": "https://en.wikipedia.org/wiki/United_Nations",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-convenios-ginebra",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "Paz y derecho",
+   "title": "Hasta la guerra tiene reglas: los Convenios de Ginebra",
+   "desc": "Protegen a heridos, prisioneros y civiles. Los ratifican 196 países, más que casi cualquier otro tratado.",
+   "body": "La idea nació en un campo de batalla. En 1859, el empresario suizo Henry Dunant quedó horrorizado al ver miles de heridos abandonados tras la batalla de Solferino, en Italia. Escribió un libro, «Un recuerdo de Solferino», y en 1863 cofundó el Comité Internacional de la Cruz Roja. Al año siguiente, el 22 de agosto de 1864, se firmó en Ginebra el primer convenio internacional para proteger a los soldados heridos y enfermos en el campo de batalla. En 1901, Dunant compartió el primer Premio Nobel de la Paz.\n\nLos convenios actuales son cuatro y se firmaron el 12 de agosto de 1949, después de la Segunda Guerra Mundial. El primero protege a los militares heridos y enfermos en tierra; el segundo, a los heridos, enfermos y náufragos en el mar; el tercero regula el trato a los prisioneros de guerra, y el cuarto, por primera vez, protege a los civiles en tiempo de guerra.",
+   "deep": "Más tarde se añadieron tres protocolos: dos en 1977, uno para los conflictos internacionales y otro para las guerras dentro de un país, y un tercero en 2005, que creó el cristal rojo como emblema de protección, junto a la cruz roja y la media luna roja. Los convenios de 1949 los han ratificado 196 países, lo que los convierte en uno de los acuerdos internacionales más aceptados del mundo. En esencia, protegen a quienes no participan en los combates o han dejado de hacerlo: civiles, heridos, enfermos, náufragos, prisioneros y soldados que se han rendido. Atacar a civiles, maltratar a prisioneros o disparar contra hospitales y ambulancias identificadas puede constituir un crimen de guerra.",
+   "sources": [
+    {
+     "t": "Wikipedia — Geneva Conventions",
+     "org": "Wikipedia en inglés",
+     "title": "Geneva Conventions",
+     "u": "https://en.wikipedia.org/wiki/Geneva_Conventions",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-siria-guerra",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Conflictos actuales",
+   "title": "La guerra de Siria empezó con protestas en 2011 y acabó con la caída de Asad en 2024",
+   "desc": "Más de 13 años de guerra dejaron cientos de miles de muertos y millones de refugiados. Bashar al Asad huyó a Moscú en diciembre de 2024.",
+   "body": "En marzo de 2011, al calor de la Primavera Árabe, miles de sirios salieron a la calle contra el Gobierno de Bashar al Asad. La represión de las protestas derivó en una guerra civil en la que intervinieron grupos rebeldes muy distintos, organizaciones yihadistas como el Estado Islámico, fuerzas kurdas y potencias extranjeras como Rusia, Irán, Turquía y Estados Unidos.\n\nEl coste fue enorme. El Observatorio Sirio de Derechos Humanos calcula más de 656.000 muertos hasta marzo de 2025, y la oficina de derechos humanos de la ONU contabilizó al menos 306.887 civiles muertos entre 2011 y 2021. Unos 6,6 millones de sirios se refugiaron en el extranjero, más de 3,7 millones de ellos en Turquía, y otros millones se desplazaron dentro del país.",
+   "deep": "El desenlace llegó de forma sorprendentemente rápida. A finales de 2024, una ofensiva de la oposición avanzó hacia Damasco, y el 8 de diciembre de 2024 Asad huyó a Moscú, donde Rusia le concedió asilo. Ahmed al Sharaa, líder del grupo Hayat Tahrir al Sham, se convirtió en el dirigente del país y en enero de 2025 fue nombrado presidente. Muchas fuentes consideran que la guerra civil terminó en diciembre de 2024, pero la violencia no ha desaparecido: en marzo de 2025 hubo matanzas de civiles alauíes, y en 2025 se produjeron enfrentamientos en la región drusa de Suwayda. El nuevo Gobierno anunció la disolución de varias milicias y su integración en el Ministerio de Defensa. La reconstrucción del país y el regreso de los refugiados siguen siendo enormes desafíos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Syrian civil war",
+     "org": "Wikipedia en inglés",
+     "title": "Syrian civil war",
+     "u": "https://en.wikipedia.org/wiki/Syrian_civil_war",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-myanmar-guerra",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Conflictos actuales",
+   "title": "En Myanmar, un golpe de Estado en 2021 desató una guerra civil que sigue abierta",
+   "desc": "Desde 2021 han muerto más de 89.000 personas y millones han tenido que huir. La junta militar ha perdido el control de buena parte del país.",
+   "body": "El 1 de febrero de 2021, el ejército de Myanmar, conocido como Tatmadaw, dio un golpe de Estado y derrocó al Gobierno elegido. La represión violenta de las protestas empujó a muchas personas a tomar las armas. En mayo de ese año, el Gobierno de Unidad Nacional, formado por los opositores, creó su brazo armado, las Fuerzas de Defensa del Pueblo, y a la lucha se sumaron grandes organizaciones armadas de minorías étnicas, como el Ejército de Independencia Kachin, el Ejército de Liberación Nacional Karen o el Ejército de Arakán.\n\nEl 27 de octubre de 2023, la Alianza de la Hermandad, formada por tres grupos armados, lanzó la llamada Operación 1027 y tomó 57 bases militares en pocos días. Desde entonces, la oposición ha capturado decenas de ciudades.",
+   "deep": "La ONG ACLED estima entre 89.200 y más de 96.000 muertos hasta comienzos de 2026. A finales de 2024, la ONU contabilizaba unos 3,5 millones de desplazados internos, y en mayo de 2026 unas 299.000 personas habían huido a países vecinos. El conflicto se complicó aún más con el terremoto de 2025, tras el cual la oposición declaró una pausa en sus ofensivas y la junta anunció un alto el fuego, aunque los bombardeos aéreos continuaron. A comienzos de 2026, la junta controlaba solo una parte de los 330 municipios del país, aunque conservaba la mayoría de las grandes ciudades. La guerra sigue abierta.",
+   "sources": [
+    {
+     "t": "Wikipedia — Myanmar civil war (2021–present)",
+     "org": "Wikipedia en inglés",
+     "title": "Myanmar civil war (2021–present)",
+     "u": "https://en.wikipedia.org/wiki/Myanmar_civil_war_(2021%E2%80%93present)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-congo-m23",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Conflictos actuales",
+   "title": "En el este del Congo, la guerra está ligada a los minerales de tu teléfono",
+   "desc": "El grupo rebelde M23 controla zonas ricas en coltán. Expertos de la ONU señalan que lo apoya Ruanda, que lo niega.",
+   "body": "El M23, o Movimiento 23 de Marzo, es un grupo rebelde que opera en el este de la República Democrática del Congo. Lo formaron antiguos combatientes que se habían integrado en el ejército congoleño tras un acuerdo de paz en 2009. Fue derrotado en 2013, pero volvió a las armas y en marzo de 2022 lanzó una nueva ofensiva. En enero de 2025 tomó Goma, la capital de Kivu del Norte, y en febrero, Bukavu, la de Kivu del Sur. La ONU calcula que casi 3.000 personas murieron solo en la batalla de Goma.\n\nEl Congo acusa a Ruanda de armar y organizar al M23, y un informe del grupo de expertos del Consejo de Seguridad de la ONU respaldó esa acusación. Ruanda lo niega, y algunos analistas señalan que el M23 tiene sus propios objetivos.",
+   "deep": "La guerra está muy ligada a la minería. En abril de 2024, el M23 tomó las minas de coltán de Rubaya; el coltán se usa para fabricar componentes de teléfonos móviles y otros aparatos electrónicos. Según las fuentes, el grupo cobraba impuestos sobre ese comercio y obtenía unos 800.000 dólares al mes, y hay denuncias de que los minerales se sacan de contrabando a través de Ruanda hacia las cadenas de suministro internacionales. El Congo es, además, el mayor productor mundial de cobalto, clave para las baterías. Ha habido intentos de paz: el Congo y Ruanda firmaron un acuerdo en Washington el 27 de junio de 2025, y el Congo y el M23 una declaración de principios en Doha en julio de 2025. Aun así, los combates continuaron, y en diciembre de 2025 el M23 tomó la ciudad de Uvira, con al menos 400 muertos y 200.000 desplazados.",
+   "sources": [
+    {
+     "t": "Wikipedia — M23 campaign (2022–present)",
+     "org": "Wikipedia en inglés",
+     "title": "M23 campaign (2022–present)",
+     "u": "https://en.wikipedia.org/wiki/M23_campaign_(2022%E2%80%93present)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-haiti-crisis",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Conflictos actuales",
+   "title": "En Haití, las pandillas llegaron a controlar la mayor parte de la capital",
+   "desc": "La crisis se agravó tras el asesinato del presidente Jovenel Moïse en 2021. En 2025, la ONU aprobó una nueva fuerza contra las pandillas.",
+   "body": "La crisis actual de Haití comenzó en julio de 2018 con protestas por la subida de los combustibles y la indignación por el escándalo Petrocaribe, en el que se acusó al Gobierno de desviar préstamos venezolanos. El 7 de julio de 2021, el presidente Jovenel Moïse fue asesinado en su residencia, y el vacío de poder favoreció a las pandillas armadas, que se financian con secuestros, extorsión y cobros por «protección».\n\nEn septiembre de 2023, varias pandillas se unieron en la coalición Viv Ansanm. Según distintas estimaciones, llegaron a controlar hasta el 80 % de Puerto Príncipe en 2023 y 2024; informes policiales de 2026 hablaban de un 75 %. Más de 600.000 personas estaban desplazadas en agosto de 2024, más de la mitad de ellas niños según UNICEF.",
+   "deep": "La comunidad internacional ha intentado ayudar con resultados limitados. En 2024 llegó una misión multinacional liderada por Kenia, pero nunca alcanzó los 2.500 efectivos prometidos y le faltaron fondos y equipos. El 30 de septiembre de 2025, el Consejo de Seguridad de la ONU aprobó la Resolución 2793, que la sustituyó por una Fuerza de Supresión de Pandillas de hasta 5.500 efectivos; los primeros 400 soldados chadianos llegaron en abril de 2026. En lo político, el Consejo Presidencial de Transición se disolvió el 7 de febrero de 2026 y el primer ministro Alix Didier Fils-Aimé quedó al frente del Gobierno, con la primera vuelta de las elecciones prevista para diciembre de 2026. La crisis afecta directamente a la República Dominicana, que comparte la isla: en 2022 comenzó a construir una valla fronteriza y ha intensificado las repatriaciones de migrantes haitianos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Haitian crisis (2018–present)",
+     "org": "Wikipedia en inglés",
+     "title": "Haitian crisis (2018–present)",
+     "u": "https://en.wikipedia.org/wiki/Haitian_crisis_(2018%E2%80%93present)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-guerra-restauracion",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "conflictos",
+   "sub": "América Latina y el Caribe",
+   "title": "La República Dominicana tuvo que recuperar su independencia de España en 1865",
+   "desc": "En 1861, Pedro Santana devolvió el país a España. La Guerra de la Restauración, iniciada con el Grito de Capotillo, lo hizo libre de nuevo.",
+   "body": "Solo 17 años después de independizarse de Haití, la República Dominicana volvió a ser una colonia. En 1861, el presidente Pedro Santana pidió a España que recuperara el país, y la anexión se anunció el 18 de marzo de ese año, con el propio Santana como gobernador general. El descontento creció rápido: la población se quejaba de la obligación de entregar animales de carga, de los conflictos culturales, del aumento de los aranceles, del monopolio del tabaco y de los rumores de que volvería la esclavitud.\n\nEl 16 de agosto de 1863, Santiago Rodríguez encabezó un ataque en Capotillo, cerca de Dajabón, y alzó la bandera dominicana. Es el llamado Grito de Capotillo, que dio inicio a la Guerra de la Restauración. Entre sus líderes destacaron Gregorio Luperón, José Antonio Salcedo, que presidió el Gobierno rebelde, y Gaspar Polanco.",
+   "deep": "Las enfermedades, sobre todo la fiebre amarilla, fueron el peor enemigo de las tropas españolas y causaron la mayoría de sus bajas, aunque las cifras varían mucho según la fuente. Las Cortes españolas decidieron no seguir pagando una guerra costosa por un territorio que no consideraban imprescindible, más aún cuando Estados Unidos, recién terminada su guerra civil, podía intervenir. La reina Isabel II firmó la anulación de la anexión el 3 de marzo de 1865, y el 15 de julio de ese año ya no quedaban tropas españolas en la isla. La victoria reforzó el orgullo nacional dominicano y mostró a los independentistas de Cuba y Puerto Rico que España podía ser derrotada. Desde entonces, el 16 de agosto es fiesta nacional en la República Dominicana: el Día de la Restauración.",
+   "sources": [
+    {
+     "t": "Wikipedia — Dominican Restoration War",
+     "org": "Wikipedia en inglés",
+     "title": "Dominican Restoration War",
+     "u": "https://en.wikipedia.org/wiki/Dominican_Restoration_War",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-guerra-civil-1965",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "América Latina y el Caribe",
+   "title": "En 1965, una guerra civil en Santo Domingo terminó con tropas extranjeras en la ciudad",
+   "desc": "Los constitucionalistas de Francisco Caamaño querían restituir a Juan Bosch. Estados Unidos desembarcó unos 19.000 soldados.",
+   "body": "En septiembre de 1963, un golpe militar derrocó a Juan Bosch, el primer presidente elegido democráticamente en la República Dominicana tras la dictadura de Trujillo. Sus opositores militares y empresariales habían difundido rumores de que era comunista. El 24 de abril de 1965, partidarios de Bosch se alzaron en Santo Domingo contra el Gobierno de Donald Reid Cabral, instalado por los militares. Comenzó así una guerra civil entre los constitucionalistas, dirigidos por el coronel Francisco Caamaño, y las fuerzas leales al Gobierno, al mando de Elías Wessin y Wessin.\n\nA finales de abril, Estados Unidos intervino. Sus tropas desembarcaron y llegaron a sumar unos 19.400 efectivos entre marines y paracaidistas. Poco después, la Organización de Estados Americanos creó una Fuerza Interamericana de Paz con unos 1.750 soldados de Brasil, Paraguay, Nicaragua, Costa Rica, El Salvador y Honduras.",
+   "deep": "Los combates causaron cientos de muertos en ambos bandos, además de un número desconocido de civiles armados; Estados Unidos tuvo 47 muertos. El 31 de agosto de 1965 entró en vigor un alto el fuego, y el 3 de septiembre se formó un Gobierno provisional, bajo la supervisión de la OEA. En las elecciones del 1 de julio de 1966, Joaquín Balaguer derrotó a Juan Bosch con un discurso de reconciliación, y las últimas tropas de la fuerza de paz se retiraron el 21 de septiembre de 1966. Francisco Caamaño es recordado en la República Dominicana como héroe de la lucha constitucionalista. La intervención sigue siendo un tema de debate histórico y político, tanto en el país como en Estados Unidos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Dominican Civil War",
+     "org": "Wikipedia en inglés",
+     "title": "Dominican Civil War",
+     "u": "https://en.wikipedia.org/wiki/Dominican_Civil_War",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-guerra-chaco",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "América Latina y el Caribe",
+   "title": "La guerra del Chaco se llamó «la guerra de la sed»",
+   "desc": "Entre 1932 y 1935, Bolivia y Paraguay lucharon por una región semiárida que se creía rica en petróleo. Miles de soldados murieron de sed y enfermedades.",
+   "body": "Del 9 de septiembre de 1932 al 12 de junio de 1935, Bolivia y Paraguay se enfrentaron por el control del Chaco Boreal, el norte de la región del Gran Chaco. Ambos países habían quedado sin salida al mar tras perder territorios en guerras anteriores, y Bolivia buscaba un acceso a los ríos que llevan al Atlántico. Además, los hallazgos de petróleo en las estribaciones de los Andes hacían pensar que la zona escondía riqueza, y había compañías petroleras rivales interesadas, aunque los historiadores discuten cuánto pesaron en la guerra.\n\nEl terreno era seco y caluroso, y el agua escaseaba. Por eso se la conoce como «la guerra de la sed». Miles de soldados murieron sin combatir, de sed o de enfermedades, sobre todo entre las tropas bolivianas, en su mayoría reclutas del altiplano poco acostumbrados al calor de las tierras bajas.",
+   "deep": "Fue la guerra más sangrienta de América del Sur en el siglo XX. Las estimaciones varían, pero rondan los 36.000 muertos paraguayos y entre 56.000 y 65.000 bolivianos: alrededor del 2 % de la población de Bolivia y el 3 % de la de Paraguay. Ganó Paraguay. El tratado de paz firmado en Buenos Aires en 1938 le dio unas tres cuartas partes del territorio en disputa, y Bolivia obtuvo derechos de navegación por los ríos Paraguay y Paraná. Curiosamente, la frontera no quedó cerrada del todo hasta el 28 de abril de 2009, cuando ambos países firmaron en Buenos Aires el documento que la demarcaba definitivamente.",
+   "sources": [
+    {
+     "t": "Wikipedia — Chaco War",
+     "org": "Wikipedia en inglés",
+     "title": "Chaco War",
+     "u": "https://en.wikipedia.org/wiki/Chaco_War",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-guerra-futbol",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Mitos de la guerra",
+   "verdict": "falso",
+   "title": "«La guerra del fútbol fue por un partido de fútbol»",
+   "desc": "Falso. El partido de 1969 entre El Salvador y Honduras fue la chispa, pero las causas reales eran la tierra y la migración.",
+   "body": "En julio de 1969, El Salvador y Honduras se enfrentaron en una guerra que duró unas 100 horas, del 14 al 18 de julio, hasta que la Organización de Estados Americanos logró un alto el fuego. Se la conoce como la guerra del fútbol porque estalló poco después de una serie de partidos de clasificación para el Mundial de 1970, disputados en junio de 1969, que provocaron disturbios en las dos capitales. Pero el partido no fue la causa.\n\nLas raíces eran mucho más profundas. El Salvador estaba superpoblado y la tierra se concentraba en pocas manos, por lo que muchos salvadoreños habían emigrado a Honduras. La reforma agraria hondureña de 1962, aplicada desde 1967, les quitó tierras a muchos de esos colonos y migrantes, y Honduras expulsó a numerosos salvadoreños. El Salvador rompió relaciones el 26 de junio de 1969.",
+   "deep": "Las cifras oficiales hablaron de 107 muertos salvadoreños y 99 hondureños, pero son discutidas: otras estimaciones llegan a 400 e incluso a 1.500, en su mayoría civiles. Entre 60.000 y 130.000 salvadoreños fueron desplazados. Las consecuencias duraron años: el comercio entre ambos países se cortó, el Mercado Común Centroamericano se debilitó y el regreso de los migrantes aumentó las tensiones sociales que contribuyeron a la guerra civil salvadoreña, una década después. Los dos países firmaron la paz en Lima el 30 de octubre de 1980, y en 1992 la Corte Internacional de Justicia entregó a Honduras la mayor parte del territorio en disputa, una decisión que El Salvador aceptó en 1999.",
+   "sources": [
+    {
+     "t": "Wikipedia — Football War",
+     "org": "Wikipedia en inglés",
+     "title": "Football War",
+     "u": "https://en.wikipedia.org/wiki/Football_War",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-guerras-religion",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "conflictos",
+   "sub": "Mitos de la guerra",
+   "verdict": "falso",
+   "title": "«La mayoría de las guerras de la historia han sido por religión»",
+   "desc": "Falso. Las enciclopedias de guerras clasifican como religiosas alrededor del 7 % de los conflictos.",
+   "body": "Es una afirmación muy repetida: la religión sería la principal causa de las guerras. Los datos no la respaldan. La «Encyclopedia of Wars», de Charles Phillips y Alan Axelrod, recoge 1.763 guerras, de las cuales clasifica 121 como «religiosas», alrededor del 6,9 %. Otra obra de referencia, la «Encyclopedia of War» de Gordon Martel, etiqueta como religiosas cerca del 6 % de las guerras que incluye.\n\nEl politólogo Kalevi Holsti estudió las causas principales de las guerras desde 1648. Según su análisis, la protección de correligionarios fue la causa principal de alrededor del 14 % de las guerras entre 1648 y 1714, porcentaje que fue bajando hasta el 0 % en los periodos de 1918 a 1941 y de 1945 a 1989.",
+   "deep": "Eso no significa que la religión no haya tenido peso en la historia de la guerra. Ha habido conflictos claramente religiosos, como las guerras de religión europeas de los siglos XVI y XVII, y en muchos otros la religión se mezcla con la identidad étnica, la política o el territorio; Holsti encontró, por ejemplo, que la unificación étnica o religiosa fue causa principal del 17 % de las guerras entre 1918 y 1941. Las causas más frecuentes, sin embargo, han sido el territorio, el poder, los recursos y la seguridad. El historiador Andrew Holt señaló en 2022 que los historiadores no han aceptado la idea de que la religión cause guerras con frecuencia, porque ningún estudio cuantitativo la respalda. La cifra de «123 guerras religiosas» que circula en internet procede de comentaristas; la enciclopedia en realidad cuenta 121.",
+   "sources": [
+    {
+     "t": "Wikipedia — Religious war",
+     "org": "Wikipedia en inglés",
+     "title": "Religious war",
+     "u": "https://en.wikipedia.org/wiki/Religious_war",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
   }
  ],
  "questions": [
@@ -35202,7 +36551,7 @@ window.SQ_CONTENT = {
    "status": "publicado",
    "ref": null,
    "href": "#/anatomia/esqueletico",
-   "q": "¿Cuántos huesos tiene un adulto?",
+   "q": "¿Cuántos huesos tiene el esqueleto de una persona adulta?",
    "o": [
     "106",
     "206",
@@ -37866,7 +39215,7 @@ window.SQ_CONTENT = {
    "level": 2,
    "status": "publicado",
    "ref": "c-sino-si-no",
-   "q": "¿Cuál está bien escrita?",
+   "q": "¿Cuál está bien escrita: «sino» o «si no»?",
    "o": [
     "No quiero café, sino té",
     "No quiero café, si no té",
@@ -38291,6 +39640,502 @@ window.SQ_CONTENT = {
    ],
    "a": 1,
    "exp": "Encontró efectos sobre el ánimo y la autoestima, pero ninguno sobre medidas fisiológicas."
+  },
+  {
+   "id": "q534",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "a-primera-guerra-mundial",
+   "q": "¿Qué hecho desencadenó la Primera Guerra Mundial?",
+   "o": [
+    "La invasión de Polonia",
+    "El asesinato del archiduque Francisco Fernando en Sarajevo",
+    "La caída del muro de Berlín",
+    "El hundimiento del Titanic"
+   ],
+   "a": 1,
+   "exp": "Fue el 28 de junio de 1914; un mes después, Austria-Hungría declaró la guerra a Serbia."
+  },
+  {
+   "id": "q535",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "a-primera-guerra-mundial",
+   "q": "¿Qué imperio NO se derrumbó tras la Primera Guerra Mundial?",
+   "o": [
+    "El alemán",
+    "El otomano",
+    "El británico",
+    "El austrohúngaro"
+   ],
+   "a": 2,
+   "exp": "Cayeron los imperios alemán, austrohúngaro, otomano y ruso."
+  },
+  {
+   "id": "q536",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "a-segunda-guerra-mundial",
+   "q": "¿Con qué hecho empezó la Segunda Guerra Mundial en Europa?",
+   "o": [
+    "La invasión alemana de Polonia en 1939",
+    "El ataque a Pearl Harbor",
+    "El desembarco de Normandía",
+    "La revolución rusa"
+   ],
+   "a": 0,
+   "exp": "Fue el 1 de septiembre de 1939; dos días después, el Reino Unido y Francia declararon la guerra a Alemania."
+  },
+  {
+   "id": "q537",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "a-segunda-guerra-mundial",
+   "q": "¿Cuántas personas murieron, aproximadamente, en la Segunda Guerra Mundial?",
+   "o": [
+    "Unos 2 millones",
+    "Entre 60 y 75 millones",
+    "Unos 500 millones",
+    "Unos 10.000"
+   ],
+   "a": 1,
+   "exp": "Es el conflicto más mortífero de la historia, contando militares y civiles."
+  },
+  {
+   "id": "q538",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "a-guerra-fria",
+   "q": "¿Por qué se llamó «fría» a la Guerra Fría?",
+   "o": [
+    "Porque se luchó en el Ártico",
+    "Porque Estados Unidos y la URSS nunca se combatieron directamente",
+    "Porque ocurrió en invierno",
+    "Porque se usaron armas de hielo"
+   ],
+   "a": 1,
+   "exp": "Las superpotencias se enfrentaron de forma indirecta, apoyando a bandos opuestos en conflictos regionales."
+  },
+  {
+   "id": "q539",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "a-guerra-ucrania",
+   "q": "¿Cuándo comenzó la invasión rusa a gran escala de Ucrania?",
+   "o": [
+    "El 24 de febrero de 2022",
+    "El 1 de septiembre de 1939",
+    "En marzo de 2014",
+    "El 7 de octubre de 2023"
+   ],
+   "a": 0,
+   "exp": "El conflicto había empezado en 2014 con la anexión de Crimea, pero la invasión a gran escala fue en 2022."
+  },
+  {
+   "id": "q540",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "a-guerra-gaza",
+   "q": "¿Cuándo entró en vigor el alto el fuego en Gaza?",
+   "o": [
+    "El 10 de octubre de 2025",
+    "El 7 de octubre de 2023",
+    "El 1 de enero de 2024",
+    "Todavía no hay ninguno"
+   ],
+   "a": 0,
+   "exp": "Se basó en un plan de 20 puntos; en noviembre de 2026, su segunda fase seguía bloqueada."
+  },
+  {
+   "id": "q541",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "a-guerra-sudan",
+   "q": "¿Qué dos fuerzas se enfrentan en la guerra de Sudán iniciada en 2023?",
+   "o": [
+    "El ejército y las Fuerzas de Apoyo Rápido",
+    "Sudán y Egipto",
+    "Sudán y Etiopía",
+    "La ONU y la OTAN"
+   ],
+   "a": 0,
+   "exp": "Ambas habían compartido el poder tras el golpe de 2021; chocaron por cómo integrar a las RSF en el ejército."
+  },
+  {
+   "id": "q542",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-sarajevo-giro",
+   "q": "¿Por qué no condenaron a muerte a Gavrilo Princip?",
+   "o": [
+    "Porque huyó del país",
+    "Porque tenía menos de 20 años",
+    "Porque lo indultó el emperador",
+    "Porque era extranjero"
+   ],
+   "a": 1,
+   "exp": "La ley austrohúngara no permitía ejecutar a menores de 20 años; recibió 20 años de cárcel."
+  },
+  {
+   "id": "q543",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-tregua-navidad",
+   "q": "¿Qué ocurrió en la Navidad de 1914 en el frente occidental?",
+   "o": [
+    "Una gran ofensiva",
+    "Treguas espontáneas entre soldados enemigos",
+    "El final de la guerra",
+    "Un terremoto"
+   ],
+   "a": 1,
+   "exp": "Unos 100.000 soldados británicos y alemanes cantaron, intercambiaron regalos y enterraron a sus muertos."
+  },
+  {
+   "id": "q544",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-dia-d",
+   "q": "¿En qué región desembarcaron los Aliados el Día D?",
+   "o": [
+    "Normandía",
+    "Sicilia",
+    "Noruega",
+    "Calais"
+   ],
+   "a": 0,
+   "exp": "Fue el 6 de junio de 1944; un engaño hizo creer a los alemanes que el ataque sería en Calais."
+  },
+  {
+   "id": "q545",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-hiroshima-nagasaki",
+   "q": "¿Cómo se llama a los supervivientes de las bombas de Hiroshima y Nagasaki?",
+   "o": [
+    "Samuráis",
+    "Hibakusha",
+    "Kamikazes",
+    "Ronin"
+   ],
+   "a": 1,
+   "exp": "Japón ha reconocido a unas 650.000; en 2026 vivían algo más de 91.000."
+  },
+  {
+   "id": "q546",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-crisis-misiles",
+   "q": "¿Cuántos días duró la crisis de los misiles de Cuba?",
+   "o": [
+    "13",
+    "100",
+    "2",
+    "365"
+   ],
+   "a": 0,
+   "exp": "Fue del 16 al 28 de octubre de 1962."
+  },
+  {
+   "id": "q547",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-petrov",
+   "q": "¿Por qué Stanislav Petrov pensó que la alerta de 1983 era falsa?",
+   "o": [
+    "Porque el sistema mostraba solo cinco misiles",
+    "Porque estaba de vacaciones",
+    "Porque llovía",
+    "Porque se lo dijo Estados Unidos"
+   ],
+   "a": 0,
+   "exp": "Razonó que un ataque real incluiría cientos de lanzamientos; la causa fue un reflejo del Sol en las nubes."
+  },
+  {
+   "id": "q548",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-caida-muro-berlin",
+   "q": "¿Cuándo cayó el muro de Berlín?",
+   "o": [
+    "El 9 de noviembre de 1989",
+    "El 13 de agosto de 1961",
+    "El 3 de octubre de 1990",
+    "El 1 de enero de 2000"
+   ],
+   "a": 0,
+   "exp": "Su caída siguió a un anuncio confuso de Günter Schabowski en una rueda de prensa."
+  },
+  {
+   "id": "q549",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-corea-sin-paz",
+   "q": "¿Por qué se dice que la guerra de Corea nunca terminó?",
+   "o": [
+    "Porque en 1953 se firmó un armisticio, no un tratado de paz",
+    "Porque sigue habiendo combates diarios",
+    "Porque nadie firmó nada",
+    "Porque terminó en 2020"
+   ],
+   "a": 0,
+   "exp": "El armisticio detuvo los combates y creó la Zona Desmilitarizada, pero no hubo tratado de paz."
+  },
+  {
+   "id": "q550",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-vietnam",
+   "q": "¿Cuándo terminó la guerra de Vietnam?",
+   "o": [
+    "Con la caída de Saigón en 1975",
+    "En 1945",
+    "En 1953",
+    "En 1991"
+   ],
+   "a": 0,
+   "exp": "Saigón cayó el 30 de abril de 1975 y el país se reunificó en 1976."
+  },
+  {
+   "id": "q551",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-iran-irak",
+   "q": "¿Cómo terminó la guerra entre Irán e Irak (1980-1988)?",
+   "o": [
+    "Irak conquistó Irán",
+    "Con las fronteras igual que antes de la guerra",
+    "Irán conquistó Irak",
+    "Con la división de Irak"
+   ],
+   "a": 1,
+   "exp": "Tras ocho años y unas 500.000 muertes, se aceptó la Resolución 598 de la ONU y todo quedó como al principio."
+  },
+  {
+   "id": "q552",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-genocidio-ruanda",
+   "q": "¿Cuánto duró aproximadamente el genocidio de Ruanda en 1994?",
+   "o": [
+    "Unos 100 días",
+    "Diez años",
+    "Una semana",
+    "Un mes"
+   ],
+   "a": 0,
+   "exp": "Fue del 7 de abril al 19 de julio de 1994, y terminó con la victoria del Frente Patriótico Ruandés."
+  },
+  {
+   "id": "q553",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-srebrenica",
+   "q": "¿Qué fecha declaró la ONU en 2024 como día de conmemoración del genocidio de Srebrenica?",
+   "o": [
+    "El 11 de julio",
+    "El 1 de mayo",
+    "El 25 de diciembre",
+    "El 9 de noviembre"
+   ],
+   "a": 0,
+   "exp": "Las matanzas comenzaron el 11 de julio de 1995; dos tribunales internacionales las calificaron de genocidio."
+  },
+  {
+   "id": "q554",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-onu-nacimiento",
+   "q": "¿Cuántos países miembros tiene la ONU hoy?",
+   "o": [
+    "51",
+    "193",
+    "100",
+    "250"
+   ],
+   "a": 1,
+   "exp": "Empezó con 51 en 1945; además hay dos Estados observadores, la Santa Sede y Palestina."
+  },
+  {
+   "id": "q555",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-convenios-ginebra",
+   "q": "¿A quién protege el cuarto Convenio de Ginebra de 1949?",
+   "o": [
+    "A los civiles en tiempo de guerra",
+    "Solo a los generales",
+    "A los animales",
+    "A los edificios históricos"
+   ],
+   "a": 0,
+   "exp": "Fue el primero centrado en los civiles; los otros tres protegen a heridos, náufragos y prisioneros."
+  },
+  {
+   "id": "q556",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-siria-guerra",
+   "q": "¿Qué ocurrió en Siria el 8 de diciembre de 2024?",
+   "o": [
+    "Bashar al Asad huyó a Moscú",
+    "Comenzaron las protestas",
+    "Se firmó un tratado con Israel",
+    "Se celebraron elecciones"
+   ],
+   "a": 0,
+   "exp": "Tras más de 13 años de guerra, una ofensiva opositora llegó a Damasco y su régimen se derrumbó."
+  },
+  {
+   "id": "q557",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-myanmar-guerra",
+   "q": "¿Qué hecho desencadenó la guerra civil de Myanmar?",
+   "o": [
+    "El golpe de Estado militar de 2021",
+    "Un terremoto",
+    "Una invasión china",
+    "Unas elecciones en 2010"
+   ],
+   "a": 0,
+   "exp": "El ejército derrocó al Gobierno elegido el 1 de febrero de 2021 y la represión llevó a la rebelión armada."
+  },
+  {
+   "id": "q558",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-congo-m23",
+   "q": "¿Qué mineral, usado en teléfonos móviles, está en el centro de la guerra del este del Congo?",
+   "o": [
+    "El coltán",
+    "El oro blanco",
+    "El carbón",
+    "La sal"
+   ],
+   "a": 0,
+   "exp": "El M23 tomó las minas de coltán de Rubaya en 2024; el Congo es también el mayor productor mundial de cobalto."
+  },
+  {
+   "id": "q559",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-haiti-crisis",
+   "q": "¿Qué presidente haitiano fue asesinado en julio de 2021?",
+   "o": [
+    "Jovenel Moïse",
+    "Jean-Bertrand Aristide",
+    "René Préval",
+    "Michel Martelly"
+   ],
+   "a": 0,
+   "exp": "El vacío de poder posterior favoreció la expansión de las pandillas armadas."
+  },
+  {
+   "id": "q560",
+   "cat": "conflictos",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-guerra-restauracion",
+   "q": "¿Con qué hecho comenzó la Guerra de la Restauración dominicana?",
+   "o": [
+    "El Grito de Capotillo",
+    "El Trabucazo",
+    "La batalla de Solferino",
+    "El desembarco de Colón"
+   ],
+   "a": 0,
+   "exp": "Fue el 16 de agosto de 1863, hoy fiesta nacional."
+  },
+  {
+   "id": "q561",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-guerra-civil-1965",
+   "q": "¿Quién dirigió a los constitucionalistas en la guerra civil dominicana de 1965?",
+   "o": [
+    "Francisco Caamaño",
+    "Pedro Santana",
+    "Gregorio Luperón",
+    "Rafael Trujillo"
+   ],
+   "a": 0,
+   "exp": "Querían restituir al presidente Juan Bosch, derrocado en 1963."
+  },
+  {
+   "id": "q562",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-guerra-chaco",
+   "q": "¿Por qué se llamó a la guerra del Chaco «la guerra de la sed»?",
+   "o": [
+    "Porque se libró en una región seca donde escaseaba el agua",
+    "Porque se luchó por un lago",
+    "Porque duró un día",
+    "Porque se prohibió beber"
+   ],
+   "a": 0,
+   "exp": "Miles de soldados murieron de sed y enfermedades, sobre todo bolivianos llegados del altiplano."
+  },
+  {
+   "id": "q563",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "m-guerra-futbol",
+   "q": "¿Cuál fue la causa principal de la «guerra del fútbol» de 1969?",
+   "o": [
+    "Las tensiones por la tierra y la migración entre El Salvador y Honduras",
+    "Un penalti mal pitado",
+    "Un trofeo robado",
+    "Una apuesta"
+   ],
+   "a": 0,
+   "exp": "Los partidos de clasificación al Mundial solo fueron la chispa."
+  },
+  {
+   "id": "q564",
+   "cat": "conflictos",
+   "level": 2,
+   "status": "publicado",
+   "ref": "m-guerras-religion",
+   "q": "Según la «Encyclopedia of Wars», ¿qué porcentaje de las guerras fueron religiosas?",
+   "o": [
+    "Alrededor del 7 %",
+    "Alrededor del 90 %",
+    "La mitad",
+    "Ninguna"
+   ],
+   "a": 0,
+   "exp": "Clasifica 121 de 1.763 guerras como religiosas; las causas más comunes son el territorio, el poder y los recursos."
   }
  ],
  "series": [
@@ -38675,6 +40520,51 @@ window.SQ_CONTENT = {
     "m-triangulo-bermudas",
     "m-kraken",
     "m-atlantida"
+   ]
+  },
+  {
+   "id": "conflictos-del-mundo",
+   "title": "Guerras que cambiaron el mundo",
+   "desc": "De las guerras mundiales a los conflictos de hoy: causas, cifras verificadas y lo que dejaron.",
+   "intro": "Un recorrido por las guerras y conflictos que marcaron la historia y los que siguen abiertos, de Sarajevo a Sudán, pasando por la Guerra Fría y el Caribe. Los conflictos actuales recogen la situación hasta noviembre de 2026.",
+   "ids": [
+    "c-guerra-cien-anos",
+    "a-primera-guerra-mundial",
+    "c-sarajevo-giro",
+    "c-tregua-navidad",
+    "a-guerra-zanzibar",
+    "c-guerra-emus",
+    "c-cruz-roja",
+    "c-convenios-ginebra",
+    "a-segunda-guerra-mundial",
+    "c-turing-enigma",
+    "c-dia-d",
+    "c-hiroshima-nagasaki",
+    "c-onoda",
+    "c-onu-nacimiento",
+    "a-guerra-fria",
+    "c-corea-sin-paz",
+    "c-crisis-misiles",
+    "c-vietnam",
+    "c-petrov",
+    "c-muro-berlin",
+    "c-caida-muro-berlin",
+    "a-guerra-ucrania",
+    "a-guerra-gaza",
+    "a-guerra-sudan",
+    "c-iran-irak",
+    "c-genocidio-ruanda",
+    "c-srebrenica",
+    "c-siria-guerra",
+    "c-myanmar-guerra",
+    "c-congo-m23",
+    "c-haiti-crisis",
+    "c-guerra-restauracion",
+    "c-guerra-civil-1965",
+    "c-guerra-chaco",
+    "m-guerra-futbol",
+    "m-guerras-religion",
+    "m-napoleon"
    ]
   }
  ]

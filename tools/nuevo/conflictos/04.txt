@@ -1,0 +1,83 @@
+@c-onu-nacimiento
+cat: conflictos
+type: curiosidad
+sub: Paz y derecho
+level: 1
+claim: hecho
+title: La ONU nació en 1945 para evitar otra guerra mundial
+desc: Su Carta se firmó en San Francisco el 26 de junio de 1945. Empezó con 51 países y hoy tiene 193.
+b: Tras la Segunda Guerra Mundial, los países vencedores quisieron crear una organización que fomentara la cooperación internacional y evitara nuevos conflictos. La Carta de las Naciones Unidas se firmó el 26 de junio de 1945 en la conferencia de San Francisco, y la organización nació oficialmente el 24 de octubre de 1945, cuando la ratificaron los cinco miembros permanentes del Consejo de Seguridad y la mayoría de los demás firmantes. Por eso, el 24 de octubre se celebra el Día de las Naciones Unidas.
+b: En las primeras reuniones de la Asamblea General, en enero de 1946, estuvieron representados 51 países, entre ellos la República Dominicana. Hoy la ONU tiene 193 Estados miembros, más dos Estados observadores: la Santa Sede y Palestina.
+d: La ONU sustituyó a la Sociedad de Naciones, creada en 1920 tras la Primera Guerra Mundial, que no logró evitar la Segunda. Su órgano más poderoso es el Consejo de Seguridad, con cinco miembros permanentes con derecho a veto: China, Estados Unidos, Francia, el Reino Unido y Rusia. Para aprobar una resolución hacen falta nueve votos de los quince miembros y que ninguno de los cinco permanentes la vete, lo que a menudo bloquea las decisiones en los grandes conflictos. La organización despliega misiones de paz: los observadores de la ONU están en Oriente Próximo desde 1948, en la misión activa más antigua, y la primera fuerza de paz armada se creó en 1956 para poner fin a la crisis de Suez.
+src: https://en.wikipedia.org/wiki/United_Nations | Wikipedia en inglés | United Nations
+q: ¿Cuántos países miembros tiene la ONU hoy? | 51 ; 193 ; 100 ; 250 | 1 | Empezó con 51 en 1945; además hay dos Estados observadores, la Santa Sede y Palestina.
+
+@c-convenios-ginebra
+cat: conflictos
+type: curiosidad
+sub: Paz y derecho
+level: 1
+claim: hecho
+title: Hasta la guerra tiene reglas: los Convenios de Ginebra
+desc: Protegen a heridos, prisioneros y civiles. Los ratifican 196 países, más que casi cualquier otro tratado.
+b: La idea nació en un campo de batalla. En 1859, el empresario suizo Henry Dunant quedó horrorizado al ver miles de heridos abandonados tras la batalla de Solferino, en Italia. Escribió un libro, «Un recuerdo de Solferino», y en 1863 cofundó el Comité Internacional de la Cruz Roja. Al año siguiente, el 22 de agosto de 1864, se firmó en Ginebra el primer convenio internacional para proteger a los soldados heridos y enfermos en el campo de batalla. En 1901, Dunant compartió el primer Premio Nobel de la Paz.
+b: Los convenios actuales son cuatro y se firmaron el 12 de agosto de 1949, después de la Segunda Guerra Mundial. El primero protege a los militares heridos y enfermos en tierra; el segundo, a los heridos, enfermos y náufragos en el mar; el tercero regula el trato a los prisioneros de guerra, y el cuarto, por primera vez, protege a los civiles en tiempo de guerra.
+d: Más tarde se añadieron tres protocolos: dos en 1977, uno para los conflictos internacionales y otro para las guerras dentro de un país, y un tercero en 2005, que creó el cristal rojo como emblema de protección, junto a la cruz roja y la media luna roja. Los convenios de 1949 los han ratificado 196 países, lo que los convierte en uno de los acuerdos internacionales más aceptados del mundo. En esencia, protegen a quienes no participan en los combates o han dejado de hacerlo: civiles, heridos, enfermos, náufragos, prisioneros y soldados que se han rendido. Atacar a civiles, maltratar a prisioneros o disparar contra hospitales y ambulancias identificadas puede constituir un crimen de guerra.
+src: https://en.wikipedia.org/wiki/Geneva_Conventions | Wikipedia en inglés | Geneva Conventions
+q: ¿A quién protege el cuarto Convenio de Ginebra de 1949? | A los civiles en tiempo de guerra ; Solo a los generales ; A los animales ; A los edificios históricos | 0 | Fue el primero centrado en los civiles; los otros tres protegen a heridos, náufragos y prisioneros.
+
+@c-siria-guerra
+cat: conflictos
+type: curiosidad
+sub: Conflictos actuales
+level: 2
+claim: hecho
+title: La guerra de Siria empezó con protestas en 2011 y acabó con la caída de Asad en 2024
+desc: Más de 13 años de guerra dejaron cientos de miles de muertos y millones de refugiados. Bashar al Asad huyó a Moscú en diciembre de 2024.
+b: En marzo de 2011, al calor de la Primavera Árabe, miles de sirios salieron a la calle contra el Gobierno de Bashar al Asad. La represión de las protestas derivó en una guerra civil en la que intervinieron grupos rebeldes muy distintos, organizaciones yihadistas como el Estado Islámico, fuerzas kurdas y potencias extranjeras como Rusia, Irán, Turquía y Estados Unidos.
+b: El coste fue enorme. El Observatorio Sirio de Derechos Humanos calcula más de 656.000 muertos hasta marzo de 2025, y la oficina de derechos humanos de la ONU contabilizó al menos 306.887 civiles muertos entre 2011 y 2021. Unos 6,6 millones de sirios se refugiaron en el extranjero, más de 3,7 millones de ellos en Turquía, y otros millones se desplazaron dentro del país.
+d: El desenlace llegó de forma sorprendentemente rápida. A finales de 2024, una ofensiva de la oposición avanzó hacia Damasco, y el 8 de diciembre de 2024 Asad huyó a Moscú, donde Rusia le concedió asilo. Ahmed al Sharaa, líder del grupo Hayat Tahrir al Sham, se convirtió en el dirigente del país y en enero de 2025 fue nombrado presidente. Muchas fuentes consideran que la guerra civil terminó en diciembre de 2024, pero la violencia no ha desaparecido: en marzo de 2025 hubo matanzas de civiles alauíes, y en 2025 se produjeron enfrentamientos en la región drusa de Suwayda. El nuevo Gobierno anunció la disolución de varias milicias y su integración en el Ministerio de Defensa. La reconstrucción del país y el regreso de los refugiados siguen siendo enormes desafíos.
+src: https://en.wikipedia.org/wiki/Syrian_civil_war | Wikipedia en inglés | Syrian civil war
+q: ¿Qué ocurrió en Siria el 8 de diciembre de 2024? | Bashar al Asad huyó a Moscú ; Comenzaron las protestas ; Se firmó un tratado con Israel ; Se celebraron elecciones | 0 | Tras más de 13 años de guerra, una ofensiva opositora llegó a Damasco y su régimen se derrumbó.
+
+@c-myanmar-guerra
+cat: conflictos
+type: curiosidad
+sub: Conflictos actuales
+level: 2
+claim: hecho
+title: En Myanmar, un golpe de Estado en 2021 desató una guerra civil que sigue abierta
+desc: Desde 2021 han muerto más de 89.000 personas y millones han tenido que huir. La junta militar ha perdido el control de buena parte del país.
+b: El 1 de febrero de 2021, el ejército de Myanmar, conocido como Tatmadaw, dio un golpe de Estado y derrocó al Gobierno elegido. La represión violenta de las protestas empujó a muchas personas a tomar las armas. En mayo de ese año, el Gobierno de Unidad Nacional, formado por los opositores, creó su brazo armado, las Fuerzas de Defensa del Pueblo, y a la lucha se sumaron grandes organizaciones armadas de minorías étnicas, como el Ejército de Independencia Kachin, el Ejército de Liberación Nacional Karen o el Ejército de Arakán.
+b: El 27 de octubre de 2023, la Alianza de la Hermandad, formada por tres grupos armados, lanzó la llamada Operación 1027 y tomó 57 bases militares en pocos días. Desde entonces, la oposición ha capturado decenas de ciudades.
+d: La ONG ACLED estima entre 89.200 y más de 96.000 muertos hasta comienzos de 2026. A finales de 2024, la ONU contabilizaba unos 3,5 millones de desplazados internos, y en mayo de 2026 unas 299.000 personas habían huido a países vecinos. El conflicto se complicó aún más con el terremoto de 2025, tras el cual la oposición declaró una pausa en sus ofensivas y la junta anunció un alto el fuego, aunque los bombardeos aéreos continuaron. A comienzos de 2026, la junta controlaba solo una parte de los 330 municipios del país, aunque conservaba la mayoría de las grandes ciudades. La guerra sigue abierta.
+src: https://en.wikipedia.org/wiki/Myanmar_civil_war_(2021%E2%80%93present) | Wikipedia en inglés | Myanmar civil war (2021–present)
+q: ¿Qué hecho desencadenó la guerra civil de Myanmar? | El golpe de Estado militar de 2021 ; Un terremoto ; Una invasión china ; Unas elecciones en 2010 | 0 | El ejército derrocó al Gobierno elegido el 1 de febrero de 2021 y la represión llevó a la rebelión armada.
+
+@c-congo-m23
+cat: conflictos
+type: curiosidad
+sub: Conflictos actuales
+level: 2
+claim: hecho
+title: En el este del Congo, la guerra está ligada a los minerales de tu teléfono
+desc: El grupo rebelde M23 controla zonas ricas en coltán. Expertos de la ONU señalan que lo apoya Ruanda, que lo niega.
+b: El M23, o Movimiento 23 de Marzo, es un grupo rebelde que opera en el este de la República Democrática del Congo. Lo formaron antiguos combatientes que se habían integrado en el ejército congoleño tras un acuerdo de paz en 2009. Fue derrotado en 2013, pero volvió a las armas y en marzo de 2022 lanzó una nueva ofensiva. En enero de 2025 tomó Goma, la capital de Kivu del Norte, y en febrero, Bukavu, la de Kivu del Sur. La ONU calcula que casi 3.000 personas murieron solo en la batalla de Goma.
+b: El Congo acusa a Ruanda de armar y organizar al M23, y un informe del grupo de expertos del Consejo de Seguridad de la ONU respaldó esa acusación. Ruanda lo niega, y algunos analistas señalan que el M23 tiene sus propios objetivos.
+d: La guerra está muy ligada a la minería. En abril de 2024, el M23 tomó las minas de coltán de Rubaya; el coltán se usa para fabricar componentes de teléfonos móviles y otros aparatos electrónicos. Según las fuentes, el grupo cobraba impuestos sobre ese comercio y obtenía unos 800.000 dólares al mes, y hay denuncias de que los minerales se sacan de contrabando a través de Ruanda hacia las cadenas de suministro internacionales. El Congo es, además, el mayor productor mundial de cobalto, clave para las baterías. Ha habido intentos de paz: el Congo y Ruanda firmaron un acuerdo en Washington el 27 de junio de 2025, y el Congo y el M23 una declaración de principios en Doha en julio de 2025. Aun así, los combates continuaron, y en diciembre de 2025 el M23 tomó la ciudad de Uvira, con al menos 400 muertos y 200.000 desplazados.
+src: https://en.wikipedia.org/wiki/M23_campaign_(2022%E2%80%93present) | Wikipedia en inglés | M23 campaign (2022–present)
+q: ¿Qué mineral, usado en teléfonos móviles, está en el centro de la guerra del este del Congo? | El coltán ; El oro blanco ; El carbón ; La sal | 0 | El M23 tomó las minas de coltán de Rubaya en 2024; el Congo es también el mayor productor mundial de cobalto.
+
+@c-haiti-crisis
+cat: conflictos
+type: curiosidad
+sub: Conflictos actuales
+level: 2
+claim: hecho
+title: En Haití, las pandillas llegaron a controlar la mayor parte de la capital
+desc: La crisis se agravó tras el asesinato del presidente Jovenel Moïse en 2021. En 2025, la ONU aprobó una nueva fuerza contra las pandillas.
+b: La crisis actual de Haití comenzó en julio de 2018 con protestas por la subida de los combustibles y la indignación por el escándalo Petrocaribe, en el que se acusó al Gobierno de desviar préstamos venezolanos. El 7 de julio de 2021, el presidente Jovenel Moïse fue asesinado en su residencia, y el vacío de poder favoreció a las pandillas armadas, que se financian con secuestros, extorsión y cobros por «protección».
+b: En septiembre de 2023, varias pandillas se unieron en la coalición Viv Ansanm. Según distintas estimaciones, llegaron a controlar hasta el 80 % de Puerto Príncipe en 2023 y 2024; informes policiales de 2026 hablaban de un 75 %. Más de 600.000 personas estaban desplazadas en agosto de 2024, más de la mitad de ellas niños según UNICEF.
+d: La comunidad internacional ha intentado ayudar con resultados limitados. En 2024 llegó una misión multinacional liderada por Kenia, pero nunca alcanzó los 2.500 efectivos prometidos y le faltaron fondos y equipos. El 30 de septiembre de 2025, el Consejo de Seguridad de la ONU aprobó la Resolución 2793, que la sustituyó por una Fuerza de Supresión de Pandillas de hasta 5.500 efectivos; los primeros 400 soldados chadianos llegaron en abril de 2026. En lo político, el Consejo Presidencial de Transición se disolvió el 7 de febrero de 2026 y el primer ministro Alix Didier Fils-Aimé quedó al frente del Gobierno, con la primera vuelta de las elecciones prevista para diciembre de 2026. La crisis afecta directamente a la República Dominicana, que comparte la isla: en 2022 comenzó a construir una valla fronteriza y ha intensificado las repatriaciones de migrantes haitianos.
+src: https://en.wikipedia.org/wiki/Haitian_crisis_(2018%E2%80%93present) | Wikipedia en inglés | Haitian crisis (2018–present)
+q: ¿Qué presidente haitiano fue asesinado en julio de 2021? | Jovenel Moïse ; Jean-Bertrand Aristide ; René Préval ; Michel Martelly | 0 | El vacío de poder posterior favoreció la expansión de las pandillas armadas.

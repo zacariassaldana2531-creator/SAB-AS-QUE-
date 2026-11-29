@@ -1,0 +1,84 @@
+@c-caida-muro-berlin
+cat: conflictos
+type: curiosidad
+sub: Guerra Fría
+level: 1
+claim: hecho
+title: El muro de Berlín cayó por un error en una rueda de prensa
+desc: Dividió la ciudad durante 28 años, de 1961 a 1989. Al menos 140 personas murieron intentando cruzarlo.
+b: El 13 de agosto de 1961, las autoridades de la Alemania Oriental empezaron a cerrar la frontera con Berlín Occidental. Antes de que se levantara el muro, unos 3,5 millones de alemanes del este se habían marchado al oeste. La barrera llegó a rodear Berlín Occidental a lo largo de unos 155 kilómetros, de los que 43 separaban directamente las dos mitades de la ciudad.
+b: Durante sus 28 años de existencia, unas 5.000 personas lograron escapar por encima, por debajo o a través del muro. Muchas otras no lo consiguieron: según las investigaciones del Centro de Historia Contemporánea de Potsdam, al menos 140 personas murieron allí, aunque otras estimaciones van de 136 a más de 200.
+d: Su caída, el 9 de noviembre de 1989, tuvo algo de accidente. En plena ola de protestas en Europa del Este, el portavoz del Gobierno de Alemania Oriental, Günter Schabowski, anunció en una rueda de prensa nuevas normas de viaje. Nadie le había avisado de que debían aplicarse más tarde, y cuando un periodista le preguntó desde cuándo regían, respondió de forma confusa que de inmediato. Esa noche, miles de berlineses se agolparon en los pasos fronterizos y los guardias, desbordados, terminaron abriéndolos. La imagen de la gente subida al muro con martillos dio la vuelta al mundo. Menos de un año después, el 3 de octubre de 1990, Alemania se reunificó. Hoy, algunos tramos del muro se conservan como monumento y memorial.
+src: https://en.wikipedia.org/wiki/Berlin_Wall | Wikipedia en inglés | Berlin Wall
+q: ¿Cuándo cayó el muro de Berlín? | El 9 de noviembre de 1989 ; El 13 de agosto de 1961 ; El 3 de octubre de 1990 ; El 1 de enero de 2000 | 0 | Su caída siguió a un anuncio confuso de Günter Schabowski en una rueda de prensa.
+
+@c-corea-sin-paz
+cat: conflictos
+type: curiosidad
+sub: Guerra Fría
+level: 1
+claim: hecho
+title: La guerra de Corea nunca terminó oficialmente
+desc: En 1953 se firmó un armisticio, no un tratado de paz. Desde entonces, una franja de unos 4 km separa a las dos Coreas.
+b: La guerra de Corea enfrentó, entre 1950 y 1953, a Corea del Norte, apoyada por China y la Unión Soviética, contra Corea del Sur, respaldada por Estados Unidos y una coalición de la ONU. El 27 de julio de 1953 se firmó en Panmunjom un acuerdo de armisticio. Lo firmaron el Mando de las Naciones Unidas, el Ejército Popular de Corea y el Ejército de Voluntarios del Pueblo Chino. Corea del Sur no lo firmó: su presidente, Syngman Rhee, lo rechazó porque no había logrado unificar el país por la fuerza.
+b: Un armisticio es un cese de los combates, no un acuerdo que ponga fin a la guerra y normalice las relaciones. Nunca se firmó un tratado de paz, así que, técnicamente, las dos Coreas siguen en guerra más de 70 años después.
+d: El armisticio creó la Zona Desmilitarizada de Corea, una franja fortificada de unos 4 kilómetros de ancho que cruza la península y separa a los dos países. A pesar de su nombre, es una de las fronteras más vigiladas del mundo. Panmunjom, la aldea donde se firmó el acuerdo, se convirtió en el lugar de reuniones entre ambos lados. La guerra de Corea fue uno de los primeros grandes enfrentamientos «por delegación» de la Guerra Fría: las superpotencias no lucharon directamente entre sí, sino a través de sus aliados. El resultado fue un empate que dejó la frontera casi donde estaba al empezar.
+src: https://en.wikipedia.org/wiki/Korean_Armistice_Agreement | Wikipedia en inglés | Korean Armistice Agreement
+src: https://en.wikipedia.org/wiki/Cold_War | Wikipedia en inglés | Cold War
+q: ¿Por qué se dice que la guerra de Corea nunca terminó? | Porque en 1953 se firmó un armisticio, no un tratado de paz ; Porque sigue habiendo combates diarios ; Porque nadie firmó nada ; Porque terminó en 2020 | 0 | El armisticio detuvo los combates y creó la Zona Desmilitarizada, pero no hubo tratado de paz.
+
+@c-vietnam
+cat: conflictos
+type: curiosidad
+sub: Guerra Fría
+level: 1
+claim: hecho
+title: En la guerra de Vietnam se roció con herbicidas tóxicos una quinta parte de la selva de Vietnam del Sur
+desc: Duró dos décadas, de 1955 a 1975. Murieron entre 970.000 y 3 millones de vietnamitas y más de 58.000 estadounidenses.
+b: La guerra de Vietnam enfrentó a Vietnam del Norte, apoyado por la Unión Soviética y China, con Vietnam del Sur, respaldado por Estados Unidos y otros países anticomunistas. Fue a la vez una guerra civil y un conflicto por delegación de la Guerra Fría. Estados Unidos llegó a tener más de 540.000 soldados en el país en 1969, y murieron más de 58.000 de ellos. Las estimaciones de muertos vietnamitas, entre soldados y civiles, van de 970.000 a 3 millones.
+b: Uno de sus legados más duraderos fue el uso de herbicidas como el agente naranja. Alrededor del 20 % de la selva de Vietnam del Sur fue rociada con productos tóxicos para eliminar la vegetación que ocultaba al enemigo, y eso causó graves problemas de salud.
+d: En enero de 1968, más de 85.000 combatientes comunistas atacaron más de 100 ciudades en la llamada ofensiva del Tet. Militarmente, la mayoría de las posiciones se recuperaron en semanas, pero el ataque aumentó la oposición a la guerra en Estados Unidos. Los Acuerdos de Paz de París, firmados el 27 de enero de 1973, pusieron fin a la participación directa estadounidense, y en marzo de ese año ya no quedaban tropas estadounidenses en el país. Los combates entre el norte y el sur continuaron hasta que Saigón cayó en manos de Vietnam del Norte el 30 de abril de 1975. En 1976, el país se reunificó oficialmente como República Socialista de Vietnam, y Saigón pasó a llamarse Ciudad Ho Chi Minh.
+src: https://en.wikipedia.org/wiki/Vietnam_War | Wikipedia en inglés | Vietnam War
+q: ¿Cuándo terminó la guerra de Vietnam? | Con la caída de Saigón en 1975 ; En 1945 ; En 1953 ; En 1991 | 0 | Saigón cayó el 30 de abril de 1975 y el país se reunificó en 1976.
+
+@c-iran-irak
+cat: conflictos
+type: curiosidad
+sub: Siglo XX
+level: 2
+claim: hecho
+title: La guerra entre Irán e Irak duró ocho años y terminó sin cambiar ninguna frontera
+desc: Entre 1980 y 1988 murieron unas 500.000 personas. Hubo trincheras y armas químicas, y al final todo quedó como al principio.
+b: El 22 de septiembre de 1980, el Irak de Sadam Husein invadió Irán. Sadam quería frenar la expansión de la revolución islámica del ayatolá Jomeini, que podía inspirar a la mayoría chií de Irak, gobernada por un régimen suní. También buscaba dominar el golfo Pérsico y revertir el Acuerdo de Argel de 1975, que había concedido a Irán la orilla oriental del Shatt al Arab, el río que marca parte de la frontera. Pensó que Irán estaba debilitado por las purgas y deserciones tras la revolución de 1979.
+b: Se equivocó. La guerra se estancó en una lucha de trincheras, con tanques enterrados en posiciones fijas, y se prolongó ocho años. Irak usó armas químicas contra las fuerzas iraníes y, desde 1987, también contra objetivos civiles.
+d: Se calcula que la guerra causó alrededor de 500.000 muertes, y se considera la guerra convencional más mortífera librada entre ejércitos regulares de países en desarrollo. Las estimaciones de militares muertos varían mucho: de 200.000 a 600.000 en el lado iraní y de 105.000 a 500.000 en el iraquí. El 20 de agosto de 1988 entró en vigor un alto el fuego negociado por la ONU, después de que Irán aceptara la Resolución 598 del Consejo de Seguridad. El resultado fue el llamado statu quo ante bellum: las fronteras quedaron como estaban antes de la guerra y ninguno de los dos países recibió reparaciones. Ambos salieron con enormes pérdidas económicas. Dos años después, en 1990, Irak invadió Kuwait, lo que desencadenó la guerra del Golfo.
+src: https://en.wikipedia.org/wiki/Iran%E2%80%93Iraq_War | Wikipedia en inglés | Iran–Iraq War
+q: ¿Cómo terminó la guerra entre Irán e Irak (1980-1988)? | Irak conquistó Irán ; Con las fronteras igual que antes de la guerra ; Irán conquistó Irak ; Con la división de Irak | 1 | Tras ocho años y unas 500.000 muertes, se aceptó la Resolución 598 de la ONU y todo quedó como al principio.
+
+@c-genocidio-ruanda
+cat: conflictos
+type: curiosidad
+sub: Siglo XX
+level: 2
+claim: hecho
+title: En 100 días de 1994, cientos de miles de tutsis fueron asesinados en Ruanda
+desc: Fue uno de los genocidios más rápidos de la historia. Una radio llamaba «cucarachas» a las víctimas y alentaba las matanzas.
+b: El 6 de abril de 1994, el avión que llevaba al presidente de Ruanda, Juvénal Habyarimana, fue derribado cuando se aproximaba a la capital, Kigali. Quién lo derribó sigue siendo objeto de disputa, pero su muerte fue el detonante de una matanza planificada. Desde el 7 de abril hasta el 19 de julio de 1994, unos 100 días, extremistas hutus asesinaron a la población tutsi. La mayoría de los estudios estiman entre 500.000 y 662.000 tutsis muertos, además de miles de twas y de hutus moderados u opositores.
+b: La radio tuvo un papel siniestro. La emisora Radio Televisión Libre de las Mil Colinas difundía propaganda contra los tutsis, a los que llamaba «inyenzi», cucarachas, y se ganó el apodo de «Radio Machete».
+d: La comunidad internacional no lo impidió. El comandante de la misión de la ONU, el general canadiense Roméo Dallaire, alertó a la sede de la organización en enero de 1994, pero se le negó permiso para incautar depósitos de armas. Su misión no tenía mandato para intervenir militarmente, Bélgica retiró sus tropas y el propio Dallaire la calificó después de «fracaso»; su principal aporte fue proteger a refugiados, por ejemplo en el estadio Amahoro. El genocidio terminó cuando el Frente Patriótico Ruandés, dirigido por Paul Kagame, derrotó a las fuerzas del Gobierno: tomó Kigali el 4 de julio y Gisenyi el 18 de julio. Después, un tribunal penal internacional de la ONU juzgó a varios responsables. Ruanda recuerda cada año a las víctimas a partir del 7 de abril.
+src: https://en.wikipedia.org/wiki/Rwandan_genocide | Wikipedia en inglés | Rwandan genocide
+q: ¿Cuánto duró aproximadamente el genocidio de Ruanda en 1994? | Unos 100 días ; Diez años ; Una semana ; Un mes | 0 | Fue del 7 de abril al 19 de julio de 1994, y terminó con la victoria del Frente Patriótico Ruandés.
+
+@c-srebrenica
+cat: conflictos
+type: curiosidad
+sub: Siglo XX
+level: 2
+claim: hecho
+title: En Srebrenica, una «zona segura» de la ONU fue escenario de un genocidio en 1995
+desc: Más de 8.000 hombres y niños bosnios musulmanes fueron asesinados en julio de 1995. Dos tribunales internacionales lo calificaron de genocidio.
+b: Durante la guerra de Bosnia, que siguió a la desintegración de Yugoslavia, la ONU declaró la ciudad de Srebrenica «zona segura». Allí se refugiaban miles de bosnios musulmanes, protegidos por un pequeño contingente de cascos azules neerlandeses con armamento ligero. En julio de 1995, las fuerzas serbobosnias del Ejército de la República Srpska, al mando de Ratko Mladić, tomaron la ciudad.
+b: Del 11 al 22 de julio de 1995, en Srebrenica y sus alrededores, más de 8.000 hombres y niños bosnios musulmanes fueron asesinados. Otros 25.000 a 30.000, en su mayoría mujeres y niños, fueron expulsados de la zona. Los cascos azules no pudieron impedir ni la caída de la ciudad ni las matanzas.
+d: La justicia internacional calificó los hechos de genocidio: lo hizo la Sala de Apelaciones del Tribunal Penal Internacional para la ex-Yugoslavia en 2004 y la Corte Internacional de Justicia en 2007. Fue la peor matanza en Europa desde la Segunda Guerra Mundial, y el fracaso de la «zona segura» se convirtió en una lección dolorosa para las misiones de paz de la ONU. En mayo de 2024, la Asamblea General de la ONU declaró el 11 de julio como día anual de reflexión y conmemoración del genocidio de Srebrenica. Cada año siguen identificándose y enterrando restos de víctimas en el memorial de Potočari, cerca de la ciudad.
+src: https://en.wikipedia.org/wiki/Srebrenica_massacre | Wikipedia en inglés | Srebrenica massacre
+q: ¿Qué fecha declaró la ONU en 2024 como día de conmemoración del genocidio de Srebrenica? | El 11 de julio ; El 1 de mayo ; El 25 de diciembre ; El 9 de noviembre | 0 | Las matanzas comenzaron el 11 de julio de 1995; dos tribunales internacionales las calificaron de genocidio.

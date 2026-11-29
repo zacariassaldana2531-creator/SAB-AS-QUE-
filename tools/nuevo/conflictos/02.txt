@@ -1,0 +1,84 @@
+@c-sarajevo-giro
+cat: conflictos
+type: curiosidad
+sub: Guerras mundiales
+level: 1
+claim: hecho
+title: Un giro equivocado del chófer facilitó el atentado que desencadenó la Primera Guerra Mundial
+desc: Esa misma mañana, el archiduque había sobrevivido a una bomba. Horas después, su coche se detuvo justo delante del joven que lo mató.
+b: El 28 de junio de 1914, el archiduque Francisco Fernando, heredero del trono de Austria-Hungría, visitaba Sarajevo con su esposa, Sofía. Hacia las 10:10 de la mañana, Nedeljko Čabrinović, uno de los conspiradores, lanzó una bomba contra su coche descapotable. El artefacto rebotó en la capota plegada y estalló bajo el vehículo siguiente, hiriendo a entre 16 y 20 personas. Čabrinović intentó suicidarse con una cápsula de cianuro y saltando al río Miljacka, pero sobrevivió: el veneno estaba viejo y el río era poco profundo.
+b: Tras la recepción en el ayuntamiento, se decidió cambiar la ruta para evitar el centro, pero nadie avisó a los conductores. Al llegar al Puente Latino, el chófer del archiduque, Leopold Lojka, giró a la derecha siguiendo a los coches de delante. Cuando el gobernador Potiorek le gritó que se detuviera, el motor se caló muy cerca de donde estaba Gavrilo Princip, que disparó a quemarropa contra el archiduque y su esposa.
+d: Princip pertenecía a la Joven Bosnia, un movimiento que buscaba acabar con el dominio austrohúngaro, y el grupo recibió armas de la Mano Negra, una sociedad secreta nacionalista serbia: uno de sus miembros, Vojislav Tankosić, les entregó las bombas y las pistolas. Princip fue declarado culpable de asesinato y alta traición, pero como el tribunal concluyó que tenía menos de 20 años, no podía ser condenado a muerte según la ley austrohúngara y recibió la pena máxima para su edad: 20 años de prisión. El atentado desató la crisis de julio: Austria-Hungría envió un ultimátum a Serbia el 23 de julio, le declaró la guerra el 28 de julio y la movilización rusa arrastró a las demás potencias a la Primera Guerra Mundial.
+src: https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand | Wikipedia en inglés | Assassination of Archduke Franz Ferdinand
+q: ¿Por qué no condenaron a muerte a Gavrilo Princip? | Porque huyó del país ; Porque tenía menos de 20 años ; Porque lo indultó el emperador ; Porque era extranjero | 1 | La ley austrohúngara no permitía ejecutar a menores de 20 años; recibió 20 años de cárcel.
+
+@c-tregua-navidad
+cat: conflictos
+type: curiosidad
+sub: Guerras mundiales
+level: 1
+claim: hecho
+title: En la Navidad de 1914, soldados enemigos dejaron de luchar y cantaron juntos
+desc: Unos 100.000 soldados británicos y alemanes participaron en treguas espontáneas. Se intercambiaron comida, enterraron a sus muertos y, en algunos lugares, jugaron al fútbol.
+b: En diciembre de 1914, cinco meses después del comienzo de la Primera Guerra Mundial, ocurrió algo que los mandos no habían previsto. En Nochebuena y el día de Navidad, en varios puntos del frente occidental, los soldados alemanes pusieron velas en sus trincheras y en árboles y cantaron villancicos. Los británicos respondieron con los suyos. Poco después, hombres de ambos bandos salieron a la tierra de nadie para darse la mano.
+b: Se calcula que participaron unos 100.000 soldados británicos y alemanes. Intercambiaron comida, tabaco, alcohol y recuerdos como botones y gorras; la artillería calló, se recuperaron y enterraron los cuerpos de los caídos y hubo servicios religiosos conjuntos. En algunos sectores la tregua duró hasta el día de Año Nuevo.
+d: ¿Hubo partidos de fútbol? Es la parte más discutida. Los historiadores Malcolm Brown y Shirley Seaton concluyeron en 1984 que los partidos organizados probablemente no llegaron a celebrarse por el estado del terreno, y que muchos relatos eran rumores o simples peloteos improvisados. En 2011, el investigador Mike Dash encontró pruebas de que se jugó al fútbol en al menos tres o cuatro lugares. A los mandos no les gustó nada. El general británico Horace Smith-Dorrien prohibió la comunicación amistosa con el enemigo, y una orden alemana del 29 de diciembre de 1914 advirtió de que acercarse al enemigo se castigaría como traición. El papa Benedicto XV había pedido una tregua oficial, pero ambos bandos la rechazaron. En las Navidades siguientes, los comandantes ordenaron ataques y bombardeos para impedir que se repitiera, y apenas hubo algunas treguas breves.
+src: https://en.wikipedia.org/wiki/Christmas_truce | Wikipedia en inglés | Christmas truce
+q: ¿Qué ocurrió en la Navidad de 1914 en el frente occidental? | Una gran ofensiva ; Treguas espontáneas entre soldados enemigos ; El final de la guerra ; Un terremoto | 1 | Unos 100.000 soldados británicos y alemanes cantaron, intercambiaron regalos y enterraron a sus muertos.
+
+@c-dia-d
+cat: conflictos
+type: curiosidad
+sub: Guerras mundiales
+level: 1
+claim: hecho
+title: El Día D, más de 150.000 soldados cruzaron el canal de la Mancha en un solo día
+desc: El 6 de junio de 1944, casi 7.000 barcos y más de 9.500 aviones apoyaron el desembarco en cinco playas de Normandía.
+b: El 6 de junio de 1944, los Aliados lanzaron la mayor invasión anfibia de la historia en la costa de Normandía, en Francia. Según la estimación de la historia oficial británica, ese día desembarcaron 156.115 soldados. La flota estaba formada por 6.939 embarcaciones, y sobre Normandía volaron 9.543 aviones aliados. La operación anfibia se llamó Neptuno y era la primera fase de la Operación Overlord, la invasión de Europa occidental.
+b: Las tropas llegaron a cinco playas con nombres en clave: Utah y Omaha, asignadas a los estadounidenses; Gold y Sword, a los británicos, y Juno, a los canadienses. Las bajas aliadas de ese día fueron al menos 10.000, con 4.414 muertos confirmados.
+d: Una parte clave del éxito fue un gigantesco engaño. Con la Operación Fortaleza, los Aliados hicieron creer a los alemanes que el ataque principal llegaría por otro sitio. Una parte del plan usó tráfico de radio falso para sugerir una invasión de Noruega. La otra creó un grupo de ejércitos ficticio bajo el mando del general estadounidense George S. Patton, para que los alemanes esperaran el golpe en Calais, el punto donde el canal es más estrecho. El desembarco abrió un frente en el oeste de Europa que, junto con el avance soviético por el este, llevó a la rendición de Alemania menos de un año después, el 8 de mayo de 1945. La expresión «Día D» es un término militar que se usa para designar el día en que empieza una operación.
+src: https://en.wikipedia.org/wiki/Normandy_landings | Wikipedia en inglés | Normandy landings
+q: ¿En qué región desembarcaron los Aliados el Día D? | Normandía ; Sicilia ; Noruega ; Calais | 0 | Fue el 6 de junio de 1944; un engaño hizo creer a los alemanes que el ataque sería en Calais.
+
+@c-hiroshima-nagasaki
+cat: conflictos
+type: curiosidad
+sub: Guerras mundiales
+level: 1
+claim: hecho
+title: Hiroshima y Nagasaki: los únicos ataques nucleares contra ciudades
+desc: En agosto de 1945, dos bombas mataron a entre 150.000 y 246.000 personas antes de que terminara ese año.
+b: El 6 de agosto de 1945, el bombardero estadounidense B-29 Enola Gay, pilotado por Paul Tibbets, lanzó sobre la ciudad japonesa de Hiroshima una bomba atómica llamada Little Boy. Tres días después, el 9 de agosto, otro B-29, el Bockscar, lanzó la bomba Fat Man sobre Nagasaki. Son los dos únicos ataques con armas nucleares contra ciudades de la historia.
+b: Se estima que, hasta finales de 1945, murieron entre 90.000 y 166.000 personas en Hiroshima y entre 60.000 y 80.000 en Nagasaki: entre 150.000 y 246.000 en total. Muchas murieron en el instante; otras, en los días y meses siguientes, por las quemaduras, las heridas y la radiación.
+d: El emperador Hirohito grabó el anuncio de la rendición de Japón el 14 de agosto, y se emitió por radio al pueblo japonés el 15 de agosto de 1945. Los supervivientes de las bombas se llaman «hibakusha». El Gobierno japonés ha reconocido como tales a unas 650.000 personas, y a 31 de marzo de 2026 seguían vivas 91.105, la mayoría en Japón. Muchos han dedicado su vida a contar lo que vivieron para que no vuelva a ocurrir: en 2024, la organización de supervivientes Nihon Hidankyo recibió el Premio Nobel de la Paz por sus esfuerzos para lograr un mundo libre de armas nucleares. Si las bombas eran necesarias para acabar la guerra sigue siendo uno de los grandes debates de la historia del siglo XX.
+src: https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki | Wikipedia en inglés | Atomic bombings of Hiroshima and Nagasaki
+src: https://www.nobelprize.org/prizes/peace/2024/summary/ | The Nobel Prize | The Nobel Peace Prize 2024
+q: ¿Cómo se llama a los supervivientes de las bombas de Hiroshima y Nagasaki? | Samuráis ; Hibakusha ; Kamikazes ; Ronin | 1 | Japón ha reconocido a unas 650.000; en 2026 vivían algo más de 91.000.
+
+@c-crisis-misiles
+cat: conflictos
+type: curiosidad
+sub: Guerra Fría
+level: 1
+claim: hecho
+title: Durante la crisis de los misiles, un oficial soviético evitó el lanzamiento de un torpedo nuclear
+desc: En octubre de 1962, el mundo vivió 13 días al borde de una guerra nuclear. Lo que pasó en un submarino se supo 40 años después.
+b: El 14 de octubre de 1962, un avión espía estadounidense U-2 fotografió en Cuba bases para misiles nucleares soviéticos. Los analistas lo confirmaron al día siguiente, y del 16 al 28 de octubre se vivió la crisis más peligrosa de la Guerra Fría. El 22 de octubre, el presidente John F. Kennedy ordenó un bloqueo naval de la isla, al que llamó «cuarentena» para evitar las implicaciones legales de un estado de guerra.
+b: En medio de la tensión, buques estadounidenses lanzaron cargas de profundidad cerca del submarino soviético B-59, que llevaba un torpedo con carga nuclear. Su capitán, Valentín Savitski, propuso dispararlo. Pero Vasili Arjípov, el jefe de la flotilla que iba a bordo, se negó a dar su consentimiento, y el torpedo no se lanzó. Estos hechos no se hicieron públicos hasta 2002.
+d: La crisis terminó cuando el líder soviético Nikita Jruschov aceptó retirar los misiles de Cuba bajo verificación de la ONU. A cambio, Estados Unidos se comprometió públicamente a no invadir la isla y, en secreto, aceptó retirar sus misiles Júpiter de Turquía. La experiencia demostró lo peligroso que era que las dos superpotencias no pudieran hablar directamente en una emergencia, y de ahí nació la línea directa entre Moscú y Washington, el famoso «teléfono rojo», que en realidad nunca fue un teléfono rojo, sino un enlace de teletipo y, más tarde, de otros sistemas de comunicación. La crisis sigue considerándose el momento en que el mundo estuvo más cerca de una guerra nuclear.
+src: https://en.wikipedia.org/wiki/Cuban_Missile_Crisis | Wikipedia en inglés | Cuban Missile Crisis
+q: ¿Cuántos días duró la crisis de los misiles de Cuba? | 13 ; 100 ; 2 ; 365 | 0 | Fue del 16 al 28 de octubre de 1962.
+
+@c-petrov
+cat: conflictos
+type: curiosidad
+sub: Guerra Fría
+level: 2
+claim: hecho
+title: En 1983, un oficial soviético desconfió de una alerta de ataque nuclear… y acertó
+desc: Los satélites indicaban que Estados Unidos había lanzado cinco misiles. Stanislav Petrov decidió que era una falsa alarma.
+b: Poco después de la medianoche del 26 de septiembre de 1983, el teniente coronel Stanislav Petrov estaba de guardia en el búnker Serpujov-15, cerca de Moscú, el centro de mando de los satélites soviéticos de alerta temprana. De pronto, el sistema informó de que un misil balístico intercontinental se dirigía hacia la Unión Soviética desde Estados Unidos. Después aparecieron cuatro más: cinco en total.
+b: Petrov razonó que un primer ataque estadounidense de verdad incluiría cientos de lanzamientos a la vez, no cinco. Además, sabía que la fiabilidad del sistema se había puesto en duda antes, y los radares de tierra no confirmaban nada, ni siquiera después de varios minutos. Lo informó como una falsa alarma.
+d: Tenía razón. La causa fue una rara alineación de la luz del Sol sobre nubes a gran altura con las órbitas de los satélites, y el error se corrigió más tarde cruzando los datos con un satélite geoestacionario. El momento era especialmente tenso: ese mismo mes, la Unión Soviética había derribado un avión de pasajeros surcoreano, y las relaciones entre las superpotencias estaban en uno de sus peores momentos. Al principio, el general Yuri Votintsev elogió a Petrov y le prometió una recompensa, pero nunca la recibió. En cambio, fue reprendido por cuestiones de papeleo, trasladado a un puesto menos importante y se jubiló anticipadamente. El incidente se mantuvo en secreto durante años. Petrov murió en 2017, a los 77 años.
+src: https://en.wikipedia.org/wiki/1983_Soviet_nuclear_false_alarm_incident | Wikipedia en inglés | 1983 Soviet nuclear false alarm incident
+q: ¿Por qué Stanislav Petrov pensó que la alerta de 1983 era falsa? | Porque el sistema mostraba solo cinco misiles ; Porque estaba de vacaciones ; Porque llovía ; Porque se lo dijo Estados Unidos | 0 | Razonó que un ataque real incluiría cientos de lanzamientos; la causa fue un reflejo del Sol en las nubes.

@@ -1,0 +1,71 @@
+@c-guerra-restauracion
+cat: conflictos
+type: curiosidad
+sub: América Latina y el Caribe
+level: 1
+claim: hecho
+title: La República Dominicana tuvo que recuperar su independencia de España en 1865
+desc: En 1861, Pedro Santana devolvió el país a España. La Guerra de la Restauración, iniciada con el Grito de Capotillo, lo hizo libre de nuevo.
+b: Solo 17 años después de independizarse de Haití, la República Dominicana volvió a ser una colonia. En 1861, el presidente Pedro Santana pidió a España que recuperara el país, y la anexión se anunció el 18 de marzo de ese año, con el propio Santana como gobernador general. El descontento creció rápido: la población se quejaba de la obligación de entregar animales de carga, de los conflictos culturales, del aumento de los aranceles, del monopolio del tabaco y de los rumores de que volvería la esclavitud.
+b: El 16 de agosto de 1863, Santiago Rodríguez encabezó un ataque en Capotillo, cerca de Dajabón, y alzó la bandera dominicana. Es el llamado Grito de Capotillo, que dio inicio a la Guerra de la Restauración. Entre sus líderes destacaron Gregorio Luperón, José Antonio Salcedo, que presidió el Gobierno rebelde, y Gaspar Polanco.
+d: Las enfermedades, sobre todo la fiebre amarilla, fueron el peor enemigo de las tropas españolas y causaron la mayoría de sus bajas, aunque las cifras varían mucho según la fuente. Las Cortes españolas decidieron no seguir pagando una guerra costosa por un territorio que no consideraban imprescindible, más aún cuando Estados Unidos, recién terminada su guerra civil, podía intervenir. La reina Isabel II firmó la anulación de la anexión el 3 de marzo de 1865, y el 15 de julio de ese año ya no quedaban tropas españolas en la isla. La victoria reforzó el orgullo nacional dominicano y mostró a los independentistas de Cuba y Puerto Rico que España podía ser derrotada. Desde entonces, el 16 de agosto es fiesta nacional en la República Dominicana: el Día de la Restauración.
+src: https://en.wikipedia.org/wiki/Dominican_Restoration_War | Wikipedia en inglés | Dominican Restoration War
+q: ¿Con qué hecho comenzó la Guerra de la Restauración dominicana? | El Grito de Capotillo ; El Trabucazo ; La batalla de Solferino ; El desembarco de Colón | 0 | Fue el 16 de agosto de 1863, hoy fiesta nacional.
+
+@c-guerra-civil-1965
+cat: conflictos
+type: curiosidad
+sub: América Latina y el Caribe
+level: 2
+claim: hecho
+title: En 1965, una guerra civil en Santo Domingo terminó con tropas extranjeras en la ciudad
+desc: Los constitucionalistas de Francisco Caamaño querían restituir a Juan Bosch. Estados Unidos desembarcó unos 19.000 soldados.
+b: En septiembre de 1963, un golpe militar derrocó a Juan Bosch, el primer presidente elegido democráticamente en la República Dominicana tras la dictadura de Trujillo. Sus opositores militares y empresariales habían difundido rumores de que era comunista. El 24 de abril de 1965, partidarios de Bosch se alzaron en Santo Domingo contra el Gobierno de Donald Reid Cabral, instalado por los militares. Comenzó así una guerra civil entre los constitucionalistas, dirigidos por el coronel Francisco Caamaño, y las fuerzas leales al Gobierno, al mando de Elías Wessin y Wessin.
+b: A finales de abril, Estados Unidos intervino. Sus tropas desembarcaron y llegaron a sumar unos 19.400 efectivos entre marines y paracaidistas. Poco después, la Organización de Estados Americanos creó una Fuerza Interamericana de Paz con unos 1.750 soldados de Brasil, Paraguay, Nicaragua, Costa Rica, El Salvador y Honduras.
+d: Los combates causaron cientos de muertos en ambos bandos, además de un número desconocido de civiles armados; Estados Unidos tuvo 47 muertos. El 31 de agosto de 1965 entró en vigor un alto el fuego, y el 3 de septiembre se formó un Gobierno provisional, bajo la supervisión de la OEA. En las elecciones del 1 de julio de 1966, Joaquín Balaguer derrotó a Juan Bosch con un discurso de reconciliación, y las últimas tropas de la fuerza de paz se retiraron el 21 de septiembre de 1966. Francisco Caamaño es recordado en la República Dominicana como héroe de la lucha constitucionalista. La intervención sigue siendo un tema de debate histórico y político, tanto en el país como en Estados Unidos.
+src: https://en.wikipedia.org/wiki/Dominican_Civil_War | Wikipedia en inglés | Dominican Civil War
+q: ¿Quién dirigió a los constitucionalistas en la guerra civil dominicana de 1965? | Francisco Caamaño ; Pedro Santana ; Gregorio Luperón ; Rafael Trujillo | 0 | Querían restituir al presidente Juan Bosch, derrocado en 1963.
+
+@c-guerra-chaco
+cat: conflictos
+type: curiosidad
+sub: América Latina y el Caribe
+level: 2
+claim: hecho
+title: La guerra del Chaco se llamó «la guerra de la sed»
+desc: Entre 1932 y 1935, Bolivia y Paraguay lucharon por una región semiárida que se creía rica en petróleo. Miles de soldados murieron de sed y enfermedades.
+b: Del 9 de septiembre de 1932 al 12 de junio de 1935, Bolivia y Paraguay se enfrentaron por el control del Chaco Boreal, el norte de la región del Gran Chaco. Ambos países habían quedado sin salida al mar tras perder territorios en guerras anteriores, y Bolivia buscaba un acceso a los ríos que llevan al Atlántico. Además, los hallazgos de petróleo en las estribaciones de los Andes hacían pensar que la zona escondía riqueza, y había compañías petroleras rivales interesadas, aunque los historiadores discuten cuánto pesaron en la guerra.
+b: El terreno era seco y caluroso, y el agua escaseaba. Por eso se la conoce como «la guerra de la sed». Miles de soldados murieron sin combatir, de sed o de enfermedades, sobre todo entre las tropas bolivianas, en su mayoría reclutas del altiplano poco acostumbrados al calor de las tierras bajas.
+d: Fue la guerra más sangrienta de América del Sur en el siglo XX. Las estimaciones varían, pero rondan los 36.000 muertos paraguayos y entre 56.000 y 65.000 bolivianos: alrededor del 2 % de la población de Bolivia y el 3 % de la de Paraguay. Ganó Paraguay. El tratado de paz firmado en Buenos Aires en 1938 le dio unas tres cuartas partes del territorio en disputa, y Bolivia obtuvo derechos de navegación por los ríos Paraguay y Paraná. Curiosamente, la frontera no quedó cerrada del todo hasta el 28 de abril de 2009, cuando ambos países firmaron en Buenos Aires el documento que la demarcaba definitivamente.
+src: https://en.wikipedia.org/wiki/Chaco_War | Wikipedia en inglés | Chaco War
+q: ¿Por qué se llamó a la guerra del Chaco «la guerra de la sed»? | Porque se libró en una región seca donde escaseaba el agua ; Porque se luchó por un lago ; Porque duró un día ; Porque se prohibió beber | 0 | Miles de soldados murieron de sed y enfermedades, sobre todo bolivianos llegados del altiplano.
+
+@m-guerra-futbol
+cat: conflictos
+type: mito
+verdict: falso
+sub: Mitos de la guerra
+level: 2
+claim: hecho
+title: «La guerra del fútbol fue por un partido de fútbol»
+desc: Falso. El partido de 1969 entre El Salvador y Honduras fue la chispa, pero las causas reales eran la tierra y la migración.
+b: En julio de 1969, El Salvador y Honduras se enfrentaron en una guerra que duró unas 100 horas, del 14 al 18 de julio, hasta que la Organización de Estados Americanos logró un alto el fuego. Se la conoce como la guerra del fútbol porque estalló poco después de una serie de partidos de clasificación para el Mundial de 1970, disputados en junio de 1969, que provocaron disturbios en las dos capitales. Pero el partido no fue la causa.
+b: Las raíces eran mucho más profundas. El Salvador estaba superpoblado y la tierra se concentraba en pocas manos, por lo que muchos salvadoreños habían emigrado a Honduras. La reforma agraria hondureña de 1962, aplicada desde 1967, les quitó tierras a muchos de esos colonos y migrantes, y Honduras expulsó a numerosos salvadoreños. El Salvador rompió relaciones el 26 de junio de 1969.
+d: Las cifras oficiales hablaron de 107 muertos salvadoreños y 99 hondureños, pero son discutidas: otras estimaciones llegan a 400 e incluso a 1.500, en su mayoría civiles. Entre 60.000 y 130.000 salvadoreños fueron desplazados. Las consecuencias duraron años: el comercio entre ambos países se cortó, el Mercado Común Centroamericano se debilitó y el regreso de los migrantes aumentó las tensiones sociales que contribuyeron a la guerra civil salvadoreña, una década después. Los dos países firmaron la paz en Lima el 30 de octubre de 1980, y en 1992 la Corte Internacional de Justicia entregó a Honduras la mayor parte del territorio en disputa, una decisión que El Salvador aceptó en 1999.
+src: https://en.wikipedia.org/wiki/Football_War | Wikipedia en inglés | Football War
+q: ¿Cuál fue la causa principal de la «guerra del fútbol» de 1969? | Las tensiones por la tierra y la migración entre El Salvador y Honduras ; Un penalti mal pitado ; Un trofeo robado ; Una apuesta | 0 | Los partidos de clasificación al Mundial solo fueron la chispa.
+
+@m-guerras-religion
+cat: conflictos
+type: mito
+verdict: falso
+sub: Mitos de la guerra
+level: 2
+claim: hecho
+title: «La mayoría de las guerras de la historia han sido por religión»
+desc: Falso. Las enciclopedias de guerras clasifican como religiosas alrededor del 7 % de los conflictos.
+b: Es una afirmación muy repetida: la religión sería la principal causa de las guerras. Los datos no la respaldan. La «Encyclopedia of Wars», de Charles Phillips y Alan Axelrod, recoge 1.763 guerras, de las cuales clasifica 121 como «religiosas», alrededor del 6,9 %. Otra obra de referencia, la «Encyclopedia of War» de Gordon Martel, etiqueta como religiosas cerca del 6 % de las guerras que incluye.
+b: El politólogo Kalevi Holsti estudió las causas principales de las guerras desde 1648. Según su análisis, la protección de correligionarios fue la causa principal de alrededor del 14 % de las guerras entre 1648 y 1714, porcentaje que fue bajando hasta el 0 % en los periodos de 1918 a 1941 y de 1945 a 1989.
+d: Eso no significa que la religión no haya tenido peso en la historia de la guerra. Ha habido conflictos claramente religiosos, como las guerras de religión europeas de los siglos XVI y XVII, y en muchos otros la religión se mezcla con la identidad étnica, la política o el territorio; Holsti encontró, por ejemplo, que la unificación étnica o religiosa fue causa principal del 17 % de las guerras entre 1918 y 1941. Las causas más frecuentes, sin embargo, han sido el territorio, el poder, los recursos y la seguridad. El historiador Andrew Holt señaló en 2022 que los historiadores no han aceptado la idea de que la religión cause guerras con frecuencia, porque ningún estudio cuantitativo la respalda. La cifra de «123 guerras religiosas» que circula en internet procede de comentaristas; la enciclopedia en realidad cuenta 121.
+src: https://en.wikipedia.org/wiki/Religious_war | Wikipedia en inglés | Religious war
+q: Según la «Encyclopedia of Wars», ¿qué porcentaje de las guerras fueron religiosas? | Alrededor del 7 % ; Alrededor del 90 % ; La mitad ; Ninguna | 0 | Clasifica 121 de 1.763 guerras como religiosas; las causas más comunes son el territorio, el poder y los recursos.
