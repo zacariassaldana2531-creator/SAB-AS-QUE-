@@ -1,0 +1,139 @@
+@c-fobos-caera
+cat: universo
+type: curiosidad
+sub: Lunas
+level: 1
+claim: hecho
+title: Una luna de Marte se acerca lentamente al planeta y acabará destruida
+desc: Fobos da tres vueltas a Marte cada día marciano y se acerca unos 2 metros por siglo. En 30 a 50 millones de años se romperá.
+b: Fobos es la mayor de las dos pequeñas lunas de Marte. La descubrió el astrónomo estadounidense Asaph Hall el 18 de agosto de 1877, y su nombre procede del dios griego del miedo y el pánico. Su rasgo más visible es Stickney, un cráter de 9 kilómetros que ocupa una parte considerable de su superficie.
+b: Fobos gira muy cerca de Marte y muy rápido: da una vuelta completa en 7 horas y 39 minutos, de modo que, visto desde Marte, sale dos veces por el horizonte en un solo día marciano. Pero su órbita no es estable: por efecto de las mareas, se acerca al planeta unos 2 metros por siglo, en una espiral lenta pero constante, que la acerca cada vez más al planeta.
+d: El final de Fobos está escrito. Dentro de unos 30 a 50 millones de años, las fuerzas de marea de Marte la despedazarán. Sus restos podrían formar un anillo alrededor del planeta, como los de Saturno, o caer sobre su superficie. Para estudiar esta luna de cerca, Japón prepara la misión MMX, que pretende recoger muestras de Fobos y traerlas a la Tierra hacia 2031.
+src: https://en.wikipedia.org/wiki/Phobos_(moon) | Wikipedia en inglés | Phobos (moon)
+q: ¿Qué le ocurrirá a Fobos, luna de Marte, dentro de unos 30 a 50 millones de años? | Las mareas de Marte la despedazarán ; Se alejará al espacio ; Se convertirá en planeta ; Chocará con la Tierra | 0 | Se acerca a Marte unos 2 metros por siglo.
+
+@c-shoemaker-levy-9
+cat: universo
+type: curiosidad
+sub: Cometas
+level: 1
+claim: hecho
+title: En 1994 la humanidad vio por primera vez un cometa estrellarse contra un planeta
+desc: El cometa Shoemaker-Levy 9 se partió en 21 trozos que chocaron contra Júpiter. Dejaron marcas casi del tamaño de la Tierra.
+b: En marzo de 1993, Carolyn y Eugene Shoemaker y David Levy descubrieron desde el observatorio de Palomar un cometa muy extraño: estaba partido en pedazos, como un collar de perlas. La gravedad de Júpiter lo había destrozado durante un acercamiento en julio de 1992, y los fragmentos se contaron después en 21.
+b: Los cálculos mostraron que los fragmentos iban a chocar contra Júpiter. Entre el 16 y el 22 de julio de 1994, fueron cayendo uno tras otro sobre el hemisferio sur del planeta, ante la mirada de telescopios de todo el mundo. Fue un acontecimiento histórico: la primera vez que se observó directamente un choque entre dos objetos del sistema solar.
+d: Los impactos fueron colosales. Las marcas oscuras que dejaron en la atmósfera de Júpiter alcanzaron unos 12.000 kilómetros, casi el diámetro de la Tierra, y se veían más que la Gran Mancha Roja. Solo el impacto del fragmento G, el 18 de julio, liberó una energía estimada en unos 6 millones de megatones. El acontecimiento sirvió para estudiar la atmósfera de Júpiter y mostró que los choques cósmicos no son cosa del pasado.
+src: https://en.wikipedia.org/wiki/Comet_Shoemaker%E2%80%93Levy_9 | Wikipedia en inglés | Comet Shoemaker–Levy 9
+q: ¿Contra qué planeta chocó el cometa Shoemaker-Levy 9 en 1994? | Júpiter ; Marte ; Saturno ; La Tierra | 0 | Fue el primer choque entre dos objetos del sistema solar observado directamente.
+
+@c-disco-oro-voyager
+cat: universo
+type: curiosidad
+sub: Exploración espacial
+level: 1
+claim: hecho
+title: Las sondas Voyager llevan un disco de oro con saludos en 55 idiomas y música de Chuck Berry
+desc: Es un mensaje para posibles civilizaciones extraterrestres. Lo eligió un comité dirigido por Carl Sagan. Los Beatles no pudieron incluirse.
+b: En 1977 despegaron las sondas Voyager 1 y Voyager 2. Cada una lleva un disco de oro idéntico, una especie de mensaje en una botella lanzado al océano cósmico, por si algún día lo encontrara una civilización extraterrestre. Su contenido lo eligió un comité designado por la NASA y presidido por el astrónomo Carl Sagan.
+b: El disco contiene 116 imágenes codificadas sobre la ciencia, la naturaleza y la vida humana. En su parte de audio hay saludos en 55 idiomas, sonidos naturales como el canto de las ballenas y música de muchas culturas, entre ellas «Johnny B. Goode», de Chuck Berry. Incluye incluso una hora de ondas cerebrales de la escritora Ann Druyan, comprimidas en aproximadamente un minuto.
+d: La cubierta trae instrucciones grabadas para reproducirlo: debe girar a 16⅔ revoluciones por minuto y empezar desde el borde exterior. Cada cara dura unos 53 o 54 minutos. La cubierta incluye además una pequeña muestra de uranio-238, que permitiría calcular la edad del disco a quien lo encontrara. Hubo una ausencia notable: la canción «Here Comes the Sun», de los Beatles, no se incluyó porque la discográfica no concedió la licencia. Los discos son un retrato de la humanidad enviado a las estrellas.
+src: https://en.wikipedia.org/wiki/Voyager_Golden_Record | Wikipedia en inglés | Voyager Golden Record
+q: ¿Qué contiene el disco de oro de las sondas Voyager? | Imágenes, saludos en 55 idiomas y música ; Planos de la Tierra en 3D ; Semillas de plantas ; El ADN de un astronauta | 0 | Lo eligió un comité presidido por Carl Sagan.
+
+@c-rayos-cosmicos
+cat: universo
+type: curiosidad
+sub: Física del espacio
+level: 2
+claim: hecho
+title: Los rayos cósmicos se descubrieron subiendo en globo a 5.300 metros
+desc: En 1912, Victor Hess comprobó que la radiación aumentaba con la altura. En 1991 se detectó una partícula con la energía de una pelota de béisbol lanzada.
+b: A comienzos del siglo XX, los físicos sabían que el aire tenía una pequeña radiación y pensaban que venía de las rocas del suelo. Si era así, al subir debía disminuir. En 1912, el físico austriaco Victor Hess lo comprobó de la forma más directa: subió en globo hasta unos 5.300 metros de altura con sus instrumentos.
+b: Descubrió justo lo contrario: a esa altura, la radiación era aproximadamente el doble que en el suelo. La conclusión era sorprendente: la radiación venía de arriba, del espacio. Así se descubrieron los rayos cósmicos, y por ello Hess recibió el Premio Nobel de Física en 1936.
+d: Los rayos cósmicos son, en realidad, partículas que llegan del espacio a velocidades altísimas: alrededor del 90 % son protones, un 9 % son núcleos de helio y el resto, núcleos más pesados. La mayoría procede de fuera del sistema solar, y se cree que buena parte se origina en explosiones de supernovas, aunque esa idea todavía necesita más pruebas. Algunas tienen energías asombrosas: en 1991 se detectó una partícula, apodada «Oh-My-God», con una energía comparable a la de una pelota de béisbol lanzada a unos 90 kilómetros por hora, concentrada en una sola partícula subatómica. Los rayos cósmicos son uno de los grandes obstáculos para los viajes tripulados a otros planetas, porque fuera de la protección de la Tierra suponen una dosis de radiación importante para los astronautas.
+src: https://en.wikipedia.org/wiki/Cosmic_ray | Wikipedia en inglés | Cosmic ray
+q: ¿Cómo descubrió Victor Hess los rayos cósmicos en 1912? | Midiendo la radiación en un vuelo en globo ; Con un telescopio ; Excavando una mina ; En el fondo del mar | 0 | La radiación aumentaba con la altura: venía del espacio.
+
+@c-gaia-mapa
+cat: universo
+type: curiosidad
+sub: Galaxias
+level: 2
+claim: hecho
+title: Un telescopio europeo hizo el mapa en tres dimensiones más detallado de nuestra galaxia
+desc: La misión Gaia funcionó de 2013 a 2025. Descubrió que la Vía Láctea se tragó otra galaxia hace unos 10.000 millones de años.
+b: La misión Gaia, de la Agencia Espacial Europea, despegó el 19 de diciembre de 2013 y en enero de 2014 llegó a su posición de trabajo, cerca del punto de Lagrange L2, a 1,5 millones de kilómetros de la Tierra. Su objetivo era medir con enorme precisión la posición, la distancia y el movimiento de las estrellas para construir un mapa tridimensional de nuestra galaxia.
+b: Estaba diseñada para cartografiar alrededor de mil millones de objetos, la mayoría estrellas de la Vía Láctea. Sus datos se publicaron en varias entregas; la tercera, de junio de 2022, fue una de las más completas. El 10 de enero de 2025 hizo su última observación científica, y el 27 de marzo de 2025 fue desactivada definitivamente.
+d: Gaia no solo hizo un mapa: también reveló la historia de nuestra galaxia. Gracias a sus mediciones, los astrónomos descubrieron que la Vía Láctea se fusionó hace unos 10.000 millones de años con otra galaxia más pequeña, a la que llamaron Gaia-Encélado; las estrellas de esa galaxia todavía se mueven de forma distinta, como huellas de aquel choque. Gaia también permitió descubrir agujeros negros «dormidos», como Gaia BH1 y Gaia BH2, detectados por el extraño movimiento de las estrellas que los acompañan.
+src: https://en.wikipedia.org/wiki/Gaia_(spacecraft) | Wikipedia en inglés | Gaia (spacecraft)
+q: ¿Qué descubrió la misión Gaia sobre la historia de la Vía Láctea? | Que se fusionó con otra galaxia hace unos 10.000 millones de años ; Que es la galaxia más grande ; Que no gira ; Que tiene dos soles | 0 | A esa galaxia absorbida la llamaron Gaia-Encélado.
+
+@c-estacion-espacial-fin
+cat: universo
+type: curiosidad
+sub: Exploración espacial
+level: 1
+claim: hecho
+title: La Estación Espacial Internacional lleva habitada sin interrupción desde el año 2000, y tiene fecha de retiro
+desc: Ocupa el tamaño de un campo de fútbol y da una vuelta a la Tierra cada 93 minutos. Se prevé hacerla caer de forma controlada hacia 2030.
+b: El primer módulo de la Estación Espacial Internacional, el ruso Zarya, se lanzó el 20 de noviembre de 1998. Desde el 2 de noviembre de 2000, la estación ha estado habitada sin interrupción: más de un cuarto de siglo con seres humanos viviendo continuamente en el espacio.
+b: Es enorme: incluidos sus paneles solares, ocupa más o menos lo mismo que un campo de fútbol. Da una vuelta a la Tierra cada 93 minutos, unas 15,5 veces al día, por lo que sus tripulantes ven muchos amaneceres y atardeceres cada jornada. En ella colaboran 15 países a través de cinco agencias espaciales, y en agosto de 2025 ya la habían visitado 290 personas de 26 países.
+d: Pero la estación no durará para siempre. Sus módulos envejecen, y está previsto retirarla hacia 2030. Para hacerlo de forma segura, la NASA contrató en junio de 2024 a la empresa SpaceX para construir un vehículo que la empuje hacia la atmósfera de forma controlada, de modo que los restos que no se quemen caigan en una zona deshabitada del océano. Mientras tanto, la Estación Espacial Internacional sigue siendo uno de los mayores proyectos de cooperación internacional de la historia.
+src: https://en.wikipedia.org/wiki/International_Space_Station | Wikipedia en inglés | International Space Station
+q: ¿Desde cuándo está habitada sin interrupción la Estación Espacial Internacional? | Desde noviembre de 2000 ; Desde 1969 ; Desde 2015 ; Desde 1990 | 0 | Está previsto retirarla de forma controlada hacia 2030.
+
+@c-tiangong
+cat: universo
+type: curiosidad
+sub: Exploración espacial
+level: 2
+claim: hecho
+title: China construyó su propia estación espacial porque Estados Unidos la excluyó de la internacional
+desc: Tiangong se completó en 2022 con tres módulos. Una ley estadounidense de 2011 prohibió a la NASA cooperar con la agencia china.
+b: Tiangong, que significa «palacio celestial», es la primera estación espacial permanentemente tripulada de China. Su módulo central, Tianhe, se lanzó el 29 de abril de 2021. En julio y octubre de 2022 se añadieron los módulos laboratorio Wentian y Mengtian, y en noviembre de ese año se dio por terminada su construcción, con tres módulos.
+b: Normalmente la ocupan tres astronautas, y hasta seis durante los relevos de tripulación. Su masa ronda los 100.000 kilos, y su volumen habitable es algo más de un tercio del de la Estación Espacial Internacional.
+d: ¿Por qué China construyó su propia estación? En buena parte, porque quedó excluida de la internacional. En 2011, el Congreso de Estados Unidos aprobó la llamada enmienda Wolf, que prohíbe a la NASA cooperar con las agencias espaciales chinas, lo que en la práctica dejó a China fuera de la Estación Espacial Internacional. China decidió desarrollar su propio programa. Además, empieza a recibir astronautas de otros países: un acuerdo de 2025 prevé una breve misión de un astronauta de Pakistán, y dos pilotos de la Fuerza Aérea paquistaní comenzaron su entrenamiento en abril de 2026.
+src: https://en.wikipedia.org/wiki/Tiangong_space_station | Wikipedia en inglés | Tiangong space station
+q: ¿Por qué China construyó su propia estación espacial, Tiangong? | Porque una ley de EE. UU. la dejó fuera de la Estación Espacial Internacional ; Porque la internacional se cayó ; Por un concurso ; Porque era más barato alquilarla | 0 | La enmienda Wolf, de 2011, prohíbe a la NASA cooperar con las agencias chinas.
+
+@c-marte-rojo
+cat: universo
+type: curiosidad
+sub: Planetas
+level: 1
+claim: hecho
+title: Marte es rojo porque está cubierto de polvo de óxido de hierro, como la herrumbre
+desc: Su polvo le da también un cielo de tono anaranjado. Tiene las mayores tormentas de polvo del sistema solar y un cañón de 4.000 kilómetros.
+b: Marte es conocido como el planeta rojo, y la razón es química: su superficie está cubierta de un polvo muy fino que contiene óxido de hierro, el mismo compuesto que forma la herrumbre de un metal oxidado, y otros minerales de hierro. Ese polvo le da su característico color rojizo anaranjado.
+b: El polvo flota también en su fina atmósfera, de modo que el cielo marciano no es azul como el nuestro, sino de un tono leonado y, a veces, rosado. Y cuando el viento lo levanta, se forman las mayores tormentas de polvo del sistema solar: algunas llegan a cubrir el planeta entero durante semanas.
+d: Marte tiene además paisajes de dimensiones colosales. El Valles Marineris es un sistema de cañones de unos 4.000 kilómetros de largo y hasta 7 kilómetros de profundidad. Las tormentas de polvo son además un reto para los vehículos robóticos que exploran el planeta, porque el polvo puede cubrir sus paneles solares. Ese color rojizo, visible a simple vista en el cielo nocturno, llamó la atención desde la Antigüedad, y el planeta lleva el nombre del dios romano de la guerra. Su apariencia en el cielo se distingue con facilidad de la de las estrellas por su tono anaranjado.
+src: https://en.wikipedia.org/wiki/Mars | Wikipedia en inglés | Mars
+q: ¿Por qué Marte es rojo? | Por el polvo de óxido de hierro que lo cubre ; Porque está muy caliente ; Por la lava ; Por reflejar el Sol | 0 | Ese polvo también tiñe su cielo de un tono anaranjado.
+
+@c-enana-blanca
+cat: universo
+type: curiosidad
+sub: Estrellas
+level: 2
+claim: hecho
+title: El Sol terminará como una estrella del tamaño de la Tierra en la que una cucharadita pesará toneladas
+desc: Más del 97 % de las estrellas de la galaxia acabarán como enanas blancas. Al enfriarse, su núcleo puede cristalizarse.
+b: Dentro de miles de millones de años, cuando el Sol agote su combustible, no explotará como una supernova: terminará convertido en una enana blanca. Es lo que les espera a más del 97 % de las estrellas de la Vía Láctea.
+b: Una enana blanca es el núcleo que queda de una estrella: una masa parecida a la del Sol comprimida en un volumen del tamaño de la Tierra. Su densidad es extraordinaria, de alrededor de una tonelada por centímetro cúbico. Una cucharadita de su materia pesaría varias toneladas.
+d: Las enanas blancas ya no producen energía nueva: simplemente brillan por el calor acumulado y se van enfriando muy despacio. Al enfriarse, su núcleo puede cristalizarse. En 2004, las observaciones de una enana blanca llamada BPM 37093 sugirieron que gran parte de su masa se había cristalizado, aunque otras estimaciones dan cifras menores. Con el paso de billones de años, una enana blanca se enfriaría hasta convertirse en una «enana negra», un objeto frío y oscuro. Pero el universo es todavía demasiado joven: se cree que aún no existe ninguna. La primera enana blanca identificada fue 40 Eridani B, y la más cercana a nosotros es Sirio B.
+src: https://en.wikipedia.org/wiki/White_dwarf | Wikipedia en inglés | White dwarf
+q: ¿En qué se convertirá el Sol al final de su vida? | En una enana blanca ; En un agujero negro ; En una supernova ; En un planeta | 0 | Más del 97 % de las estrellas de la galaxia terminarán así.
+
+@c-venetia-pluton
+cat: universo
+type: curiosidad
+sub: Planetas enanos
+level: 1
+claim: hecho
+title: El nombre de Plutón lo propuso una niña de 11 años
+desc: Venetia Burney sugirió el nombre a su abuelo en 1930, poco después del descubrimiento. Plutón tiene un gran «corazón» de hielo.
+b: El 18 de febrero de 1930, el astrónomo estadounidense Clyde Tombaugh, que entonces tenía 23 años, descubrió Plutón. El nuevo mundo necesitaba un nombre, y la propuesta ganadora llegó desde muy lejos: de Venetia Burney, una niña de 11 años de Oxford, en Inglaterra.
+b: Venetia se lo sugirió a su abuelo, que transmitió la idea a los astrónomos, y el nombre fue el elegido. Plutón era el dios romano del inframundo. Plutón tarda unos 248 años terrestres en dar una sola vuelta alrededor del Sol, así que desde su descubrimiento ni siquiera ha completado medio año plutoniano.
+d: En agosto de 2006, la Unión Astronómica Internacional reclasificó a Plutón como planeta enano. En 2015, la sonda New Horizons lo fotografió de cerca y reveló un mundo sorprendente, con una enorme región clara en forma de corazón, conocida como el «Corazón» de Plutón, que incluye la región llamada Tombaugh, en honor de su descubridor. La parte occidental de ese corazón, la llanura Sputnik, está cubierta en parte de nitrógeno y monóxido de carbono congelados. Su mayor luna, Caronte, tiene algo más de la mitad del diámetro de Plutón.
+src: https://en.wikipedia.org/wiki/Pluto | Wikipedia en inglés | Pluto
+q: ¿Quién propuso el nombre de Plutón en 1930? | Una niña inglesa de 11 años, Venetia Burney ; Clyde Tombaugh ; El presidente de EE. UU. ; Un astronauta | 0 | Se lo sugirió a su abuelo, que lo transmitió a los astrónomos.

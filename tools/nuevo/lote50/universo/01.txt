@@ -1,0 +1,139 @@
+@c-hubble-espejo
+cat: universo
+type: curiosidad
+sub: Exploración espacial
+level: 1
+claim: hecho
+title: El telescopio Hubble salió al espacio con el espejo mal pulido y tuvieron que ponerle «gafas»
+desc: Su espejo tenía un error de 2,2 micras, menos que el grosor de un pelo, que desenfocaba las imágenes. Unos astronautas lo arreglaron en 1993.
+b: El telescopio espacial Hubble se lanzó el 24 de abril de 1990 a bordo del transbordador Discovery. Su espejo principal mide 2,4 metros de diámetro y orbita la Tierra a unos 540 kilómetros de altura, por encima de la atmósfera que distorsiona la luz de las estrellas. Se esperaban imágenes nítidas como nunca antes, pero las primeras fotografías salieron borrosas.
+b: El problema estaba en el espejo: lo habían pulido con una forma ligeramente equivocada. Su borde exterior era unas 2,2 micras demasiado plano, mucho menos que el grosor de un cabello humano, pero suficiente para provocar una aberración esférica, un defecto que impedía enfocar bien la luz.
+d: Como el Hubble se había diseñado para que los astronautas pudieran repararlo en órbita, la solución fue ir a ponerle unas «gafas». En diciembre de 1993, la misión del transbordador STS-61 instaló unas ópticas correctoras que compensaban el error. Funcionó, y desde entonces el telescopio ha enviado algunas de las imágenes más famosas de la astronomía. En total recibió cinco misiones de mantenimiento con transbordadores, que lo repararon y mejoraron. Sus imágenes del «campo profundo», en las que apuntó a una zona del cielo aparentemente vacía, revelaron miles de galaxias a miles de millones de años luz. Un telescopio que empezó como un fracaso terminó cambiando nuestra visión del universo.
+src: https://en.wikipedia.org/wiki/Hubble_Space_Telescope | Wikipedia en inglés | Hubble Space Telescope
+q: ¿Qué problema tenía el telescopio Hubble cuando se lanzó en 1990? | Su espejo estaba mal pulido ; No tenía cámara ; Se quedó sin energía ; Apuntaba hacia la Tierra | 0 | En 1993, unos astronautas le instalaron ópticas correctoras.
+
+@c-james-webb
+cat: universo
+type: curiosidad
+sub: Exploración espacial
+level: 1
+claim: hecho
+title: El telescopio James Webb tiene un espejo de oro y trabaja a 1,5 millones de kilómetros de la Tierra
+desc: Se lanzó el 25 de diciembre de 2021. Su espejo de 6,5 metros está formado por 18 piezas de berilio recubiertas de oro.
+b: El telescopio espacial James Webb despegó el 25 de diciembre de 2021 a bordo de un cohete Ariane 5 desde la Guayana Francesa. A diferencia del Hubble, que orbita la Tierra, el Webb se sitúa cerca del punto de Lagrange L2, a unos 1,5 millones de kilómetros de la Tierra, en el lado opuesto al Sol. Allí puede mantenerse alejado del calor y la luz de nuestro planeta.
+b: Su espejo principal mide 6,5 metros, mucho más que los 2,4 del Hubble. Como era demasiado grande para caber en un cohete, se construyó con 18 segmentos hexagonales de berilio recubiertos de una finísima capa de oro, que se desplegaron en el espacio. El oro refleja muy bien la luz infrarroja, que es la que el Webb observa principalmente.
+d: Para funcionar, el telescopio debe estar muy frío. Por eso tiene un enorme parasol de cinco capas, de unos 21 por 14 metros, que bloquea el calor y la luz del Sol, la Tierra y la Luna. Observar en infrarrojo le permite ver a través del polvo cósmico y captar la luz de galaxias muy lejanas, cuya luz se ha «estirado» hacia el infrarrojo durante su largo viaje. Costó algo menos de 10.000 millones de dólares. Su primera imagen, el «Primer Campo Profundo de Webb», se publicó el 11 de julio de 2022 y mostró miles de galaxias en una pequeña porción del cielo. Desde entonces, sus observaciones han sorprendido a los astrónomos.
+src: https://en.wikipedia.org/wiki/James_Webb_Space_Telescope | Wikipedia en inglés | James Webb Space Telescope
+q: ¿De qué está recubierto el espejo del telescopio James Webb? | De oro ; De plata ; De diamante ; De cobre | 0 | El oro refleja muy bien la luz infrarroja que observa el telescopio.
+
+@c-tereshkova
+cat: universo
+type: curiosidad
+sub: Exploración espacial
+level: 1
+claim: hecho
+title: La primera mujer en el espacio era obrera textil y paracaidista aficionada
+desc: Valentina Tereshkova voló el 16 de junio de 1963 en la Vostok 6. Sigue siendo la única mujer que ha hecho una misión espacial sola.
+b: El 16 de junio de 1963, la soviética Valentina Tereshkova se convirtió en la primera mujer en viajar al espacio, a bordo de la nave Vostok 6. No era piloto ni científica: trabajaba en una fábrica textil y practicaba el paracaidismo como afición.
+b: Hasta entonces, solo hombres habían viajado al espacio. Tereshkova fue elegida entre unas 400 candidatas para el grupo de mujeres cosmonautas. Durante su misión, cuyo nombre de llamada por radio era «Chaika», gaviota, dio 48 vueltas a la Tierra en casi tres días. Pasó, por tanto, varios días sola en órbita, comunicándose por radio con el centro de control soviético.
+d: Su vuelo tiene un récord que todavía se mantiene: Tereshkova es la única mujer que ha realizado una misión espacial completamente sola. Después de ella, pasaron casi veinte años hasta que otra mujer soviética, Svetlana Savitskaya, viajara al espacio, en 1982. Su viaje fue también parte de la carrera espacial entre la Unión Soviética y Estados Unidos, en la que ambos países competían por los grandes hitos. El camino de las mujeres en el espacio lo abrió, en 1963, una obrera de una fábrica de tejidos.
+src: https://en.wikipedia.org/wiki/Valentina_Tereshkova | Wikipedia en inglés | Valentina Tereshkova
+q: ¿Quién fue la primera mujer en viajar al espacio? | Valentina Tereshkova ; Sally Ride ; Marie Curie ; Svetlana Savitskaya | 0 | Voló en 1963 y sigue siendo la única mujer que ha hecho una misión espacial sola.
+
+@c-apolo-13
+cat: universo
+type: curiosidad
+sub: Exploración espacial
+level: 1
+claim: hecho
+title: Los astronautas del Apolo 13 se salvaron con un invento hecho con cinta adhesiva
+desc: Una explosión dañó la nave camino de la Luna en 1970. Usaron el módulo lunar como bote salvavidas y fabricaron un adaptador con tapas de manuales y cinta.
+b: El Apolo 13 despegó el 11 de abril de 1970 con destino a la Luna. El 13 de abril, unas 56 horas después del lanzamiento, falló un tanque de oxígeno del módulo de servicio, lo que dejó a la nave sin buena parte de su energía y de su soporte vital. El comandante Jim Lovell lo comunicó con una frase que se hizo famosa: «Houston, hemos tenido un problema».
+b: El alunizaje se canceló y el objetivo pasó a ser volver con vida. Los tres astronautas se refugiaron en el módulo lunar Aquarius, que tenía baterías cargadas y oxígeno, y lo usaron como bote salvavidas. Pero surgió otro problema: el dióxido de carbono que exhalaban se acumulaba, y los filtros del módulo de mando no encajaban en el sistema del módulo lunar.
+d: Los ingenieros en tierra improvisaron un adaptador con los materiales que había a bordo, y los astronautas lo construyeron siguiendo sus instrucciones por radio, con tapas de manuales y cinta adhesiva. Lo apodaron «el buzón», y funcionó. El 17 de abril de 1970, la nave amerizó en el Pacífico Sur y los tres tripulantes regresaron sanos. La misión dejó además un récord: en su punto más alejado, la tripulación llegó a estar a unos 400.000 kilómetros de la Tierra, la mayor distancia recorrida por seres humanos hasta entonces. Por eso se la conoce como un «fracaso exitoso»: no llegó a la Luna, pero demostró la capacidad de resolver problemas bajo una presión extrema.
+src: https://en.wikipedia.org/wiki/Apollo_13 | Wikipedia en inglés | Apollo 13
+q: ¿Qué usaron los astronautas del Apolo 13 como bote salvavidas? | El módulo lunar Aquarius ; Un paracaídas ; La Estación Espacial ; Un satélite | 0 | Además, fabricaron un adaptador para filtrar el aire con tapas de manuales y cinta adhesiva.
+
+@c-europa-oceano
+cat: universo
+type: curiosidad
+sub: Lunas
+level: 2
+claim: hecho
+title: Una luna de Júpiter podría tener más agua que todos los océanos de la Tierra
+desc: Bajo la corteza de hielo de Europa habría un océano salado de hasta unos 100 kilómetros de profundidad. Una sonda de la NASA viaja hacia allí.
+b: Europa es una de las cuatro grandes lunas de Júpiter que descubrió Galileo Galilei el 8 de enero de 1610. Su superficie es una corteza de hielo surcada de grietas. Pero lo más interesante está debajo: varios indicios apuntan a que bajo el hielo hay un océano de agua líquida y salada.
+b: Las pruebas proceden de la teoría del calentamiento por mareas, provocado por la gravedad de Júpiter, y de los datos magnéticos de la sonda Galileo, que sugieren una capa líquida conductora, probablemente agua salada, bajo la superficie. Se estima que la corteza de hielo tiene entre 10 y 30 kilómetros de grosor y que el océano podría alcanzar unos 100 kilómetros de profundidad.
+d: Si esas estimaciones son correctas, Europa tendría unos 3 trillones de metros cúbicos de agua, es decir, entre dos y tres veces el agua de todos los océanos de la Tierra. Como el agua líquida es un ingrediente clave para la vida tal como la conocemos, Europa es uno de los lugares del sistema solar donde más interesa buscar indicios de vida. Por eso la NASA lanzó el 14 de octubre de 2024 la sonda Europa Clipper, dedicada a estudiarla. La misión europea JUICE, lanzada en 2023, también la sobrevolará dos veces. Hubo indicios de posibles chorros de vapor de agua saliendo de la superficie, pero un estudio de 2026 no encontró pruebas de ellos, así que la cuestión sigue abierta.
+src: https://en.wikipedia.org/wiki/Europa_(moon) | Wikipedia en inglés | Europa (moon)
+q: ¿Qué hay probablemente bajo la corteza de hielo de Europa, luna de Júpiter? | Un océano de agua salada ; Lava ; Un núcleo de oro ; Nada, es hueca | 0 | Podría tener entre dos y tres veces el agua de los océanos terrestres.
+
+@c-encelado
+cat: universo
+type: curiosidad
+sub: Lunas
+level: 2
+claim: hecho
+title: Una pequeña luna de Saturno lanza chorros de agua al espacio y es el objeto más brillante del sistema solar
+desc: Encélado mide unos 500 kilómetros. La sonda Cassini descubrió en 2005 géiseres en su polo sur que alimentan uno de los anillos de Saturno.
+b: Encélado es una luna de Saturno de apenas unos 500 kilómetros de diámetro. Su superficie está cubierta de hielo limpio, como nieve recién caída, por lo que refleja casi toda la luz del Sol: es el objeto más reflectante del sistema solar. Por eso, también, es muy fría.
+b: En 2005, la sonda Cassini hizo un descubrimiento sorprendente: desde la región del polo sur de Encélado brotaban géiseres de vapor de agua. Salen de unas grietas apodadas «rayas de tigre», que son las formaciones más jóvenes de su superficie. Gran parte del material de esos chorros forma el anillo E de Saturno.
+d: Los científicos creen que bajo la corteza helada hay un océano de agua salada, que se mantiene líquido gracias al calor de las mareas producidas por la gravedad de Saturno. Al analizar los chorros, Cassini encontró moléculas orgánicas, y en 2023 se detectaron fosfatos, compuestos de fósforo. Son ingredientes que se consideran importantes para que un lugar pueda ser habitable. Esto no significa que haya vida en Encélado, pero sí que reúne varias de las condiciones necesarias, lo que la convierte en uno de los destinos más atractivos para futuras misiones. Lo mejor es que no hace falta perforar el hielo: la propia luna lanza muestras de su océano al espacio.
+src: https://en.wikipedia.org/wiki/Enceladus | Wikipedia en inglés | Enceladus
+q: ¿Qué descubrió la sonda Cassini en Encélado, luna de Saturno? | Géiseres de vapor de agua ; Volcanes de lava ; Un océano de metano ; Restos de una nave | 0 | Sus chorros alimentan el anillo E de Saturno.
+
+@c-titan-lagos
+cat: universo
+type: curiosidad
+sub: Lunas
+level: 2
+claim: hecho
+title: En Titán, la gran luna de Saturno, hay lagos y mares, pero no de agua
+desc: Es la única luna con una atmósfera densa, más que la de la Tierra. Sus mares son de metano y etano. En 2005 aterrizó allí una sonda.
+b: Titán, la mayor luna de Saturno, la descubrió el astrónomo neerlandés Christiaan Huygens en 1655. Es más grande que el planeta Mercurio, aunque mucho menos masiva. Pero su rasgo más extraordinario es su atmósfera: es la única luna conocida con una atmósfera densa, más densa incluso que la de la Tierra.
+b: En su superficie hay incluso mares y lagos. Pero no son de agua: hace tanto frío que contienen hidrocarburos líquidos, probablemente metano y etano. Se encuentran sobre todo cerca de los polos, y el mayor se llama Kraken Mare.
+d: El 14 de enero de 2005, la sonda Huygens, transportada por la misión Cassini, descendió en paracaídas a través de su atmósfera y aterrizó en la superficie. Es el aterrizaje más lejano de la Tierra jamás realizado por una nave espacial. La próxima visita será aún más ambiciosa: la NASA prepara Dragonfly, un dron que volará de un lugar a otro de Titán, con lanzamiento previsto para julio de 2028. Titán interesa mucho a los científicos porque su química de compuestos orgánicos podría parecerse a la que existió en la Tierra primitiva, antes de que surgiera la vida. Es, en cierto modo, un laboratorio natural para estudiar nuestros orígenes.
+src: https://en.wikipedia.org/wiki/Titan_(moon) | Wikipedia en inglés | Titan (moon)
+q: ¿De qué son los lagos y mares de Titán, la luna de Saturno? | De hidrocarburos como metano y etano ; De agua ; De lava ; De arena | 0 | Es la única luna con una atmósfera densa; la sonda Huygens aterrizó allí en 2005.
+
+@c-io-volcanes
+cat: universo
+type: curiosidad
+sub: Lunas
+level: 2
+claim: hecho
+title: Una luna de Júpiter tiene más de 400 volcanes activos
+desc: Ío es el mundo con más actividad volcánica del sistema solar. Su energía viene del tira y afloja gravitatorio de Júpiter y otras dos lunas.
+b: Ío, una de las grandes lunas de Júpiter, es el mundo con más actividad volcánica del sistema solar: tiene más de 400 volcanes activos. Algunos lanzan columnas de material que pueden elevarse hasta 500 kilómetros sobre la superficie. Los compuestos de azufre le dan un aspecto muy colorido, con tonos amarillos, rojos, blancos, negros y verdes.
+b: Esta actividad se descubrió en 1979 gracias a las imágenes de la sonda Voyager 1. La ingeniera de navegación Linda Morabito fue quien detectó un penacho volcánico en una de las fotografías, la primera prueba de vulcanismo activo fuera de la Tierra.
+d: ¿De dónde sale tanto calor en una luna tan alejada del Sol? De las mareas. Júpiter, Europa y Ganímedes tiran de Ío con su gravedad, y una resonancia entre sus órbitas mantiene la de Ío ligeramente alargada. Por eso, al girar alrededor de Júpiter, Ío se estira y se comprime constantemente, como una pelota que se aprieta una y otra vez. Esa fricción interna genera el calor que funde las rocas y alimenta los volcanes. Es un ejemplo espectacular de cómo la gravedad puede calentar un mundo desde dentro.
+src: https://en.wikipedia.org/wiki/Io_(moon) | Wikipedia en inglés | Io (moon)
+q: ¿Qué luna del sistema solar tiene más de 400 volcanes activos? | Ío, de Júpiter ; La Luna ; Titán, de Saturno ; Fobos, de Marte | 0 | Su calor viene de las mareas que provocan Júpiter y otras lunas.
+
+@c-betelgeuse
+cat: universo
+type: curiosidad
+sub: Estrellas
+level: 1
+claim: hecho
+title: Si Betelgeuse estuviera en lugar del Sol, se tragaría la Tierra y Marte
+desc: Es una supergigante roja de Orión. En 2019 y 2020 se oscureció de forma llamativa. Cuando explote, se verá incluso de día.
+b: Betelgeuse es la estrella rojiza del hombro de la constelación de Orión, y suele ser la décima estrella más brillante del cielo nocturno. Es una supergigante roja de un tamaño descomunal: si estuviera en el lugar del Sol, su superficie se extendería más allá del cinturón de asteroides y engulliría a Mercurio, Venus, la Tierra y Marte. Está a unos 550 años luz, aunque la distancia tiene mucha incertidumbre.
+b: Entre finales de 2019 y comienzos de 2020, Betelgeuse sorprendió a los astrónomos: su brillo cayó aproximadamente a un tercio. Algunos se preguntaron si estaba a punto de explotar. La explicación más probable fue otra: la estrella expulsó material que formó una nube de polvo, que bloqueó parte de su luz. A ese episodio se le llamó el «Gran Oscurecimiento».
+d: Betelgeuse terminará su vida como una supernova, pero no es inminente: se espera que ocurra en algún momento de los próximos 100.000 años. Cuando suceda, el espectáculo será extraordinario: se podrá ver incluso a plena luz del día y seguirá brillando con fuerza durante más de tres meses. Y no hay que preocuparse: está lo bastante lejos para que la explosión no dañe la vida en la Tierra. En 2025 se anunció la posible detección de una estrella compañera, llamada Siwarha, aunque su relación con Betelgeuse aún no está confirmada del todo. La luz que vemos hoy salió de la estrella hace unos 550 años.
+src: https://en.wikipedia.org/wiki/Betelgeuse | Wikipedia en inglés | Betelgeuse
+q: ¿Qué ocurrirá cuando Betelgeuse explote como supernova? | Se verá incluso de día, sin dañar la Tierra ; Destruirá la Tierra ; Apagará el Sol ; Nada visible | 0 | Se espera que ocurra en algún momento de los próximos 100.000 años.
+
+@c-sagitario-a
+cat: universo
+type: curiosidad
+sub: Agujeros negros
+level: 2
+claim: hecho
+title: En el centro de nuestra galaxia hay un agujero negro con la masa de unos 4 millones de soles
+desc: Se llama Sagitario A*. Seguir las órbitas de las estrellas que lo rodean valió un Nobel en 2020, y en 2022 se publicó su primera imagen.
+b: En el centro de la Vía Láctea, a unos 26.000 o 27.000 años luz de la Tierra, hay un agujero negro supermasivo llamado Sagitario A*. Su masa equivale a unos 4 millones de veces la del Sol, aproximadamente 4,3 millones. Toda nuestra galaxia, con sus miles de millones de estrellas, gira alrededor de esa región.
+b: ¿Cómo se sabe que está ahí, si un agujero negro no emite luz? Observando las estrellas que giran a su alrededor. Durante décadas, los astrónomos siguieron sus órbitas, especialmente la de una estrella llamada S2, que se mueve a gran velocidad muy cerca del centro. Sus movimientos solo podían explicarse por un objeto invisible, compacto y enormemente masivo.
+d: Por ese trabajo, Reinhard Genzel y Andrea Ghez compartieron la mitad del Premio Nobel de Física de 2020; la otra mitad fue para Roger Penrose por sus trabajos teóricos sobre los agujeros negros. El 12 de mayo de 2022, el consorcio del Telescopio del Horizonte de Sucesos, una red de radiotelescopios de todo el mundo, publicó la primera imagen de la región que rodea a Sagitario A*: un anillo brillante de gas alrededor de una sombra oscura. Saber que nuestra galaxia gira alrededor de un gigante invisible es uno de los grandes descubrimientos de la astronomía moderna.
+src: https://en.wikipedia.org/wiki/Sagittarius_A* | Wikipedia en inglés | Sagittarius A*
+q: ¿Cómo se llama el agujero negro del centro de la Vía Láctea? | Sagitario A* ; Andrómeda ; Orión B ; Betelgeuse | 0 | Su masa equivale a unos 4 millones de soles.

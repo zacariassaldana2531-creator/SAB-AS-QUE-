@@ -1,0 +1,139 @@
+@c-materia-oscura
+cat: universo
+type: curiosidad
+sub: Cosmología
+level: 2
+claim: hecho
+title: La mayor parte de la materia del universo es invisible y nadie sabe qué es
+desc: La materia oscura forma alrededor del 85 % de toda la masa del universo. Sabemos que existe por su gravedad, pero nunca se ha detectado directamente.
+b: Todo lo que podemos ver, las estrellas, los planetas, los gases y nosotros mismos, está hecho de materia ordinaria. Pero los astrónomos calculan que esa materia es solo una pequeña parte del total. Alrededor del 85 % de toda la masa del universo sería materia oscura, una sustancia que no emite ni refleja luz y que solo notamos por su gravedad. En conjunto, representa cerca del 27 % de todo el contenido de masa y energía del universo.
+b: La primera pista llegó en 1933, cuando el astrónomo suizo Fritz Zwicky estudió el cúmulo de galaxias de Coma y calculó que debía contener unas 400 veces más masa de la que se veía. Más tarde, el estudio de la rotación de las galaxias reforzó la idea: sus estrellas exteriores giran demasiado rápido para la masa visible, como si una masa invisible las sujetara.
+d: Una de las pruebas más llamativas es el cúmulo Bala: tras el choque de dos cúmulos de galaxias, la masa medida por su efecto gravitatorio sobre la luz quedó separada del gas visible, algo que encaja con una materia que no interactúa con la luz. Aun así, los experimentos diseñados para detectar partículas de materia oscura no habían logrado ninguna detección confirmada hasta finales de 2025. Entre las candidatas están unas partículas hipotéticas llamadas WIMP y los axiones. Es uno de los grandes misterios de la ciencia actual: sabemos que algo invisible mantiene unidas a las galaxias, pero no sabemos qué es.
+src: https://en.wikipedia.org/wiki/Dark_matter | Wikipedia en inglés | Dark matter
+q: ¿Cómo se sabe que existe la materia oscura si no se ve? | Por los efectos de su gravedad ; Porque brilla en la oscuridad ; Porque se ha tocado en un laboratorio ; Por su olor | 0 | Sería alrededor del 85 % de toda la masa del universo.
+
+@c-lemaitre-big-bang
+cat: universo
+type: curiosidad
+sub: Cosmología
+level: 2
+claim: hecho
+title: La teoría del Big Bang la propuso un sacerdote católico, y su nombre fue una burla
+desc: Georges Lemaître propuso en 1927 que el universo se expande y en 1931 su «átomo primigenio». El término «Big Bang» lo acuñó un escéptico en 1949.
+b: Georges Lemaître fue un sacerdote católico belga que además era físico y matemático. En 1927 sostuvo que el alejamiento de las galaxias indicaba que el universo se estaba expandiendo, dos años antes de que Edwin Hubble publicara su famoso artículo de 1929. En 1931 fue más allá: propuso que el universo había surgido de un «átomo primigenio», la primera formulación de lo que hoy llamamos la teoría del Big Bang.
+b: Al principio, sus ideas no convencieron a todos. Según se cuenta, Albert Einstein le dijo que sus cálculos eran correctos, pero que su física era «abominable». El nombre «Big Bang», gran explosión, ni siquiera lo inventó él: lo usó por primera vez el astrónomo británico Fred Hoyle en un programa de la BBC en 1949, y Hoyle era contrario a ese tipo de teorías.
+d: Lemaître separaba con cuidado la ciencia de la fe. En 1951, el papa Pío XII relacionó la cosmología del Big Bang con la creación divina. Según los relatos, a Lemaître le horrorizó esa interpretación y, con ayuda, convenció al papa de que dejara de hacer ese tipo de declaraciones, porque consideraba que la ciencia no debía usarse para probar la religión. Durante mucho tiempo, el descubrimiento de la expansión del universo se atribuyó solo a Hubble, pero en 2018 la Unión Astronómica Internacional recomendó llamar a esa relación ley de Hubble-Lemaître, para reconocer su aportación.
+src: https://en.wikipedia.org/wiki/Georges_Lema%C3%AEtre | Wikipedia en inglés | Georges Lemaître
+q: ¿Quién propuso la idea que hoy llamamos teoría del Big Bang? | Georges Lemaître, un sacerdote belga ; Fred Hoyle ; Isaac Newton ; Galileo Galilei | 0 | El nombre «Big Bang» lo acuñó Fred Hoyle en 1949, contrario a esa teoría.
+
+@c-eclipse-coincidencia
+cat: universo
+type: curiosidad
+sub: El Sol
+level: 1
+claim: hecho
+title: Los eclipses totales existen gracias a una casualidad: el Sol es 400 veces más grande y está 400 veces más lejos que la Luna
+desc: Por eso ambos se ven casi del mismo tamaño en el cielo. Como la Luna se aleja, dentro de cientos de millones de años ya no habrá eclipses totales.
+b: El Sol es unas 400 veces más ancho que la Luna, pero también está unas 400 veces más lejos. Por esa coincidencia, desde la Tierra ambos parecen casi del mismo tamaño, alrededor de medio grado en el cielo. Gracias a eso, cuando la Luna pasa exactamente por delante del Sol, puede taparlo por completo y producir un eclipse total.
+b: Un eclipse total puede durar como máximo unos siete minutos y medio. En algún lugar de la Tierra se produce uno, de media, cada 18 meses. Pero en un mismo punto del planeta solo se ve uno cada 360 a 410 años, por eso mucha gente viaja para presenciarlos.
+d: Esta casualidad no durará para siempre. La Luna se aleja lentamente de la Tierra, de modo que con el tiempo se verá demasiado pequeña para cubrir todo el Sol, y los eclipses totales dejarán de producirse. Según las estimaciones, eso ocurrirá dentro de entre 650 y 1.400 millones de años. Los eclipses también han tenido un papel en la ciencia: en 1919, el astrónomo Arthur Eddington aprovechó un eclipse total para observar estrellas cercanas al Sol y comprobó que su luz se desviaba como predecía la teoría de la relatividad general de Einstein.
+src: https://en.wikipedia.org/wiki/Solar_eclipse | Wikipedia en inglés | Solar eclipse
+q: ¿Por qué la Luna puede tapar por completo al Sol en un eclipse? | Porque el Sol es 400 veces más grande pero está 400 veces más lejos ; Porque son del mismo tamaño ; Porque la Luna brilla más ; Porque el Sol se apaga | 0 | Por eso ambos se ven casi del mismo tamaño en el cielo.
+
+@c-proxima-centauri
+cat: universo
+type: curiosidad
+sub: Estrellas
+level: 1
+claim: hecho
+title: La estrella más cercana después del Sol no se ve a simple vista
+desc: Próxima Centauri está a 4,25 años luz. A la velocidad de la sonda Voyager 1, llegar tardaría unos 73.000 años.
+b: Después del Sol, la estrella más cercana a la Tierra es Próxima Centauri, a unos 4,25 años luz. Sin embargo, no se puede ver a simple vista: es una enana roja, una estrella pequeña, de poca masa y relativamente fría, que brilla tan poco que hace falta un telescopio para observarla. Forma parte del sistema de Alfa Centauri y gira, muy lejos, alrededor de las dos estrellas principales.
+b: En 2016 se anunció el descubrimiento de un planeta, Próxima b, que orbita dentro de la zona habitable de la estrella, la región donde podría existir agua líquida. Pero su habitabilidad es dudosa, porque Próxima Centauri produce con frecuencia potentes erupciones que aumentan de golpe su brillo y su emisión de rayos X.
+d: ¿Podríamos ir hasta allí? Con la tecnología actual, sería un viaje imposible para una persona. A la velocidad de la sonda Voyager 1, uno de los objetos más rápidos que hemos lanzado, una nave tardaría unos 73.000 años en llegar. Por eso existen proyectos como Breakthrough Starshot, que propone enviar diminutas sondas impulsadas por luz hacia el sistema de Alfa Centauri, con un posible paso cerca de Próxima. Por ahora es solo una propuesta. Que la estrella más cercana esté tan lejos da una idea de las enormes distancias del universo: incluso nuestras vecinas están fuera de nuestro alcance.
+src: https://en.wikipedia.org/wiki/Proxima_Centauri | Wikipedia en inglés | Proxima Centauri
+q: ¿Cuánto tardaría una nave a la velocidad de la Voyager 1 en llegar a Próxima Centauri? | Unos 73.000 años ; Unos 4 años ; Un siglo ; Un mes | 0 | Es la estrella más cercana después del Sol, a 4,25 años luz.
+
+@c-trappist-1
+cat: universo
+type: curiosidad
+sub: Exoplanetas
+level: 2
+claim: hecho
+title: Una pequeña estrella a 40 años luz tiene siete planetas del tamaño de la Tierra
+desc: El sistema TRAPPIST-1 se dio a conocer en 2016 y 2017. Tres o cuatro de sus planetas están en la zona donde podría haber agua líquida.
+b: TRAPPIST-1 es una estrella enana roja ultrafría, mucho más pequeña y fría que el Sol, situada a unos 40 años luz, en la constelación de Acuario. En 2016 se descubrieron dos planetas a su alrededor y en 2017 se identificaron cinco más. En total, siete planetas con tamaños de entre el 77 y el 113 % del de la Tierra.
+b: Todos están muy apretados: giran más cerca de su estrella que Mercurio del Sol, y sus años duran entre 1,5 y 19 días. Como la estrella es tan fría, varios de ellos están a la distancia justa para recibir una cantidad de energía parecida a la que recibe la Tierra. Tres o cuatro podrían estar en la zona habitable, donde podría existir agua líquida.
+d: El sistema debe su nombre al telescopio TRAPPIST, del proyecto que encontró los dos primeros planetas. Es uno de los mejores laboratorios para buscar mundos parecidos al nuestro, y el telescopio James Webb lo ha estudiado. Sus primeras observaciones indican que el planeta más interior, TRAPPIST-1b, no tiene atmósfera o tiene una muy tenue, lo que rebaja las expectativas para ese mundo en concreto. Para los demás, la investigación continúa. Que una estrella tan pequeña tenga siete planetas rocosos sugiere que los mundos del tamaño de la Tierra podrían ser muy comunes en la galaxia.
+src: https://en.wikipedia.org/wiki/TRAPPIST-1 | Wikipedia en inglés | TRAPPIST-1
+q: ¿Cuántos planetas del tamaño de la Tierra tiene la estrella TRAPPIST-1? | Siete ; Uno ; Tres ; Ninguno | 0 | Tres o cuatro podrían estar en la zona habitable.
+
+@c-sputnik-1
+cat: universo
+type: curiosidad
+sub: Exploración espacial
+level: 1
+claim: hecho
+title: El primer satélite artificial era una bola de 58 centímetros que solo hacía «bip, bip»
+desc: El Sputnik 1 se lanzó el 4 de octubre de 1957. Dio una vuelta a la Tierra cada 96 minutos y desencadenó la carrera espacial.
+b: El 4 de octubre de 1957, la Unión Soviética lanzó el Sputnik 1, el primer satélite artificial de la historia. Era una esfera de metal pulido de 58 centímetros de diámetro y 83,6 kilos, con cuatro antenas largas de radio. Daba una vuelta completa a la Tierra cada 96 minutos, es decir, unas quince vueltas al día.
+b: Su función era sencilla: emitir una señal de radio, un «bip, bip» que radioaficionados de todo el mundo podían captar. Sus baterías funcionaron 22 días, hasta el 26 de octubre de 1957. Después siguió dando vueltas en silencio hasta que el 4 de enero de 1958 reentró en la atmósfera y se desintegró.
+d: Su impacto fue enorme. En plena Guerra Fría, que la Unión Soviética lograra poner un objeto en órbita causó una conmoción en Estados Unidos, que temía quedarse atrás en tecnología. El Sputnik desencadenó la carrera espacial: en febrero de 1958, Estados Unidos creó ARPA, una agencia de proyectos de investigación avanzada, y poco después la NASA. Hoy hay muchísimos satélites en órbita que dan servicio de comunicaciones, meteorología y navegación. Todo empezó con una pequeña bola que solo sabía decir «bip».
+src: https://en.wikipedia.org/wiki/Sputnik_1 | Wikipedia en inglés | Sputnik 1
+q: ¿Qué hacía el Sputnik 1, el primer satélite artificial? | Emitía una señal de radio, un «bip, bip» ; Tomaba fotos ; Llevaba un perro ; Medía la temperatura del Sol | 0 | Se lanzó el 4 de octubre de 1957 y desencadenó la carrera espacial.
+
+@c-dart-asteroide
+cat: universo
+type: curiosidad
+sub: Exploración espacial
+level: 1
+claim: hecho
+title: En 2022, la NASA estrelló una nave contra un asteroide para desviarlo, y funcionó
+desc: La misión DART chocó contra Dimorphos y acortó su órbita unos 32 minutos. Fue la primera prueba de defensa planetaria.
+b: ¿Y si un asteroide amenazara con chocar contra la Tierra? Para comprobar si se podía desviar uno, la NASA lanzó la misión DART. El 26 de septiembre de 2022, la nave se estrelló a propósito, a unos 6,6 kilómetros por segundo, contra Dimorphos, una pequeña luna que gira alrededor del asteroide Didymos. Ninguno de los dos suponía un peligro para la Tierra: eran un blanco de prueba.
+b: El objetivo era cambiar la órbita de Dimorphos alrededor de Didymos. Para considerar la misión un éxito bastaba con acortarla 73 segundos. El resultado superó con creces las expectativas: la órbita, que duraba unas 11 horas y 52 minutos, se acortó unos 32 minutos.
+d: Un pequeño satélite italiano, LICIACube, se separó de DART 15 días antes del impacto y fotografió el choque y la nube de material expulsado. Fue la primera prueba de defensa planetaria que desvió un asteroide mediante un impacto. Para estudiar en detalle los efectos, la Agencia Espacial Europea lanzó en octubre de 2024 la misión Hera, que debía llegar al asteroide en 2026. DART demostró que, si se detecta a tiempo, un asteroide peligroso podría desviarse empujándolo con una nave. Por eso es tan importante vigilar el cielo: cuanto antes se descubra una amenaza, más fácil sería evitarla.
+src: https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test | Wikipedia en inglés | Double Asteroid Redirection Test
+q: ¿Qué hizo la misión DART de la NASA en 2022? | Se estrelló contra un asteroide para desviar su órbita ; Aterrizó en Marte ; Fotografió un agujero negro ; Llevó astronautas a la Luna | 0 | Acortó la órbita de Dimorphos unos 32 minutos.
+
+@c-ingenuity
+cat: universo
+type: curiosidad
+sub: Exploración espacial
+level: 1
+claim: hecho
+title: El primer helicóptero que voló en Marte llevaba un trozo del avión de los hermanos Wright
+desc: Ingenuity hizo el primer vuelo con motor en otro planeta en 2021. Estaba previsto que volara 5 veces y voló 72.
+b: El 19 de abril de 2021, el pequeño helicóptero Ingenuity, que había viajado a Marte con el vehículo Perseverance de la NASA, se elevó del suelo del planeta rojo. Fue el primer vuelo con motor y controlado en otro planeta. Pesaba apenas 1,8 kilos.
+b: Volar en Marte es muy difícil, porque su atmósfera es unas cien veces menos densa que la de la Tierra al nivel del mar: hay muy poco aire para que las hélices se apoyen. Por eso sus rotores tenían que girar unas diez veces más rápido que los de un helicóptero en la Tierra.
+d: El helicóptero llevaba un homenaje especial: un pequeño trozo de tela del Flyer, el avión con el que los hermanos Wright hicieron el primer vuelo con motor en la Tierra en 1903, colocado bajo su panel solar. Ingenuity estaba pensado como una demostración tecnológica de solo cinco vuelos, pero superó todas las expectativas: realizó 72 vuelos durante casi tres años y sirvió de explorador para Perseverance. Su misión terminó en enero de 2024, cuando sus palas se dañaron durante un aterrizaje en el vuelo 72. Su éxito abrió la puerta a usar aeronaves para explorar otros mundos, como el dron Dragonfly que se prepara para la luna Titán.
+src: https://en.wikipedia.org/wiki/Ingenuity_(helicopter) | Wikipedia en inglés | Ingenuity (helicopter)
+q: ¿Cuántos vuelos hizo el helicóptero Ingenuity en Marte? | 72 ; 5 ; 1 ; 500 | 0 | Estaba previsto para cinco vuelos y llevaba un trozo de tela del avión de los Wright.
+
+@c-hayabusa2
+cat: universo
+type: curiosidad
+sub: Exploración espacial
+level: 2
+claim: hecho
+title: Japón hizo un cráter en un asteroide y trajo a la Tierra 5,4 gramos de su interior
+desc: La sonda Hayabusa2 llegó al asteroide Ryugu en 2018, disparó un proyectil para excavar y devolvió las muestras en 2020.
+b: La sonda japonesa Hayabusa2, de la agencia espacial JAXA, despegó el 3 de diciembre de 2014 rumbo al asteroide Ryugu. Llegó el 27 de junio de 2018 y lo estudió durante aproximadamente un año y medio. Su misión era traer a la Tierra muestras de un asteroide primitivo, que conserva materiales de la formación del sistema solar.
+b: En abril de 2019 hizo algo espectacular: disparó contra la superficie un proyectil de cobre que abrió un cráter de unos 10 metros de ancho. Así dejó al descubierto material del interior, que no había sido alterado por la radiación del espacio, y luego recogió muestras.
+d: A principios de diciembre de 2020, la cápsula con las muestras aterrizó en Woomera, en Australia. Contenía 5,4 gramos de material del asteroide, una cantidad pequeña pero valiosísima para la ciencia. Los análisis encontraron fragmentos ricos en carbono. Un estudio de 2024 encontró además microbios en una muestra, aunque lo más probable es que fueran una contaminación procedente de la Tierra, lo que muestra lo difícil que es mantener las muestras intactas. La sonda no se jubiló: en julio de 2026 pasó cerca del asteroide Torifune y tiene previsto encontrarse con el asteroide 1998 KY26 en julio de 2031.
+src: https://en.wikipedia.org/wiki/Hayabusa2 | Wikipedia en inglés | Hayabusa2
+q: ¿Qué hizo la sonda Hayabusa2 en el asteroide Ryugu? | Abrió un cráter y trajo muestras a la Tierra ; Lo destruyó ; Lo llevó a la órbita de la Tierra ; Plantó una bandera | 0 | La cápsula aterrizó en Australia en 2020 con 5,4 gramos de material.
+
+@c-rosetta-philae
+cat: universo
+type: curiosidad
+sub: Cometas
+level: 2
+claim: hecho
+title: La primera nave que aterrizó en un cometa rebotó y terminó a la sombra
+desc: La sonda europea Rosetta viajó 10 años hasta el cometa 67P. Su módulo Philae aterrizó en 2014, pero sus arpones no se dispararon.
+b: La sonda Rosetta, de la Agencia Espacial Europea, despegó el 2 de marzo de 2004. Tras un viaje de diez años llegó en agosto de 2014 al cometa 67P/Churyumov-Gerasimenko, y se convirtió en la primera nave en orbitar un cometa. Su nombre es un homenaje a la piedra de Rosetta, que ayudó a descifrar los jeroglíficos egipcios.
+b: El 12 de noviembre de 2014, su módulo de aterrizaje, Philae, logró el primer aterrizaje suave sobre el núcleo de un cometa. Pero las cosas no salieron como se esperaba: los arpones que debían anclarlo no se dispararon y Philae rebotó. Terminó en un lugar en sombra, inclinado unos 30 grados.
+d: El aterrizaje se complicó también por la forma del cometa, parecida a la de un pato de goma. Sin suficiente luz solar para sus paneles, las baterías de Philae se agotaron en pocos días. Su ubicación exacta no se identificó hasta 2016, gracias a las fotos de Rosetta. La misión terminó el 30 de septiembre de 2016, cuando Rosetta se estrelló deliberadamente contra el cometa. Pese a los contratiempos, la misión aportó una enorme cantidad de información sobre cómo son los cometas, los restos más antiguos del sistema solar.
+src: https://en.wikipedia.org/wiki/Rosetta_(spacecraft) | Wikipedia en inglés | Rosetta (spacecraft)
+q: ¿Qué le pasó al módulo Philae al aterrizar en el cometa 67P en 2014? | Rebotó y terminó en un lugar con sombra ; Explotó ; Se hundió en el hielo ; Regresó a la Tierra | 0 | Sus arpones no se dispararon y se quedó sin luz para sus paneles.

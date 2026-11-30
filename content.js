@@ -1,4 +1,4 @@
-/* Lumbrario — Base de contenido v6 (664 contenidos, 746 preguntas).
+/* Lumbrario — Base de contenido v6 (714 contenidos, 796 preguntas).
  * Cada contenido tiene fuentes verificadas automáticamente contra el texto de la fuente.
  * Tipos: "articulo" | "curiosidad" | "mito". Estado: "publicado" | "borrador". Nivel: 1-3.
  * Este archivo lo puede regenerar el panel admin (admin.html → Publicar → Descargar content.js).
@@ -36810,61 +36810,6 @@ window.SQ_CONTENT = {
    ]
   },
   {
-   "id": "c-ciudad-colonial-primeras",
-   "type": "curiosidad",
-   "status": "publicado",
-   "date": "2026-11-29",
-   "level": 1,
-   "cat": "historia",
-   "sub": "República Dominicana",
-   "title": "En la Ciudad Colonial de Santo Domingo están la primera calle y la fortaleza europea más antigua de América",
-   "desc": "Fundada en 1496, la ciudad conserva la calle Las Damas, la Fortaleza Ozama y la Catedral Primada. Es Patrimonio de la Humanidad desde 1990.",
-   "body": "Santo Domingo fue fundada el 5 de agosto de 1496 por Bartolomé Colón, hermano de Cristóbal Colón. En 1502, el gobernador Nicolás de Ovando la trasladó a la orilla occidental del río Ozama, donde está hoy la Ciudad Colonial. Allí se conservan varias de las construcciones europeas más antiguas del continente americano.\n\nLa calle Las Damas se considera la primera calle construida en el Nuevo Mundo. Empieza junto a la Fortaleza Ozama, levantada entre 1502 y 1508 por iniciativa de Ovando, que es la fortificación militar europea más antigua de América. Su torre principal, la Torre del Homenaje, servía para vigilar el río Ozama y el mar Caribe, y la fortaleza tenía calabozos para prisioneros. En 1965 dejó de ser un recinto militar y se convirtió en un espacio público.",
-   "deep": "Muy cerca se alza la Catedral Primada de América. Su construcción comenzó en 1512, la primera piedra se colocó en 1521, y fue consagrada en 1541. En 1546, el papa Pablo III, a petición del emperador Carlos V, le concedió el título de catedral metropolitana y primada de las Indias, de ahí su nombre. Combina estilos: su puerta principal es plateresca y dos de sus tres puertas son góticas. Durante un tiempo guardó los restos de Cristóbal Colón, que después se trasladaron al Faro a Colón. Otro edificio emblemático es el Alcázar de Colón, que perteneció a Diego Colón, hijo del almirante. La UNESCO declaró la Ciudad Colonial Patrimonio de la Humanidad el 8 de diciembre de 1990.",
-   "sources": [
-    {
-     "t": "Wikipedia — Ciudad Colonial (Santo Domingo)",
-     "org": "Wikipedia en español",
-     "title": "Ciudad Colonial (Santo Domingo)",
-     "u": "https://es.wikipedia.org/wiki/Ciudad_Colonial_(Santo_Domingo)",
-     "kind": "enciclopedia",
-     "accessed": "2026-11-29",
-     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
-    },
-    {
-     "t": "Wikipedia — Fortaleza Ozama",
-     "org": "Wikipedia en español",
-     "title": "Fortaleza Ozama",
-     "u": "https://es.wikipedia.org/wiki/Fortaleza_Ozama",
-     "kind": "enciclopedia",
-     "accessed": "2026-11-29",
-     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
-    },
-    {
-     "t": "Wikipedia — Catedral Primada de América",
-     "org": "Wikipedia en español",
-     "title": "Catedral Primada de América",
-     "u": "https://es.wikipedia.org/wiki/Catedral_Primada_de_Am%C3%A9rica",
-     "kind": "enciclopedia",
-     "accessed": "2026-11-29",
-     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
-    }
-   ],
-   "verif": {
-    "status": "verificado",
-    "level": "enciclopedica",
-    "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
-   },
-   "claim": "hecho",
-   "history": [
-    {
-     "date": "2026-11-29",
-     "note": "Publicación, con datos verificados contra las fuentes"
-    }
-   ]
-  },
-  {
    "id": "c-meridiano-greenwich",
    "type": "curiosidad",
    "status": "publicado",
@@ -37921,6 +37866,1893 @@ window.SQ_CONTENT = {
      "org": "Wikipedia en inglés",
      "title": "Spirit of St. Louis",
      "u": "https://en.wikipedia.org/wiki/Spirit_of_St._Louis",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-primera-imprenta-america",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "América Latina",
+   "title": "El primer libro impreso en América salió en 1539 en México, en español y náhuatl",
+   "desc": "Lo imprimió Juan Pablos, un italiano enviado por un impresor de Sevilla. Su jefe nunca pisó México, pero su nombre apareció en los libros durante años.",
+   "body": "La imprenta llegó al continente americano. En octubre de 1539 llegó a la Ciudad de México Giovanni Paoli, conocido como Juan Pablos, un impresor nacido hacia 1500 cerca de Brescia, en Italia. Lo enviaba el impresor sevillano Juan Cromberger, y abrió el taller en la llamada casa de Juan Cromberger. Juan Pablos es el primer impresor documentado de América.\n\nEl primer libro impreso en América que se conoce es de ese mismo año, 1539: la «Breve y más compendiosa doctrina christiana», obra del obispo Juan de Zumárraga. Estaba escrito en español y en náhuatl, la lengua de los mexicas, porque su objetivo era la evangelización de los pueblos indígenas.",
+   "deep": "Hay un detalle curioso: el nombre de Juan Cromberger siguió apareciendo en las publicaciones mexicanas hasta 1545, aunque nunca visitó México y había muerto en 1540. Después, Juan Pablos continuó el taller como propio e imprimió al menos 37 libros antes de morir, hacia 1560 o 1561. También formó a la siguiente generación de impresores mexicanos, como Pedro Ocharte y Antonio de Espinosa. Gracias a la imprenta, los libros ya no tenían que traerse todos desde Europa: podían producirse en el propio continente, algo clave para la vida cultural y religiosa de la Nueva España.",
+   "sources": [
+    {
+     "t": "Wikipedia — Juan Pablos",
+     "org": "Wikipedia en inglés",
+     "title": "Juan Pablos",
+     "u": "https://en.wikipedia.org/wiki/Juan_Pablos",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-hubble-espejo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Exploración espacial",
+   "title": "El telescopio Hubble salió al espacio con el espejo mal pulido y tuvieron que ponerle «gafas»",
+   "desc": "Su espejo tenía un error de 2,2 micras, menos que el grosor de un pelo, que desenfocaba las imágenes. Unos astronautas lo arreglaron en 1993.",
+   "body": "El telescopio espacial Hubble se lanzó el 24 de abril de 1990 a bordo del transbordador Discovery. Su espejo principal mide 2,4 metros de diámetro y orbita la Tierra a unos 540 kilómetros de altura, por encima de la atmósfera que distorsiona la luz de las estrellas. Se esperaban imágenes nítidas como nunca antes, pero las primeras fotografías salieron borrosas.\n\nEl problema estaba en el espejo: lo habían pulido con una forma ligeramente equivocada. Su borde exterior era unas 2,2 micras demasiado plano, mucho menos que el grosor de un cabello humano, pero suficiente para provocar una aberración esférica, un defecto que impedía enfocar bien la luz.",
+   "deep": "Como el Hubble se había diseñado para que los astronautas pudieran repararlo en órbita, la solución fue ir a ponerle unas «gafas». En diciembre de 1993, la misión del transbordador STS-61 instaló unas ópticas correctoras que compensaban el error. Funcionó, y desde entonces el telescopio ha enviado algunas de las imágenes más famosas de la astronomía. En total recibió cinco misiones de mantenimiento con transbordadores, que lo repararon y mejoraron. Sus imágenes del «campo profundo», en las que apuntó a una zona del cielo aparentemente vacía, revelaron miles de galaxias a miles de millones de años luz. Un telescopio que empezó como un fracaso terminó cambiando nuestra visión del universo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Hubble Space Telescope",
+     "org": "Wikipedia en inglés",
+     "title": "Hubble Space Telescope",
+     "u": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-james-webb",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Exploración espacial",
+   "title": "El telescopio James Webb tiene un espejo de oro y trabaja a 1,5 millones de kilómetros de la Tierra",
+   "desc": "Se lanzó el 25 de diciembre de 2021. Su espejo de 6,5 metros está formado por 18 piezas de berilio recubiertas de oro.",
+   "body": "El telescopio espacial James Webb despegó el 25 de diciembre de 2021 a bordo de un cohete Ariane 5 desde la Guayana Francesa. A diferencia del Hubble, que orbita la Tierra, el Webb se sitúa cerca del punto de Lagrange L2, a unos 1,5 millones de kilómetros de la Tierra, en el lado opuesto al Sol. Allí puede mantenerse alejado del calor y la luz de nuestro planeta.\n\nSu espejo principal mide 6,5 metros, mucho más que los 2,4 del Hubble. Como era demasiado grande para caber en un cohete, se construyó con 18 segmentos hexagonales de berilio recubiertos de una finísima capa de oro, que se desplegaron en el espacio. El oro refleja muy bien la luz infrarroja, que es la que el Webb observa principalmente.",
+   "deep": "Para funcionar, el telescopio debe estar muy frío. Por eso tiene un enorme parasol de cinco capas, de unos 21 por 14 metros, que bloquea el calor y la luz del Sol, la Tierra y la Luna. Observar en infrarrojo le permite ver a través del polvo cósmico y captar la luz de galaxias muy lejanas, cuya luz se ha «estirado» hacia el infrarrojo durante su largo viaje. Costó algo menos de 10.000 millones de dólares. Su primera imagen, el «Primer Campo Profundo de Webb», se publicó el 11 de julio de 2022 y mostró miles de galaxias en una pequeña porción del cielo. Desde entonces, sus observaciones han sorprendido a los astrónomos.",
+   "sources": [
+    {
+     "t": "Wikipedia — James Webb Space Telescope",
+     "org": "Wikipedia en inglés",
+     "title": "James Webb Space Telescope",
+     "u": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-tereshkova",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Exploración espacial",
+   "title": "La primera mujer en el espacio era obrera textil y paracaidista aficionada",
+   "desc": "Valentina Tereshkova voló el 16 de junio de 1963 en la Vostok 6. Sigue siendo la única mujer que ha hecho una misión espacial sola.",
+   "body": "El 16 de junio de 1963, la soviética Valentina Tereshkova se convirtió en la primera mujer en viajar al espacio, a bordo de la nave Vostok 6. No era piloto ni científica: trabajaba en una fábrica textil y practicaba el paracaidismo como afición.\n\nHasta entonces, solo hombres habían viajado al espacio. Tereshkova fue elegida entre unas 400 candidatas para el grupo de mujeres cosmonautas. Durante su misión, cuyo nombre de llamada por radio era «Chaika», gaviota, dio 48 vueltas a la Tierra en casi tres días. Pasó, por tanto, varios días sola en órbita, comunicándose por radio con el centro de control soviético.",
+   "deep": "Su vuelo tiene un récord que todavía se mantiene: Tereshkova es la única mujer que ha realizado una misión espacial completamente sola. Después de ella, pasaron casi veinte años hasta que otra mujer soviética, Svetlana Savitskaya, viajara al espacio, en 1982. Su viaje fue también parte de la carrera espacial entre la Unión Soviética y Estados Unidos, en la que ambos países competían por los grandes hitos. El camino de las mujeres en el espacio lo abrió, en 1963, una obrera de una fábrica de tejidos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Valentina Tereshkova",
+     "org": "Wikipedia en inglés",
+     "title": "Valentina Tereshkova",
+     "u": "https://en.wikipedia.org/wiki/Valentina_Tereshkova",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-apolo-13",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Exploración espacial",
+   "title": "Los astronautas del Apolo 13 se salvaron con un invento hecho con cinta adhesiva",
+   "desc": "Una explosión dañó la nave camino de la Luna en 1970. Usaron el módulo lunar como bote salvavidas y fabricaron un adaptador con tapas de manuales y cinta.",
+   "body": "El Apolo 13 despegó el 11 de abril de 1970 con destino a la Luna. El 13 de abril, unas 56 horas después del lanzamiento, falló un tanque de oxígeno del módulo de servicio, lo que dejó a la nave sin buena parte de su energía y de su soporte vital. El comandante Jim Lovell lo comunicó con una frase que se hizo famosa: «Houston, hemos tenido un problema».\n\nEl alunizaje se canceló y el objetivo pasó a ser volver con vida. Los tres astronautas se refugiaron en el módulo lunar Aquarius, que tenía baterías cargadas y oxígeno, y lo usaron como bote salvavidas. Pero surgió otro problema: el dióxido de carbono que exhalaban se acumulaba, y los filtros del módulo de mando no encajaban en el sistema del módulo lunar.",
+   "deep": "Los ingenieros en tierra improvisaron un adaptador con los materiales que había a bordo, y los astronautas lo construyeron siguiendo sus instrucciones por radio, con tapas de manuales y cinta adhesiva. Lo apodaron «el buzón», y funcionó. El 17 de abril de 1970, la nave amerizó en el Pacífico Sur y los tres tripulantes regresaron sanos. La misión dejó además un récord: en su punto más alejado, la tripulación llegó a estar a unos 400.000 kilómetros de la Tierra, la mayor distancia recorrida por seres humanos hasta entonces. Por eso se la conoce como un «fracaso exitoso»: no llegó a la Luna, pero demostró la capacidad de resolver problemas bajo una presión extrema.",
+   "sources": [
+    {
+     "t": "Wikipedia — Apollo 13",
+     "org": "Wikipedia en inglés",
+     "title": "Apollo 13",
+     "u": "https://en.wikipedia.org/wiki/Apollo_13",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-europa-oceano",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Lunas",
+   "title": "Una luna de Júpiter podría tener más agua que todos los océanos de la Tierra",
+   "desc": "Bajo la corteza de hielo de Europa habría un océano salado de hasta unos 100 kilómetros de profundidad. Una sonda de la NASA viaja hacia allí.",
+   "body": "Europa es una de las cuatro grandes lunas de Júpiter que descubrió Galileo Galilei el 8 de enero de 1610. Su superficie es una corteza de hielo surcada de grietas. Pero lo más interesante está debajo: varios indicios apuntan a que bajo el hielo hay un océano de agua líquida y salada.\n\nLas pruebas proceden de la teoría del calentamiento por mareas, provocado por la gravedad de Júpiter, y de los datos magnéticos de la sonda Galileo, que sugieren una capa líquida conductora, probablemente agua salada, bajo la superficie. Se estima que la corteza de hielo tiene entre 10 y 30 kilómetros de grosor y que el océano podría alcanzar unos 100 kilómetros de profundidad.",
+   "deep": "Si esas estimaciones son correctas, Europa tendría unos 3 trillones de metros cúbicos de agua, es decir, entre dos y tres veces el agua de todos los océanos de la Tierra. Como el agua líquida es un ingrediente clave para la vida tal como la conocemos, Europa es uno de los lugares del sistema solar donde más interesa buscar indicios de vida. Por eso la NASA lanzó el 14 de octubre de 2024 la sonda Europa Clipper, dedicada a estudiarla. La misión europea JUICE, lanzada en 2023, también la sobrevolará dos veces. Hubo indicios de posibles chorros de vapor de agua saliendo de la superficie, pero un estudio de 2026 no encontró pruebas de ellos, así que la cuestión sigue abierta.",
+   "sources": [
+    {
+     "t": "Wikipedia — Europa (moon)",
+     "org": "Wikipedia en inglés",
+     "title": "Europa (moon)",
+     "u": "https://en.wikipedia.org/wiki/Europa_(moon)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-encelado",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Lunas",
+   "title": "Una pequeña luna de Saturno lanza chorros de agua al espacio y es el objeto más brillante del sistema solar",
+   "desc": "Encélado mide unos 500 kilómetros. La sonda Cassini descubrió en 2005 géiseres en su polo sur que alimentan uno de los anillos de Saturno.",
+   "body": "Encélado es una luna de Saturno de apenas unos 500 kilómetros de diámetro. Su superficie está cubierta de hielo limpio, como nieve recién caída, por lo que refleja casi toda la luz del Sol: es el objeto más reflectante del sistema solar. Por eso, también, es muy fría.\n\nEn 2005, la sonda Cassini hizo un descubrimiento sorprendente: desde la región del polo sur de Encélado brotaban géiseres de vapor de agua. Salen de unas grietas apodadas «rayas de tigre», que son las formaciones más jóvenes de su superficie. Gran parte del material de esos chorros forma el anillo E de Saturno.",
+   "deep": "Los científicos creen que bajo la corteza helada hay un océano de agua salada, que se mantiene líquido gracias al calor de las mareas producidas por la gravedad de Saturno. Al analizar los chorros, Cassini encontró moléculas orgánicas, y en 2023 se detectaron fosfatos, compuestos de fósforo. Son ingredientes que se consideran importantes para que un lugar pueda ser habitable. Esto no significa que haya vida en Encélado, pero sí que reúne varias de las condiciones necesarias, lo que la convierte en uno de los destinos más atractivos para futuras misiones. Lo mejor es que no hace falta perforar el hielo: la propia luna lanza muestras de su océano al espacio.",
+   "sources": [
+    {
+     "t": "Wikipedia — Enceladus",
+     "org": "Wikipedia en inglés",
+     "title": "Enceladus",
+     "u": "https://en.wikipedia.org/wiki/Enceladus",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-titan-lagos",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Lunas",
+   "title": "En Titán, la gran luna de Saturno, hay lagos y mares, pero no de agua",
+   "desc": "Es la única luna con una atmósfera densa, más que la de la Tierra. Sus mares son de metano y etano. En 2005 aterrizó allí una sonda.",
+   "body": "Titán, la mayor luna de Saturno, la descubrió el astrónomo neerlandés Christiaan Huygens en 1655. Es más grande que el planeta Mercurio, aunque mucho menos masiva. Pero su rasgo más extraordinario es su atmósfera: es la única luna conocida con una atmósfera densa, más densa incluso que la de la Tierra.\n\nEn su superficie hay incluso mares y lagos. Pero no son de agua: hace tanto frío que contienen hidrocarburos líquidos, probablemente metano y etano. Se encuentran sobre todo cerca de los polos, y el mayor se llama Kraken Mare.",
+   "deep": "El 14 de enero de 2005, la sonda Huygens, transportada por la misión Cassini, descendió en paracaídas a través de su atmósfera y aterrizó en la superficie. Es el aterrizaje más lejano de la Tierra jamás realizado por una nave espacial. La próxima visita será aún más ambiciosa: la NASA prepara Dragonfly, un dron que volará de un lugar a otro de Titán, con lanzamiento previsto para julio de 2028. Titán interesa mucho a los científicos porque su química de compuestos orgánicos podría parecerse a la que existió en la Tierra primitiva, antes de que surgiera la vida. Es, en cierto modo, un laboratorio natural para estudiar nuestros orígenes.",
+   "sources": [
+    {
+     "t": "Wikipedia — Titan (moon)",
+     "org": "Wikipedia en inglés",
+     "title": "Titan (moon)",
+     "u": "https://en.wikipedia.org/wiki/Titan_(moon)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-io-volcanes",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Lunas",
+   "title": "Una luna de Júpiter tiene más de 400 volcanes activos",
+   "desc": "Ío es el mundo con más actividad volcánica del sistema solar. Su energía viene del tira y afloja gravitatorio de Júpiter y otras dos lunas.",
+   "body": "Ío, una de las grandes lunas de Júpiter, es el mundo con más actividad volcánica del sistema solar: tiene más de 400 volcanes activos. Algunos lanzan columnas de material que pueden elevarse hasta 500 kilómetros sobre la superficie. Los compuestos de azufre le dan un aspecto muy colorido, con tonos amarillos, rojos, blancos, negros y verdes.\n\nEsta actividad se descubrió en 1979 gracias a las imágenes de la sonda Voyager 1. La ingeniera de navegación Linda Morabito fue quien detectó un penacho volcánico en una de las fotografías, la primera prueba de vulcanismo activo fuera de la Tierra.",
+   "deep": "¿De dónde sale tanto calor en una luna tan alejada del Sol? De las mareas. Júpiter, Europa y Ganímedes tiran de Ío con su gravedad, y una resonancia entre sus órbitas mantiene la de Ío ligeramente alargada. Por eso, al girar alrededor de Júpiter, Ío se estira y se comprime constantemente, como una pelota que se aprieta una y otra vez. Esa fricción interna genera el calor que funde las rocas y alimenta los volcanes. Es un ejemplo espectacular de cómo la gravedad puede calentar un mundo desde dentro.",
+   "sources": [
+    {
+     "t": "Wikipedia — Io (moon)",
+     "org": "Wikipedia en inglés",
+     "title": "Io (moon)",
+     "u": "https://en.wikipedia.org/wiki/Io_(moon)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-betelgeuse",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Estrellas",
+   "title": "Si Betelgeuse estuviera en lugar del Sol, se tragaría la Tierra y Marte",
+   "desc": "Es una supergigante roja de Orión. En 2019 y 2020 se oscureció de forma llamativa. Cuando explote, se verá incluso de día.",
+   "body": "Betelgeuse es la estrella rojiza del hombro de la constelación de Orión, y suele ser la décima estrella más brillante del cielo nocturno. Es una supergigante roja de un tamaño descomunal: si estuviera en el lugar del Sol, su superficie se extendería más allá del cinturón de asteroides y engulliría a Mercurio, Venus, la Tierra y Marte. Está a unos 550 años luz, aunque la distancia tiene mucha incertidumbre.\n\nEntre finales de 2019 y comienzos de 2020, Betelgeuse sorprendió a los astrónomos: su brillo cayó aproximadamente a un tercio. Algunos se preguntaron si estaba a punto de explotar. La explicación más probable fue otra: la estrella expulsó material que formó una nube de polvo, que bloqueó parte de su luz. A ese episodio se le llamó el «Gran Oscurecimiento».",
+   "deep": "Betelgeuse terminará su vida como una supernova, pero no es inminente: se espera que ocurra en algún momento de los próximos 100.000 años. Cuando suceda, el espectáculo será extraordinario: se podrá ver incluso a plena luz del día y seguirá brillando con fuerza durante más de tres meses. Y no hay que preocuparse: está lo bastante lejos para que la explosión no dañe la vida en la Tierra. En 2025 se anunció la posible detección de una estrella compañera, llamada Siwarha, aunque su relación con Betelgeuse aún no está confirmada del todo. La luz que vemos hoy salió de la estrella hace unos 550 años.",
+   "sources": [
+    {
+     "t": "Wikipedia — Betelgeuse",
+     "org": "Wikipedia en inglés",
+     "title": "Betelgeuse",
+     "u": "https://en.wikipedia.org/wiki/Betelgeuse",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-sagitario-a",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Agujeros negros",
+   "title": "En el centro de nuestra galaxia hay un agujero negro con la masa de unos 4 millones de soles",
+   "desc": "Se llama Sagitario A*. Seguir las órbitas de las estrellas que lo rodean valió un Nobel en 2020, y en 2022 se publicó su primera imagen.",
+   "body": "En el centro de la Vía Láctea, a unos 26.000 o 27.000 años luz de la Tierra, hay un agujero negro supermasivo llamado Sagitario A*. Su masa equivale a unos 4 millones de veces la del Sol, aproximadamente 4,3 millones. Toda nuestra galaxia, con sus miles de millones de estrellas, gira alrededor de esa región.\n\n¿Cómo se sabe que está ahí, si un agujero negro no emite luz? Observando las estrellas que giran a su alrededor. Durante décadas, los astrónomos siguieron sus órbitas, especialmente la de una estrella llamada S2, que se mueve a gran velocidad muy cerca del centro. Sus movimientos solo podían explicarse por un objeto invisible, compacto y enormemente masivo.",
+   "deep": "Por ese trabajo, Reinhard Genzel y Andrea Ghez compartieron la mitad del Premio Nobel de Física de 2020; la otra mitad fue para Roger Penrose por sus trabajos teóricos sobre los agujeros negros. El 12 de mayo de 2022, el consorcio del Telescopio del Horizonte de Sucesos, una red de radiotelescopios de todo el mundo, publicó la primera imagen de la región que rodea a Sagitario A*: un anillo brillante de gas alrededor de una sombra oscura. Saber que nuestra galaxia gira alrededor de un gigante invisible es uno de los grandes descubrimientos de la astronomía moderna.",
+   "sources": [
+    {
+     "t": "Wikipedia — Sagittarius A*",
+     "org": "Wikipedia en inglés",
+     "title": "Sagittarius A*",
+     "u": "https://en.wikipedia.org/wiki/Sagittarius_A*",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-materia-oscura",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Cosmología",
+   "title": "La mayor parte de la materia del universo es invisible y nadie sabe qué es",
+   "desc": "La materia oscura forma alrededor del 85 % de toda la masa del universo. Sabemos que existe por su gravedad, pero nunca se ha detectado directamente.",
+   "body": "Todo lo que podemos ver, las estrellas, los planetas, los gases y nosotros mismos, está hecho de materia ordinaria. Pero los astrónomos calculan que esa materia es solo una pequeña parte del total. Alrededor del 85 % de toda la masa del universo sería materia oscura, una sustancia que no emite ni refleja luz y que solo notamos por su gravedad. En conjunto, representa cerca del 27 % de todo el contenido de masa y energía del universo.\n\nLa primera pista llegó en 1933, cuando el astrónomo suizo Fritz Zwicky estudió el cúmulo de galaxias de Coma y calculó que debía contener unas 400 veces más masa de la que se veía. Más tarde, el estudio de la rotación de las galaxias reforzó la idea: sus estrellas exteriores giran demasiado rápido para la masa visible, como si una masa invisible las sujetara.",
+   "deep": "Una de las pruebas más llamativas es el cúmulo Bala: tras el choque de dos cúmulos de galaxias, la masa medida por su efecto gravitatorio sobre la luz quedó separada del gas visible, algo que encaja con una materia que no interactúa con la luz. Aun así, los experimentos diseñados para detectar partículas de materia oscura no habían logrado ninguna detección confirmada hasta finales de 2025. Entre las candidatas están unas partículas hipotéticas llamadas WIMP y los axiones. Es uno de los grandes misterios de la ciencia actual: sabemos que algo invisible mantiene unidas a las galaxias, pero no sabemos qué es.",
+   "sources": [
+    {
+     "t": "Wikipedia — Dark matter",
+     "org": "Wikipedia en inglés",
+     "title": "Dark matter",
+     "u": "https://en.wikipedia.org/wiki/Dark_matter",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-lemaitre-big-bang",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Cosmología",
+   "title": "La teoría del Big Bang la propuso un sacerdote católico, y su nombre fue una burla",
+   "desc": "Georges Lemaître propuso en 1927 que el universo se expande y en 1931 su «átomo primigenio». El término «Big Bang» lo acuñó un escéptico en 1949.",
+   "body": "Georges Lemaître fue un sacerdote católico belga que además era físico y matemático. En 1927 sostuvo que el alejamiento de las galaxias indicaba que el universo se estaba expandiendo, dos años antes de que Edwin Hubble publicara su famoso artículo de 1929. En 1931 fue más allá: propuso que el universo había surgido de un «átomo primigenio», la primera formulación de lo que hoy llamamos la teoría del Big Bang.\n\nAl principio, sus ideas no convencieron a todos. Según se cuenta, Albert Einstein le dijo que sus cálculos eran correctos, pero que su física era «abominable». El nombre «Big Bang», gran explosión, ni siquiera lo inventó él: lo usó por primera vez el astrónomo británico Fred Hoyle en un programa de la BBC en 1949, y Hoyle era contrario a ese tipo de teorías.",
+   "deep": "Lemaître separaba con cuidado la ciencia de la fe. En 1951, el papa Pío XII relacionó la cosmología del Big Bang con la creación divina. Según los relatos, a Lemaître le horrorizó esa interpretación y, con ayuda, convenció al papa de que dejara de hacer ese tipo de declaraciones, porque consideraba que la ciencia no debía usarse para probar la religión. Durante mucho tiempo, el descubrimiento de la expansión del universo se atribuyó solo a Hubble, pero en 2018 la Unión Astronómica Internacional recomendó llamar a esa relación ley de Hubble-Lemaître, para reconocer su aportación.",
+   "sources": [
+    {
+     "t": "Wikipedia — Georges Lemaître",
+     "org": "Wikipedia en inglés",
+     "title": "Georges Lemaître",
+     "u": "https://en.wikipedia.org/wiki/Georges_Lema%C3%AEtre",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-eclipse-coincidencia",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "El Sol",
+   "title": "Los eclipses totales existen gracias a una casualidad: el Sol es 400 veces más grande y está 400 veces más lejos que la Luna",
+   "desc": "Por eso ambos se ven casi del mismo tamaño en el cielo. Como la Luna se aleja, dentro de cientos de millones de años ya no habrá eclipses totales.",
+   "body": "El Sol es unas 400 veces más ancho que la Luna, pero también está unas 400 veces más lejos. Por esa coincidencia, desde la Tierra ambos parecen casi del mismo tamaño, alrededor de medio grado en el cielo. Gracias a eso, cuando la Luna pasa exactamente por delante del Sol, puede taparlo por completo y producir un eclipse total.\n\nUn eclipse total puede durar como máximo unos siete minutos y medio. En algún lugar de la Tierra se produce uno, de media, cada 18 meses. Pero en un mismo punto del planeta solo se ve uno cada 360 a 410 años, por eso mucha gente viaja para presenciarlos.",
+   "deep": "Esta casualidad no durará para siempre. La Luna se aleja lentamente de la Tierra, de modo que con el tiempo se verá demasiado pequeña para cubrir todo el Sol, y los eclipses totales dejarán de producirse. Según las estimaciones, eso ocurrirá dentro de entre 650 y 1.400 millones de años. Los eclipses también han tenido un papel en la ciencia: en 1919, el astrónomo Arthur Eddington aprovechó un eclipse total para observar estrellas cercanas al Sol y comprobó que su luz se desviaba como predecía la teoría de la relatividad general de Einstein.",
+   "sources": [
+    {
+     "t": "Wikipedia — Solar eclipse",
+     "org": "Wikipedia en inglés",
+     "title": "Solar eclipse",
+     "u": "https://en.wikipedia.org/wiki/Solar_eclipse",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-proxima-centauri",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Estrellas",
+   "title": "La estrella más cercana después del Sol no se ve a simple vista",
+   "desc": "Próxima Centauri está a 4,25 años luz. A la velocidad de la sonda Voyager 1, llegar tardaría unos 73.000 años.",
+   "body": "Después del Sol, la estrella más cercana a la Tierra es Próxima Centauri, a unos 4,25 años luz. Sin embargo, no se puede ver a simple vista: es una enana roja, una estrella pequeña, de poca masa y relativamente fría, que brilla tan poco que hace falta un telescopio para observarla. Forma parte del sistema de Alfa Centauri y gira, muy lejos, alrededor de las dos estrellas principales.\n\nEn 2016 se anunció el descubrimiento de un planeta, Próxima b, que orbita dentro de la zona habitable de la estrella, la región donde podría existir agua líquida. Pero su habitabilidad es dudosa, porque Próxima Centauri produce con frecuencia potentes erupciones que aumentan de golpe su brillo y su emisión de rayos X.",
+   "deep": "¿Podríamos ir hasta allí? Con la tecnología actual, sería un viaje imposible para una persona. A la velocidad de la sonda Voyager 1, uno de los objetos más rápidos que hemos lanzado, una nave tardaría unos 73.000 años en llegar. Por eso existen proyectos como Breakthrough Starshot, que propone enviar diminutas sondas impulsadas por luz hacia el sistema de Alfa Centauri, con un posible paso cerca de Próxima. Por ahora es solo una propuesta. Que la estrella más cercana esté tan lejos da una idea de las enormes distancias del universo: incluso nuestras vecinas están fuera de nuestro alcance.",
+   "sources": [
+    {
+     "t": "Wikipedia — Proxima Centauri",
+     "org": "Wikipedia en inglés",
+     "title": "Proxima Centauri",
+     "u": "https://en.wikipedia.org/wiki/Proxima_Centauri",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-trappist-1",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Exoplanetas",
+   "title": "Una pequeña estrella a 40 años luz tiene siete planetas del tamaño de la Tierra",
+   "desc": "El sistema TRAPPIST-1 se dio a conocer en 2016 y 2017. Tres o cuatro de sus planetas están en la zona donde podría haber agua líquida.",
+   "body": "TRAPPIST-1 es una estrella enana roja ultrafría, mucho más pequeña y fría que el Sol, situada a unos 40 años luz, en la constelación de Acuario. En 2016 se descubrieron dos planetas a su alrededor y en 2017 se identificaron cinco más. En total, siete planetas con tamaños de entre el 77 y el 113 % del de la Tierra.\n\nTodos están muy apretados: giran más cerca de su estrella que Mercurio del Sol, y sus años duran entre 1,5 y 19 días. Como la estrella es tan fría, varios de ellos están a la distancia justa para recibir una cantidad de energía parecida a la que recibe la Tierra. Tres o cuatro podrían estar en la zona habitable, donde podría existir agua líquida.",
+   "deep": "El sistema debe su nombre al telescopio TRAPPIST, del proyecto que encontró los dos primeros planetas. Es uno de los mejores laboratorios para buscar mundos parecidos al nuestro, y el telescopio James Webb lo ha estudiado. Sus primeras observaciones indican que el planeta más interior, TRAPPIST-1b, no tiene atmósfera o tiene una muy tenue, lo que rebaja las expectativas para ese mundo en concreto. Para los demás, la investigación continúa. Que una estrella tan pequeña tenga siete planetas rocosos sugiere que los mundos del tamaño de la Tierra podrían ser muy comunes en la galaxia.",
+   "sources": [
+    {
+     "t": "Wikipedia — TRAPPIST-1",
+     "org": "Wikipedia en inglés",
+     "title": "TRAPPIST-1",
+     "u": "https://en.wikipedia.org/wiki/TRAPPIST-1",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-sputnik-1",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Exploración espacial",
+   "title": "El primer satélite artificial era una bola de 58 centímetros que solo hacía «bip, bip»",
+   "desc": "El Sputnik 1 se lanzó el 4 de octubre de 1957. Dio una vuelta a la Tierra cada 96 minutos y desencadenó la carrera espacial.",
+   "body": "El 4 de octubre de 1957, la Unión Soviética lanzó el Sputnik 1, el primer satélite artificial de la historia. Era una esfera de metal pulido de 58 centímetros de diámetro y 83,6 kilos, con cuatro antenas largas de radio. Daba una vuelta completa a la Tierra cada 96 minutos, es decir, unas quince vueltas al día.\n\nSu función era sencilla: emitir una señal de radio, un «bip, bip» que radioaficionados de todo el mundo podían captar. Sus baterías funcionaron 22 días, hasta el 26 de octubre de 1957. Después siguió dando vueltas en silencio hasta que el 4 de enero de 1958 reentró en la atmósfera y se desintegró.",
+   "deep": "Su impacto fue enorme. En plena Guerra Fría, que la Unión Soviética lograra poner un objeto en órbita causó una conmoción en Estados Unidos, que temía quedarse atrás en tecnología. El Sputnik desencadenó la carrera espacial: en febrero de 1958, Estados Unidos creó ARPA, una agencia de proyectos de investigación avanzada, y poco después la NASA. Hoy hay muchísimos satélites en órbita que dan servicio de comunicaciones, meteorología y navegación. Todo empezó con una pequeña bola que solo sabía decir «bip».",
+   "sources": [
+    {
+     "t": "Wikipedia — Sputnik 1",
+     "org": "Wikipedia en inglés",
+     "title": "Sputnik 1",
+     "u": "https://en.wikipedia.org/wiki/Sputnik_1",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-dart-asteroide",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Exploración espacial",
+   "title": "En 2022, la NASA estrelló una nave contra un asteroide para desviarlo, y funcionó",
+   "desc": "La misión DART chocó contra Dimorphos y acortó su órbita unos 32 minutos. Fue la primera prueba de defensa planetaria.",
+   "body": "¿Y si un asteroide amenazara con chocar contra la Tierra? Para comprobar si se podía desviar uno, la NASA lanzó la misión DART. El 26 de septiembre de 2022, la nave se estrelló a propósito, a unos 6,6 kilómetros por segundo, contra Dimorphos, una pequeña luna que gira alrededor del asteroide Didymos. Ninguno de los dos suponía un peligro para la Tierra: eran un blanco de prueba.\n\nEl objetivo era cambiar la órbita de Dimorphos alrededor de Didymos. Para considerar la misión un éxito bastaba con acortarla 73 segundos. El resultado superó con creces las expectativas: la órbita, que duraba unas 11 horas y 52 minutos, se acortó unos 32 minutos.",
+   "deep": "Un pequeño satélite italiano, LICIACube, se separó de DART 15 días antes del impacto y fotografió el choque y la nube de material expulsado. Fue la primera prueba de defensa planetaria que desvió un asteroide mediante un impacto. Para estudiar en detalle los efectos, la Agencia Espacial Europea lanzó en octubre de 2024 la misión Hera, que debía llegar al asteroide en 2026. DART demostró que, si se detecta a tiempo, un asteroide peligroso podría desviarse empujándolo con una nave. Por eso es tan importante vigilar el cielo: cuanto antes se descubra una amenaza, más fácil sería evitarla.",
+   "sources": [
+    {
+     "t": "Wikipedia — Double Asteroid Redirection Test",
+     "org": "Wikipedia en inglés",
+     "title": "Double Asteroid Redirection Test",
+     "u": "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ingenuity",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Exploración espacial",
+   "title": "El primer helicóptero que voló en Marte llevaba un trozo del avión de los hermanos Wright",
+   "desc": "Ingenuity hizo el primer vuelo con motor en otro planeta en 2021. Estaba previsto que volara 5 veces y voló 72.",
+   "body": "El 19 de abril de 2021, el pequeño helicóptero Ingenuity, que había viajado a Marte con el vehículo Perseverance de la NASA, se elevó del suelo del planeta rojo. Fue el primer vuelo con motor y controlado en otro planeta. Pesaba apenas 1,8 kilos.\n\nVolar en Marte es muy difícil, porque su atmósfera es unas cien veces menos densa que la de la Tierra al nivel del mar: hay muy poco aire para que las hélices se apoyen. Por eso sus rotores tenían que girar unas diez veces más rápido que los de un helicóptero en la Tierra.",
+   "deep": "El helicóptero llevaba un homenaje especial: un pequeño trozo de tela del Flyer, el avión con el que los hermanos Wright hicieron el primer vuelo con motor en la Tierra en 1903, colocado bajo su panel solar. Ingenuity estaba pensado como una demostración tecnológica de solo cinco vuelos, pero superó todas las expectativas: realizó 72 vuelos durante casi tres años y sirvió de explorador para Perseverance. Su misión terminó en enero de 2024, cuando sus palas se dañaron durante un aterrizaje en el vuelo 72. Su éxito abrió la puerta a usar aeronaves para explorar otros mundos, como el dron Dragonfly que se prepara para la luna Titán.",
+   "sources": [
+    {
+     "t": "Wikipedia — Ingenuity (helicopter)",
+     "org": "Wikipedia en inglés",
+     "title": "Ingenuity (helicopter)",
+     "u": "https://en.wikipedia.org/wiki/Ingenuity_(helicopter)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-hayabusa2",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Exploración espacial",
+   "title": "Japón hizo un cráter en un asteroide y trajo a la Tierra 5,4 gramos de su interior",
+   "desc": "La sonda Hayabusa2 llegó al asteroide Ryugu en 2018, disparó un proyectil para excavar y devolvió las muestras en 2020.",
+   "body": "La sonda japonesa Hayabusa2, de la agencia espacial JAXA, despegó el 3 de diciembre de 2014 rumbo al asteroide Ryugu. Llegó el 27 de junio de 2018 y lo estudió durante aproximadamente un año y medio. Su misión era traer a la Tierra muestras de un asteroide primitivo, que conserva materiales de la formación del sistema solar.\n\nEn abril de 2019 hizo algo espectacular: disparó contra la superficie un proyectil de cobre que abrió un cráter de unos 10 metros de ancho. Así dejó al descubierto material del interior, que no había sido alterado por la radiación del espacio, y luego recogió muestras.",
+   "deep": "A principios de diciembre de 2020, la cápsula con las muestras aterrizó en Woomera, en Australia. Contenía 5,4 gramos de material del asteroide, una cantidad pequeña pero valiosísima para la ciencia. Los análisis encontraron fragmentos ricos en carbono. Un estudio de 2024 encontró además microbios en una muestra, aunque lo más probable es que fueran una contaminación procedente de la Tierra, lo que muestra lo difícil que es mantener las muestras intactas. La sonda no se jubiló: en julio de 2026 pasó cerca del asteroide Torifune y tiene previsto encontrarse con el asteroide 1998 KY26 en julio de 2031.",
+   "sources": [
+    {
+     "t": "Wikipedia — Hayabusa2",
+     "org": "Wikipedia en inglés",
+     "title": "Hayabusa2",
+     "u": "https://en.wikipedia.org/wiki/Hayabusa2",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-rosetta-philae",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Cometas",
+   "title": "La primera nave que aterrizó en un cometa rebotó y terminó a la sombra",
+   "desc": "La sonda europea Rosetta viajó 10 años hasta el cometa 67P. Su módulo Philae aterrizó en 2014, pero sus arpones no se dispararon.",
+   "body": "La sonda Rosetta, de la Agencia Espacial Europea, despegó el 2 de marzo de 2004. Tras un viaje de diez años llegó en agosto de 2014 al cometa 67P/Churyumov-Gerasimenko, y se convirtió en la primera nave en orbitar un cometa. Su nombre es un homenaje a la piedra de Rosetta, que ayudó a descifrar los jeroglíficos egipcios.\n\nEl 12 de noviembre de 2014, su módulo de aterrizaje, Philae, logró el primer aterrizaje suave sobre el núcleo de un cometa. Pero las cosas no salieron como se esperaba: los arpones que debían anclarlo no se dispararon y Philae rebotó. Terminó en un lugar en sombra, inclinado unos 30 grados.",
+   "deep": "El aterrizaje se complicó también por la forma del cometa, parecida a la de un pato de goma. Sin suficiente luz solar para sus paneles, las baterías de Philae se agotaron en pocos días. Su ubicación exacta no se identificó hasta 2016, gracias a las fotos de Rosetta. La misión terminó el 30 de septiembre de 2016, cuando Rosetta se estrelló deliberadamente contra el cometa. Pese a los contratiempos, la misión aportó una enorme cantidad de información sobre cómo son los cometas, los restos más antiguos del sistema solar.",
+   "sources": [
+    {
+     "t": "Wikipedia — Rosetta (spacecraft)",
+     "org": "Wikipedia en inglés",
+     "title": "Rosetta (spacecraft)",
+     "u": "https://en.wikipedia.org/wiki/Rosetta_(spacecraft)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-new-horizons",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Exploración espacial",
+   "title": "La sonda que visitó Plutón lleva a bordo las cenizas de quien lo descubrió",
+   "desc": "New Horizons despegó en 2006, sobrevoló Plutón en 2015 y transporta unos 30 gramos de las cenizas de Clyde Tombaugh.",
+   "body": "La sonda New Horizons, de la NASA, despegó el 19 de enero de 2006. Fue el objeto fabricado por el ser humano lanzado desde la Tierra a mayor velocidad. Su destino era Plutón, que nunca había sido visitado por ninguna nave. Tras nueve años de viaje, el 14 de julio de 2015 lo sobrevoló y lo fotografió de cerca por primera vez. Fue la primera exploración de Plutón con una nave espacial, 85 años después de su descubrimiento.\n\nLa sonda lleva un pasajero muy especial: unos 30 gramos de las cenizas de Clyde Tombaugh, el astrónomo estadounidense que descubrió Plutón en 1930.",
+   "deep": "Plutón está tan lejos que la sonda tardó algo más de 15 meses en enviar a la Tierra todos los datos del sobrevuelo, porque la señal es muy débil y la transmisión, muy lenta. Después, New Horizons siguió su camino hacia el cinturón de Kuiper, una región de cuerpos helados más allá de Neptuno. El 1 de enero de 2019 sobrevoló Arrokoth, un pequeño objeto con forma de muñeco de nieve situado a unas 43 veces la distancia entre la Tierra y el Sol.",
+   "sources": [
+    {
+     "t": "Wikipedia — New Horizons",
+     "org": "Wikipedia en inglés",
+     "title": "New Horizons",
+     "u": "https://en.wikipedia.org/wiki/New_Horizons",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-cassini-final",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Exploración espacial",
+   "title": "La sonda Cassini se lanzó contra Saturno a propósito para proteger a sus lunas",
+   "desc": "Tras 13 años estudiando Saturno, en 2017 se zambulló en su atmósfera. El objetivo era no contaminar lunas que podrían albergar vida.",
+   "body": "La misión Cassini-Huygens, de la NASA y las agencias espaciales europea e italiana, despegó el 15 de octubre de 1997. El 1 de julio de 2004 entró en órbita alrededor de Saturno y se convirtió en la primera nave en orbitar ese planeta. Al año siguiente, el 14 de enero de 2005, su módulo Huygens aterrizó en Titán.\n\nDurante 13 años, Cassini hizo descubrimientos extraordinarios: encontró siete nuevas lunas de Saturno, halló lagos de hidrocarburos en Titán, aportó pruebas de un océano salado bajo el hielo de Encélado y permitió medir con precisión la duración del día en Saturno: 10 horas, 33 minutos y 38 segundos.",
+   "deep": "Cuando se le acababa el combustible, la NASA decidió darle un final espectacular. Entre abril y septiembre de 2017, en su «Gran Final», la sonda dio 22 vueltas atravesando el estrecho hueco entre Saturno y sus anillos interiores, una zona nunca explorada. El 15 de septiembre de 2017 se lanzó deliberadamente contra la atmósfera de Saturno, donde se desintegró. ¿Por qué destruirla? Para evitar que, sin control, terminara chocando contra Encélado o Titán, lunas que podrían ser habitables, y las contaminara con microbios terrestres. Fue un sacrificio para proteger posibles formas de vida que aún no conocemos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Cassini–Huygens",
+     "org": "Wikipedia en inglés",
+     "title": "Cassini–Huygens",
+     "u": "https://en.wikipedia.org/wiki/Cassini%E2%80%93Huygens",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-telescopio-kepler",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Exoplanetas",
+   "title": "Un telescopio descubrió más de 2.600 planetas mirando siempre el mismo trozo de cielo",
+   "desc": "El Kepler vigiló unas 150.000 estrellas buscando pequeñas bajadas de brillo. Funcionó de 2009 a 2018.",
+   "body": "El telescopio espacial Kepler, de la NASA, se lanzó el 7 de marzo de 2009 con una misión concreta: buscar planetas del tamaño de la Tierra alrededor de otras estrellas. Para ello se pasó años observando sin descanso una misma región del cielo, entre las constelaciones del Cisne, la Lira y el Dragón, donde vigilaba unas 150.000 estrellas a la vez.\n\nSu método se llama de tránsito. Cuando un planeta pasa por delante de su estrella, vista desde nuestra posición, bloquea una pequeñísima parte de su luz, y el brillo de la estrella baja ligeramente. Si esa bajada se repite de forma periódica, indica que hay un planeta en órbita. Kepler medía esas variaciones con enorme precisión.",
+   "deep": "Entre 2012 y 2013 perdió dos de sus cuatro ruedas de reacción, los dispositivos que le permitían apuntar con precisión, lo que acabó con su misión principal. Pero los ingenieros idearon una segunda misión, K2, que usaba las dos ruedas restantes y los propulsores para observar otras zonas del cielo. El telescopio se retiró el 30 de octubre de 2018, al quedarse sin combustible. Para entonces había confirmado 2.662 exoplanetas. Sus datos ayudaron a mostrar que los planetas son muy comunes en la galaxia. Un telescopio que solo miraba un pequeño trozo de cielo cambió nuestra idea de cuántos mundos existen.",
+   "sources": [
+    {
+     "t": "Wikipedia — Kepler space telescope",
+     "org": "Wikipedia en inglés",
+     "title": "Kepler space telescope",
+     "u": "https://en.wikipedia.org/wiki/Kepler_space_telescope",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-meteorito-cheliabinsk",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Cielo nocturno",
+   "title": "En 2013 un meteoro explotó sobre Rusia con la energía de 30 bombas de Hiroshima",
+   "desc": "La roca de unos 18 metros brilló más que el Sol. Hubo unos 1.500 heridos, casi todos por cristales rotos.",
+   "body": "La mañana del 15 de febrero de 2013, una roca espacial de unos 18 metros, entre 17 y 20 según la NASA, entró en la atmósfera sobre la región de Cheliábinsk, en Rusia. Al atravesar el aire a enorme velocidad se calentó y estalló a unos 30 kilómetros de altura. Durante un instante brilló más que el Sol.\n\nLa explosión liberó una energía equivalente a unas 30 veces la de la bomba atómica de Hiroshima. La onda expansiva llegó segundos después y rompió ventanas en toda la región: más de 7.200 edificios sufrieron daños. Unas 1.491 personas buscaron atención médica, la mayoría por cortes de cristales rotos.",
+   "deep": "El fenómeno quedó grabado por numerosas cámaras de coches y de tráfico, lo que permitió estudiarlo con gran detalle. En octubre de 2013 se sacó del lago Chebarkul el mayor fragmento recuperado, de 654 kilos. Ese mismo día, unas 16 horas después, otro asteroide pasó cerca de la Tierra, pero no tenía relación con este. El episodio recordó que la Tierra recibe impactos de objetos de este tamaño y reforzó el interés por vigilar el cielo y desarrollar defensas planetarias.",
+   "sources": [
+    {
+     "t": "Wikipedia — Chelyabinsk meteor",
+     "org": "Wikipedia en inglés",
+     "title": "Chelyabinsk meteor",
+     "u": "https://en.wikipedia.org/wiki/Chelyabinsk_meteor",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-aurora-colores",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "El Sol",
+   "title": "Los colores de las auroras dependen del gas que se ilumina",
+   "desc": "El verde lo produce el oxígeno; el rojo, el oxígeno a mayor altura, y el azul y el morado, el nitrógeno. En mayo de 2024 se vieron muy lejos de los polos.",
+   "body": "Las auroras se producen cuando partículas con carga eléctrica procedentes del Sol chocan con los átomos de la parte alta de la atmósfera terrestre. Esos choques excitan a los átomos, que después liberan la energía en forma de luz. Suelen verse en una franja alrededor de cada polo magnético, llamada óvalo auroral. En el norte se llaman auroras boreales, y en el sur, auroras australes, visibles desde lugares como la Antártida o Nueva Zelanda.\n\nSu color depende del gas y de la altura. El verde, el más común, lo produce el oxígeno a menor altitud. El rojo también procede del oxígeno, pero a las mayores alturas, donde es más tenue. Los tonos azules y morados los produce el nitrógeno, normalmente en el borde inferior de las cortinas de luz.",
+   "deep": "Cuando el Sol está muy activo, las auroras pueden verse mucho más lejos de los polos. Durante las tormentas solares de mayo de 2024, la aurora boreal se vio incluso desde Ferdows, en Irán. Las auroras no son exclusivas de la Tierra: Júpiter y Saturno también tienen, y las de Júpiter están relacionadas en parte con Ío, su luna volcánica. Así que esas cortinas de luz que bailan en el cielo son, en realidad, una señal visible de cómo el campo magnético de nuestro planeta nos protege de las partículas del Sol, desviándolas hacia los polos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Aurora",
+     "org": "Wikipedia en inglés",
+     "title": "Aurora",
+     "u": "https://en.wikipedia.org/wiki/Aurora",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-urano-tumbado",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Planetas",
+   "title": "Urano gira tumbado de lado y cada polo pasa 42 años de día y 42 de noche",
+   "desc": "Su eje está inclinado unos 98 grados. Fue el primer planeta descubierto con telescopio, en 1781, y casi se llama «Estrella de Jorge».",
+   "body": "Urano es un planeta muy peculiar: su eje de rotación está inclinado unos 98 grados, de modo que prácticamente gira tumbado de lado, como una pelota que rueda por su órbita. Esto provoca unas estaciones extremas: cada polo recibe luz solar continua durante unos 42 años, seguidos de otros 42 años de oscuridad. Una sola estación dura, por tanto, unos 21 años terrestres. La Unión Astronómica Internacional expresa esa inclinación como 82 grados medidos desde el otro lado, pero el efecto es el mismo.\n\nFue el primer planeta descubierto con un telescopio. El astrónomo William Herschel lo observó el 13 de marzo de 1781, y al principio creyó que era un cometa. Propuso llamarlo «Georgium Sidus», la estrella de Jorge, en honor del rey Jorge III de Inglaterra. Al final se impuso el nombre de Urano, un dios de la mitología griega.",
+   "deep": "Urano tiene además la atmósfera más fría de todos los planetas del sistema solar: su temperatura mínima ronda los −224 °C. Solo una nave lo ha visitado: la sonda Voyager 2, que pasó cerca de él en 1986. Desde entonces se ha estudiado únicamente con telescopios. Urano sigue siendo uno de los planetas peor conocidos del sistema solar.",
+   "sources": [
+    {
+     "t": "Wikipedia — Uranus",
+     "org": "Wikipedia en inglés",
+     "title": "Uranus",
+     "u": "https://en.wikipedia.org/wiki/Uranus",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-neptuno-matematicas",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Planetas",
+   "title": "Neptuno se descubrió con cálculos matemáticos antes de verlo por el telescopio",
+   "desc": "Urbain Le Verrier calculó dónde debía estar a partir de las irregularidades de Urano. En 1846 lo encontraron a menos de un grado de su predicción.",
+   "body": "Tras el descubrimiento de Urano, los astrónomos notaron que su órbita no seguía exactamente el camino calculado: algo parecía tirar de él. El matemático francés Urbain Le Verrier supuso que la causa era un planeta desconocido más lejano y calculó dónde debía encontrarse para provocar esas irregularidades.\n\nEl 23 de septiembre de 1846, el astrónomo Johann Galle, del Observatorio de Berlín, apuntó su telescopio a la zona indicada por Le Verrier. En menos de una hora encontró el planeta, a menos de un grado de la posición prevista. Era Neptuno: el primer planeta descubierto gracias a las matemáticas antes que a la observación.",
+   "deep": "El descubrimiento provocó una disputa. El británico John Couch Adams había hecho cálculos parecidos de forma independiente, antes de que Le Verrier los publicara, y los astrónomos británicos defendieron que merecía el mismo mérito; los historiadores todavía discuten hasta qué punto. La Royal Society concedió la Medalla Copley a Le Verrier en 1846 y a Adams en 1848. Hay otra curiosidad: Galileo Galilei llegó a observar Neptuno en diciembre de 1612 y enero de 1613, pero lo confundió con una estrella fija, así que no se le atribuye el descubrimiento. La historia de Neptuno muestra el poder de la física para predecir lo que todavía no se ha visto.",
+   "sources": [
+    {
+     "t": "Wikipedia — Discovery of Neptune",
+     "org": "Wikipedia en inglés",
+     "title": "Discovery of Neptune",
+     "u": "https://en.wikipedia.org/wiki/Discovery_of_Neptune",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-oumuamua",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Cometas",
+   "title": "En 2017 pasó por el sistema solar el primer objeto conocido llegado de otra estrella",
+   "desc": "ʻOumuamua, «mensajero» en hawaiano, tenía una forma muy alargada y aceleró sin causa visible. La hipótesis de una nave alienígena no convence a la mayoría.",
+   "body": "El 19 de octubre de 2017, el astrónomo Robert Weryk detectó con el telescopio Pan-STARRS, en Hawái, un objeto que se movía de una forma extraña. Pronto se confirmó que no pertenecía al sistema solar: venía del espacio interestelar, de otra estrella, y estaba de paso. Era el primer objeto interestelar confirmado de la historia.\n\nLo llamaron ʻOumuamua, un nombre hawaiano que significa aproximadamente «explorador» o «primer mensajero lejano». Era pequeño y muy alargado, quizá con forma de puro o de disco. Además, aceleró ligeramente sin mostrar la cola de gas típica de los cometas, lo que desconcertó a los científicos.",
+   "deep": "Esa rareza dio pie a especulaciones. El astrofísico Avi Loeb propuso que podría tratarse de una vela solar fabricada por una civilización extraterrestre. Sin embargo, muchos expertos consideran esa hipótesis poco probable y prefieren explicaciones naturales más sencillas, como la liberación de gases o la presión de la luz del Sol. ʻOumuamua ya se ha alejado demasiado para observarlo, así que el misterio quizá nunca se resuelva del todo. Desde entonces se han detectado otros visitantes interestelares, como el cometa 2I/Borisov en 2019. Estos objetos son una oportunidad única: muestras de otros sistemas solares que vienen a visitarnos.",
+   "sources": [
+    {
+     "t": "Wikipedia — ʻOumuamua",
+     "org": "Wikipedia en inglés",
+     "title": "ʻOumuamua",
+     "u": "https://en.wikipedia.org/wiki/%CA%BBOumuamua",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ceres",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Planetas enanos",
+   "title": "Ceres ha sido planeta, asteroide y planeta enano",
+   "desc": "Se descubrió el 1 de enero de 1801. Es el mayor objeto del cinturón de asteroides y tiene manchas brillantes de sal en un cráter.",
+   "body": "El 1 de enero de 1801, el astrónomo Giuseppe Piazzi, desde el observatorio de Palermo, en Sicilia, descubrió un nuevo objeto en el cielo. Al principio pensó que era un cometa. Se trataba de Ceres. Poco después se perdió en el resplandor del Sol, y el matemático Carl Friedrich Gauss desarrolló un método de cálculo de órbitas que permitió volver a encontrarlo.\n\nLa clasificación de Ceres ha cambiado varias veces. Primero se consideró un planeta. Cuando se descubrieron muchos otros objetos en la misma zona, pasó a ser un asteroide. Y en 2006, la Unión Astronómica Internacional lo reclasificó como planeta enano, la misma categoría a la que pasó Plutón ese año.",
+   "deep": "Ceres es el mayor objeto del cinturón de asteroides, entre Marte y Júpiter: mide unos 939 kilómetros de diámetro y contiene alrededor del 40 % de toda la masa del cinturón. La sonda Dawn, de la NASA, lo orbitó desde marzo de 2015 hasta que se quedó sin combustible en noviembre de 2018. Una de sus imágenes más llamativas fueron unas manchas muy brillantes en el cráter Occator. Los análisis las relacionaron con carbonato de sodio, una sal. Así, un objeto que se pensaba simple resultó ser un mundo con su propia historia.",
+   "sources": [
+    {
+     "t": "Wikipedia — Ceres (dwarf planet)",
+     "org": "Wikipedia en inglés",
+     "title": "Ceres (dwarf planet)",
+     "u": "https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-mercurio-dia-ano",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Planetas",
+   "title": "En Mercurio, un día dura el doble que un año, y en sus polos hay hielo",
+   "desc": "El planeta más cercano al Sol pasa de −173 °C a 427 °C. Aun así, guarda hielo en cráteres a los que nunca llega la luz.",
+   "body": "Mercurio es el planeta más pequeño del sistema solar y el más cercano al Sol. Tarda solo 88 días terrestres en dar una vuelta al Sol, es decir, su año es muy corto. Pero gira tan lentamente sobre sí mismo que un día solar, de un amanecer al siguiente, dura unos 176 días terrestres. Resultado: en Mercurio, un día dura el doble que un año.\n\nSus temperaturas son extremas: en la superficie van desde unos −173 °C hasta unos 427 °C. Sería lógico pensar que en un planeta tan cercano al Sol no puede haber hielo. Y sin embargo, lo hay.",
+   "deep": "Las imágenes de la sonda MESSENGER confirmaron que en los cráteres de los polos de Mercurio, a los que nunca llega la luz del Sol, hay hielo de agua. Esas zonas están permanentemente en sombra y son tan frías que el hielo puede conservarse. Es una de las grandes paradojas del sistema solar: el planeta más cercano al Sol guarda hielo. Para estudiarlo mejor, la misión conjunta de las agencias espaciales europea y japonesa BepiColombo tenía previsto entrar en órbita alrededor de Mercurio en 2026.",
+   "sources": [
+    {
+     "t": "Wikipedia — Mercury (planet)",
+     "org": "Wikipedia en inglés",
+     "title": "Mercury (planet)",
+     "u": "https://en.wikipedia.org/wiki/Mercury_(planet)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-jocelyn-bell-pulsar",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Estrellas",
+   "title": "Una estudiante descubrió una señal tan regular que la apodaron «Hombrecito Verde 1»",
+   "desc": "En 1967, Jocelyn Bell descubrió el primer púlsar. El Nobel fue para su director y otro astrónomo. Décadas después donó un premio de 3 millones de dólares.",
+   "body": "En 1967, Jocelyn Bell, una estudiante de doctorado de la Universidad de Cambridge, revisaba los registros de un radiotelescopio cuando encontró una señal extraña: unos pulsos de radio que se repetían con una regularidad asombrosa. Era tan precisa que, medio en broma, la apodaron «LGM-1», las siglas en inglés de «Hombrecito Verde 1», por si fuera una señal de extraterrestres.\n\nNo eran extraterrestres. Era el primer púlsar descubierto: una estrella de neutrones que gira muy rápido y emite haces de radio, que barren el espacio como el haz de un faro. Cada vez que el haz apunta a la Tierra, se detecta un pulso.",
+   "deep": "En 1974, el Premio Nobel de Física se concedió a su director, Antony Hewish, y a Martin Ryle. Bell quedó excluida, una decisión que todavía se debate. Ella misma reconoció que ser estudiante y mujer jugó en su contra, aunque también defendió que, en general, los Nobel no deberían darse a estudiantes de investigación, si bien dijo no creer que ese fuera uno de esos casos. Su reconocimiento llegó más tarde: en 2018 ganó el Premio Breakthrough Especial, dotado con 3 millones de dólares, y donó toda la cantidad para ayudar a mujeres, estudiantes de minorías y refugiados a convertirse en investigadores de física.",
+   "sources": [
+    {
+     "t": "Wikipedia — Jocelyn Bell Burnell",
+     "org": "Wikipedia en inglés",
+     "title": "Jocelyn Bell Burnell",
+     "u": "https://en.wikipedia.org/wiki/Jocelyn_Bell_Burnell",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-supernova-1987a",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Estrellas",
+   "title": "Antes de ver la luz de una supernova, los científicos detectaron sus neutrinos",
+   "desc": "La supernova 1987A explotó en una galaxia vecina. Unos 25 neutrinos llegaron dos o tres horas antes que la luz.",
+   "body": "El 23 de febrero de 1987 llegó a la Tierra la luz de una estrella que había explotado en la Gran Nube de Magallanes, una pequeña galaxia vecina de la nuestra, a unos 168.000 años luz. Es decir, la estrella explotó en realidad hace unos 168.000 años, y su luz tardó todo ese tiempo en llegar hasta nosotros. Se descubrió al día siguiente y se la llamó supernova 1987A. Fue la supernova más cercana observada desde la de Kepler, en 1604.\n\nBrilló tanto que, en mayo de 1987, se podía ver sin telescopio. Pero lo más importante ocurrió antes de que nadie la viera: detectores subterráneos de distintos países registraron unos 25 neutrinos, partículas casi imposibles de capturar, que llegaron entre dos y tres horas antes que la luz visible.",
+   "deep": "Esa detección marcó el nacimiento de la astronomía de neutrinos, una nueva forma de observar el universo. Durante décadas se buscó la estrella de neutrones que debía haber quedado en el centro de la explosión. En 2024, el telescopio James Webb detectó señales de argón compatibles con la radiación de una estrella de neutrones en los restos de la supernova. La historia de 1987A sigue escribiéndose.",
+   "sources": [
+    {
+     "t": "Wikipedia — SN 1987A",
+     "org": "Wikipedia en inglés",
+     "title": "SN 1987A",
+     "u": "https://en.wikipedia.org/wiki/SN_1987A",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-parker-solar",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "El Sol",
+   "title": "La nave más rápida jamás construida está «tocando» el Sol",
+   "desc": "La sonda Parker pasó en 2024 a 6,1 millones de kilómetros de la superficie solar, a unos 690.000 kilómetros por hora.",
+   "body": "La sonda solar Parker, de la NASA, despegó el 12 de agosto de 2018 desde Estados Unidos con una misión sin precedentes: acercarse más que nunca al Sol para estudiar su corona, la capa exterior de su atmósfera. Fue la primera nave de la NASA bautizada con el nombre de una persona viva, el físico Eugene Parker.\n\nEn abril de 2021 cruzó la llamada superficie de Alfvén, el límite a partir del cual la atmósfera solar deja de estar ligada al Sol, y la NASA lo describió como «tocar el Sol». El 24 de diciembre de 2024 hizo su máxima aproximación: pasó a unos 6,1 millones de kilómetros de la superficie solar.",
+   "deep": "En ese máximo acercamiento alcanzó unos 690.000 kilómetros por hora respecto al Sol, lo que la convirtió en el objeto más rápido fabricado por el ser humano. ¿Cómo sobrevive tan cerca? Gracias a un escudo térmico que soporta en el exterior temperaturas de cerca de 1.370 °C, mientras mantiene sus instrumentos a unos 29 °C. Sus datos ayudan a entender mejor la atmósfera del Sol y el viento de partículas que llega hasta la Tierra.",
+   "sources": [
+    {
+     "t": "Wikipedia — Parker Solar Probe",
+     "org": "Wikipedia en inglés",
+     "title": "Parker Solar Probe",
+     "u": "https://en.wikipedia.org/wiki/Parker_Solar_Probe",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-chandrayaan-3",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "La Luna",
+   "title": "India fue el primer país en aterrizar cerca del polo sur de la Luna, con una misión de unos 75 millones de dólares",
+   "desc": "Chandrayaan-3 alunizó el 23 de agosto de 2023. India se convirtió en el cuarto país en posarse suavemente en la Luna.",
+   "body": "El 23 de agosto de 2023, el módulo de aterrizaje Vikram, de la misión india Chandrayaan-3, se posó suavemente en la Luna cerca de su polo sur, a unos 69 grados de latitud sur. Fue el primer alunizaje en esa región. El aterrizaje se produjo a las 12:33, hora universal. India se convirtió así en el cuarto país en lograr un aterrizaje suave en la Luna, después de la Unión Soviética, Estados Unidos y China.\n\nVikram llevaba un pequeño vehículo de seis ruedas, el Pragyan, de solo 26 kilos, que recorrió la superficie para analizarla. Uno de sus instrumentos, un espectroscopio láser, confirmó la presencia de azufre en el suelo lunar cerca del polo sur, un dato que se anunció el 29 de agosto de 2023. Fue uno de sus principales resultados científicos, porque se midió directamente sobre el terreno.",
+   "deep": "Lo más llamativo de la misión fue su coste: se estimó en 615 crores de rupias, unos 75 millones de dólares de 2023, una cifra muy baja para una misión lunar. El primer ministro Narendra Modi declaró el 23 de agosto Día Nacional del Espacio en la India.",
+   "sources": [
+    {
+     "t": "Wikipedia — Chandrayaan-3",
+     "org": "Wikipedia en inglés",
+     "title": "Chandrayaan-3",
+     "u": "https://en.wikipedia.org/wiki/Chandrayaan-3",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-change-6",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "La Luna",
+   "title": "China trajo a la Tierra las primeras muestras de la cara oculta de la Luna",
+   "desc": "La misión Chang'e 6 recogió casi 2 kilos de material en 2024. Para comunicarse desde la cara oculta necesitó un satélite de enlace.",
+   "body": "Desde la Tierra siempre vemos la misma cara de la Luna. La otra, la cara oculta, nunca puede verse desde nuestro planeta, y por eso comunicarse con una nave que aterrice allí es muy difícil: la propia Luna bloquea la señal de radio. Para resolverlo, China colocó un satélite de enlace, el Queqiao-2, que retransmitía las comunicaciones.\n\nEl 1 de junio de 2024, el módulo de la misión Chang'e 6 aterrizó en la cuenca Apolo, dentro de la enorme cuenca Polo Sur-Aitken, una de las mayores estructuras de impacto del sistema solar, un enorme cráter antiguo. Allí recogió muestras del suelo y del subsuelo lunar. Todo el proceso, desde el aterrizaje hasta el regreso de la cápsula, duró menos de un mes.",
+   "deep": "El 25 de junio de 2024, la cápsula de regreso aterrizó en Mongolia Interior, en China, con 1.935 gramos de material lunar, casi dos kilos. Fueron las primeras muestras de la cara oculta de la Luna traídas a la Tierra. Antes, China ya había hecho historia con la misión Chang'e 4, que aterrizó y exploró con un vehículo la superficie lunar en 2019.",
+   "sources": [
+    {
+     "t": "Wikipedia — Chang'e 6",
+     "org": "Wikipedia en inglés",
+     "title": "Chang'e 6",
+     "u": "https://en.wikipedia.org/wiki/Chang%27e_6",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-luna-theia",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "La Luna",
+   "title": "La Luna probablemente nació de un choque entre la Tierra y otro planeta",
+   "desc": "Hace unos 4.500 millones de años, un cuerpo del tamaño de Marte, llamado Tea, habría chocado con la Tierra primitiva. Los restos formaron la Luna.",
+   "body": "¿De dónde salió la Luna? La explicación más aceptada es la hipótesis del gran impacto. Según ella, hace unos 4.500 millones de años, un protoplaneta del tamaño de Marte, al que los científicos llaman Tea, chocó contra la Tierra primitiva. El choque lanzó al espacio una enorme cantidad de material, y esos restos se fueron uniendo hasta formar la Luna.\n\nLa idea la propusieron William Hartmann y Donald Davis en 1975, y en una conferencia celebrada en Kona, Hawái, en 1984, ya era la hipótesis preferida por los científicos.",
+   "deep": "Varias pruebas la respaldan. Las rocas traídas por las misiones Apolo tienen proporciones de isótopos casi idénticas a las de la Tierra, lo que sugiere un origen común. Además, la Luna tiene un núcleo de hierro muy pequeño, lo que encaja con una nube de restos formada sobre todo por material rocoso de las capas exteriores. Pero la hipótesis no está cerrada: todavía no hay un modelo completo que explique cómo esos restos formaron una sola luna, y algunas características químicas de las rocas lunares siguen sin explicarse del todo. Es la mejor explicación disponible, aunque la ciencia sigue afinándola. Si es correcta, nuestra Luna es, literalmente, un pedazo de la Tierra.",
+   "sources": [
+    {
+     "t": "Wikipedia — Giant-impact hypothesis",
+     "org": "Wikipedia en inglés",
+     "title": "Giant-impact hypothesis",
+     "u": "https://en.wikipedia.org/wiki/Giant-impact_hypothesis",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-artemis-ii",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "La Luna",
+   "title": "En abril de 2026, cuatro astronautas viajaron más lejos de la Tierra que ningún ser humano",
+   "desc": "La misión Artemis II dio la vuelta a la Luna en nueve días y batió el récord del Apolo 13. Llevó a la primera mujer que viajó alrededor de la Luna.",
+   "body": "El 1 de abril de 2026, la misión Artemis II de la NASA despegó desde el Centro Espacial Kennedy a bordo del cohete SLS. La tripulación estaba formada por Reid Wiseman, comandante; Victor Glover, piloto, y los especialistas Christina Koch y Jeremy Hansen.\n\nLa nave no aterrizó: su misión era dar la vuelta a la Luna para probar los sistemas con tripulación. El 6 de abril pasó a unos 6.545 kilómetros de la cara oculta. Tras nueve días de viaje, la cápsula amerizó el 11 de abril de 2026 en el océano Pacífico, frente a San Diego.",
+   "deep": "La misión dejó varios récords. Sus tripulantes llegaron a unos 406.770 kilómetros (252.756 millas) de la Tierra, la mayor distancia jamás alcanzada por seres humanos, por encima del récord que tenía el Apolo 13 desde 1970. También fue la primera vez que cuatro personas estuvieron a la vez en el espacio profundo. Y tuvo varios hitos humanos: Christina Koch se convirtió en la primera mujer en viajar alrededor de la Luna; Victor Glover, en la primera persona de color en hacerlo, y el canadiense Jeremy Hansen, en el primer no estadounidense. Artemis II es un paso previo a las misiones que buscan volver a posar astronautas en la superficie lunar.",
+   "sources": [
+    {
+     "t": "Wikipedia — Artemis II",
+     "org": "Wikipedia en inglés",
+     "title": "Artemis II",
+     "u": "https://en.wikipedia.org/wiki/Artemis_II",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-3i-atlas",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Cometas",
+   "title": "En 2025 llegó un cometa de otra estrella que podría ser más antiguo que el sistema solar",
+   "desc": "3I/ATLAS, descubierto en Chile, es el tercer objeto interestelar conocido. Algunos modelos le dan entre 7.600 y 14.000 millones de años.",
+   "body": "El 1 de julio de 2025, una estación del sistema de vigilancia de asteroides ATLAS en Río Hurtado, Chile, descubrió un cometa con una trayectoria inusual. Pronto se confirmó que venía del espacio interestelar: era el tercer objeto conocido llegado de fuera del sistema solar, después de ʻOumuamua, en 2017, y del cometa Borisov, en 2019. Por eso recibió el nombre de 3I/ATLAS.\n\nEs un cometa activo, con un núcleo helado sólido que probablemente mide menos de un kilómetro. Entró en el sistema solar a unos 58 kilómetros por segundo y alcanzó unos 68 kilómetros por segundo en su punto más cercano al Sol, el 29 de octubre de 2025.",
+   "deep": "Una de sus características más llamativas es su posible edad. Algunos modelos sugieren que podría tener entre 7.600 y 14.000 millones de años, lo que lo haría más antiguo que el propio sistema solar. A comienzos de octubre de 2025 pasó cerca de Marte, y varias naves que orbitan ese planeta, de la Agencia Espacial Europea y de China, lo observaron. Como ocurrió con ʻOumuamua, el astrofísico Avi Loeb especuló con que pudiera ser tecnología extraterrestre, una idea que otros astrónomos criticaron ampliamente. Para la ciencia, su valor es otro: es una muestra de material de otro sistema estelar que pasó a visitarnos.",
+   "sources": [
+    {
+     "t": "Wikipedia — 3I/ATLAS",
+     "org": "Wikipedia en inglés",
+     "title": "3I/ATLAS",
+     "u": "https://en.wikipedia.org/wiki/3I/ATLAS",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-basura-espacial",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Exploración espacial",
+   "title": "Hay decenas de miles de trozos de basura espacial dando vueltas a la Tierra a gran velocidad",
+   "desc": "En 2021 se calculaban unos 23.000 objetos de más de 10 centímetros. Un científico advirtió en 1978 de una posible reacción en cadena de choques.",
+   "body": "Alrededor de la Tierra no solo hay satélites en funcionamiento. También hay restos de cohetes, satélites muertos y fragmentos de antiguos choques. En 2021 se estimaba que había unos 23.000 objetos de más de 10 centímetros y unos 600.000 de entre 1 y 10 centímetros. A eso se suman los satélites activos: en 2025 había más de 11.800 en órbita, la mayoría de la red Starlink.\n\nEl problema es la velocidad. En órbita, los objetos viajan a varios kilómetros por segundo, de modo que incluso un trozo pequeño puede destruir un satélite. Según los cálculos, un objeto de un kilo a 10 kilómetros por segundo podría romper por completo una nave de mil kilos.",
+   "deep": "En 1978, los científicos de la NASA Donald Kessler y Burton Cour-Palais advirtieron de un peligro: los choques entre objetos podrían generar más fragmentos, que causarían nuevos choques, en una reacción en cadena que haría inutilizables algunas órbitas durante generaciones. Se le conoce como síndrome de Kessler. Algunos episodios han empeorado la situación: en 2007, una prueba antisatélite china destruyó un satélite meteorológico de 750 kilos a unos 865 kilómetros de altura, y sus restos podrían seguir en órbita durante décadas o siglos. En 2021, la destrucción del satélite ruso Kosmos 1408 generó unos 1.500 fragmentos rastreados. Mantener limpio el espacio es uno de los grandes retos de la era espacial.",
+   "sources": [
+    {
+     "t": "Wikipedia — Kessler syndrome",
+     "org": "Wikipedia en inglés",
+     "title": "Kessler syndrome",
+     "u": "https://en.wikipedia.org/wiki/Kessler_syndrome",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-88-constelaciones",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Cielo nocturno",
+   "title": "El cielo está dividido oficialmente en 88 constelaciones, y algunas se llaman como instrumentos científicos",
+   "desc": "La Unión Astronómica Internacional las reconoce oficialmente. La mayor es Hidra y la más pequeña, la Cruz del Sur.",
+   "body": "Las constelaciones no son solo figuras imaginarias: la Unión Astronómica Internacional divide todo el cielo en 88 constelaciones oficiales, con fronteras precisas, como los países en un mapa. Así, cualquier punto del cielo pertenece a una constelación concreta. En 1922 se adoptaron sus abreviaturas de tres letras, y el astrónomo belga Eugène Delporte trazó sus límites, que se aprobaron en 1928 y se publicaron en 1930.\n\nMuchas tienen un origen muy antiguo: el astrónomo griego Ptolomeo, en el siglo II, ya describió 48 de ellas. La más grande es Hidra, que ocupa 1.303 grados cuadrados del cielo, y la más pequeña es la Cruz del Sur, con solo 68.",
+   "deep": "Las constelaciones del hemisferio sur, que los antiguos griegos no podían ver, se nombraron mucho después. En la década de 1750, el astrónomo francés Nicolas-Louis de Lacaille bautizó muchas de ellas con nombres de instrumentos científicos de su época, como el Telescopio y el Microscopio. Conviene recordar que las estrellas de una constelación solo parecen juntas vistas desde la Tierra: en realidad pueden estar a distancias muy diferentes. Las constelaciones son, sobre todo, una forma de orientarse y de ponerle nombre al cielo.",
+   "sources": [
+    {
+     "t": "Wikipedia — IAU designated constellations",
+     "org": "Wikipedia en inglés",
+     "title": "IAU designated constellations",
+     "u": "https://en.wikipedia.org/wiki/IAU_designated_constellations",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-fobos-caera",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Lunas",
+   "title": "Una luna de Marte se acerca lentamente al planeta y acabará destruida",
+   "desc": "Fobos da tres vueltas a Marte cada día marciano y se acerca unos 2 metros por siglo. En 30 a 50 millones de años se romperá.",
+   "body": "Fobos es la mayor de las dos pequeñas lunas de Marte. La descubrió el astrónomo estadounidense Asaph Hall el 18 de agosto de 1877, y su nombre procede del dios griego del miedo y el pánico. Su rasgo más visible es Stickney, un cráter de 9 kilómetros que ocupa una parte considerable de su superficie.\n\nFobos gira muy cerca de Marte y muy rápido: da una vuelta completa en 7 horas y 39 minutos, de modo que, visto desde Marte, sale dos veces por el horizonte en un solo día marciano. Pero su órbita no es estable: por efecto de las mareas, se acerca al planeta unos 2 metros por siglo, en una espiral lenta pero constante, que la acerca cada vez más al planeta.",
+   "deep": "El final de Fobos está escrito. Dentro de unos 30 a 50 millones de años, las fuerzas de marea de Marte la despedazarán. Sus restos podrían formar un anillo alrededor del planeta, como los de Saturno, o caer sobre su superficie. Para estudiar esta luna de cerca, Japón prepara la misión MMX, que pretende recoger muestras de Fobos y traerlas a la Tierra hacia 2031.",
+   "sources": [
+    {
+     "t": "Wikipedia — Phobos (moon)",
+     "org": "Wikipedia en inglés",
+     "title": "Phobos (moon)",
+     "u": "https://en.wikipedia.org/wiki/Phobos_(moon)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-shoemaker-levy-9",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Cometas",
+   "title": "En 1994 la humanidad vio por primera vez un cometa estrellarse contra un planeta",
+   "desc": "El cometa Shoemaker-Levy 9 se partió en 21 trozos que chocaron contra Júpiter. Dejaron marcas casi del tamaño de la Tierra.",
+   "body": "En marzo de 1993, Carolyn y Eugene Shoemaker y David Levy descubrieron desde el observatorio de Palomar un cometa muy extraño: estaba partido en pedazos, como un collar de perlas. La gravedad de Júpiter lo había destrozado durante un acercamiento en julio de 1992, y los fragmentos se contaron después en 21.\n\nLos cálculos mostraron que los fragmentos iban a chocar contra Júpiter. Entre el 16 y el 22 de julio de 1994, fueron cayendo uno tras otro sobre el hemisferio sur del planeta, ante la mirada de telescopios de todo el mundo. Fue un acontecimiento histórico: la primera vez que se observó directamente un choque entre dos objetos del sistema solar.",
+   "deep": "Los impactos fueron colosales. Las marcas oscuras que dejaron en la atmósfera de Júpiter alcanzaron unos 12.000 kilómetros, casi el diámetro de la Tierra, y se veían más que la Gran Mancha Roja. Solo el impacto del fragmento G, el 18 de julio, liberó una energía estimada en unos 6 millones de megatones. El acontecimiento sirvió para estudiar la atmósfera de Júpiter y mostró que los choques cósmicos no son cosa del pasado.",
+   "sources": [
+    {
+     "t": "Wikipedia — Comet Shoemaker–Levy 9",
+     "org": "Wikipedia en inglés",
+     "title": "Comet Shoemaker–Levy 9",
+     "u": "https://en.wikipedia.org/wiki/Comet_Shoemaker%E2%80%93Levy_9",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-disco-oro-voyager",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Exploración espacial",
+   "title": "Las sondas Voyager llevan un disco de oro con saludos en 55 idiomas y música de Chuck Berry",
+   "desc": "Es un mensaje para posibles civilizaciones extraterrestres. Lo eligió un comité dirigido por Carl Sagan. Los Beatles no pudieron incluirse.",
+   "body": "En 1977 despegaron las sondas Voyager 1 y Voyager 2. Cada una lleva un disco de oro idéntico, una especie de mensaje en una botella lanzado al océano cósmico, por si algún día lo encontrara una civilización extraterrestre. Su contenido lo eligió un comité designado por la NASA y presidido por el astrónomo Carl Sagan.\n\nEl disco contiene 116 imágenes codificadas sobre la ciencia, la naturaleza y la vida humana. En su parte de audio hay saludos en 55 idiomas, sonidos naturales como el canto de las ballenas y música de muchas culturas, entre ellas «Johnny B. Goode», de Chuck Berry. Incluye incluso una hora de ondas cerebrales de la escritora Ann Druyan, comprimidas en aproximadamente un minuto.",
+   "deep": "La cubierta trae instrucciones grabadas para reproducirlo: debe girar a 16⅔ revoluciones por minuto y empezar desde el borde exterior. Cada cara dura unos 53 o 54 minutos. La cubierta incluye además una pequeña muestra de uranio-238, que permitiría calcular la edad del disco a quien lo encontrara. Hubo una ausencia notable: la canción «Here Comes the Sun», de los Beatles, no se incluyó porque la discográfica no concedió la licencia. Los discos son un retrato de la humanidad enviado a las estrellas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Voyager Golden Record",
+     "org": "Wikipedia en inglés",
+     "title": "Voyager Golden Record",
+     "u": "https://en.wikipedia.org/wiki/Voyager_Golden_Record",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-rayos-cosmicos",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Física del espacio",
+   "title": "Los rayos cósmicos se descubrieron subiendo en globo a 5.300 metros",
+   "desc": "En 1912, Victor Hess comprobó que la radiación aumentaba con la altura. En 1991 se detectó una partícula con la energía de una pelota de béisbol lanzada.",
+   "body": "A comienzos del siglo XX, los físicos sabían que el aire tenía una pequeña radiación y pensaban que venía de las rocas del suelo. Si era así, al subir debía disminuir. En 1912, el físico austriaco Victor Hess lo comprobó de la forma más directa: subió en globo hasta unos 5.300 metros de altura con sus instrumentos.\n\nDescubrió justo lo contrario: a esa altura, la radiación era aproximadamente el doble que en el suelo. La conclusión era sorprendente: la radiación venía de arriba, del espacio. Así se descubrieron los rayos cósmicos, y por ello Hess recibió el Premio Nobel de Física en 1936.",
+   "deep": "Los rayos cósmicos son, en realidad, partículas que llegan del espacio a velocidades altísimas: alrededor del 90 % son protones, un 9 % son núcleos de helio y el resto, núcleos más pesados. La mayoría procede de fuera del sistema solar, y se cree que buena parte se origina en explosiones de supernovas, aunque esa idea todavía necesita más pruebas. Algunas tienen energías asombrosas: en 1991 se detectó una partícula, apodada «Oh-My-God», con una energía comparable a la de una pelota de béisbol lanzada a unos 90 kilómetros por hora, concentrada en una sola partícula subatómica. Los rayos cósmicos son uno de los grandes obstáculos para los viajes tripulados a otros planetas, porque fuera de la protección de la Tierra suponen una dosis de radiación importante para los astronautas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Cosmic ray",
+     "org": "Wikipedia en inglés",
+     "title": "Cosmic ray",
+     "u": "https://en.wikipedia.org/wiki/Cosmic_ray",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-gaia-mapa",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Galaxias",
+   "title": "Un telescopio europeo hizo el mapa en tres dimensiones más detallado de nuestra galaxia",
+   "desc": "La misión Gaia funcionó de 2013 a 2025. Descubrió que la Vía Láctea se tragó otra galaxia hace unos 10.000 millones de años.",
+   "body": "La misión Gaia, de la Agencia Espacial Europea, despegó el 19 de diciembre de 2013 y en enero de 2014 llegó a su posición de trabajo, cerca del punto de Lagrange L2, a 1,5 millones de kilómetros de la Tierra. Su objetivo era medir con enorme precisión la posición, la distancia y el movimiento de las estrellas para construir un mapa tridimensional de nuestra galaxia.\n\nEstaba diseñada para cartografiar alrededor de mil millones de objetos, la mayoría estrellas de la Vía Láctea. Sus datos se publicaron en varias entregas; la tercera, de junio de 2022, fue una de las más completas. El 10 de enero de 2025 hizo su última observación científica, y el 27 de marzo de 2025 fue desactivada definitivamente.",
+   "deep": "Gaia no solo hizo un mapa: también reveló la historia de nuestra galaxia. Gracias a sus mediciones, los astrónomos descubrieron que la Vía Láctea se fusionó hace unos 10.000 millones de años con otra galaxia más pequeña, a la que llamaron Gaia-Encélado; las estrellas de esa galaxia todavía se mueven de forma distinta, como huellas de aquel choque. Gaia también permitió descubrir agujeros negros «dormidos», como Gaia BH1 y Gaia BH2, detectados por el extraño movimiento de las estrellas que los acompañan.",
+   "sources": [
+    {
+     "t": "Wikipedia — Gaia (spacecraft)",
+     "org": "Wikipedia en inglés",
+     "title": "Gaia (spacecraft)",
+     "u": "https://en.wikipedia.org/wiki/Gaia_(spacecraft)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-estacion-espacial-fin",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Exploración espacial",
+   "title": "La Estación Espacial Internacional lleva habitada sin interrupción desde el año 2000, y tiene fecha de retiro",
+   "desc": "Ocupa el tamaño de un campo de fútbol y da una vuelta a la Tierra cada 93 minutos. Se prevé hacerla caer de forma controlada hacia 2030.",
+   "body": "El primer módulo de la Estación Espacial Internacional, el ruso Zarya, se lanzó el 20 de noviembre de 1998. Desde el 2 de noviembre de 2000, la estación ha estado habitada sin interrupción: más de un cuarto de siglo con seres humanos viviendo continuamente en el espacio.\n\nEs enorme: incluidos sus paneles solares, ocupa más o menos lo mismo que un campo de fútbol. Da una vuelta a la Tierra cada 93 minutos, unas 15,5 veces al día, por lo que sus tripulantes ven muchos amaneceres y atardeceres cada jornada. En ella colaboran 15 países a través de cinco agencias espaciales, y en agosto de 2025 ya la habían visitado 290 personas de 26 países.",
+   "deep": "Pero la estación no durará para siempre. Sus módulos envejecen, y está previsto retirarla hacia 2030. Para hacerlo de forma segura, la NASA contrató en junio de 2024 a la empresa SpaceX para construir un vehículo que la empuje hacia la atmósfera de forma controlada, de modo que los restos que no se quemen caigan en una zona deshabitada del océano. Mientras tanto, la Estación Espacial Internacional sigue siendo uno de los mayores proyectos de cooperación internacional de la historia.",
+   "sources": [
+    {
+     "t": "Wikipedia — International Space Station",
+     "org": "Wikipedia en inglés",
+     "title": "International Space Station",
+     "u": "https://en.wikipedia.org/wiki/International_Space_Station",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-tiangong",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Exploración espacial",
+   "title": "China construyó su propia estación espacial porque Estados Unidos la excluyó de la internacional",
+   "desc": "Tiangong se completó en 2022 con tres módulos. Una ley estadounidense de 2011 prohibió a la NASA cooperar con la agencia china.",
+   "body": "Tiangong, que significa «palacio celestial», es la primera estación espacial permanentemente tripulada de China. Su módulo central, Tianhe, se lanzó el 29 de abril de 2021. En julio y octubre de 2022 se añadieron los módulos laboratorio Wentian y Mengtian, y en noviembre de ese año se dio por terminada su construcción, con tres módulos.\n\nNormalmente la ocupan tres astronautas, y hasta seis durante los relevos de tripulación. Su masa ronda los 100.000 kilos, y su volumen habitable es algo más de un tercio del de la Estación Espacial Internacional.",
+   "deep": "¿Por qué China construyó su propia estación? En buena parte, porque quedó excluida de la internacional. En 2011, el Congreso de Estados Unidos aprobó la llamada enmienda Wolf, que prohíbe a la NASA cooperar con las agencias espaciales chinas, lo que en la práctica dejó a China fuera de la Estación Espacial Internacional. China decidió desarrollar su propio programa. Además, empieza a recibir astronautas de otros países: un acuerdo de 2025 prevé una breve misión de un astronauta de Pakistán, y dos pilotos de la Fuerza Aérea paquistaní comenzaron su entrenamiento en abril de 2026.",
+   "sources": [
+    {
+     "t": "Wikipedia — Tiangong space station",
+     "org": "Wikipedia en inglés",
+     "title": "Tiangong space station",
+     "u": "https://en.wikipedia.org/wiki/Tiangong_space_station",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-marte-rojo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Planetas",
+   "title": "Marte es rojo porque está cubierto de polvo de óxido de hierro, como la herrumbre",
+   "desc": "Su polvo le da también un cielo de tono anaranjado. Tiene las mayores tormentas de polvo del sistema solar y un cañón de 4.000 kilómetros.",
+   "body": "Marte es conocido como el planeta rojo, y la razón es química: su superficie está cubierta de un polvo muy fino que contiene óxido de hierro, el mismo compuesto que forma la herrumbre de un metal oxidado, y otros minerales de hierro. Ese polvo le da su característico color rojizo anaranjado.\n\nEl polvo flota también en su fina atmósfera, de modo que el cielo marciano no es azul como el nuestro, sino de un tono leonado y, a veces, rosado. Y cuando el viento lo levanta, se forman las mayores tormentas de polvo del sistema solar: algunas llegan a cubrir el planeta entero durante semanas.",
+   "deep": "Marte tiene además paisajes de dimensiones colosales. El Valles Marineris es un sistema de cañones de unos 4.000 kilómetros de largo y hasta 7 kilómetros de profundidad. Las tormentas de polvo son además un reto para los vehículos robóticos que exploran el planeta, porque el polvo puede cubrir sus paneles solares. Ese color rojizo, visible a simple vista en el cielo nocturno, llamó la atención desde la Antigüedad, y el planeta lleva el nombre del dios romano de la guerra. Su apariencia en el cielo se distingue con facilidad de la de las estrellas por su tono anaranjado.",
+   "sources": [
+    {
+     "t": "Wikipedia — Mars",
+     "org": "Wikipedia en inglés",
+     "title": "Mars",
+     "u": "https://en.wikipedia.org/wiki/Mars",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-enana-blanca",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "universo",
+   "sub": "Estrellas",
+   "title": "El Sol terminará como una estrella del tamaño de la Tierra en la que una cucharadita pesará toneladas",
+   "desc": "Más del 97 % de las estrellas de la galaxia acabarán como enanas blancas. Al enfriarse, su núcleo puede cristalizarse.",
+   "body": "Dentro de miles de millones de años, cuando el Sol agote su combustible, no explotará como una supernova: terminará convertido en una enana blanca. Es lo que les espera a más del 97 % de las estrellas de la Vía Láctea.\n\nUna enana blanca es el núcleo que queda de una estrella: una masa parecida a la del Sol comprimida en un volumen del tamaño de la Tierra. Su densidad es extraordinaria, de alrededor de una tonelada por centímetro cúbico. Una cucharadita de su materia pesaría varias toneladas.",
+   "deep": "Las enanas blancas ya no producen energía nueva: simplemente brillan por el calor acumulado y se van enfriando muy despacio. Al enfriarse, su núcleo puede cristalizarse. En 2004, las observaciones de una enana blanca llamada BPM 37093 sugirieron que gran parte de su masa se había cristalizado, aunque otras estimaciones dan cifras menores. Con el paso de billones de años, una enana blanca se enfriaría hasta convertirse en una «enana negra», un objeto frío y oscuro. Pero el universo es todavía demasiado joven: se cree que aún no existe ninguna. La primera enana blanca identificada fue 40 Eridani B, y la más cercana a nosotros es Sirio B.",
+   "sources": [
+    {
+     "t": "Wikipedia — White dwarf",
+     "org": "Wikipedia en inglés",
+     "title": "White dwarf",
+     "u": "https://en.wikipedia.org/wiki/White_dwarf",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-venetia-pluton",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Planetas enanos",
+   "title": "El nombre de Plutón lo propuso una niña de 11 años",
+   "desc": "Venetia Burney sugirió el nombre a su abuelo en 1930, poco después del descubrimiento. Plutón tiene un gran «corazón» de hielo.",
+   "body": "El 18 de febrero de 1930, el astrónomo estadounidense Clyde Tombaugh, que entonces tenía 23 años, descubrió Plutón. El nuevo mundo necesitaba un nombre, y la propuesta ganadora llegó desde muy lejos: de Venetia Burney, una niña de 11 años de Oxford, en Inglaterra.\n\nVenetia se lo sugirió a su abuelo, que transmitió la idea a los astrónomos, y el nombre fue el elegido. Plutón era el dios romano del inframundo. Plutón tarda unos 248 años terrestres en dar una sola vuelta alrededor del Sol, así que desde su descubrimiento ni siquiera ha completado medio año plutoniano.",
+   "deep": "En agosto de 2006, la Unión Astronómica Internacional reclasificó a Plutón como planeta enano. En 2015, la sonda New Horizons lo fotografió de cerca y reveló un mundo sorprendente, con una enorme región clara en forma de corazón, conocida como el «Corazón» de Plutón, que incluye la región llamada Tombaugh, en honor de su descubridor. La parte occidental de ese corazón, la llanura Sputnik, está cubierta en parte de nitrógeno y monóxido de carbono congelados. Su mayor luna, Caronte, tiene algo más de la mitad del diámetro de Plutón.",
+   "sources": [
+    {
+     "t": "Wikipedia — Pluto",
+     "org": "Wikipedia en inglés",
+     "title": "Pluto",
+     "u": "https://en.wikipedia.org/wiki/Pluto",
      "kind": "enciclopedia",
      "accessed": "2026-11-29",
      "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
@@ -49456,22 +51288,6 @@ window.SQ_CONTENT = {
    "exp": "Lo pilotó Orville y recorrió unos 37 metros."
   },
   {
-   "id": "q717",
-   "cat": "historia",
-   "level": 1,
-   "status": "publicado",
-   "ref": "c-ciudad-colonial-primeras",
-   "q": "¿Qué calle de Santo Domingo se considera la primera construida en el Nuevo Mundo?",
-   "o": [
-    "La calle Las Damas",
-    "La calle El Conde",
-    "La avenida Duarte",
-    "La avenida Winston Churchill"
-   ],
-   "a": 0,
-   "exp": "Empieza junto a la Fortaleza Ozama, la fortificación europea más antigua de América."
-  },
-  {
    "id": "q718",
    "cat": "historia",
    "level": 2,
@@ -49934,6 +51750,822 @@ window.SQ_CONTENT = {
    ],
    "a": 0,
    "exp": "El depósito de combustible estaba delante del piloto y le tapaba la vista."
+  },
+  {
+   "id": "q747",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-primera-imprenta-america",
+   "q": "¿En qué ciudad se imprimió el primer libro conocido de América, en 1539?",
+   "o": [
+    "En la Ciudad de México",
+    "En Santo Domingo",
+    "En Lima",
+    "En La Habana"
+   ],
+   "a": 0,
+   "exp": "Lo imprimió Juan Pablos en español y náhuatl."
+  },
+  {
+   "id": "q748",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-hubble-espejo",
+   "q": "¿Qué problema tenía el telescopio Hubble cuando se lanzó en 1990?",
+   "o": [
+    "Su espejo estaba mal pulido",
+    "No tenía cámara",
+    "Se quedó sin energía",
+    "Apuntaba hacia la Tierra"
+   ],
+   "a": 0,
+   "exp": "En 1993, unos astronautas le instalaron ópticas correctoras."
+  },
+  {
+   "id": "q749",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-james-webb",
+   "q": "¿De qué está recubierto el espejo del telescopio James Webb?",
+   "o": [
+    "De oro",
+    "De plata",
+    "De diamante",
+    "De cobre"
+   ],
+   "a": 0,
+   "exp": "El oro refleja muy bien la luz infrarroja que observa el telescopio."
+  },
+  {
+   "id": "q750",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-tereshkova",
+   "q": "¿Quién fue la primera mujer en viajar al espacio?",
+   "o": [
+    "Valentina Tereshkova",
+    "Sally Ride",
+    "Marie Curie",
+    "Svetlana Savitskaya"
+   ],
+   "a": 0,
+   "exp": "Voló en 1963 y sigue siendo la única mujer que ha hecho una misión espacial sola."
+  },
+  {
+   "id": "q751",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-apolo-13",
+   "q": "¿Qué usaron los astronautas del Apolo 13 como bote salvavidas?",
+   "o": [
+    "El módulo lunar Aquarius",
+    "Un paracaídas",
+    "La Estación Espacial",
+    "Un satélite"
+   ],
+   "a": 0,
+   "exp": "Además, fabricaron un adaptador para filtrar el aire con tapas de manuales y cinta adhesiva."
+  },
+  {
+   "id": "q752",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-europa-oceano",
+   "q": "¿Qué hay probablemente bajo la corteza de hielo de Europa, luna de Júpiter?",
+   "o": [
+    "Un océano de agua salada",
+    "Lava",
+    "Un núcleo de oro",
+    "Nada, es hueca"
+   ],
+   "a": 0,
+   "exp": "Podría tener entre dos y tres veces el agua de los océanos terrestres."
+  },
+  {
+   "id": "q753",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-encelado",
+   "q": "¿Qué descubrió la sonda Cassini en Encélado, luna de Saturno?",
+   "o": [
+    "Géiseres de vapor de agua",
+    "Volcanes de lava",
+    "Un océano de metano",
+    "Restos de una nave"
+   ],
+   "a": 0,
+   "exp": "Sus chorros alimentan el anillo E de Saturno."
+  },
+  {
+   "id": "q754",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-titan-lagos",
+   "q": "¿De qué son los lagos y mares de Titán, la luna de Saturno?",
+   "o": [
+    "De hidrocarburos como metano y etano",
+    "De agua",
+    "De lava",
+    "De arena"
+   ],
+   "a": 0,
+   "exp": "Es la única luna con una atmósfera densa; la sonda Huygens aterrizó allí en 2005."
+  },
+  {
+   "id": "q755",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-io-volcanes",
+   "q": "¿Qué luna del sistema solar tiene más de 400 volcanes activos?",
+   "o": [
+    "Ío, de Júpiter",
+    "La Luna",
+    "Titán, de Saturno",
+    "Fobos, de Marte"
+   ],
+   "a": 0,
+   "exp": "Su calor viene de las mareas que provocan Júpiter y otras lunas."
+  },
+  {
+   "id": "q756",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-betelgeuse",
+   "q": "¿Qué ocurrirá cuando Betelgeuse explote como supernova?",
+   "o": [
+    "Se verá incluso de día, sin dañar la Tierra",
+    "Destruirá la Tierra",
+    "Apagará el Sol",
+    "Nada visible"
+   ],
+   "a": 0,
+   "exp": "Se espera que ocurra en algún momento de los próximos 100.000 años."
+  },
+  {
+   "id": "q757",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-sagitario-a",
+   "q": "¿Cómo se llama el agujero negro del centro de la Vía Láctea?",
+   "o": [
+    "Sagitario A*",
+    "Andrómeda",
+    "Orión B",
+    "Betelgeuse"
+   ],
+   "a": 0,
+   "exp": "Su masa equivale a unos 4 millones de soles."
+  },
+  {
+   "id": "q758",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-materia-oscura",
+   "q": "¿Cómo se sabe que existe la materia oscura si no se ve?",
+   "o": [
+    "Por los efectos de su gravedad",
+    "Porque brilla en la oscuridad",
+    "Porque se ha tocado en un laboratorio",
+    "Por su olor"
+   ],
+   "a": 0,
+   "exp": "Sería alrededor del 85 % de toda la masa del universo."
+  },
+  {
+   "id": "q759",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-lemaitre-big-bang",
+   "q": "¿Quién propuso la idea que hoy llamamos teoría del Big Bang?",
+   "o": [
+    "Georges Lemaître, un sacerdote belga",
+    "Fred Hoyle",
+    "Isaac Newton",
+    "Galileo Galilei"
+   ],
+   "a": 0,
+   "exp": "El nombre «Big Bang» lo acuñó Fred Hoyle en 1949, contrario a esa teoría."
+  },
+  {
+   "id": "q760",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-eclipse-coincidencia",
+   "q": "¿Por qué la Luna puede tapar por completo al Sol en un eclipse?",
+   "o": [
+    "Porque el Sol es 400 veces más grande pero está 400 veces más lejos",
+    "Porque son del mismo tamaño",
+    "Porque la Luna brilla más",
+    "Porque el Sol se apaga"
+   ],
+   "a": 0,
+   "exp": "Por eso ambos se ven casi del mismo tamaño en el cielo."
+  },
+  {
+   "id": "q761",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-proxima-centauri",
+   "q": "¿Cuánto tardaría una nave a la velocidad de la Voyager 1 en llegar a Próxima Centauri?",
+   "o": [
+    "Unos 73.000 años",
+    "Unos 4 años",
+    "Un siglo",
+    "Un mes"
+   ],
+   "a": 0,
+   "exp": "Es la estrella más cercana después del Sol, a 4,25 años luz."
+  },
+  {
+   "id": "q762",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-trappist-1",
+   "q": "¿Cuántos planetas del tamaño de la Tierra tiene la estrella TRAPPIST-1?",
+   "o": [
+    "Siete",
+    "Uno",
+    "Tres",
+    "Ninguno"
+   ],
+   "a": 0,
+   "exp": "Tres o cuatro podrían estar en la zona habitable."
+  },
+  {
+   "id": "q763",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-sputnik-1",
+   "q": "¿Qué hacía el Sputnik 1, el primer satélite artificial?",
+   "o": [
+    "Emitía una señal de radio, un «bip, bip»",
+    "Tomaba fotos",
+    "Llevaba un perro",
+    "Medía la temperatura del Sol"
+   ],
+   "a": 0,
+   "exp": "Se lanzó el 4 de octubre de 1957 y desencadenó la carrera espacial."
+  },
+  {
+   "id": "q764",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-dart-asteroide",
+   "q": "¿Qué hizo la misión DART de la NASA en 2022?",
+   "o": [
+    "Se estrelló contra un asteroide para desviar su órbita",
+    "Aterrizó en Marte",
+    "Fotografió un agujero negro",
+    "Llevó astronautas a la Luna"
+   ],
+   "a": 0,
+   "exp": "Acortó la órbita de Dimorphos unos 32 minutos."
+  },
+  {
+   "id": "q765",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-ingenuity",
+   "q": "¿Cuántos vuelos hizo el helicóptero Ingenuity en Marte?",
+   "o": [
+    "72",
+    "5",
+    "1",
+    "500"
+   ],
+   "a": 0,
+   "exp": "Estaba previsto para cinco vuelos y llevaba un trozo de tela del avión de los Wright."
+  },
+  {
+   "id": "q766",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-hayabusa2",
+   "q": "¿Qué hizo la sonda Hayabusa2 en el asteroide Ryugu?",
+   "o": [
+    "Abrió un cráter y trajo muestras a la Tierra",
+    "Lo destruyó",
+    "Lo llevó a la órbita de la Tierra",
+    "Plantó una bandera"
+   ],
+   "a": 0,
+   "exp": "La cápsula aterrizó en Australia en 2020 con 5,4 gramos de material."
+  },
+  {
+   "id": "q767",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-rosetta-philae",
+   "q": "¿Qué le pasó al módulo Philae al aterrizar en el cometa 67P en 2014?",
+   "o": [
+    "Rebotó y terminó en un lugar con sombra",
+    "Explotó",
+    "Se hundió en el hielo",
+    "Regresó a la Tierra"
+   ],
+   "a": 0,
+   "exp": "Sus arpones no se dispararon y se quedó sin luz para sus paneles."
+  },
+  {
+   "id": "q768",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-new-horizons",
+   "q": "¿Qué lleva a bordo la sonda New Horizons como homenaje?",
+   "o": [
+    "Cenizas de Clyde Tombaugh, que descubrió Plutón",
+    "Una bandera de Plutón",
+    "Un disco de música",
+    "Una foto de Einstein"
+   ],
+   "a": 0,
+   "exp": "Sobrevoló Plutón en 2015, nueve años después de su lanzamiento."
+  },
+  {
+   "id": "q769",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-cassini-final",
+   "q": "¿Por qué se lanzó la sonda Cassini contra Saturno en 2017?",
+   "o": [
+    "Para no contaminar lunas que podrían albergar vida",
+    "Por un error de navegación",
+    "Para estudiar su núcleo",
+    "Porque la atacó un meteorito"
+   ],
+   "a": 0,
+   "exp": "Antes dio 22 vueltas entre el planeta y sus anillos."
+  },
+  {
+   "id": "q770",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-telescopio-kepler",
+   "q": "¿Cómo detectaba planetas el telescopio Kepler?",
+   "o": [
+    "Por la pequeña bajada de brillo cuando pasaban ante su estrella",
+    "Fotografiándolos directamente",
+    "Escuchando sus sonidos",
+    "Por su olor"
+   ],
+   "a": 0,
+   "exp": "Confirmó 2.662 exoplanetas entre 2009 y 2018."
+  },
+  {
+   "id": "q771",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-meteorito-cheliabinsk",
+   "q": "¿Qué causó la mayoría de los heridos del meteoro de Cheliábinsk en 2013?",
+   "o": [
+    "Los cristales rotos por la onda expansiva",
+    "El fuego",
+    "Fragmentos de roca",
+    "El frío"
+   ],
+   "a": 0,
+   "exp": "La roca de unos 18 metros explotó a unos 30 kilómetros de altura."
+  },
+  {
+   "id": "q772",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-aurora-colores",
+   "q": "¿Qué gas produce el color verde de las auroras?",
+   "o": [
+    "El oxígeno",
+    "El helio",
+    "El hidrógeno",
+    "El neón"
+   ],
+   "a": 0,
+   "exp": "El nitrógeno da los tonos azules y morados."
+  },
+  {
+   "id": "q773",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-urano-tumbado",
+   "q": "¿Qué tiene de especial el eje de Urano?",
+   "o": [
+    "Está tan inclinado que el planeta gira de lado",
+    "Es completamente recto",
+    "No gira",
+    "Cambia cada año"
+   ],
+   "a": 0,
+   "exp": "Cada polo tiene unos 42 años de luz y 42 de oscuridad."
+  },
+  {
+   "id": "q774",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-neptuno-matematicas",
+   "q": "¿Cómo se descubrió el planeta Neptuno?",
+   "o": [
+    "Con cálculos matemáticos a partir de la órbita de Urano",
+    "Por casualidad con prismáticos",
+    "Lo vio un astronauta",
+    "Por una sonda espacial"
+   ],
+   "a": 0,
+   "exp": "Johann Galle lo encontró en 1846 a menos de un grado de la predicción de Le Verrier."
+  },
+  {
+   "id": "q775",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-oumuamua",
+   "q": "¿Qué tenía de especial ʻOumuamua, detectado en 2017?",
+   "o": [
+    "Fue el primer objeto conocido llegado de otra estrella",
+    "Era una nave alienígena confirmada",
+    "Chocó con la Tierra",
+    "Era una luna de Júpiter"
+   ],
+   "a": 0,
+   "exp": "La mayoría de los expertos prefiere explicaciones naturales a la de una nave alienígena."
+  },
+  {
+   "id": "q776",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-ceres",
+   "q": "¿Qué es hoy Ceres, el mayor objeto del cinturón de asteroides?",
+   "o": [
+    "Un planeta enano",
+    "Un cometa",
+    "Una estrella",
+    "Una luna de Marte"
+   ],
+   "a": 0,
+   "exp": "Antes se consideró planeta y después asteroide."
+  },
+  {
+   "id": "q777",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-mercurio-dia-ano",
+   "q": "¿Qué hay en los polos de Mercurio, el planeta más cercano al Sol?",
+   "o": [
+    "Hielo de agua en cráteres siempre en sombra",
+    "Volcanes activos",
+    "Océanos líquidos",
+    "Bosques"
+   ],
+   "a": 0,
+   "exp": "Además, su día dura el doble que su año."
+  },
+  {
+   "id": "q778",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-jocelyn-bell-pulsar",
+   "q": "¿Qué descubrió Jocelyn Bell en 1967 siendo estudiante?",
+   "o": [
+    "El primer púlsar",
+    "Un planeta nuevo",
+    "El bosón de Higgs",
+    "Un agujero negro"
+   ],
+   "a": 0,
+   "exp": "Apodaron la señal «Hombrecito Verde 1»; el Nobel fue para otros."
+  },
+  {
+   "id": "q779",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-supernova-1987a",
+   "q": "¿Qué llegó a la Tierra antes que la luz de la supernova 1987A?",
+   "o": [
+    "Unos 25 neutrinos",
+    "Un meteorito",
+    "Una onda de sonido",
+    "Nada"
+   ],
+   "a": 0,
+   "exp": "Fue la supernova más cercana observada desde 1604."
+  },
+  {
+   "id": "q780",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-parker-solar",
+   "q": "¿Qué récord batió la sonda solar Parker en 2024?",
+   "o": [
+    "Ser el objeto más rápido fabricado por el ser humano",
+    "Llegar a Plutón",
+    "Aterrizar en el Sol",
+    "Llevar astronautas"
+   ],
+   "a": 0,
+   "exp": "Alcanzó unos 690.000 kilómetros por hora cerca del Sol."
+  },
+  {
+   "id": "q781",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-chandrayaan-3",
+   "q": "¿Qué país aterrizó por primera vez cerca del polo sur de la Luna en 2023?",
+   "o": [
+    "La India",
+    "Estados Unidos",
+    "Rusia",
+    "Japón"
+   ],
+   "a": 0,
+   "exp": "Fue la misión Chandrayaan-3, con un coste de unos 75 millones de dólares."
+  },
+  {
+   "id": "q782",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-change-6",
+   "q": "¿Qué logró la misión china Chang'e 6 en 2024?",
+   "o": [
+    "Traer las primeras muestras de la cara oculta de la Luna",
+    "Llevar astronautas a Marte",
+    "Fotografiar el Sol de cerca",
+    "Aterrizar en un cometa"
+   ],
+   "a": 0,
+   "exp": "Recogió 1.935 gramos de material lunar."
+  },
+  {
+   "id": "q783",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-luna-theia",
+   "q": "Según la hipótesis más aceptada, ¿cómo se formó la Luna?",
+   "o": [
+    "Por el choque de un cuerpo del tamaño de Marte con la Tierra",
+    "La capturó la gravedad de la Tierra",
+    "Se desprendió del Sol",
+    "Siempre existió"
+   ],
+   "a": 0,
+   "exp": "Las rocas de las misiones Apolo tienen isótopos casi idénticos a los de la Tierra."
+  },
+  {
+   "id": "q784",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-artemis-ii",
+   "q": "¿Qué récord batió la misión Artemis II en 2026?",
+   "o": [
+    "La mayor distancia de la Tierra alcanzada por seres humanos",
+    "El primer aterrizaje en Marte",
+    "El viaje más corto a la Luna",
+    "La primera caminata espacial"
+   ],
+   "a": 0,
+   "exp": "Superó el récord del Apolo 13; Christina Koch fue la primera mujer en viajar alrededor de la Luna."
+  },
+  {
+   "id": "q785",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-3i-atlas",
+   "q": "¿Qué es 3I/ATLAS, descubierto en 2025?",
+   "o": [
+    "Un cometa llegado de otro sistema estelar",
+    "Una nave alienígena",
+    "Una luna de Saturno",
+    "Un satélite artificial"
+   ],
+   "a": 0,
+   "exp": "Es el tercer objeto interestelar conocido y podría ser más antiguo que el sistema solar."
+  },
+  {
+   "id": "q786",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-basura-espacial",
+   "q": "¿Qué es el síndrome de Kessler?",
+   "o": [
+    "Una reacción en cadena de choques de basura espacial",
+    "Una enfermedad de los astronautas",
+    "El mareo en el espacio",
+    "Una tormenta solar"
+   ],
+   "a": 0,
+   "exp": "Lo propusieron en 1978 dos científicos de la NASA."
+  },
+  {
+   "id": "q787",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-88-constelaciones",
+   "q": "¿Cuántas constelaciones oficiales reconoce la Unión Astronómica Internacional?",
+   "o": [
+    "88",
+    "12",
+    "48",
+    "100"
+   ],
+   "a": 0,
+   "exp": "La más grande es Hidra y la más pequeña, la Cruz del Sur."
+  },
+  {
+   "id": "q788",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-fobos-caera",
+   "q": "¿Qué le ocurrirá a Fobos, luna de Marte, dentro de unos 30 a 50 millones de años?",
+   "o": [
+    "Las mareas de Marte la despedazarán",
+    "Se alejará al espacio",
+    "Se convertirá en planeta",
+    "Chocará con la Tierra"
+   ],
+   "a": 0,
+   "exp": "Se acerca a Marte unos 2 metros por siglo."
+  },
+  {
+   "id": "q789",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-shoemaker-levy-9",
+   "q": "¿Contra qué planeta chocó el cometa Shoemaker-Levy 9 en 1994?",
+   "o": [
+    "Júpiter",
+    "Marte",
+    "Saturno",
+    "La Tierra"
+   ],
+   "a": 0,
+   "exp": "Fue el primer choque entre dos objetos del sistema solar observado directamente."
+  },
+  {
+   "id": "q790",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-disco-oro-voyager",
+   "q": "¿Qué contiene el disco de oro de las sondas Voyager?",
+   "o": [
+    "Imágenes, saludos en 55 idiomas y música",
+    "Planos de la Tierra en 3D",
+    "Semillas de plantas",
+    "El ADN de un astronauta"
+   ],
+   "a": 0,
+   "exp": "Lo eligió un comité presidido por Carl Sagan."
+  },
+  {
+   "id": "q791",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-rayos-cosmicos",
+   "q": "¿Cómo descubrió Victor Hess los rayos cósmicos en 1912?",
+   "o": [
+    "Midiendo la radiación en un vuelo en globo",
+    "Con un telescopio",
+    "Excavando una mina",
+    "En el fondo del mar"
+   ],
+   "a": 0,
+   "exp": "La radiación aumentaba con la altura: venía del espacio."
+  },
+  {
+   "id": "q792",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-gaia-mapa",
+   "q": "¿Qué descubrió la misión Gaia sobre la historia de la Vía Láctea?",
+   "o": [
+    "Que se fusionó con otra galaxia hace unos 10.000 millones de años",
+    "Que es la galaxia más grande",
+    "Que no gira",
+    "Que tiene dos soles"
+   ],
+   "a": 0,
+   "exp": "A esa galaxia absorbida la llamaron Gaia-Encélado."
+  },
+  {
+   "id": "q793",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-estacion-espacial-fin",
+   "q": "¿Desde cuándo está habitada sin interrupción la Estación Espacial Internacional?",
+   "o": [
+    "Desde noviembre de 2000",
+    "Desde 1969",
+    "Desde 2015",
+    "Desde 1990"
+   ],
+   "a": 0,
+   "exp": "Está previsto retirarla de forma controlada hacia 2030."
+  },
+  {
+   "id": "q794",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-tiangong",
+   "q": "¿Por qué China construyó su propia estación espacial, Tiangong?",
+   "o": [
+    "Porque una ley de EE. UU. la dejó fuera de la Estación Espacial Internacional",
+    "Porque la internacional se cayó",
+    "Por un concurso",
+    "Porque era más barato alquilarla"
+   ],
+   "a": 0,
+   "exp": "La enmienda Wolf, de 2011, prohíbe a la NASA cooperar con las agencias chinas."
+  },
+  {
+   "id": "q795",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-marte-rojo",
+   "q": "¿Por qué Marte es rojo?",
+   "o": [
+    "Por el polvo de óxido de hierro que lo cubre",
+    "Porque está muy caliente",
+    "Por la lava",
+    "Por reflejar el Sol"
+   ],
+   "a": 0,
+   "exp": "Ese polvo también tiñe su cielo de un tono anaranjado."
+  },
+  {
+   "id": "q796",
+   "cat": "universo",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-enana-blanca",
+   "q": "¿En qué se convertirá el Sol al final de su vida?",
+   "o": [
+    "En una enana blanca",
+    "En un agujero negro",
+    "En una supernova",
+    "En un planeta"
+   ],
+   "a": 0,
+   "exp": "Más del 97 % de las estrellas de la galaxia terminarán así."
+  },
+  {
+   "id": "q797",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-venetia-pluton",
+   "q": "¿Quién propuso el nombre de Plutón en 1930?",
+   "o": [
+    "Una niña inglesa de 11 años, Venetia Burney",
+    "Clyde Tombaugh",
+    "El presidente de EE. UU.",
+    "Un astronauta"
+   ],
+   "a": 0,
+   "exp": "Se lo sugirió a su abuelo, que lo transmitió a los astrónomos."
   }
  ],
  "series": [

@@ -1,19 +1,3 @@
-@c-ciudad-colonial-primeras
-cat: historia
-type: curiosidad
-sub: República Dominicana
-level: 1
-claim: hecho
-title: En la Ciudad Colonial de Santo Domingo están la primera calle y la fortaleza europea más antigua de América
-desc: Fundada en 1496, la ciudad conserva la calle Las Damas, la Fortaleza Ozama y la Catedral Primada. Es Patrimonio de la Humanidad desde 1990.
-b: Santo Domingo fue fundada el 5 de agosto de 1496 por Bartolomé Colón, hermano de Cristóbal Colón. En 1502, el gobernador Nicolás de Ovando la trasladó a la orilla occidental del río Ozama, donde está hoy la Ciudad Colonial. Allí se conservan varias de las construcciones europeas más antiguas del continente americano.
-b: La calle Las Damas se considera la primera calle construida en el Nuevo Mundo. Empieza junto a la Fortaleza Ozama, levantada entre 1502 y 1508 por iniciativa de Ovando, que es la fortificación militar europea más antigua de América. Su torre principal, la Torre del Homenaje, servía para vigilar el río Ozama y el mar Caribe, y la fortaleza tenía calabozos para prisioneros. En 1965 dejó de ser un recinto militar y se convirtió en un espacio público.
-d: Muy cerca se alza la Catedral Primada de América. Su construcción comenzó en 1512, la primera piedra se colocó en 1521, y fue consagrada en 1541. En 1546, el papa Pablo III, a petición del emperador Carlos V, le concedió el título de catedral metropolitana y primada de las Indias, de ahí su nombre. Combina estilos: su puerta principal es plateresca y dos de sus tres puertas son góticas. Durante un tiempo guardó los restos de Cristóbal Colón, que después se trasladaron al Faro a Colón. Otro edificio emblemático es el Alcázar de Colón, que perteneció a Diego Colón, hijo del almirante. La UNESCO declaró la Ciudad Colonial Patrimonio de la Humanidad el 8 de diciembre de 1990.
-src: https://es.wikipedia.org/wiki/Ciudad_Colonial_(Santo_Domingo) | Wikipedia en español | Ciudad Colonial (Santo Domingo)
-src: https://es.wikipedia.org/wiki/Fortaleza_Ozama | Wikipedia en español | Fortaleza Ozama
-src: https://es.wikipedia.org/wiki/Catedral_Primada_de_Am%C3%A9rica | Wikipedia en español | Catedral Primada de América
-q: ¿Qué calle de Santo Domingo se considera la primera construida en el Nuevo Mundo? | La calle Las Damas ; La calle El Conde ; La avenida Duarte ; La avenida Winston Churchill | 0 | Empieza junto a la Fortaleza Ozama, la fortificación europea más antigua de América.
-
 @c-meridiano-greenwich
 cat: historia
 type: curiosidad

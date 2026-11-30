@@ -1,0 +1,13 @@
+@c-primera-imprenta-america
+cat: historia
+type: curiosidad
+sub: América Latina
+level: 1
+claim: hecho
+title: El primer libro impreso en América salió en 1539 en México, en español y náhuatl
+desc: Lo imprimió Juan Pablos, un italiano enviado por un impresor de Sevilla. Su jefe nunca pisó México, pero su nombre apareció en los libros durante años.
+b: La imprenta llegó al continente americano. En octubre de 1539 llegó a la Ciudad de México Giovanni Paoli, conocido como Juan Pablos, un impresor nacido hacia 1500 cerca de Brescia, en Italia. Lo enviaba el impresor sevillano Juan Cromberger, y abrió el taller en la llamada casa de Juan Cromberger. Juan Pablos es el primer impresor documentado de América.
+b: El primer libro impreso en América que se conoce es de ese mismo año, 1539: la «Breve y más compendiosa doctrina christiana», obra del obispo Juan de Zumárraga. Estaba escrito en español y en náhuatl, la lengua de los mexicas, porque su objetivo era la evangelización de los pueblos indígenas.
+d: Hay un detalle curioso: el nombre de Juan Cromberger siguió apareciendo en las publicaciones mexicanas hasta 1545, aunque nunca visitó México y había muerto en 1540. Después, Juan Pablos continuó el taller como propio e imprimió al menos 37 libros antes de morir, hacia 1560 o 1561. También formó a la siguiente generación de impresores mexicanos, como Pedro Ocharte y Antonio de Espinosa. Gracias a la imprenta, los libros ya no tenían que traerse todos desde Europa: podían producirse en el propio continente, algo clave para la vida cultural y religiosa de la Nueva España.
+src: https://en.wikipedia.org/wiki/Juan_Pablos | Wikipedia en inglés | Juan Pablos
+q: ¿En qué ciudad se imprimió el primer libro conocido de América, en 1539? | En la Ciudad de México ; En Santo Domingo ; En Lima ; En La Habana | 0 | Lo imprimió Juan Pablos en español y náhuatl.

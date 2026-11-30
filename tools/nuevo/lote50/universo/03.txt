@@ -1,0 +1,139 @@
+@c-new-horizons
+cat: universo
+type: curiosidad
+sub: Exploración espacial
+level: 1
+claim: hecho
+title: La sonda que visitó Plutón lleva a bordo las cenizas de quien lo descubrió
+desc: New Horizons despegó en 2006, sobrevoló Plutón en 2015 y transporta unos 30 gramos de las cenizas de Clyde Tombaugh.
+b: La sonda New Horizons, de la NASA, despegó el 19 de enero de 2006. Fue el objeto fabricado por el ser humano lanzado desde la Tierra a mayor velocidad. Su destino era Plutón, que nunca había sido visitado por ninguna nave. Tras nueve años de viaje, el 14 de julio de 2015 lo sobrevoló y lo fotografió de cerca por primera vez. Fue la primera exploración de Plutón con una nave espacial, 85 años después de su descubrimiento.
+b: La sonda lleva un pasajero muy especial: unos 30 gramos de las cenizas de Clyde Tombaugh, el astrónomo estadounidense que descubrió Plutón en 1930.
+d: Plutón está tan lejos que la sonda tardó algo más de 15 meses en enviar a la Tierra todos los datos del sobrevuelo, porque la señal es muy débil y la transmisión, muy lenta. Después, New Horizons siguió su camino hacia el cinturón de Kuiper, una región de cuerpos helados más allá de Neptuno. El 1 de enero de 2019 sobrevoló Arrokoth, un pequeño objeto con forma de muñeco de nieve situado a unas 43 veces la distancia entre la Tierra y el Sol.
+src: https://en.wikipedia.org/wiki/New_Horizons | Wikipedia en inglés | New Horizons
+q: ¿Qué lleva a bordo la sonda New Horizons como homenaje? | Cenizas de Clyde Tombaugh, que descubrió Plutón ; Una bandera de Plutón ; Un disco de música ; Una foto de Einstein | 0 | Sobrevoló Plutón en 2015, nueve años después de su lanzamiento.
+
+@c-cassini-final
+cat: universo
+type: curiosidad
+sub: Exploración espacial
+level: 2
+claim: hecho
+title: La sonda Cassini se lanzó contra Saturno a propósito para proteger a sus lunas
+desc: Tras 13 años estudiando Saturno, en 2017 se zambulló en su atmósfera. El objetivo era no contaminar lunas que podrían albergar vida.
+b: La misión Cassini-Huygens, de la NASA y las agencias espaciales europea e italiana, despegó el 15 de octubre de 1997. El 1 de julio de 2004 entró en órbita alrededor de Saturno y se convirtió en la primera nave en orbitar ese planeta. Al año siguiente, el 14 de enero de 2005, su módulo Huygens aterrizó en Titán.
+b: Durante 13 años, Cassini hizo descubrimientos extraordinarios: encontró siete nuevas lunas de Saturno, halló lagos de hidrocarburos en Titán, aportó pruebas de un océano salado bajo el hielo de Encélado y permitió medir con precisión la duración del día en Saturno: 10 horas, 33 minutos y 38 segundos.
+d: Cuando se le acababa el combustible, la NASA decidió darle un final espectacular. Entre abril y septiembre de 2017, en su «Gran Final», la sonda dio 22 vueltas atravesando el estrecho hueco entre Saturno y sus anillos interiores, una zona nunca explorada. El 15 de septiembre de 2017 se lanzó deliberadamente contra la atmósfera de Saturno, donde se desintegró. ¿Por qué destruirla? Para evitar que, sin control, terminara chocando contra Encélado o Titán, lunas que podrían ser habitables, y las contaminara con microbios terrestres. Fue un sacrificio para proteger posibles formas de vida que aún no conocemos.
+src: https://en.wikipedia.org/wiki/Cassini%E2%80%93Huygens | Wikipedia en inglés | Cassini–Huygens
+q: ¿Por qué se lanzó la sonda Cassini contra Saturno en 2017? | Para no contaminar lunas que podrían albergar vida ; Por un error de navegación ; Para estudiar su núcleo ; Porque la atacó un meteorito | 0 | Antes dio 22 vueltas entre el planeta y sus anillos.
+
+@c-telescopio-kepler
+cat: universo
+type: curiosidad
+sub: Exoplanetas
+level: 2
+claim: hecho
+title: Un telescopio descubrió más de 2.600 planetas mirando siempre el mismo trozo de cielo
+desc: El Kepler vigiló unas 150.000 estrellas buscando pequeñas bajadas de brillo. Funcionó de 2009 a 2018.
+b: El telescopio espacial Kepler, de la NASA, se lanzó el 7 de marzo de 2009 con una misión concreta: buscar planetas del tamaño de la Tierra alrededor de otras estrellas. Para ello se pasó años observando sin descanso una misma región del cielo, entre las constelaciones del Cisne, la Lira y el Dragón, donde vigilaba unas 150.000 estrellas a la vez.
+b: Su método se llama de tránsito. Cuando un planeta pasa por delante de su estrella, vista desde nuestra posición, bloquea una pequeñísima parte de su luz, y el brillo de la estrella baja ligeramente. Si esa bajada se repite de forma periódica, indica que hay un planeta en órbita. Kepler medía esas variaciones con enorme precisión.
+d: Entre 2012 y 2013 perdió dos de sus cuatro ruedas de reacción, los dispositivos que le permitían apuntar con precisión, lo que acabó con su misión principal. Pero los ingenieros idearon una segunda misión, K2, que usaba las dos ruedas restantes y los propulsores para observar otras zonas del cielo. El telescopio se retiró el 30 de octubre de 2018, al quedarse sin combustible. Para entonces había confirmado 2.662 exoplanetas. Sus datos ayudaron a mostrar que los planetas son muy comunes en la galaxia. Un telescopio que solo miraba un pequeño trozo de cielo cambió nuestra idea de cuántos mundos existen.
+src: https://en.wikipedia.org/wiki/Kepler_space_telescope | Wikipedia en inglés | Kepler space telescope
+q: ¿Cómo detectaba planetas el telescopio Kepler? | Por la pequeña bajada de brillo cuando pasaban ante su estrella ; Fotografiándolos directamente ; Escuchando sus sonidos ; Por su olor | 0 | Confirmó 2.662 exoplanetas entre 2009 y 2018.
+
+@c-meteorito-cheliabinsk
+cat: universo
+type: curiosidad
+sub: Cielo nocturno
+level: 1
+claim: hecho
+title: En 2013 un meteoro explotó sobre Rusia con la energía de 30 bombas de Hiroshima
+desc: La roca de unos 18 metros brilló más que el Sol. Hubo unos 1.500 heridos, casi todos por cristales rotos.
+b: La mañana del 15 de febrero de 2013, una roca espacial de unos 18 metros, entre 17 y 20 según la NASA, entró en la atmósfera sobre la región de Cheliábinsk, en Rusia. Al atravesar el aire a enorme velocidad se calentó y estalló a unos 30 kilómetros de altura. Durante un instante brilló más que el Sol.
+b: La explosión liberó una energía equivalente a unas 30 veces la de la bomba atómica de Hiroshima. La onda expansiva llegó segundos después y rompió ventanas en toda la región: más de 7.200 edificios sufrieron daños. Unas 1.491 personas buscaron atención médica, la mayoría por cortes de cristales rotos.
+d: El fenómeno quedó grabado por numerosas cámaras de coches y de tráfico, lo que permitió estudiarlo con gran detalle. En octubre de 2013 se sacó del lago Chebarkul el mayor fragmento recuperado, de 654 kilos. Ese mismo día, unas 16 horas después, otro asteroide pasó cerca de la Tierra, pero no tenía relación con este. El episodio recordó que la Tierra recibe impactos de objetos de este tamaño y reforzó el interés por vigilar el cielo y desarrollar defensas planetarias.
+src: https://en.wikipedia.org/wiki/Chelyabinsk_meteor | Wikipedia en inglés | Chelyabinsk meteor
+q: ¿Qué causó la mayoría de los heridos del meteoro de Cheliábinsk en 2013? | Los cristales rotos por la onda expansiva ; El fuego ; Fragmentos de roca ; El frío | 0 | La roca de unos 18 metros explotó a unos 30 kilómetros de altura.
+
+@c-aurora-colores
+cat: universo
+type: curiosidad
+sub: El Sol
+level: 1
+claim: hecho
+title: Los colores de las auroras dependen del gas que se ilumina
+desc: El verde lo produce el oxígeno; el rojo, el oxígeno a mayor altura, y el azul y el morado, el nitrógeno. En mayo de 2024 se vieron muy lejos de los polos.
+b: Las auroras se producen cuando partículas con carga eléctrica procedentes del Sol chocan con los átomos de la parte alta de la atmósfera terrestre. Esos choques excitan a los átomos, que después liberan la energía en forma de luz. Suelen verse en una franja alrededor de cada polo magnético, llamada óvalo auroral. En el norte se llaman auroras boreales, y en el sur, auroras australes, visibles desde lugares como la Antártida o Nueva Zelanda.
+b: Su color depende del gas y de la altura. El verde, el más común, lo produce el oxígeno a menor altitud. El rojo también procede del oxígeno, pero a las mayores alturas, donde es más tenue. Los tonos azules y morados los produce el nitrógeno, normalmente en el borde inferior de las cortinas de luz.
+d: Cuando el Sol está muy activo, las auroras pueden verse mucho más lejos de los polos. Durante las tormentas solares de mayo de 2024, la aurora boreal se vio incluso desde Ferdows, en Irán. Las auroras no son exclusivas de la Tierra: Júpiter y Saturno también tienen, y las de Júpiter están relacionadas en parte con Ío, su luna volcánica. Así que esas cortinas de luz que bailan en el cielo son, en realidad, una señal visible de cómo el campo magnético de nuestro planeta nos protege de las partículas del Sol, desviándolas hacia los polos.
+src: https://en.wikipedia.org/wiki/Aurora | Wikipedia en inglés | Aurora
+q: ¿Qué gas produce el color verde de las auroras? | El oxígeno ; El helio ; El hidrógeno ; El neón | 0 | El nitrógeno da los tonos azules y morados.
+
+@c-urano-tumbado
+cat: universo
+type: curiosidad
+sub: Planetas
+level: 1
+claim: hecho
+title: Urano gira tumbado de lado y cada polo pasa 42 años de día y 42 de noche
+desc: Su eje está inclinado unos 98 grados. Fue el primer planeta descubierto con telescopio, en 1781, y casi se llama «Estrella de Jorge».
+b: Urano es un planeta muy peculiar: su eje de rotación está inclinado unos 98 grados, de modo que prácticamente gira tumbado de lado, como una pelota que rueda por su órbita. Esto provoca unas estaciones extremas: cada polo recibe luz solar continua durante unos 42 años, seguidos de otros 42 años de oscuridad. Una sola estación dura, por tanto, unos 21 años terrestres. La Unión Astronómica Internacional expresa esa inclinación como 82 grados medidos desde el otro lado, pero el efecto es el mismo.
+b: Fue el primer planeta descubierto con un telescopio. El astrónomo William Herschel lo observó el 13 de marzo de 1781, y al principio creyó que era un cometa. Propuso llamarlo «Georgium Sidus», la estrella de Jorge, en honor del rey Jorge III de Inglaterra. Al final se impuso el nombre de Urano, un dios de la mitología griega.
+d: Urano tiene además la atmósfera más fría de todos los planetas del sistema solar: su temperatura mínima ronda los −224 °C. Solo una nave lo ha visitado: la sonda Voyager 2, que pasó cerca de él en 1986. Desde entonces se ha estudiado únicamente con telescopios. Urano sigue siendo uno de los planetas peor conocidos del sistema solar.
+src: https://en.wikipedia.org/wiki/Uranus | Wikipedia en inglés | Uranus
+q: ¿Qué tiene de especial el eje de Urano? | Está tan inclinado que el planeta gira de lado ; Es completamente recto ; No gira ; Cambia cada año | 0 | Cada polo tiene unos 42 años de luz y 42 de oscuridad.
+
+@c-neptuno-matematicas
+cat: universo
+type: curiosidad
+sub: Planetas
+level: 2
+claim: hecho
+title: Neptuno se descubrió con cálculos matemáticos antes de verlo por el telescopio
+desc: Urbain Le Verrier calculó dónde debía estar a partir de las irregularidades de Urano. En 1846 lo encontraron a menos de un grado de su predicción.
+b: Tras el descubrimiento de Urano, los astrónomos notaron que su órbita no seguía exactamente el camino calculado: algo parecía tirar de él. El matemático francés Urbain Le Verrier supuso que la causa era un planeta desconocido más lejano y calculó dónde debía encontrarse para provocar esas irregularidades.
+b: El 23 de septiembre de 1846, el astrónomo Johann Galle, del Observatorio de Berlín, apuntó su telescopio a la zona indicada por Le Verrier. En menos de una hora encontró el planeta, a menos de un grado de la posición prevista. Era Neptuno: el primer planeta descubierto gracias a las matemáticas antes que a la observación.
+d: El descubrimiento provocó una disputa. El británico John Couch Adams había hecho cálculos parecidos de forma independiente, antes de que Le Verrier los publicara, y los astrónomos británicos defendieron que merecía el mismo mérito; los historiadores todavía discuten hasta qué punto. La Royal Society concedió la Medalla Copley a Le Verrier en 1846 y a Adams en 1848. Hay otra curiosidad: Galileo Galilei llegó a observar Neptuno en diciembre de 1612 y enero de 1613, pero lo confundió con una estrella fija, así que no se le atribuye el descubrimiento. La historia de Neptuno muestra el poder de la física para predecir lo que todavía no se ha visto.
+src: https://en.wikipedia.org/wiki/Discovery_of_Neptune | Wikipedia en inglés | Discovery of Neptune
+q: ¿Cómo se descubrió el planeta Neptuno? | Con cálculos matemáticos a partir de la órbita de Urano ; Por casualidad con prismáticos ; Lo vio un astronauta ; Por una sonda espacial | 0 | Johann Galle lo encontró en 1846 a menos de un grado de la predicción de Le Verrier.
+
+@c-oumuamua
+cat: universo
+type: curiosidad
+sub: Cometas
+level: 2
+claim: hecho
+title: En 2017 pasó por el sistema solar el primer objeto conocido llegado de otra estrella
+desc: ʻOumuamua, «mensajero» en hawaiano, tenía una forma muy alargada y aceleró sin causa visible. La hipótesis de una nave alienígena no convence a la mayoría.
+b: El 19 de octubre de 2017, el astrónomo Robert Weryk detectó con el telescopio Pan-STARRS, en Hawái, un objeto que se movía de una forma extraña. Pronto se confirmó que no pertenecía al sistema solar: venía del espacio interestelar, de otra estrella, y estaba de paso. Era el primer objeto interestelar confirmado de la historia.
+b: Lo llamaron ʻOumuamua, un nombre hawaiano que significa aproximadamente «explorador» o «primer mensajero lejano». Era pequeño y muy alargado, quizá con forma de puro o de disco. Además, aceleró ligeramente sin mostrar la cola de gas típica de los cometas, lo que desconcertó a los científicos.
+d: Esa rareza dio pie a especulaciones. El astrofísico Avi Loeb propuso que podría tratarse de una vela solar fabricada por una civilización extraterrestre. Sin embargo, muchos expertos consideran esa hipótesis poco probable y prefieren explicaciones naturales más sencillas, como la liberación de gases o la presión de la luz del Sol. ʻOumuamua ya se ha alejado demasiado para observarlo, así que el misterio quizá nunca se resuelva del todo. Desde entonces se han detectado otros visitantes interestelares, como el cometa 2I/Borisov en 2019. Estos objetos son una oportunidad única: muestras de otros sistemas solares que vienen a visitarnos.
+src: https://en.wikipedia.org/wiki/%CA%BBOumuamua | Wikipedia en inglés | ʻOumuamua
+q: ¿Qué tenía de especial ʻOumuamua, detectado en 2017? | Fue el primer objeto conocido llegado de otra estrella ; Era una nave alienígena confirmada ; Chocó con la Tierra ; Era una luna de Júpiter | 0 | La mayoría de los expertos prefiere explicaciones naturales a la de una nave alienígena.
+
+@c-ceres
+cat: universo
+type: curiosidad
+sub: Planetas enanos
+level: 2
+claim: hecho
+title: Ceres ha sido planeta, asteroide y planeta enano
+desc: Se descubrió el 1 de enero de 1801. Es el mayor objeto del cinturón de asteroides y tiene manchas brillantes de sal en un cráter.
+b: El 1 de enero de 1801, el astrónomo Giuseppe Piazzi, desde el observatorio de Palermo, en Sicilia, descubrió un nuevo objeto en el cielo. Al principio pensó que era un cometa. Se trataba de Ceres. Poco después se perdió en el resplandor del Sol, y el matemático Carl Friedrich Gauss desarrolló un método de cálculo de órbitas que permitió volver a encontrarlo.
+b: La clasificación de Ceres ha cambiado varias veces. Primero se consideró un planeta. Cuando se descubrieron muchos otros objetos en la misma zona, pasó a ser un asteroide. Y en 2006, la Unión Astronómica Internacional lo reclasificó como planeta enano, la misma categoría a la que pasó Plutón ese año.
+d: Ceres es el mayor objeto del cinturón de asteroides, entre Marte y Júpiter: mide unos 939 kilómetros de diámetro y contiene alrededor del 40 % de toda la masa del cinturón. La sonda Dawn, de la NASA, lo orbitó desde marzo de 2015 hasta que se quedó sin combustible en noviembre de 2018. Una de sus imágenes más llamativas fueron unas manchas muy brillantes en el cráter Occator. Los análisis las relacionaron con carbonato de sodio, una sal. Así, un objeto que se pensaba simple resultó ser un mundo con su propia historia.
+src: https://en.wikipedia.org/wiki/Ceres_(dwarf_planet) | Wikipedia en inglés | Ceres (dwarf planet)
+q: ¿Qué es hoy Ceres, el mayor objeto del cinturón de asteroides? | Un planeta enano ; Un cometa ; Una estrella ; Una luna de Marte | 0 | Antes se consideró planeta y después asteroide.
+
+@c-mercurio-dia-ano
+cat: universo
+type: curiosidad
+sub: Planetas
+level: 1
+claim: hecho
+title: En Mercurio, un día dura el doble que un año, y en sus polos hay hielo
+desc: El planeta más cercano al Sol pasa de −173 °C a 427 °C. Aun así, guarda hielo en cráteres a los que nunca llega la luz.
+b: Mercurio es el planeta más pequeño del sistema solar y el más cercano al Sol. Tarda solo 88 días terrestres en dar una vuelta al Sol, es decir, su año es muy corto. Pero gira tan lentamente sobre sí mismo que un día solar, de un amanecer al siguiente, dura unos 176 días terrestres. Resultado: en Mercurio, un día dura el doble que un año.
+b: Sus temperaturas son extremas: en la superficie van desde unos −173 °C hasta unos 427 °C. Sería lógico pensar que en un planeta tan cercano al Sol no puede haber hielo. Y sin embargo, lo hay.
+d: Las imágenes de la sonda MESSENGER confirmaron que en los cráteres de los polos de Mercurio, a los que nunca llega la luz del Sol, hay hielo de agua. Esas zonas están permanentemente en sombra y son tan frías que el hielo puede conservarse. Es una de las grandes paradojas del sistema solar: el planeta más cercano al Sol guarda hielo. Para estudiarlo mejor, la misión conjunta de las agencias espaciales europea y japonesa BepiColombo tenía previsto entrar en órbita alrededor de Mercurio en 2026.
+src: https://en.wikipedia.org/wiki/Mercury_(planet) | Wikipedia en inglés | Mercury (planet)
+q: ¿Qué hay en los polos de Mercurio, el planeta más cercano al Sol? | Hielo de agua en cráteres siempre en sombra ; Volcanes activos ; Océanos líquidos ; Bosques | 0 | Además, su día dura el doble que su año.

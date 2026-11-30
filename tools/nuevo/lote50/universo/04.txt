@@ -1,0 +1,139 @@
+@c-jocelyn-bell-pulsar
+cat: universo
+type: curiosidad
+sub: Estrellas
+level: 2
+claim: hecho
+title: Una estudiante descubrió una señal tan regular que la apodaron «Hombrecito Verde 1»
+desc: En 1967, Jocelyn Bell descubrió el primer púlsar. El Nobel fue para su director y otro astrónomo. Décadas después donó un premio de 3 millones de dólares.
+b: En 1967, Jocelyn Bell, una estudiante de doctorado de la Universidad de Cambridge, revisaba los registros de un radiotelescopio cuando encontró una señal extraña: unos pulsos de radio que se repetían con una regularidad asombrosa. Era tan precisa que, medio en broma, la apodaron «LGM-1», las siglas en inglés de «Hombrecito Verde 1», por si fuera una señal de extraterrestres.
+b: No eran extraterrestres. Era el primer púlsar descubierto: una estrella de neutrones que gira muy rápido y emite haces de radio, que barren el espacio como el haz de un faro. Cada vez que el haz apunta a la Tierra, se detecta un pulso.
+d: En 1974, el Premio Nobel de Física se concedió a su director, Antony Hewish, y a Martin Ryle. Bell quedó excluida, una decisión que todavía se debate. Ella misma reconoció que ser estudiante y mujer jugó en su contra, aunque también defendió que, en general, los Nobel no deberían darse a estudiantes de investigación, si bien dijo no creer que ese fuera uno de esos casos. Su reconocimiento llegó más tarde: en 2018 ganó el Premio Breakthrough Especial, dotado con 3 millones de dólares, y donó toda la cantidad para ayudar a mujeres, estudiantes de minorías y refugiados a convertirse en investigadores de física.
+src: https://en.wikipedia.org/wiki/Jocelyn_Bell_Burnell | Wikipedia en inglés | Jocelyn Bell Burnell
+q: ¿Qué descubrió Jocelyn Bell en 1967 siendo estudiante? | El primer púlsar ; Un planeta nuevo ; El bosón de Higgs ; Un agujero negro | 0 | Apodaron la señal «Hombrecito Verde 1»; el Nobel fue para otros.
+
+@c-supernova-1987a
+cat: universo
+type: curiosidad
+sub: Estrellas
+level: 2
+claim: hecho
+title: Antes de ver la luz de una supernova, los científicos detectaron sus neutrinos
+desc: La supernova 1987A explotó en una galaxia vecina. Unos 25 neutrinos llegaron dos o tres horas antes que la luz.
+b: El 23 de febrero de 1987 llegó a la Tierra la luz de una estrella que había explotado en la Gran Nube de Magallanes, una pequeña galaxia vecina de la nuestra, a unos 168.000 años luz. Es decir, la estrella explotó en realidad hace unos 168.000 años, y su luz tardó todo ese tiempo en llegar hasta nosotros. Se descubrió al día siguiente y se la llamó supernova 1987A. Fue la supernova más cercana observada desde la de Kepler, en 1604.
+b: Brilló tanto que, en mayo de 1987, se podía ver sin telescopio. Pero lo más importante ocurrió antes de que nadie la viera: detectores subterráneos de distintos países registraron unos 25 neutrinos, partículas casi imposibles de capturar, que llegaron entre dos y tres horas antes que la luz visible.
+d: Esa detección marcó el nacimiento de la astronomía de neutrinos, una nueva forma de observar el universo. Durante décadas se buscó la estrella de neutrones que debía haber quedado en el centro de la explosión. En 2024, el telescopio James Webb detectó señales de argón compatibles con la radiación de una estrella de neutrones en los restos de la supernova. La historia de 1987A sigue escribiéndose.
+src: https://en.wikipedia.org/wiki/SN_1987A | Wikipedia en inglés | SN 1987A
+q: ¿Qué llegó a la Tierra antes que la luz de la supernova 1987A? | Unos 25 neutrinos ; Un meteorito ; Una onda de sonido ; Nada | 0 | Fue la supernova más cercana observada desde 1604.
+
+@c-parker-solar
+cat: universo
+type: curiosidad
+sub: El Sol
+level: 1
+claim: hecho
+title: La nave más rápida jamás construida está «tocando» el Sol
+desc: La sonda Parker pasó en 2024 a 6,1 millones de kilómetros de la superficie solar, a unos 690.000 kilómetros por hora.
+b: La sonda solar Parker, de la NASA, despegó el 12 de agosto de 2018 desde Estados Unidos con una misión sin precedentes: acercarse más que nunca al Sol para estudiar su corona, la capa exterior de su atmósfera. Fue la primera nave de la NASA bautizada con el nombre de una persona viva, el físico Eugene Parker.
+b: En abril de 2021 cruzó la llamada superficie de Alfvén, el límite a partir del cual la atmósfera solar deja de estar ligada al Sol, y la NASA lo describió como «tocar el Sol». El 24 de diciembre de 2024 hizo su máxima aproximación: pasó a unos 6,1 millones de kilómetros de la superficie solar.
+d: En ese máximo acercamiento alcanzó unos 690.000 kilómetros por hora respecto al Sol, lo que la convirtió en el objeto más rápido fabricado por el ser humano. ¿Cómo sobrevive tan cerca? Gracias a un escudo térmico que soporta en el exterior temperaturas de cerca de 1.370 °C, mientras mantiene sus instrumentos a unos 29 °C. Sus datos ayudan a entender mejor la atmósfera del Sol y el viento de partículas que llega hasta la Tierra.
+src: https://en.wikipedia.org/wiki/Parker_Solar_Probe | Wikipedia en inglés | Parker Solar Probe
+q: ¿Qué récord batió la sonda solar Parker en 2024? | Ser el objeto más rápido fabricado por el ser humano ; Llegar a Plutón ; Aterrizar en el Sol ; Llevar astronautas | 0 | Alcanzó unos 690.000 kilómetros por hora cerca del Sol.
+
+@c-chandrayaan-3
+cat: universo
+type: curiosidad
+sub: La Luna
+level: 1
+claim: hecho
+title: India fue el primer país en aterrizar cerca del polo sur de la Luna, con una misión de unos 75 millones de dólares
+desc: Chandrayaan-3 alunizó el 23 de agosto de 2023. India se convirtió en el cuarto país en posarse suavemente en la Luna.
+b: El 23 de agosto de 2023, el módulo de aterrizaje Vikram, de la misión india Chandrayaan-3, se posó suavemente en la Luna cerca de su polo sur, a unos 69 grados de latitud sur. Fue el primer alunizaje en esa región. El aterrizaje se produjo a las 12:33, hora universal. India se convirtió así en el cuarto país en lograr un aterrizaje suave en la Luna, después de la Unión Soviética, Estados Unidos y China.
+b: Vikram llevaba un pequeño vehículo de seis ruedas, el Pragyan, de solo 26 kilos, que recorrió la superficie para analizarla. El hallazgo del azufre fue uno de sus principales resultados científicos, porque se medía directamente sobre el terreno. Uno de sus instrumentos, un espectroscopio láser, confirmó la presencia de azufre en el suelo lunar cerca del polo sur, un dato que se anunció el 29 de agosto de 2023.
+d: Lo más llamativo de la misión fue su coste: se estimó en 615 crores de rupias, unos 75 millones de dólares de 2023, una cifra muy baja para una misión lunar. El primer ministro Narendra Modi declaró el 23 de agosto Día Nacional del Espacio en la India.
+src: https://en.wikipedia.org/wiki/Chandrayaan-3 | Wikipedia en inglés | Chandrayaan-3
+q: ¿Qué país aterrizó por primera vez cerca del polo sur de la Luna en 2023? | La India ; Estados Unidos ; Rusia ; Japón | 0 | Fue la misión Chandrayaan-3, con un coste de unos 75 millones de dólares.
+
+@c-change-6
+cat: universo
+type: curiosidad
+sub: La Luna
+level: 1
+claim: hecho
+title: China trajo a la Tierra las primeras muestras de la cara oculta de la Luna
+desc: La misión Chang'e 6 recogió casi 2 kilos de material en 2024. Para comunicarse desde la cara oculta necesitó un satélite de enlace.
+b: Desde la Tierra siempre vemos la misma cara de la Luna. La otra, la cara oculta, nunca puede verse desde nuestro planeta, y por eso comunicarse con una nave que aterrice allí es muy difícil: la propia Luna bloquea la señal de radio. Para resolverlo, China colocó un satélite de enlace, el Queqiao-2, que retransmitía las comunicaciones.
+b: El 1 de junio de 2024, el módulo de la misión Chang'e 6 aterrizó en la cuenca Apolo, dentro de la enorme cuenca Polo Sur-Aitken, una de las mayores estructuras de impacto del sistema solar, un enorme cráter antiguo. Allí recogió muestras del suelo y del subsuelo lunar. Todo el proceso, desde el aterrizaje hasta el regreso de la cápsula, duró menos de un mes.
+d: El 25 de junio de 2024, la cápsula de regreso aterrizó en Mongolia Interior, en China, con 1.935 gramos de material lunar, casi dos kilos. Fueron las primeras muestras de la cara oculta de la Luna traídas a la Tierra. Antes, China ya había hecho historia con la misión Chang'e 4, que aterrizó y exploró con un vehículo la superficie lunar en 2019.
+src: https://en.wikipedia.org/wiki/Chang%27e_6 | Wikipedia en inglés | Chang'e 6
+q: ¿Qué logró la misión china Chang'e 6 en 2024? | Traer las primeras muestras de la cara oculta de la Luna ; Llevar astronautas a Marte ; Fotografiar el Sol de cerca ; Aterrizar en un cometa | 0 | Recogió 1.935 gramos de material lunar.
+
+@c-luna-theia
+cat: universo
+type: curiosidad
+sub: La Luna
+level: 2
+claim: hecho
+title: La Luna probablemente nació de un choque entre la Tierra y otro planeta
+desc: Hace unos 4.500 millones de años, un cuerpo del tamaño de Marte, llamado Tea, habría chocado con la Tierra primitiva. Los restos formaron la Luna.
+b: ¿De dónde salió la Luna? La explicación más aceptada es la hipótesis del gran impacto. Según ella, hace unos 4.500 millones de años, un protoplaneta del tamaño de Marte, al que los científicos llaman Tea, chocó contra la Tierra primitiva. El choque lanzó al espacio una enorme cantidad de material, y esos restos se fueron uniendo hasta formar la Luna.
+b: La idea la propusieron William Hartmann y Donald Davis en 1975, y en una conferencia celebrada en Kona, Hawái, en 1984, ya era la hipótesis preferida por los científicos.
+d: Varias pruebas la respaldan. Las rocas traídas por las misiones Apolo tienen proporciones de isótopos casi idénticas a las de la Tierra, lo que sugiere un origen común. Además, la Luna tiene un núcleo de hierro muy pequeño, lo que encaja con una nube de restos formada sobre todo por material rocoso de las capas exteriores. Pero la hipótesis no está cerrada: todavía no hay un modelo completo que explique cómo esos restos formaron una sola luna, y algunas características químicas de las rocas lunares siguen sin explicarse del todo. Es la mejor explicación disponible, aunque la ciencia sigue afinándola. Si es correcta, nuestra Luna es, literalmente, un pedazo de la Tierra.
+src: https://en.wikipedia.org/wiki/Giant-impact_hypothesis | Wikipedia en inglés | Giant-impact hypothesis
+q: Según la hipótesis más aceptada, ¿cómo se formó la Luna? | Por el choque de un cuerpo del tamaño de Marte con la Tierra ; La capturó la gravedad de la Tierra ; Se desprendió del Sol ; Siempre existió | 0 | Las rocas de las misiones Apolo tienen isótopos casi idénticos a los de la Tierra.
+
+@c-artemis-ii
+cat: universo
+type: curiosidad
+sub: La Luna
+level: 1
+claim: hecho
+title: En abril de 2026, cuatro astronautas viajaron más lejos de la Tierra que ningún ser humano
+desc: La misión Artemis II dio la vuelta a la Luna en nueve días y batió el récord del Apolo 13. Llevó a la primera mujer que viajó alrededor de la Luna.
+b: El 1 de abril de 2026, la misión Artemis II de la NASA despegó desde el Centro Espacial Kennedy a bordo del cohete SLS. La tripulación estaba formada por Reid Wiseman, comandante; Victor Glover, piloto, y los especialistas Christina Koch y Jeremy Hansen.
+b: La nave no aterrizó: su misión era dar la vuelta a la Luna para probar los sistemas con tripulación. El 6 de abril pasó a unos 6.545 kilómetros de la cara oculta. Tras nueve días de viaje, la cápsula amerizó el 11 de abril de 2026 en el océano Pacífico, frente a San Diego.
+d: La misión dejó varios récords. Sus tripulantes llegaron a unos 406.770 kilómetros (252.756 millas) de la Tierra, la mayor distancia jamás alcanzada por seres humanos, por encima del récord que tenía el Apolo 13 desde 1970. También fue la primera vez que cuatro personas estuvieron a la vez en el espacio profundo. Y tuvo varios hitos humanos: Christina Koch se convirtió en la primera mujer en viajar alrededor de la Luna; Victor Glover, en la primera persona de color en hacerlo, y el canadiense Jeremy Hansen, en el primer no estadounidense. Artemis II es un paso previo a las misiones que buscan volver a posar astronautas en la superficie lunar.
+src: https://en.wikipedia.org/wiki/Artemis_II | Wikipedia en inglés | Artemis II
+q: ¿Qué récord batió la misión Artemis II en 2026? | La mayor distancia de la Tierra alcanzada por seres humanos ; El primer aterrizaje en Marte ; El viaje más corto a la Luna ; La primera caminata espacial | 0 | Superó el récord del Apolo 13; Christina Koch fue la primera mujer en viajar alrededor de la Luna.
+
+@c-3i-atlas
+cat: universo
+type: curiosidad
+sub: Cometas
+level: 2
+claim: hecho
+title: En 2025 llegó un cometa de otra estrella que podría ser más antiguo que el sistema solar
+desc: 3I/ATLAS, descubierto en Chile, es el tercer objeto interestelar conocido. Algunos modelos le dan entre 7.600 y 14.000 millones de años.
+b: El 1 de julio de 2025, una estación del sistema de vigilancia de asteroides ATLAS en Río Hurtado, Chile, descubrió un cometa con una trayectoria inusual. Pronto se confirmó que venía del espacio interestelar: era el tercer objeto conocido llegado de fuera del sistema solar, después de ʻOumuamua, en 2017, y del cometa Borisov, en 2019. Por eso recibió el nombre de 3I/ATLAS.
+b: Es un cometa activo, con un núcleo helado sólido que probablemente mide menos de un kilómetro. Entró en el sistema solar a unos 58 kilómetros por segundo y alcanzó unos 68 kilómetros por segundo en su punto más cercano al Sol, el 29 de octubre de 2025.
+d: Una de sus características más llamativas es su posible edad. Algunos modelos sugieren que podría tener entre 7.600 y 14.000 millones de años, lo que lo haría más antiguo que el propio sistema solar. A comienzos de octubre de 2025 pasó cerca de Marte, y varias naves que orbitan ese planeta, de la Agencia Espacial Europea y de China, lo observaron. Como ocurrió con ʻOumuamua, el astrofísico Avi Loeb especuló con que pudiera ser tecnología extraterrestre, una idea que otros astrónomos criticaron ampliamente. Para la ciencia, su valor es otro: es una muestra de material de otro sistema estelar que pasó a visitarnos.
+src: https://en.wikipedia.org/wiki/3I/ATLAS | Wikipedia en inglés | 3I/ATLAS
+q: ¿Qué es 3I/ATLAS, descubierto en 2025? | Un cometa llegado de otro sistema estelar ; Una nave alienígena ; Una luna de Saturno ; Un satélite artificial | 0 | Es el tercer objeto interestelar conocido y podría ser más antiguo que el sistema solar.
+
+@c-basura-espacial
+cat: universo
+type: curiosidad
+sub: Exploración espacial
+level: 1
+claim: hecho
+title: Hay decenas de miles de trozos de basura espacial dando vueltas a la Tierra a gran velocidad
+desc: En 2021 se calculaban unos 23.000 objetos de más de 10 centímetros. Un científico advirtió en 1978 de una posible reacción en cadena de choques.
+b: Alrededor de la Tierra no solo hay satélites en funcionamiento. También hay restos de cohetes, satélites muertos y fragmentos de antiguos choques. En 2021 se estimaba que había unos 23.000 objetos de más de 10 centímetros y unos 600.000 de entre 1 y 10 centímetros. A eso se suman los satélites activos: en 2025 había más de 11.800 en órbita, la mayoría de la red Starlink.
+b: El problema es la velocidad. En órbita, los objetos viajan a varios kilómetros por segundo, de modo que incluso un trozo pequeño puede destruir un satélite. Según los cálculos, un objeto de un kilo a 10 kilómetros por segundo podría romper por completo una nave de mil kilos.
+d: En 1978, los científicos de la NASA Donald Kessler y Burton Cour-Palais advirtieron de un peligro: los choques entre objetos podrían generar más fragmentos, que causarían nuevos choques, en una reacción en cadena que haría inutilizables algunas órbitas durante generaciones. Se le conoce como síndrome de Kessler. Algunos episodios han empeorado la situación: en 2007, una prueba antisatélite china destruyó un satélite meteorológico de 750 kilos a unos 865 kilómetros de altura, y sus restos podrían seguir en órbita durante décadas o siglos. En 2021, la destrucción del satélite ruso Kosmos 1408 generó unos 1.500 fragmentos rastreados. Mantener limpio el espacio es uno de los grandes retos de la era espacial.
+src: https://en.wikipedia.org/wiki/Kessler_syndrome | Wikipedia en inglés | Kessler syndrome
+q: ¿Qué es el síndrome de Kessler? | Una reacción en cadena de choques de basura espacial ; Una enfermedad de los astronautas ; El mareo en el espacio ; Una tormenta solar | 0 | Lo propusieron en 1978 dos científicos de la NASA.
+
+@c-88-constelaciones
+cat: universo
+type: curiosidad
+sub: Cielo nocturno
+level: 1
+claim: hecho
+title: El cielo está dividido oficialmente en 88 constelaciones, y algunas se llaman como instrumentos científicos
+desc: La Unión Astronómica Internacional las reconoce oficialmente. La mayor es Hidra y la más pequeña, la Cruz del Sur.
+b: Las constelaciones no son solo figuras imaginarias: la Unión Astronómica Internacional divide todo el cielo en 88 constelaciones oficiales, con fronteras precisas, como los países en un mapa. Así, cualquier punto del cielo pertenece a una constelación concreta. En 1922 se adoptaron sus abreviaturas de tres letras, y el astrónomo belga Eugène Delporte trazó sus límites, que se aprobaron en 1928 y se publicaron en 1930.
+b: Muchas tienen un origen muy antiguo: el astrónomo griego Ptolomeo, en el siglo II, ya describió 48 de ellas. La más grande es Hidra, que ocupa 1.303 grados cuadrados del cielo, y la más pequeña es la Cruz del Sur, con solo 68.
+d: Las constelaciones del hemisferio sur, que los antiguos griegos no podían ver, se nombraron mucho después. En la década de 1750, el astrónomo francés Nicolas-Louis de Lacaille bautizó muchas de ellas con nombres de instrumentos científicos de su época, como el Telescopio y el Microscopio. Conviene recordar que las estrellas de una constelación solo parecen juntas vistas desde la Tierra: en realidad pueden estar a distancias muy diferentes. Las constelaciones son, sobre todo, una forma de orientarse y de ponerle nombre al cielo.
+src: https://en.wikipedia.org/wiki/IAU_designated_constellations | Wikipedia en inglés | IAU designated constellations
+q: ¿Cuántas constelaciones oficiales reconoce la Unión Astronómica Internacional? | 88 ; 12 ; 48 ; 100 | 0 | La más grande es Hidra y la más pequeña, la Cruz del Sur.
