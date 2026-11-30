@@ -1,0 +1,168 @@
+@c-genoma-humano
+cat: ciencia
+type: curiosidad
+sub: Biología
+level: 2
+claim: hecho
+title: El genoma humano se «terminó» en 2003, pero no estuvo completo hasta 2022
+desc: El Proyecto Genoma Humano leyó alrededor del 92 % de nuestro ADN. Las partes más difíciles se completaron casi veinte años después.
+b: El Proyecto Genoma Humano fue uno de los mayores esfuerzos científicos de la historia: leer el orden de las letras químicas de nuestro ADN. Empezó oficialmente en 1990 y se declaró completado el 14 de abril de 2003, dos años antes de lo previsto, con un coste de unos 2.700 millones de dólares, algo menos de lo presupuestado.
+b: Hubo además una carrera: en 1998, una empresa privada, Celera Genomics, lanzó su propio proyecto, más rápido y barato, con unos 300 millones de dólares. Esa competencia empujó al proyecto público a publicar sus datos rápidamente y de forma gratuita.
+d: Pero aquel genoma «terminado» de 2003 cubría alrededor del 92 % del total: faltaban las regiones más repetitivas y difíciles de leer. El primer genoma humano realmente completo, de extremo a extremo, se publicó en enero de 2022, y el cromosoma Y se completó en agosto de 2023. Hoy sabemos que el genoma humano tiene unos 3.100 millones de pares de bases y entre 19.000 y 20.000 genes que fabrican proteínas, muchos menos de los que se calculaban antes del proyecto. Esa cifra sorprendió a los científicos: los seres humanos no tenemos muchos más genes que otros animales mucho más sencillos. La complejidad depende más de cómo se regulan los genes que de su número.
+src: https://en.wikipedia.org/wiki/Human_Genome_Project | Wikipedia en inglés | Human Genome Project
+q: ¿Cuántos genes que fabrican proteínas tiene aproximadamente el ser humano? | Entre 19.000 y 20.000 ; Unos 100 ; Más de un millón ; Exactamente 46 | 0 | Son muchos menos de los que se calculaban antes del Proyecto Genoma Humano.
+
+@m-escala-richter
+cat: ciencia
+type: mito
+verdict: matizado
+sub: Fenómenos naturales
+level: 1
+claim: hecho
+title: «Los terremotos se miden en la escala de Richter»
+desc: Ya casi no. Desde 1979, los sismólogos usan la escala de magnitud de momento, que mide mejor los grandes terremotos. La prensa sigue diciendo «Richter».
+b: Cada vez que hay un terremoto, muchas noticias dicen que tuvo «7 grados en la escala de Richter». Pero esa escala, creada en 1935 por el sismólogo Charles Richter, tiene un problema: se diseñó para terremotos moderados y relativamente cercanos, y subestima los grandes sismos. A partir de cierto tamaño, la escala «se satura» y deja de reflejar la diferencia entre un terremoto muy fuerte y uno enorme.
+b: Por eso, en 1979, los sismólogos Thomas Hanks y Hiroo Kanamori definieron la escala de magnitud de momento, que se basa en la energía total liberada por la ruptura de la falla y no se satura. Hoy es la escala que usan los servicios sismológicos para los terremotos importantes.
+d: El uso de la expresión «escala de Richter» en los medios es, en realidad, un anacronismo: casi siempre se refieren a la magnitud de momento. Ambas escalas son logarítmicas, lo que significa algo muy importante: cada punto más en la magnitud equivale a unas 32 veces más energía liberada. Así, un terremoto de magnitud 8 libera unas 32 veces más energía que uno de magnitud 7 y unas mil veces más que uno de magnitud 6. El terremoto más potente registrado con instrumentos fue el de Valdivia, en Chile, en 1960, con una magnitud estimada de alrededor de 9,5. Conviene recordar también que la magnitud mide la energía del sismo, mientras que los daños dependen de la distancia, la profundidad y la calidad de las construcciones.
+src: https://en.wikipedia.org/wiki/Moment_magnitude_scale | Wikipedia en inglés | Moment magnitude scale
+q: ¿Cuánta más energía libera, aproximadamente, un terremoto por cada punto más de magnitud? | Unas 32 veces más ; El doble ; Diez veces menos ; Lo mismo | 0 | Por eso un terremoto de magnitud 8 es mucho más potente que uno de 7.
+
+@c-rutherford-nucleo
+cat: ciencia
+type: curiosidad
+sub: Física
+level: 2
+claim: hecho
+title: Disparando partículas contra una lámina de oro se descubrió que el átomo es casi todo vacío
+desc: Entre 1908 y 1910, algunas partículas rebotaron contra el oro. En 1911, Ernest Rutherford propuso que el átomo tiene un núcleo diminuto.
+b: A comienzos del siglo XX, el modelo más aceptado del átomo era el de J. J. Thomson, conocido como «budín de pasas»: una esfera de carga positiva repartida, con los electrones incrustados como pasas. Para ponerlo a prueba, Hans Geiger y Ernest Marsden, que trabajaban en el laboratorio de Ernest Rutherford, dispararon partículas alfa contra láminas muy finas de oro.
+b: Si el modelo de Thomson era correcto, las partículas debían atravesar el oro casi sin desviarse. Y la mayoría lo hacía. Pero, para sorpresa de todos, unas pocas se desviaban mucho e incluso rebotaban hacia atrás. Era como si chocaran contra algo muy pequeño y muy denso.
+d: En un artículo de mayo de 1911, Rutherford propuso la explicación: el átomo tiene un núcleo central diminuto, con carga positiva, que concentra casi toda su masa, y alrededor hay sobre todo espacio vacío por el que se mueven los electrones. Por eso la mayoría de las partículas pasaban sin problema, y solo las pocas que se acercaban al núcleo rebotaban. Este modelo nuclear reemplazó al del «budín de pasas», y poco después Niels Bohr lo perfeccionó. La conclusión es sorprendente: la materia sólida que tocamos cada día, incluida nuestra mano, está hecha de átomos que son, en su inmensa mayor parte, espacio vacío.
+src: https://en.wikipedia.org/wiki/Rutherford_model | Wikipedia en inglés | Rutherford model
+q: ¿Contra qué material dispararon partículas alfa en el experimento que reveló el núcleo atómico? | Contra una lámina de oro ; Contra un bloque de hielo ; Contra un espejo ; Contra una placa de plomo gruesa | 0 | Unas pocas partículas rebotaron, lo que llevó a Rutherford a proponer el núcleo en 1911.
+
+@c-haber-bosch
+cat: ciencia
+type: curiosidad
+sub: Química
+level: 2
+claim: hecho
+title: Casi la mitad del nitrógeno de tu cuerpo pasó por una fábrica química
+desc: El proceso Haber-Bosch convierte el nitrógeno del aire en amoníaco para fertilizantes. Se considera uno de los inventos que más cambiaron el siglo XX.
+b: Las plantas necesitan nitrógeno para crecer, y aunque el aire está lleno de él, la mayoría no puede aprovecharlo directamente. Durante siglos, los agricultores dependieron del estiércol y de depósitos naturales para abonar sus campos. En 1909, el químico alemán Fritz Haber y su ayudante Robert Le Rossignol lograron en el laboratorio fabricar amoníaco a partir del nitrógeno del aire, combinándolo con hidrógeno sobre un catalizador de hierro.
+b: La empresa BASF encargó a Carl Bosch llevar el proceso a escala industrial. Lo consiguió, y en 1913 empezó la producción industrial de amoníaco en la planta de Oppau, en Alemania. Ambos recibieron el Premio Nobel de Química: Haber en 1918 y Bosch en 1931.
+d: El amoníaco es la base de los fertilizantes nitrogenados, que permitieron multiplicar las cosechas. Por eso se ha llamado a este proceso el «detonador de la explosión demográfica». Según se estima, casi la mitad del nitrógeno de los tejidos humanos procede de él: comemos alimentos cultivados con esos fertilizantes. Pero tiene un coste: la producción de amoníaco consume entre el 1 y el 2 % de la energía del mundo y genera alrededor del 3 % de las emisiones mundiales de carbono. Y tuvo una cara oscura: durante la Primera Guerra Mundial, el mismo proceso suministró materias primas para fabricar explosivos. Un invento puede alimentar al mundo y, a la vez, servir para la guerra.
+src: https://en.wikipedia.org/wiki/Haber_process | Wikipedia en inglés | Haber process
+q: ¿Qué fabrica el proceso Haber-Bosch a partir del nitrógeno del aire? | Amoníaco ; Oxígeno ; Petróleo ; Agua | 0 | El amoníaco es la base de los fertilizantes que multiplicaron las cosechas.
+
+@c-fosforo-orina
+cat: ciencia
+type: curiosidad
+sub: Química
+level: 1
+claim: hecho
+title: El fósforo se descubrió hirviendo orina para buscar la piedra filosofal
+desc: En 1669, el alquimista Hennig Brand obtuvo una sustancia que brillaba en la oscuridad. Su nombre significa «portador de luz».
+b: En 1669, en Hamburgo, el alquimista alemán Hennig Brand buscaba la piedra filosofal, la sustancia legendaria que supuestamente convertía los metales en oro. Su materia prima era poco glamurosa: orina. Dejaba que se pudriera, la hervía hasta formar una pasta, la calentaba a altas temperaturas y hacía pasar los vapores por agua.
+b: No encontró oro, pero obtuvo una sustancia blanca y cerosa que brillaba en la oscuridad y ardía con intensidad. La llamó en latín «phosphorus mirabilis», algo así como «milagroso portador de luz». El nombre viene del griego «Phosphoros», portador de luz, que era también el nombre del lucero del alba.
+d: El fósforo fue el primer elemento descubierto en el sentido moderno: no se conocía desde la Antigüedad, como el oro o el hierro, sino que alguien lo encontró en un momento concreto de la historia. Funcionó porque la orina contiene fosfatos disueltos, compuestos de fósforo que el cuerpo elimina. Hoy sabemos que el fósforo es esencial para la vida: forma parte del ADN, de los huesos y de la molécula que almacena energía en las células. Su brillo en la oscuridad, que tanto asombró a Brand, se debe a que reacciona lentamente con el oxígeno del aire. La búsqueda de un tesoro imposible terminó dando a la química un elemento real.
+src: https://en.wikipedia.org/wiki/Phosphorus | Wikipedia en inglés | Phosphorus
+q: ¿De qué obtuvo Hennig Brand el fósforo en 1669? | De la orina ; Del agua de mar ; De las rocas volcánicas ; Del oro | 0 | Buscaba la piedra filosofal y encontró una sustancia que brillaba en la oscuridad.
+
+@c-positron
+cat: ciencia
+type: curiosidad
+sub: Física
+level: 2
+claim: hecho
+title: La antimateria existe y los hospitales la usan para hacer diagnósticos
+desc: Paul Dirac predijo el «antielectrón» y Carl Anderson lo descubrió en 1932. Hoy los escáneres PET funcionan con positrones.
+b: En 1928, el físico británico Paul Dirac desarrolló una ecuación para describir el electrón que tenía una consecuencia extraña: implicaba la existencia de una partícula gemela con carga positiva. En 1931 la describió como un «antielectrón». Sonaba a ciencia ficción, pero era una predicción concreta.
+b: El 2 de agosto de 1932, el físico estadounidense Carl Anderson detectó esa partícula al estudiar los rayos cósmicos con una cámara de niebla, un aparato que deja ver el rastro de las partículas. La llamó positrón. Fue la primera partícula de antimateria descubierta, y en 1936 Anderson recibió el Premio Nobel de Física.
+d: Cuando un positrón se encuentra con un electrón, ambos se destruyen y su masa se convierte en energía, normalmente en forma de rayos gamma. Lejos de ser solo una curiosidad, este fenómeno se usa a diario en medicina. La tomografía por emisión de positrones, conocida como PET, introduce en el cuerpo un trazador que emite positrones. Al aniquilarse con los electrones del cuerpo, producen rayos gamma que el escáner detecta, y con ellos construye imágenes en tres dimensiones de la actividad del organismo. Se usa, por ejemplo, para estudiar tumores o el funcionamiento del cerebro. Así, la antimateria, predicha con una ecuación, terminó ayudando a diagnosticar enfermedades.
+src: https://en.wikipedia.org/wiki/Positron | Wikipedia en inglés | Positron
+q: ¿Qué prueba médica usa antimateria para obtener imágenes del cuerpo? | La tomografía por emisión de positrones (PET) ; La radiografía simple ; El electrocardiograma ; El análisis de sangre | 0 | Los positrones se aniquilan con electrones y producen rayos gamma que el escáner detecta.
+
+@c-neutrinos
+cat: ciencia
+type: curiosidad
+sub: Física
+level: 2
+claim: hecho
+title: Miles de millones de partículas del Sol atraviesan tu cuerpo cada segundo
+desc: Los neutrinos casi no interactúan con la materia. Se propusieron en 1930 y se detectaron por primera vez en 1956.
+b: En este momento, unos 65.000 millones de neutrinos procedentes del Sol atraviesan cada centímetro cuadrado de tu piel cada segundo, en el lado de la Tierra que mira al Sol. No los notas porque los neutrinos casi nunca interactúan con la materia: normalmente atraviesan objetos, personas e incluso el planeta entero sin dejar rastro.
+b: El físico Wolfgang Pauli propuso su existencia en 1930 para resolver un problema: en cierto tipo de desintegración radiactiva parecía «desaparecer» energía, y Pauli sugirió que se la llevaba una partícula invisible. El nombre «neutrino», que en italiano significa algo así como «neutroncito», lo popularizó el físico Enrico Fermi en 1932.
+d: Detectar una partícula tan escurridiza costó más de dos décadas. En 1956, Clyde Cowan y Frederick Reines lo lograron usando los antineutrinos que producía un reactor nuclear. Durante mucho tiempo se pensó que los neutrinos no tenían masa, pero los experimentos demostraron que cambian de un tipo a otro mientras viajan, lo que solo es posible si tienen algo de masa. Por ese descubrimiento, Takaaki Kajita y Arthur McDonald recibieron el Premio Nobel de Física en 2015. Para detectarlos hoy se construyen enormes detectores, a menudo bajo tierra o bajo el hielo, porque solo así se captan las pocas interacciones que llegan a producirse.
+src: https://en.wikipedia.org/wiki/Neutrino | Wikipedia en inglés | Neutrino
+q: ¿Por qué no notamos los neutrinos que nos atraviesan? | Porque casi nunca interactúan con la materia ; Porque son muy lentos ; Porque solo existen de noche ; Porque la piel los bloquea | 0 | Atraviesan personas e incluso el planeta entero sin dejar rastro.
+
+@c-thomson-electron
+cat: ciencia
+type: curiosidad
+sub: Física
+level: 2
+claim: hecho
+title: El padre ganó el Nobel por demostrar que el electrón es una partícula y el hijo, por demostrar que es una onda
+desc: J. J. Thomson descubrió el electrón en 1897. Su hijo George demostró su naturaleza ondulatoria y también ganó el Nobel.
+b: En 1897, el físico británico J. J. Thomson demostró que los rayos catódicos, un tipo de radiación que se producía en tubos de vacío, estaban formados por partículas diminutas con carga negativa. Las llamó «corpúsculos»; hoy las conocemos como electrones. Fueron las primeras partículas subatómicas descubiertas, y demostraron que el átomo no era indivisible. Thomson recibió el Premio Nobel de Física en 1906.
+b: Treinta años después llegó un giro curioso. Su hijo, George Paget Thomson, compartió el Premio Nobel de Física de 1937 por demostrar que los electrones se difractan al atravesar cristales, como lo hacen las ondas. Es decir, el padre fue premiado por mostrar que el electrón es una partícula, y el hijo, por mostrar que también se comporta como una onda.
+d: Ambos tenían razón. Es una de las ideas centrales de la física cuántica: las partículas como el electrón tienen una doble naturaleza y pueden comportarse como partículas o como ondas, según el experimento. J. J. Thomson fue además un maestro extraordinario: siete de sus alumnos ganaron el Premio Nobel, entre ellos Ernest Rutherford, que descubrió el núcleo atómico, y Lawrence Bragg. Thomson también propuso un modelo del átomo, el llamado «budín de pasas», que su propio alumno Rutherford terminaría reemplazando. En la ciencia, superar al maestro es la mejor forma de honrarlo.
+src: https://en.wikipedia.org/wiki/J._J._Thomson | Wikipedia en inglés | J. J. Thomson
+q: ¿Qué partícula descubrió J. J. Thomson en 1897? | El electrón ; El protón ; El neutrón ; El neutrino | 0 | Su hijo George ganó otro Nobel por demostrar que el electrón también se comporta como una onda.
+
+@c-priestley-soda
+cat: ciencia
+type: curiosidad
+sub: Química
+level: 1
+claim: hecho
+title: El agua con gas la inventó el mismo científico que aisló el oxígeno
+desc: Joseph Priestley creó el agua carbonatada en 1767 junto a una cervecería. En 1774 aisló el oxígeno, aunque otro químico lo había hecho antes.
+b: El químico inglés Joseph Priestley vivía en Leeds junto a una cervecería. Durante la fermentación de la cerveza se desprende dióxido de carbono, y Priestley aprovechó ese suministro constante de gas para experimentar. En 1767 logró disolverlo en agua y creó así el agua carbonatada, el agua con gas, antecesora de todos los refrescos.
+b: Siete años después, en 1774, hizo un descubrimiento aún más importante: al calentar óxido de mercurio con luz solar concentrada obtuvo un gas nuevo, que llamó «aire desflogistizado». Era el oxígeno. Lo probó con ratones, que sobrevivieron más tiempo de lo esperado, y luego lo respiró él mismo.
+d: Sin embargo, el químico sueco Carl Wilhelm Scheele había aislado el oxígeno antes, aunque publicó su trabajo después que Priestley. Y fue el francés Antoine Lavoisier quien le dio el nombre de oxígeno y explicó su papel en la combustión. Priestley era también un pensador religioso y político, simpatizante de las revoluciones de Estados Unidos y de Francia. En 1791, una multitud quemó su casa de Birmingham y destruyó su laboratorio en los llamados disturbios de Priestley. Huyó a Londres y en 1794 emigró a Estados Unidos, donde se instaló en Pensilvania. Cada vez que abres una bebida con gas, estás disfrutando de un experimento del siglo XVIII.
+src: https://en.wikipedia.org/wiki/Joseph_Priestley | Wikipedia en inglés | Joseph Priestley
+q: ¿Qué bebida inventó Joseph Priestley en 1767? | El agua con gas ; El café instantáneo ; La cerveza sin alcohol ; El té helado | 0 | Usó el dióxido de carbono de una cervecería vecina; en 1774 aisló el oxígeno.
+
+@c-condensado-bose-einstein
+cat: ciencia
+type: curiosidad
+sub: Física
+level: 2
+claim: hecho
+title: Existe un «quinto estado de la materia» que solo aparece a temperaturas casi imposibles
+desc: El condensado de Bose-Einstein se predijo en los años veinte y se logró en 1995, enfriando átomos a 170 milmillonésimas de grado sobre el cero absoluto.
+b: Solemos hablar de sólidos, líquidos, gases y, a veces, plasma. Pero hay un estado de la materia mucho más extraño: el condensado de Bose-Einstein. Lo predijo Albert Einstein en 1924 y 1925, a partir de los trabajos del físico indio Satyendra Nath Bose. En ese estado, a temperaturas extremadamente bajas, muchos átomos se comportan como si fueran uno solo.
+b: Durante 70 años fue solo una predicción, porque alcanzar esas temperaturas parecía imposible. El 5 de junio de 1995, Eric Cornell y Carl Wieman, en Colorado, Estados Unidos, lo consiguieron con átomos de rubidio enfriados a 170 nanokelvin, es decir, 170 milmillonésimas de grado por encima del cero absoluto. Poco después, Wolfgang Ketterle lo logró con átomos de sodio en el MIT.
+d: Los tres compartieron el Premio Nobel de Física en 2001. Por sus propiedades tan particulares, al condensado de Bose-Einstein se le ha llamado a veces el «quinto estado de la materia». En él, los efectos de la física cuántica, que normalmente solo se ven a escala atómica, se vuelven visibles a una escala mucho mayor. En junio de 2020, el Laboratorio de Átomos Fríos de la Estación Espacial Internacional creó un condensado de rubidio en órbita y pudo observarlo durante más de un segundo, algo más difícil en la Tierra por la gravedad. Estos experimentos ayudan a estudiar la física cuántica y podrían servir para sensores extremadamente precisos.
+src: https://en.wikipedia.org/wiki/Bose%E2%80%93Einstein_condensate | Wikipedia en inglés | Bose–Einstein condensate
+q: ¿Cuándo se logró por primera vez un condensado de Bose-Einstein? | En 1995 ; En 1925 ; En 1850 ; En 2020 | 0 | Eric Cornell y Carl Wieman enfriaron átomos de rubidio a 170 nanokelvin.
+
+@c-kevlar
+cat: ciencia
+type: curiosidad
+sub: Materiales
+level: 1
+claim: hecho
+title: La fibra de los chalecos antibalas casi termina en la basura
+desc: Stephanie Kwolek creó el kevlar en 1965 con una solución turbia que parecía un fracaso. Es cinco veces más resistente que el acero a igual peso.
+b: En 1965, la química estadounidense Stephanie Kwolek trabajaba en la empresa DuPont buscando una fibra ligera y resistente para fabricar neumáticos. En uno de sus experimentos obtuvo una solución de polímero turbia y poco espesa, muy distinta de lo que se esperaba. Parecía un fracaso, y estuvo a punto de descartarse.
+b: Pero se decidió probarla. El técnico Charles Smullen la hiló y comprobó que la fibra resultante no se rompía, a diferencia del nailon. Así nació el kevlar. Su relación entre resistencia y peso es unas cinco veces mayor que la del acero: a igual peso, aguanta mucho más.
+d: El kevlar moderno se presentó hacia 1971, y su primer uso comercial fue en neumáticos de carreras a comienzos de esa década, en sustitución del acero. Pero su aplicación más conocida llegó después: los chalecos antibalas. Hoy también se usa en neumáticos de bicicleta, velas de barcos de competición, parches de tambores y cuerdas de amarre, entre muchos otros productos. La historia del kevlar es otro ejemplo de un descubrimiento que casi se pierde porque no se parecía a lo que se buscaba. En la ciencia, un resultado inesperado no siempre es un error: a veces es la pista de algo nuevo. Ese material, que casi acaba en la basura, ha salvado muchas vidas.
+src: https://en.wikipedia.org/wiki/Kevlar | Wikipedia en inglés | Kevlar
+q: ¿Qué científica creó el kevlar en 1965? | Stephanie Kwolek ; Marie Curie ; Rosalind Franklin ; Ada Lovelace | 0 | Su solución turbia parecía un fracaso, pero dio una fibra cinco veces más resistente que el acero a igual peso.
+
+@c-alfred-nobel
+cat: ciencia
+type: curiosidad
+sub: Historia de la ciencia
+level: 1
+claim: hecho
+title: Los premios Nobel los financió el inventor de la dinamita
+desc: Alfred Nobel patentó la dinamita en 1867 y dejó casi toda su fortuna para crear los premios. Una historia famosa sobre su motivo podría ser un mito.
+b: Alfred Nobel fue un químico, ingeniero e inventor sueco que registró 355 patentes a lo largo de su vida. Su invento más famoso fue la dinamita, que patentó en 1867: una mezcla de nitroglicerina con un material absorbente que la hacía mucho más segura de manipular. La nitroglicerina era tan peligrosa que en 1864 una explosión en una fábrica de Estocolmo mató a cinco personas, entre ellas su hermano menor, Emil.
+b: La dinamita y otros explosivos lo hicieron muy rico. El 27 de noviembre de 1895, en París, firmó un testamento sorprendente: dejó alrededor del 94 % de su fortuna, unos 31 millones de coronas suecas de la época, para crear cinco premios que reconocieran a quienes hubieran aportado el mayor beneficio a la humanidad.
+d: Los primeros premios Nobel se entregaron en 1901. Sobre su motivación se cuenta una historia famosa: en 1888, cuando murió su hermano Ludvig, algunos periódicos habrían publicado por error la necrológica de Alfred, y uno lo habría llamado «el mercader de la muerte». Según el relato, eso lo llevó a querer cambiar su legado. Pero los historiadores dudan de que esa necrológica existiera realmente, así que conviene tomar la anécdota con cautela. Lo que sí es seguro es el resultado: hoy los premios de física, química, medicina, literatura y paz llevan el nombre del hombre que hizo su fortuna con los explosivos.
+src: https://en.wikipedia.org/wiki/Alfred_Nobel | Wikipedia en inglés | Alfred Nobel
+q: ¿Qué inventó Alfred Nobel, creador de los premios Nobel? | La dinamita ; La bombilla ; El teléfono ; La pólvora | 0 | Dejó alrededor del 94 % de su fortuna para crear los premios, entregados desde 1901.

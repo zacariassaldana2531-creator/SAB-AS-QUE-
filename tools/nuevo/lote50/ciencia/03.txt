@@ -1,0 +1,139 @@
+@c-oro-estrellas-neutrones
+cat: ciencia
+type: curiosidad
+sub: Química
+level: 2
+claim: hecho
+title: Parte del oro del universo se forma cuando chocan dos estrellas de neutrones
+desc: En 2017 se observó por primera vez uno de esos choques. Se calcula que produjo metales pesados equivalentes a miles de veces la masa de la Tierra.
+b: El 17 de agosto de 2017, los detectores de ondas gravitacionales LIGO y Virgo captaron una señal distinta a las anteriores: no venía de agujeros negros, sino de la fusión de dos estrellas de neutrones, los restos ultradensos de estrellas que explotaron. El choque ocurrió en la galaxia NGC 4993, a unos 130 millones de años luz.
+b: Esta vez la señal no llegó sola. 1,7 segundos después de las ondas gravitacionales se detectó un breve estallido de rayos gamma, y unas 11 horas más tarde los telescopios localizaron una «kilonova», un resplandor producido por el material expulsado en el choque. Más de 70 observatorios de los siete continentes y del espacio estudiaron el evento.
+d: Lo más llamativo fue lo que se formó en esa explosión. Según las estimaciones, el choque produjo elementos pesados equivalentes a unas 16.000 veces la masa de la Tierra, de los cuales unas 10 masas terrestres serían oro y platino. Esto confirmó que estas colisiones son una de las fábricas cósmicas de los elementos más pesados de la tabla periódica. Los átomos de oro que hay en la Tierra se formaron en procesos así mucho antes de que existiera el sistema solar. Es decir, parte del oro de un anillo o de una cadena pudo nacer en el choque violento de dos estrellas muertas, hace miles de millones de años.
+src: https://en.wikipedia.org/wiki/GW170817 | Wikipedia en inglés | GW170817
+q: ¿Qué tipo de choque cósmico observado en 2017 produjo grandes cantidades de oro? | El de dos estrellas de neutrones ; El de dos planetas ; El de un cometa con el Sol ; El de dos lunas | 0 | Se estima que produjo unas 10 masas terrestres de oro y platino.
+
+@c-becquerel
+cat: ciencia
+type: curiosidad
+sub: Historia de la ciencia
+level: 2
+claim: hecho
+title: La radiactividad se descubrió gracias a unos días nublados
+desc: En 1896, Henri Becquerel guardó en un cajón unas placas fotográficas junto a sales de uranio porque no había sol. Al revelarlas, estaban marcadas.
+b: En 1896, el físico francés Henri Becquerel investigaba si ciertos materiales, al recibir la luz del Sol, emitían algún tipo de radiación. Su plan era exponer al sol sales de uranio colocadas sobre placas fotográficas envueltas, para ver si las velaban.
+b: Pero a finales de febrero el cielo de París estuvo nublado varios días, así que guardó las placas con las sales en un cajón. El 1 de marzo decidió revelarlas de todos modos, y descubrió imágenes muy marcadas. La emisión no dependía de la luz del Sol: el uranio emitía radiación por sí mismo. Había descubierto la radiactividad.
+d: El hallazgo abrió un campo enorme. Marie y Pierre Curie continuaron la investigación y descubrieron nuevos elementos radiactivos, como el polonio y el radio. En 1903, Becquerel compartió con ellos el Premio Nobel de Física. En su honor, la unidad de radiactividad del Sistema Internacional se llama becquerel. Los primeros investigadores desconocían los peligros de la radiación: Becquerel llevó un trozo de radio en el bolsillo del chaleco y sufrió una quemadura en la piel. Esa observación contribuyó a desarrollar la radioterapia, que hoy se usa para tratar el cáncer. Un experimento frustrado por el mal tiempo terminó cambiando la física y la medicina.
+src: https://en.wikipedia.org/wiki/Henri_Becquerel | Wikipedia en inglés | Henri Becquerel
+q: ¿Qué material usaba Becquerel cuando descubrió la radiactividad? | Sales de uranio ; Oro ; Sal de mesa ; Carbón | 0 | Las guardó con placas fotográficas en un cajón por el mal tiempo, y las placas quedaron marcadas.
+
+@c-escala-scoville
+cat: ciencia
+type: curiosidad
+sub: Química de los alimentos
+level: 1
+claim: hecho
+title: El picante se medía con catadores que probaban chile diluido en agua con azúcar
+desc: La escala Scoville nació en 1912. Un jalapeño puede tener hasta 10.000 unidades; la capsaicina pura, 16 millones.
+b: El picor de los chiles se debe sobre todo a la capsaicina, una sustancia química que estimula los receptores del dolor y del calor en la boca. En 1912, el farmacéutico estadounidense Wilbur Scoville ideó una forma de medirlo: la escala que lleva su nombre.
+b: Su método era sorprendentemente artesanal. Se disolvía chile seco en alcohol para extraer las sustancias picantes y luego se diluía en agua con azúcar. Un grupo de cinco catadores entrenados probaba diluciones cada vez más suaves, hasta que al menos tres ya no notaban picor. Cuantas más veces había que diluir, más picante era el chile.
+d: Con esta escala, un jalapeño tiene entre 2.500 y 10.000 unidades Scoville; un habanero, entre 100.000 y 350.000, y el Carolina Reaper, uno de los chiles más picantes conocidos, entre 1,5 y 2,5 millones. La capsaicina pura llega a 16 millones. El método original tenía problemas: dependía de la sensibilidad de cada persona, los catadores se cansaban rápido y los resultados podían variar hasta un 50 % entre laboratorios. Por eso, desde los años ochenta se usa una técnica de laboratorio, la cromatografía líquida de alta resolución, que mide directamente la concentración de las sustancias picantes. Aun así, los resultados se siguen expresando en unidades Scoville.
+src: https://en.wikipedia.org/wiki/Scoville_scale | Wikipedia en inglés | Scoville scale
+q: ¿Qué sustancia da el picor a los chiles? | La capsaicina ; La cafeína ; La sal ; El azúcar | 0 | La capsaicina pura alcanza 16 millones de unidades Scoville.
+
+@c-sal-yodada
+cat: ciencia
+type: curiosidad
+sub: Química de los alimentos
+level: 1
+claim: hecho
+title: Añadir yodo a la sal es una de las medidas de salud más eficaces de la historia
+desc: La falta de yodo es la principal causa evitable de discapacidad intelectual. Suiza empezó a yodar la sal en 1922.
+b: La sal yodada es sal de mesa a la que se añaden pequeñas cantidades de compuestos de yodo. Parece un detalle, pero tiene una gran importancia: el cuerpo necesita yodo para que la glándula tiroides funcione bien. La falta de yodo causa problemas como el bocio, un agrandamiento de la tiroides, y está considerada la principal causa evitable de discapacidad intelectual y del desarrollo.
+b: Suiza fue pionera: introdujo la sal yodada como el primer programa de fortificación de alimentos del mundo, que se extendió por sus cantones a partir de 1922. En Estados Unidos, la sal yodada salió a la venta en el estado de Míchigan el 1 de mayo de 1924, y ese mismo año la empresa Morton empezó a distribuirla en todo el país.
+d: Los efectos fueron notables. Un estudio de 2017 relacionó la llegada de la sal yodada a Estados Unidos con un aumento del coeficiente intelectual en la cuarta parte de la población con más carencia de yodo. Otro estudio de 2013 estimó una subida media de 3,5 puntos a nivel nacional. Aun así, la carencia de yodo sigue afectando a unos 2.000 millones de personas en el mundo. Por eso muchos países mantienen programas para que la sal de mesa lleve yodo. Es un ejemplo de cómo una medida barata y sencilla, aplicada a un alimento que todo el mundo consume, puede mejorar la salud de poblaciones enteras.
+src: https://en.wikipedia.org/wiki/Iodised_salt | Wikipedia en inglés | Iodised salt
+q: ¿Qué glándula necesita el yodo para funcionar bien? | La tiroides ; El páncreas ; El hígado ; Las amígdalas | 0 | La falta de yodo puede causar bocio y problemas de desarrollo.
+
+@c-reaccion-maillard
+cat: ciencia
+type: curiosidad
+sub: Química de los alimentos
+level: 1
+claim: hecho
+title: El sabor de la carne dorada, el pan tostado y el café viene de la misma reacción química
+desc: La reacción de Maillard, descrita en 1912, ocurre cuando los azúcares y los aminoácidos se calientan juntos. No es lo mismo que caramelizar.
+b: ¿Por qué un filete a la plancha sabe tan distinto de uno hervido? ¿Por qué la corteza del pan es más sabrosa que la miga? La respuesta es la reacción de Maillard, descrita por primera vez en 1912 por el químico francés Louis-Camille Maillard, que en realidad intentaba reproducir la formación de proteínas.
+b: En esta reacción, los aminoácidos, que forman las proteínas, reaccionan con ciertos azúcares y producen compuestos marrones llamados melanoidinas, además de cientos de moléculas de aroma y sabor. Ocurre con rapidez entre unos 140 y 165 °C. Por eso aparece al sellar carne, hornear pan, tostar café, freír cebolla o hacer papas fritas, pero no al hervir, porque el agua no supera los 100 °C.
+d: A menudo se confunde con la caramelización, pero son procesos distintos. La caramelización es el dorado de los azúcares solos, que se vuelve más importante a temperaturas más altas. La reacción de Maillard, en cambio, necesita aminoácidos. La ciencia ha encontrado un aspecto menos favorable: a temperaturas altas, esta reacción puede formar acrilamida, una sustancia considerada probablemente cancerígena. Para reducirla se recomienda no tostar en exceso los alimentos. Por eso se aconseja que las papas fritas o el pan tostado queden dorados y no quemados. La reacción de Maillard demuestra que cocinar es, en buena parte, química aplicada.
+src: https://en.wikipedia.org/wiki/Maillard_reaction | Wikipedia en inglés | Maillard reaction
+q: ¿Qué hace falta, además de azúcares, para la reacción de Maillard? | Aminoácidos ; Sal ; Agua fría ; Vinagre | 0 | La caramelización, en cambio, solo necesita azúcares.
+
+@c-curva-keeling
+cat: ciencia
+type: curiosidad
+sub: Medio ambiente
+level: 2
+claim: hecho
+title: Desde 1958, un volcán de Hawái registra cómo sube el CO₂ del aire
+desc: Charles David Keeling empezó a medir el dióxido de carbono en Mauna Loa. Su gráfica muestra una subida constante y una «respiración» anual de las plantas.
+b: En marzo de 1958, el científico estadounidense Charles David Keeling empezó a medir la concentración de dióxido de carbono, CO₂, en el aire desde el observatorio de Mauna Loa, en Hawái, un lugar alejado de ciudades y fábricas. Aquel primer valor fue de 313 partes por millón. Keeling dirigió las mediciones hasta su muerte en 2005, y después su hijo Ralph continuó el trabajo.
+b: La gráfica resultante, conocida como curva de Keeling, muestra dos cosas. La primera, una subida constante año tras año: en noviembre de 2018 ya rondaba las 406 partes por millón, con un aumento de unas 2,5 partes por millón al año. La segunda, un patrón en forma de sierra que se repite cada año.
+d: Ese dientes de sierra es como la respiración del planeta. El CO₂ alcanza su máximo en mayo; luego baja durante la primavera y el verano del hemisferio norte, cuando las plantas crecen y absorben dióxido de carbono, y toca fondo en septiembre. En otoño e invierno vuelve a subir, cuando la materia vegetal se descompone. La variación anual es de unas 6 partes por millón. Para poner la cifra en contexto, el hielo antiguo de los polos muestra que durante miles de años la concentración se mantuvo entre unas 275 y 285 partes por millón, y que empezó a subir con fuerza a comienzos del siglo XIX, con la industrialización. La curva de Keeling es una de las pruebas más claras del aumento del CO₂ causado por la actividad humana.
+src: https://en.wikipedia.org/wiki/Keeling_Curve | Wikipedia en inglés | Keeling Curve
+q: ¿Dónde se mide el CO₂ del aire desde 1958 en la famosa curva de Keeling? | En Mauna Loa, Hawái ; En la Antártida ; En París ; En el Everest | 0 | La curva muestra una subida constante y un patrón anual por el crecimiento de las plantas.
+
+@c-eunice-foote
+cat: ciencia
+type: curiosidad
+sub: Grandes científicas
+level: 2
+claim: hecho
+title: Una mujer describió el efecto del CO₂ en el clima tres años antes que el científico al que se le atribuyó
+desc: En 1856, Eunice Foote demostró que el dióxido de carbono retiene el calor del sol. Su trabajo lo presentó un hombre y quedó olvidado durante más de un siglo.
+b: En 1856, la científica estadounidense Eunice Newton Foote hizo un experimento sencillo: llenó cilindros de vidrio con distintos gases y los expuso al sol. El que contenía dióxido de carbono se calentó más y tardó más en enfriarse. A partir de ahí propuso que cambios en la cantidad de CO₂ de la atmósfera podrían modificar la temperatura de la Tierra.
+b: Su trabajo se presentó ese año en la reunión de la Asociación Estadounidense para el Avance de la Ciencia, pero no lo leyó ella: lo presentó el científico Joseph Henry. Sus hallazgos se adelantaron tres años al trabajo de 1859 del físico irlandés John Tyndall, a quien durante mucho tiempo se atribuyó el descubrimiento del papel del CO₂ en el calentamiento.
+d: Hay un matiz: el aparato de Foote no podía distinguir la radiación infrarroja que emite la Tierra, que es el mecanismo exacto del efecto invernadero; Tyndall sí estudió ese fenómeno. Aun así, Foote fue la primera en relacionar el CO₂ con un posible cambio del clima. Su trabajo cayó en el olvido. Algunos estudiosos lo recuperaron en los años setenta, pero el interés creció sobre todo a partir de un artículo de 2011 y de un simposio celebrado en 2018. Foote también luchó por los derechos de las mujeres: en 1848 firmó la Declaración de Sentimientos de la Convención de Seneca Falls, un documento fundacional del movimiento feminista en Estados Unidos.
+src: https://en.wikipedia.org/wiki/Eunice_Newton_Foote | Wikipedia en inglés | Eunice Newton Foote
+q: ¿Qué demostró Eunice Foote en 1856? | Que el CO₂ retiene más el calor del sol ; Que la Tierra es redonda ; Que existe el oxígeno ; Que la luz es una onda | 0 | Se adelantó tres años al trabajo de John Tyndall, pero quedó olvidada durante más de un siglo.
+
+@c-lise-meitner
+cat: ciencia
+type: curiosidad
+sub: Grandes científicas
+level: 2
+claim: hecho
+title: La física que explicó la fisión nuclear se quedó sin el Nobel
+desc: Lise Meitner huyó de la Alemania nazi y, con su sobrino, explicó la fisión. El Nobel fue solo para Otto Hahn. Hoy un elemento lleva su nombre.
+b: Lise Meitner fue una física austriaca de origen judío que trabajó durante décadas en Berlín con el químico Otto Hahn. Tras la anexión de Austria por la Alemania nazi en 1938, se quedó sin nacionalidad y perdió su puesto. Entre el 13 y el 14 de julio de 1938 huyó a los Países Bajos con la ayuda del físico Dirk Coster, y después se instaló en Suecia.
+b: Desde el exilio siguió en contacto con Hahn. En diciembre de 1938, Hahn y Fritz Strassmann obtuvieron un resultado desconcertante: al bombardear uranio con neutrones aparecía bario, un elemento mucho más ligero. Meitner y su sobrino, Otto Robert Frisch, explicaron la física de lo que ocurría: el núcleo de uranio se partía en dos. Frisch lo confirmó en enero de 1939, y llamaron al proceso «fisión».
+d: En 1944, el Premio Nobel de Química se concedió solo a Otto Hahn por el descubrimiento de la fisión. Meitner no lo compartió, y críticos posteriores calificaron su exclusión de injusta. Fue nominada 19 veces al Nobel de Química y 30 veces al de Física, sin ganarlo nunca. Rechazó una oferta para unirse al proyecto de la bomba atómica en Los Álamos y dijo que no quería tener nada que ver con una bomba. En 1997, el elemento 109 de la tabla periódica fue bautizado meitnerio en su honor. Es uno de los pocos elementos que llevan el nombre de una mujer.
+src: https://en.wikipedia.org/wiki/Lise_Meitner | Wikipedia en inglés | Lise Meitner
+q: ¿Qué elemento químico lleva el nombre de Lise Meitner? | El meitnerio ; El curio ; El einstenio ; El nobelio | 0 | Es el elemento 109; Meitner explicó la fisión nuclear junto a su sobrino Otto Frisch.
+
+@c-chien-shiung-wu
+cat: ciencia
+type: curiosidad
+sub: Grandes científicas
+level: 2
+claim: hecho
+title: Su experimento derribó una ley de la física, pero el Nobel fue para otros
+desc: Chien-Shiung Wu demostró en 1956-1957 que la naturaleza distingue entre izquierda y derecha. Los teóricos que lo habían propuesto ganaron el Nobel.
+b: Chien-Shiung Wu nació el 31 de mayo de 1912 en China y se convirtió en una de las físicas experimentales más importantes del siglo XX en Estados Unidos. Durante la Segunda Guerra Mundial trabajó en el Proyecto Manhattan, en el enriquecimiento de uranio y en un problema que alteraba el funcionamiento de un reactor nuclear.
+b: Su trabajo más famoso fue el llamado experimento de Wu, en 1956 y 1957. Con cobalto-60 enfriado a temperaturas muy bajas, demostró que la paridad no se conserva en las interacciones nucleares débiles. Dicho de forma sencilla: la naturaleza, en ciertos procesos, distingue entre izquierda y derecha, algo que los físicos daban por imposible.
+d: La idea había sido propuesta por los físicos teóricos Tsung-Dao Lee y Chen-Ning Yang, y el experimento de Wu fue la confirmación. En 1957, Lee y Yang recibieron el Premio Nobel de Física. Wu no fue incluida, una omisión que muchos consideran uno de los ejemplos más claros de falta de reconocimiento a las mujeres en la ciencia. Con los años sí llegaron otros honores: en 1978 fue la primera persona en recibir el Premio Wolf de Física. La llamaron «la primera dama de la física» y «la Marie Curie china». Su historia recuerda que en la ciencia una teoría solo se acepta cuando un experimento la confirma.
+src: https://en.wikipedia.org/wiki/Chien-Shiung_Wu | Wikipedia en inglés | Chien-Shiung Wu
+q: ¿Qué premio fue la primera en recibir Chien-Shiung Wu en 1978? | El Premio Wolf de Física ; El Nobel de Física ; El Nobel de la Paz ; El Óscar | 0 | El Nobel de 1957 fue para los teóricos Lee y Yang, no para ella.
+
+@c-mary-anning
+cat: ciencia
+type: curiosidad
+sub: Grandes científicas
+level: 1
+claim: hecho
+title: Con 12 años ayudó a desenterrar un reptil marino gigante y cambió la paleontología
+desc: Mary Anning buscaba fósiles en las playas de Lyme Regis, en Inglaterra. La Sociedad Geológica de Londres no admitía mujeres.
+b: Mary Anning nació el 21 de mayo de 1799 en Lyme Regis, un pueblo costero del sur de Inglaterra cuyos acantilados están llenos de fósiles. Su familia era pobre y se ganaba la vida vendiendo los fósiles que encontraba en la playa a turistas y coleccionistas.
+b: Cuando tenía unos 12 años, después de que su hermano encontrara un cráneo, Mary desenterró el resto del esqueleto: era el primer ictiosaurio, un reptil marino prehistórico, identificado correctamente. El 10 de diciembre de 1823 encontró el primer esqueleto completo de un plesiosaurio, y en 1828, el primer esqueleto de pterosaurio hallado fuera de Alemania.
+d: También hizo aportes científicos: sugirió al geólogo William Buckland que unas piedras llamadas «bezoares» eran en realidad excrementos fosilizados, que Buckland bautizó como coprolitos. Pese a todo, la Sociedad Geológica de Londres no admitía mujeres como miembros, ni siquiera como invitadas a sus reuniones, y muchas veces otros se llevaron el mérito de sus hallazgos. Murió en 1847. En 2010, 163 años después, la Royal Society la incluyó entre las diez mujeres británicas que más influyeron en la historia de la ciencia. Se dice a menudo que el trabalenguas inglés «She sells seashells» se inspiró en ella, pero no hay pruebas de ello.
+src: https://en.wikipedia.org/wiki/Mary_Anning | Wikipedia en inglés | Mary Anning
+q: ¿Qué encontró Mary Anning cuando tenía unos 12 años? | El esqueleto de un ictiosaurio ; Un tesoro pirata ; Un meteorito ; Una momia | 0 | La Sociedad Geológica de Londres no admitía mujeres, pese a sus grandes hallazgos.

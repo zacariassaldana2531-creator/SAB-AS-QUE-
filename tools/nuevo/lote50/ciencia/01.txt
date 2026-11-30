@@ -1,0 +1,113 @@
+@c-pasteurizacion
+cat: ciencia
+type: curiosidad
+sub: Química de los alimentos
+level: 1
+claim: hecho
+title: La pasteurización se inventó para salvar el vino, no la leche
+desc: Louis Pasteur la desarrolló en 1864 para evitar que el vino y la cerveza se agriaran. Su uso en la leche llegó décadas después.
+b: Hoy asociamos la palabra «pasteurizada» con la leche, pero el método nació para otra bebida. El microbiólogo francés Louis Pasteur lo desarrolló en 1864, durante unas vacaciones de verano en Arbois, una zona vinícola de Francia. Su objetivo era evitar que el vino y la cerveza se echaran a perder y se agriaran.
+b: Pasteur demostró que un calentamiento suave bastaba para matar a los microbios que estropeaban el vino joven, sin dañar su envejecimiento posterior. Calentaba el vino a unos 50 a 60 °C durante poco tiempo. La idea clave es que no hace falta hervir: basta con una temperatura moderada durante el tiempo justo.
+d: La aplicación a la leche vino después. El químico alemán Franz von Soxhlet propuso pasteurizarla en 1886, y la ciudad de Nueva York la hizo obligatoria en 1910. Hoy un método habitual calienta la leche a 71,5 °C durante 15 segundos, siempre por debajo de 100 °C. El proceso elimina bacterias peligrosas como las que causan la tuberculosis, la salmonela y la listeria. Los Centros para el Control y la Prevención de Enfermedades de Estados Unidos señalan que la leche cruda mal manipulada causa muchas más hospitalizaciones que cualquier otro alimento. Antes de Pasteur ya existían métodos de conservación con calor, como los del francés Nicolas Appert, pero fue Pasteur quien explicó el porqué: los microbios.
+src: https://en.wikipedia.org/wiki/Pasteurization | Wikipedia en inglés | Pasteurization
+q: ¿Para qué bebida desarrolló Pasteur originalmente la pasteurización? | Para el vino y la cerveza ; Para la leche ; Para el agua potable ; Para el jugo de naranja | 0 | En 1864 buscaba evitar que el vino se agriara; la leche llegó después.
+
+@c-lavoisier
+cat: ciencia
+type: curiosidad
+sub: Historia de la ciencia
+level: 2
+claim: hecho
+title: El padre de la química moderna murió en la guillotina
+desc: Antoine Lavoisier demostró que la masa se conserva en las reacciones químicas y bautizó al oxígeno. En 1794 fue ejecutado durante la Revolución francesa.
+b: Antoine Lavoisier es considerado uno de los fundadores de la química moderna. Con experimentos muy precisos, en los que pesaba todo antes y después de cada reacción, demostró que la masa total se mantiene igual durante un cambio químico. Esa idea ayudó a establecer la ley de conservación de la masa: en una reacción, la materia no se crea ni se destruye, solo se transforma.
+b: También puso nombre a sustancias fundamentales: bautizó al oxígeno en 1778 y reconoció al hidrógeno como elemento en 1783. Su esposa, Marie-Anne Paulze, fue su colaboradora en el laboratorio: traducía obras científicas inglesas, dibujaba y grababa los instrumentos y organizaba reuniones de científicos.
+d: Pero Lavoisier tenía otro trabajo: era administrador de la Ferme générale, la impopular compañía privada que recaudaba impuestos para la monarquía. Durante la Revolución francesa ese cargo lo condenó. Fue guillotinado en París el 8 de mayo de 1794, a los 50 años, junto con otros 27 acusados. El matemático Joseph-Louis Lagrange lamentó su muerte con una frase célebre: dijo que bastó un instante para cortar esa cabeza, y que quizá cien años no serían suficientes para producir otra igual. Su historia muestra cómo la ciencia y la política pueden cruzarse de forma trágica.
+src: https://en.wikipedia.org/wiki/Antoine_Lavoisier | Wikipedia en inglés | Antoine Lavoisier
+q: ¿Qué ley ayudó a establecer Antoine Lavoisier? | La conservación de la masa ; La gravitación universal ; La relatividad ; La evolución | 0 | En una reacción química, la masa total se mantiene igual.
+
+@c-kilogramo-2019
+cat: ciencia
+type: curiosidad
+sub: Física
+level: 2
+claim: hecho
+title: Hasta 2019, el kilogramo del mundo entero dependía de un solo objeto
+desc: Desde 1889, el kilogramo se definía con un cilindro de metal guardado en Francia. Desde el 20 de mayo de 2019 se define con una constante de la naturaleza.
+b: Durante 130 años, el kilogramo fue literalmente un objeto. Desde 1889, la unidad de masa del Sistema Internacional se definía como la masa de un cilindro metálico llamado Prototipo Internacional del Kilogramo, custodiado por la Oficina Internacional de Pesas y Medidas, cerca de París. Todas las balanzas del mundo dependían, al final de la cadena, de ese único objeto.
+b: El problema es que un objeto puede cambiar: puede ensuciarse, desgastarse o absorber partículas. Por eso los científicos decidieron definir el kilogramo con algo que nunca cambia: una constante de la naturaleza. Desde el 20 de mayo de 2019, el kilogramo se define fijando el valor exacto de la constante de Planck, una cifra fundamental de la física cuántica.
+d: La reforma de 2019 no cambió solo el kilogramo. El amperio pasó a definirse con la carga del electrón; el kelvin, con la constante de Boltzmann, y el mol, con el número de Avogadro, que quedó fijado exactamente en 6,02214076 × 10²³ partículas por mol. El segundo, el metro y la candela ya estaban ligados a constantes. La fecha no fue casual: el 20 de mayo se celebraba el aniversario de la Convención del Metro, firmada en 1875. Para la vida diaria no cambió nada: un kilo de arroz pesa lo mismo. Pero desde entonces cualquier laboratorio del mundo con el equipo adecuado puede reproducir el kilogramo sin viajar a Francia.
+src: https://en.wikipedia.org/wiki/2019_revision_of_the_SI | Wikipedia en inglés | 2019 revision of the SI
+q: ¿Con qué se define el kilogramo desde 2019? | Con la constante de Planck ; Con un cilindro de metal ; Con un litro de agua ; Con la velocidad del sonido | 0 | Antes dependía de un objeto guardado en Francia; ahora, de una constante de la naturaleza.
+
+@c-einstein-1905
+cat: ciencia
+type: curiosidad
+sub: Física
+level: 2
+claim: hecho
+title: En un solo año, un empleado de una oficina de patentes cambió la física
+desc: En 1905, Albert Einstein publicó cuatro artículos revolucionarios mientras trabajaba en Berna. Recibió el Nobel por uno que no era la relatividad.
+b: En 1905, Albert Einstein no era profesor universitario: trabajaba como examinador en la Oficina de Patentes de Berna, en Suiza. Ese año publicó cuatro artículos en la revista Annalen der Physik que transformaron la física. Por eso a 1905 se le llama su «año milagroso».
+b: El primero explicaba el efecto fotoeléctrico: propuso que la luz viaja en paquetes de energía, los cuantos. El segundo explicaba el movimiento browniano, el baile de partículas diminutas en un líquido, y ayudó a confirmar que los átomos existen. El tercero presentó la relatividad especial. El cuarto dedujo la famosa ecuación E = mc², que relaciona masa y energía.
+d: Lo curioso es que Einstein no recibió el Premio Nobel por la relatividad, su idea más famosa. El Nobel de Física de 1921 se le concedió por su trabajo sobre el efecto fotoeléctrico, en parte porque la relatividad todavía no había sido confirmada experimentalmente de forma suficiente. Ese trabajo sobre la luz fue una de las bases de la física cuántica. Y la ecuación E = mc² ayudó, con los años, a entender la energía que se libera en las reacciones nucleares. Cuatro artículos de un mismo autor, en un mismo año, cambiaron la forma en que entendemos la luz, la materia, el espacio y el tiempo.
+src: https://en.wikipedia.org/wiki/Annus_mirabilis_papers | Wikipedia en inglés | Annus mirabilis papers
+q: ¿Por qué trabajo recibió Einstein el Premio Nobel? | Por el efecto fotoeléctrico ; Por la relatividad ; Por la bomba atómica ; Por los agujeros negros | 0 | El Nobel de 1921 premió su explicación del efecto fotoeléctrico, publicada en 1905.
+
+@m-galileo-pisa
+cat: ciencia
+type: mito
+verdict: matizado
+sub: Historia de la ciencia
+level: 1
+claim: hecho
+title: «Galileo lanzó dos bolas desde la Torre de Pisa»
+desc: Probablemente no. Lo contó un alumno suyo años después y la mayoría de los historiadores creen que fue un experimento mental. Pero la idea es correcta.
+b: Es una de las escenas más famosas de la ciencia: Galileo Galilei sube a la Torre inclinada de Pisa, deja caer dos bolas de distinto peso y demuestra que llegan al suelo a la vez, contra lo que decía Aristóteles. Pero la historia tiene un problema: Galileo nunca escribió que lo hiciera.
+b: El relato procede de su alumno Vincenzo Viviani, que escribió una biografía de Galileo en 1654, publicada en 1717. La mayoría de los historiadores consideran que se trató de un experimento mental, un razonamiento, y no de una prueba real. Algunos, como el historiador Stillman Drake, sí creen que pudo ocurrir más o menos como se cuenta.
+d: Lo que sí está documentado es un experimento parecido anterior: en 1586, el científico flamenco Simon Stevin y Jan Cornets de Groot dejaron caer en Delft dos bolas de plomo, una diez veces más pesada que la otra, desde unos 9 metros, y comprobaron que llegaban juntas. Y la idea de fondo es correcta: sin la resistencia del aire, todos los objetos caen con la misma aceleración. Se demostró de forma espectacular en 1971, cuando el astronauta David Scott, de la misión Apolo 15, dejó caer un martillo y una pluma en la Luna, donde casi no hay atmósfera. Ambos tocaron el suelo al mismo tiempo.
+src: https://en.wikipedia.org/wiki/Galileo%27s_Leaning_Tower_of_Pisa_experiment | Wikipedia en inglés | Galileo's Leaning Tower of Pisa experiment
+q: ¿Qué dejó caer el astronauta David Scott en la Luna en 1971? | Un martillo y una pluma ; Dos bolas de plomo ; Una manzana ; Una bandera | 0 | Llegaron al suelo a la vez porque en la Luna casi no hay aire.
+
+@m-arquimedes-eureka
+cat: ciencia
+type: mito
+verdict: matizado
+sub: Historia de la ciencia
+level: 1
+claim: leyenda
+title: «Arquímedes gritó "¡Eureka!" en la bañera y salió corriendo desnudo»
+desc: Es una leyenda contada unos 200 años después. El principio físico es real, pero muchos estudiosos dudan de que lo descubriera así.
+b: Según la famosa historia, el rey Hierón de Siracusa sospechaba que un orfebre lo había engañado mezclando plata en una corona que debía ser de oro puro. Le pidió a Arquímedes que lo averiguara sin dañarla. Al meterse en una bañera, Arquímedes notó que el nivel del agua subía y comprendió que el agua desplazada equivalía al volumen de su cuerpo sumergido. Gritó «¡Eureka!», «¡Lo encontré!», y salió corriendo desnudo por las calles.
+b: El problema es la fuente. La anécdota aparece por primera vez en los libros de arquitectura del romano Vitruvio, escritos unos dos siglos después de la supuesta escena. Plutarco la repitió aún más tarde. No hay ningún registro de la época de Arquímedes.
+d: Algunos estudiosos dudan además de que el método funcionara como se cuenta: en una corona fina, la diferencia de agua desplazada entre oro puro y una mezcla sería mínima, y en aquella época no había instrumentos tan precisos para medirla. Galileo Galilei opinó sobre el asunto y propuso una solución más práctica: una balanza hidrostática, que compara el peso del objeto en el aire y sumergido en agua. Lo que sí es real es que Arquímedes fue uno de los grandes matemáticos e ingenieros de la Antigüedad, y que el principio de la flotación lleva su nombre. La palabra «eureka» sigue usándose para celebrar un descubrimiento repentino.
+src: https://en.wikipedia.org/wiki/Eureka_(word) | Wikipedia en inglés | Eureka (word)
+q: ¿Quién contó por primera vez la historia de Arquímedes en la bañera? | Vitruvio, unos 200 años después ; El propio Arquímedes ; Aristóteles ; Galileo | 0 | No hay registros de la época de Arquímedes; por eso se considera una leyenda.
+
+@c-tycho-nariz
+cat: ciencia
+type: curiosidad
+sub: Historia de la ciencia
+level: 1
+claim: hecho
+title: Un gran astrónomo perdió la nariz en un duelo por una discusión de matemáticas
+desc: Tycho Brahe usó una nariz postiza toda su vida. Sus observaciones permitieron a Kepler descubrir cómo se mueven los planetas.
+b: El 29 de diciembre de 1566, con 20 años, el astrónomo danés Tycho Brahe se batió en duelo a espada con su primo tercero Manderup Parsberg. Según se cuenta, la pelea empezó por una discusión sobre quién era mejor matemático. Tycho perdió parte de la nariz y llevó una prótesis el resto de su vida.
+b: Durante siglos se creyó que la nariz postiza era de oro y plata. Pero en 2010 sus restos fueron exhumados, y un análisis publicado en 2012 sobre una muestra de hueso concluyó que era de latón. Más allá de la anécdota, Tycho fue el mejor observador del cielo de su época, antes de la invención del telescopio.
+d: En 1572 observó una nueva estrella brillante en la constelación de Casiopea, una supernova. Demostró que estaba más allá de la Luna, lo que contradecía la idea aristotélica de que el cielo era inmutable. El rey Federico II de Dinamarca le financió un observatorio en la isla de Hven, Uraniborg, empezado en 1576. Johannes Kepler fue su asistente durante su último año de vida y, tras la muerte de Tycho en Praga en 1601, usó sus precisas mediciones de los planetas para descubrir las leyes del movimiento planetario. Sobre su muerte se habló mucho de un posible envenenamiento con mercurio, pero los análisis modernos lo descartaron y apuntan a un problema de vejiga o de próstata.
+src: https://en.wikipedia.org/wiki/Tycho_Brahe | Wikipedia en inglés | Tycho Brahe
+q: ¿De qué material resultó ser la nariz postiza de Tycho Brahe? | De latón ; De oro ; De madera ; De cera | 0 | Se creyó durante siglos que era de oro y plata; un análisis de 2012 encontró latón.
+
+@c-agua-pesada
+cat: ciencia
+type: curiosidad
+sub: Química del agua
+level: 2
+claim: hecho
+title: Existe un «agua pesada» cuyo hielo se hunde en el agua normal
+desc: Sus átomos de hidrógeno tienen un neutrón extra. En la Segunda Guerra Mundial, los Aliados sabotearon una fábrica noruega que la producía.
+b: El agua pesada es agua en la que los átomos de hidrógeno son de deuterio, una variante del hidrógeno cuyo núcleo tiene un neutrón además del protón. Eso la hace aproximadamente un 10,6 % más densa que el agua normal. Por eso, un cubito de hielo de agua pesada se hunde en un vaso de agua corriente. Su hielo, además, se derrite a unos 3,7 °C.
+b: El químico estadounidense Harold Urey descubrió el deuterio en 1931, y Gilbert Lewis obtuvo la primera muestra pura de agua pesada en 1933. En la naturaleza es escasa: aproximadamente uno de cada 6.400 átomos de hidrógeno es deuterio.
+d: El agua pesada tiene un uso importante en la energía nuclear: frena los neutrones, lo que permite que algunos reactores funcionen con uranio natural. Por eso fue estratégica en la Segunda Guerra Mundial. La planta de Vemork, en Noruega, fue la primera fábrica comercial de agua pesada, y estaba en manos de la Alemania nazi. Comandos aliados sabotearon sus instalaciones en 1943, y en 1944 se hundió un ferry que transportaba agua pesada. Pese a su nombre, no es radiactiva. Beber un poco no causa daño; solo concentraciones muy altas en el organismo resultan peligrosas, y se considera muy improbable que una persona se intoxique por accidente.
+src: https://en.wikipedia.org/wiki/Heavy_water | Wikipedia en inglés | Heavy water
+q: ¿Qué le pasa a un cubito de hielo de agua pesada en un vaso de agua normal? | Se hunde ; Flota ; Explota ; Se vuelve azul | 0 | El agua pesada es aproximadamente un 10,6 % más densa que el agua normal.

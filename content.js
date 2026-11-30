@@ -1,4 +1,4 @@
-/* Lumbrario — Base de contenido v6 (550 contenidos, 632 preguntas).
+/* Lumbrario — Base de contenido v6 (600 contenidos, 682 preguntas).
  * Cada contenido tiene fuentes verificadas automáticamente contra el texto de la fuente.
  * Tipos: "articulo" | "curiosidad" | "mito". Estado: "publicado" | "borrador". Nivel: 1-3.
  * Este archivo lo puede regenerar el panel admin (admin.html → Publicar → Descargar content.js).
@@ -33680,6 +33680,1859 @@ window.SQ_CONTENT = {
      "note": "Publicación, con datos verificados contra las fuentes"
     }
    ]
+  },
+  {
+   "id": "c-pasteurizacion",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Química de los alimentos",
+   "title": "La pasteurización se inventó para salvar el vino, no la leche",
+   "desc": "Louis Pasteur la desarrolló en 1864 para evitar que el vino y la cerveza se agriaran. Su uso en la leche llegó décadas después.",
+   "body": "Hoy asociamos la palabra «pasteurizada» con la leche, pero el método nació para otra bebida. El microbiólogo francés Louis Pasteur lo desarrolló en 1864, durante unas vacaciones de verano en Arbois, una zona vinícola de Francia. Su objetivo era evitar que el vino y la cerveza se echaran a perder y se agriaran.\n\nPasteur demostró que un calentamiento suave bastaba para matar a los microbios que estropeaban el vino joven, sin dañar su envejecimiento posterior. Calentaba el vino a unos 50 a 60 °C durante poco tiempo. La idea clave es que no hace falta hervir: basta con una temperatura moderada durante el tiempo justo.",
+   "deep": "La aplicación a la leche vino después. El químico alemán Franz von Soxhlet propuso pasteurizarla en 1886, y la ciudad de Nueva York la hizo obligatoria en 1910. Hoy un método habitual calienta la leche a 71,5 °C durante 15 segundos, siempre por debajo de 100 °C. El proceso elimina bacterias peligrosas como las que causan la tuberculosis, la salmonela y la listeria. Los Centros para el Control y la Prevención de Enfermedades de Estados Unidos señalan que la leche cruda mal manipulada causa muchas más hospitalizaciones que cualquier otro alimento. Antes de Pasteur ya existían métodos de conservación con calor, como los del francés Nicolas Appert, pero fue Pasteur quien explicó el porqué: los microbios.",
+   "sources": [
+    {
+     "t": "Wikipedia — Pasteurization",
+     "org": "Wikipedia en inglés",
+     "title": "Pasteurization",
+     "u": "https://en.wikipedia.org/wiki/Pasteurization",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-lavoisier",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Historia de la ciencia",
+   "title": "El padre de la química moderna murió en la guillotina",
+   "desc": "Antoine Lavoisier demostró que la masa se conserva en las reacciones químicas y bautizó al oxígeno. En 1794 fue ejecutado durante la Revolución francesa.",
+   "body": "Antoine Lavoisier es considerado uno de los fundadores de la química moderna. Con experimentos muy precisos, en los que pesaba todo antes y después de cada reacción, demostró que la masa total se mantiene igual durante un cambio químico. Esa idea ayudó a establecer la ley de conservación de la masa: en una reacción, la materia no se crea ni se destruye, solo se transforma.\n\nTambién puso nombre a sustancias fundamentales: bautizó al oxígeno en 1778 y reconoció al hidrógeno como elemento en 1783. Su esposa, Marie-Anne Paulze, fue su colaboradora en el laboratorio: traducía obras científicas inglesas, dibujaba y grababa los instrumentos y organizaba reuniones de científicos.",
+   "deep": "Pero Lavoisier tenía otro trabajo: era administrador de la Ferme générale, la impopular compañía privada que recaudaba impuestos para la monarquía. Durante la Revolución francesa ese cargo lo condenó. Fue guillotinado en París el 8 de mayo de 1794, a los 50 años, junto con otros 27 acusados. El matemático Joseph-Louis Lagrange lamentó su muerte con una frase célebre: dijo que bastó un instante para cortar esa cabeza, y que quizá cien años no serían suficientes para producir otra igual. Su historia muestra cómo la ciencia y la política pueden cruzarse de forma trágica.",
+   "sources": [
+    {
+     "t": "Wikipedia — Antoine Lavoisier",
+     "org": "Wikipedia en inglés",
+     "title": "Antoine Lavoisier",
+     "u": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-kilogramo-2019",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Física",
+   "title": "Hasta 2019, el kilogramo del mundo entero dependía de un solo objeto",
+   "desc": "Desde 1889, el kilogramo se definía con un cilindro de metal guardado en Francia. Desde el 20 de mayo de 2019 se define con una constante de la naturaleza.",
+   "body": "Durante 130 años, el kilogramo fue literalmente un objeto. Desde 1889, la unidad de masa del Sistema Internacional se definía como la masa de un cilindro metálico llamado Prototipo Internacional del Kilogramo, custodiado por la Oficina Internacional de Pesas y Medidas, cerca de París. Todas las balanzas del mundo dependían, al final de la cadena, de ese único objeto.\n\nEl problema es que un objeto puede cambiar: puede ensuciarse, desgastarse o absorber partículas. Por eso los científicos decidieron definir el kilogramo con algo que nunca cambia: una constante de la naturaleza. Desde el 20 de mayo de 2019, el kilogramo se define fijando el valor exacto de la constante de Planck, una cifra fundamental de la física cuántica.",
+   "deep": "La reforma de 2019 no cambió solo el kilogramo. El amperio pasó a definirse con la carga del electrón; el kelvin, con la constante de Boltzmann, y el mol, con el número de Avogadro, que quedó fijado exactamente en 6,02214076 × 10²³ partículas por mol. El segundo, el metro y la candela ya estaban ligados a constantes. La fecha no fue casual: el 20 de mayo se celebraba el aniversario de la Convención del Metro, firmada en 1875. Para la vida diaria no cambió nada: un kilo de arroz pesa lo mismo. Pero desde entonces cualquier laboratorio del mundo con el equipo adecuado puede reproducir el kilogramo sin viajar a Francia.",
+   "sources": [
+    {
+     "t": "Wikipedia — 2019 revision of the SI",
+     "org": "Wikipedia en inglés",
+     "title": "2019 revision of the SI",
+     "u": "https://en.wikipedia.org/wiki/2019_revision_of_the_SI",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-einstein-1905",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Física",
+   "title": "En un solo año, un empleado de una oficina de patentes cambió la física",
+   "desc": "En 1905, Albert Einstein publicó cuatro artículos revolucionarios mientras trabajaba en Berna. Recibió el Nobel por uno que no era la relatividad.",
+   "body": "En 1905, Albert Einstein no era profesor universitario: trabajaba como examinador en la Oficina de Patentes de Berna, en Suiza. Ese año publicó cuatro artículos en la revista Annalen der Physik que transformaron la física. Por eso a 1905 se le llama su «año milagroso».\n\nEl primero explicaba el efecto fotoeléctrico: propuso que la luz viaja en paquetes de energía, los cuantos. El segundo explicaba el movimiento browniano, el baile de partículas diminutas en un líquido, y ayudó a confirmar que los átomos existen. El tercero presentó la relatividad especial. El cuarto dedujo la famosa ecuación E = mc², que relaciona masa y energía.",
+   "deep": "Lo curioso es que Einstein no recibió el Premio Nobel por la relatividad, su idea más famosa. El Nobel de Física de 1921 se le concedió por su trabajo sobre el efecto fotoeléctrico, en parte porque la relatividad todavía no había sido confirmada experimentalmente de forma suficiente. Ese trabajo sobre la luz fue una de las bases de la física cuántica. Y la ecuación E = mc² ayudó, con los años, a entender la energía que se libera en las reacciones nucleares. Cuatro artículos de un mismo autor, en un mismo año, cambiaron la forma en que entendemos la luz, la materia, el espacio y el tiempo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Annus mirabilis papers",
+     "org": "Wikipedia en inglés",
+     "title": "Annus mirabilis papers",
+     "u": "https://en.wikipedia.org/wiki/Annus_mirabilis_papers",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-galileo-pisa",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Historia de la ciencia",
+   "verdict": "matizado",
+   "title": "«Galileo lanzó dos bolas desde la Torre de Pisa»",
+   "desc": "Probablemente no. Lo contó un alumno suyo años después y la mayoría de los historiadores creen que fue un experimento mental. Pero la idea es correcta.",
+   "body": "Es una de las escenas más famosas de la ciencia: Galileo Galilei sube a la Torre inclinada de Pisa, deja caer dos bolas de distinto peso y demuestra que llegan al suelo a la vez, contra lo que decía Aristóteles. Pero la historia tiene un problema: Galileo nunca escribió que lo hiciera.\n\nEl relato procede de su alumno Vincenzo Viviani, que escribió una biografía de Galileo en 1654, publicada en 1717. La mayoría de los historiadores consideran que se trató de un experimento mental, un razonamiento, y no de una prueba real. Algunos, como el historiador Stillman Drake, sí creen que pudo ocurrir más o menos como se cuenta.",
+   "deep": "Lo que sí está documentado es un experimento parecido anterior: en 1586, el científico flamenco Simon Stevin y Jan Cornets de Groot dejaron caer en Delft dos bolas de plomo, una diez veces más pesada que la otra, desde unos 9 metros, y comprobaron que llegaban juntas. Y la idea de fondo es correcta: sin la resistencia del aire, todos los objetos caen con la misma aceleración. Se demostró de forma espectacular en 1971, cuando el astronauta David Scott, de la misión Apolo 15, dejó caer un martillo y una pluma en la Luna, donde casi no hay atmósfera. Ambos tocaron el suelo al mismo tiempo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Galileo's Leaning Tower of Pisa experiment",
+     "org": "Wikipedia en inglés",
+     "title": "Galileo's Leaning Tower of Pisa experiment",
+     "u": "https://en.wikipedia.org/wiki/Galileo%27s_Leaning_Tower_of_Pisa_experiment",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-arquimedes-eureka",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Historia de la ciencia",
+   "verdict": "matizado",
+   "title": "«Arquímedes gritó \"¡Eureka!\" en la bañera y salió corriendo desnudo»",
+   "desc": "Es una leyenda contada unos 200 años después. El principio físico es real, pero muchos estudiosos dudan de que lo descubriera así.",
+   "body": "Según la famosa historia, el rey Hierón de Siracusa sospechaba que un orfebre lo había engañado mezclando plata en una corona que debía ser de oro puro. Le pidió a Arquímedes que lo averiguara sin dañarla. Al meterse en una bañera, Arquímedes notó que el nivel del agua subía y comprendió que el agua desplazada equivalía al volumen de su cuerpo sumergido. Gritó «¡Eureka!», «¡Lo encontré!», y salió corriendo desnudo por las calles.\n\nEl problema es la fuente. La anécdota aparece por primera vez en los libros de arquitectura del romano Vitruvio, escritos unos dos siglos después de la supuesta escena. Plutarco la repitió aún más tarde. No hay ningún registro de la época de Arquímedes.",
+   "deep": "Algunos estudiosos dudan además de que el método funcionara como se cuenta: en una corona fina, la diferencia de agua desplazada entre oro puro y una mezcla sería mínima, y en aquella época no había instrumentos tan precisos para medirla. Galileo Galilei opinó sobre el asunto y propuso una solución más práctica: una balanza hidrostática, que compara el peso del objeto en el aire y sumergido en agua. Lo que sí es real es que Arquímedes fue uno de los grandes matemáticos e ingenieros de la Antigüedad, y que el principio de la flotación lleva su nombre. La palabra «eureka» sigue usándose para celebrar un descubrimiento repentino.",
+   "sources": [
+    {
+     "t": "Wikipedia — Eureka (word)",
+     "org": "Wikipedia en inglés",
+     "title": "Eureka (word)",
+     "u": "https://en.wikipedia.org/wiki/Eureka_(word)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "leyenda",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-tycho-nariz",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Historia de la ciencia",
+   "title": "Un gran astrónomo perdió la nariz en un duelo por una discusión de matemáticas",
+   "desc": "Tycho Brahe usó una nariz postiza toda su vida. Sus observaciones permitieron a Kepler descubrir cómo se mueven los planetas.",
+   "body": "El 29 de diciembre de 1566, con 20 años, el astrónomo danés Tycho Brahe se batió en duelo a espada con su primo tercero Manderup Parsberg. Según se cuenta, la pelea empezó por una discusión sobre quién era mejor matemático. Tycho perdió parte de la nariz y llevó una prótesis el resto de su vida.\n\nDurante siglos se creyó que la nariz postiza era de oro y plata. Pero en 2010 sus restos fueron exhumados, y un análisis publicado en 2012 sobre una muestra de hueso concluyó que era de latón. Más allá de la anécdota, Tycho fue el mejor observador del cielo de su época, antes de la invención del telescopio.",
+   "deep": "En 1572 observó una nueva estrella brillante en la constelación de Casiopea, una supernova. Demostró que estaba más allá de la Luna, lo que contradecía la idea aristotélica de que el cielo era inmutable. El rey Federico II de Dinamarca le financió un observatorio en la isla de Hven, Uraniborg, empezado en 1576. Johannes Kepler fue su asistente durante su último año de vida y, tras la muerte de Tycho en Praga en 1601, usó sus precisas mediciones de los planetas para descubrir las leyes del movimiento planetario. Sobre su muerte se habló mucho de un posible envenenamiento con mercurio, pero los análisis modernos lo descartaron y apuntan a un problema de vejiga o de próstata.",
+   "sources": [
+    {
+     "t": "Wikipedia — Tycho Brahe",
+     "org": "Wikipedia en inglés",
+     "title": "Tycho Brahe",
+     "u": "https://en.wikipedia.org/wiki/Tycho_Brahe",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-agua-pesada",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Química del agua",
+   "title": "Existe un «agua pesada» cuyo hielo se hunde en el agua normal",
+   "desc": "Sus átomos de hidrógeno tienen un neutrón extra. En la Segunda Guerra Mundial, los Aliados sabotearon una fábrica noruega que la producía.",
+   "body": "El agua pesada es agua en la que los átomos de hidrógeno son de deuterio, una variante del hidrógeno cuyo núcleo tiene un neutrón además del protón. Eso la hace aproximadamente un 10,6 % más densa que el agua normal. Por eso, un cubito de hielo de agua pesada se hunde en un vaso de agua corriente. Su hielo, además, se derrite a unos 3,7 °C.\n\nEl químico estadounidense Harold Urey descubrió el deuterio en 1931, y Gilbert Lewis obtuvo la primera muestra pura de agua pesada en 1933. En la naturaleza es escasa: aproximadamente uno de cada 6.400 átomos de hidrógeno es deuterio.",
+   "deep": "El agua pesada tiene un uso importante en la energía nuclear: frena los neutrones, lo que permite que algunos reactores funcionen con uranio natural. Por eso fue estratégica en la Segunda Guerra Mundial. La planta de Vemork, en Noruega, fue la primera fábrica comercial de agua pesada, y estaba en manos de la Alemania nazi. Comandos aliados sabotearon sus instalaciones en 1943, y en 1944 se hundió un ferry que transportaba agua pesada. Pese a su nombre, no es radiactiva. Beber un poco no causa daño; solo concentraciones muy altas en el organismo resultan peligrosas, y se considera muy improbable que una persona se intoxique por accidente.",
+   "sources": [
+    {
+     "t": "Wikipedia — Heavy water",
+     "org": "Wikipedia en inglés",
+     "title": "Heavy water",
+     "u": "https://en.wikipedia.org/wiki/Heavy_water",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-grafeno",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Materiales",
+   "title": "Un material de un átomo de grosor se aisló con cinta adhesiva y ganó un Nobel",
+   "desc": "En 2004, dos científicos de Mánchester separaron capas de grafito con cinta adhesiva y obtuvieron grafeno. En 2010 recibieron el Nobel de Física.",
+   "body": "El grafeno es una sola capa de átomos de carbono ordenados en forma de panal de abejas: tiene literalmente un átomo de grosor. Si se apilan muchas capas de grafeno, se obtiene grafito, el material de la mina de los lápices.\n\nEn 2004, Andre Geim y Konstantin Novoselov, de la Universidad de Mánchester, en el Reino Unido, lograron aislarlo con un método sorprendentemente sencillo: usaron cinta adhesiva para ir despegando capas de grafito hasta llegar a láminas cada vez más finas. En 2010, ambos recibieron el Premio Nobel de Física por sus investigaciones sobre este material bidimensional.",
+   "deep": "El grafeno llamó la atención por sus propiedades extraordinarias. A escala microscópica, se describe como uno de los materiales más resistentes jamás medidos. Conduce la electricidad mejor que la plata, que es el mejor conductor entre los metales, y transmite muy bien el calor. Aun así, conviene matizar: las láminas grandes que se fabrican industrialmente son menos resistentes que las muestras perfectas del laboratorio, y llevar el grafeno a productos cotidianos ha resultado más difícil de lo que se esperaba. La historia de su descubrimiento es también una lección sobre la ciencia: a veces un experimento sencillo, hecho con curiosidad, abre un campo entero de investigación.",
+   "sources": [
+    {
+     "t": "Wikipedia — Graphene",
+     "org": "Wikipedia en inglés",
+     "title": "Graphene",
+     "u": "https://en.wikipedia.org/wiki/Graphene",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-velcro",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Materiales",
+   "title": "El velcro se inventó después de un paseo con un perro lleno de cardos",
+   "desc": "En 1941, el ingeniero suizo George de Mestral observó al microscopio los ganchitos de unas plantas pegadas a su ropa y a su perro.",
+   "body": "En 1941, el ingeniero suizo George de Mestral volvió de una excursión de caza por los Alpes con su perro y notó que tenía la ropa y el pelo del animal llenos de cadillos, los frutos espinosos de la bardana, una planta silvestre. En vez de limitarse a quitarlos, los observó al microscopio.\n\nDescubrió que cada fruto tenía cientos de ganchitos diminutos que se enganchaban en cualquier fibra con lazos, como la tela o el pelo. De Mestral pensó que se podía copiar ese sistema para crear un cierre: una cinta con ganchos y otra con lazos que se unieran al presionarlas y se separaran al tirar.",
+   "deep": "Desarrollar la idea le llevó años. Presentó la patente en Suiza en 1951, y se la concedieron en 1955. El nombre «Velcro» combina dos palabras francesas: «velours», terciopelo, y «crochet», gancho. Hoy el velcro está en zapatos, mochilas, ropa, equipos médicos y hasta en el espacio. Es un ejemplo clásico de biomimética, la disciplina que copia soluciones de la naturaleza para crear tecnología. Muchas otras invenciones se han inspirado en plantas y animales, porque la evolución ha tenido millones de años para «probar» diseños. La próxima vez que se te pegue un cadillo en la ropa, piensa que de ahí salió un invento usado en todo el mundo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Velcro",
+     "org": "Wikipedia en inglés",
+     "title": "Velcro",
+     "u": "https://en.wikipedia.org/wiki/Velcro",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-microondas",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Física",
+   "title": "El horno microondas nació de una barra de chocolate derretida",
+   "desc": "Percy Spencer notó que un dulce se derretía cerca de un equipo de radar. El primer horno comercial medía casi dos metros y pesaba unos 340 kilos.",
+   "body": "Percy Spencer fue un ingeniero estadounidense que nunca terminó la escuela primaria: aprendió por su cuenta física, cálculo y química. Trabajaba para la empresa Raytheon en equipos de radar cuando, según la historia, notó que una barra de dulce que llevaba en el bolsillo se había derretido mientras estaba cerca de un equipo encendido. No fue el primero en notar ese efecto, pero sí el primero en investigarlo.\n\nSpencer hizo pruebas con alimentos, entre ellos granos de maíz para palomitas, que reventaron. En otra prueba, un huevo colocado bajo el aparato explotó en la cara de un compañero. Después construyó una caja metálica cerrada alrededor del emisor de microondas para cocinar de forma segura. Raytheon solicitó la patente de un horno de cocción por microondas el 8 de octubre de 1945.",
+   "deep": "El primer horno microondas comercial, de 1947, no tenía nada que ver con los actuales: medía unos 1,8 metros de alto, pesaba alrededor de 340 kilos y costaba unos 5.000 dólares de la época. Se usaba sobre todo en restaurantes y barcos. Habría que esperar hasta 1967 para que saliera un modelo de mesa asequible, el Radarange, que costaba 495 dólares. Hoy hay un microondas en casi cualquier cocina. El aparato funciona agitando las moléculas de agua de los alimentos, lo que genera calor desde dentro. Todo empezó con un dulce derretido y un ingeniero curioso.",
+   "sources": [
+    {
+     "t": "Wikipedia — Percy Spencer",
+     "org": "Wikipedia en inglés",
+     "title": "Percy Spencer",
+     "u": "https://en.wikipedia.org/wiki/Percy_Spencer",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-aerogel",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Materiales",
+   "title": "Existe un sólido que es casi todo aire y parece humo congelado",
+   "desc": "El aerogel puede contener hasta un 99,8 % de aire. Nació de una apuesta en 1931 y la NASA lo usó para atrapar polvo de un cometa.",
+   "body": "El aerogel es un sólido ultraligero y lleno de poros diminutos. La mayoría de los aerogeles son, en volumen, entre un 90 y un 99,8 % aire. Los de sílice son traslúcidos y tienen un aspecto azulado y brumoso, por lo que se les llama «humo congelado».\n\nSu origen es una apuesta. En 1931, el científico estadounidense Samuel Stephens Kistler apostó con un colega, Charles Learned, a que podía sustituir el líquido de un gel por un gas sin que el gel se encogiera. Lo logró, y así creó el primer aerogel documentado.",
+   "deep": "Como el aire atrapado en sus poros apenas deja pasar el calor, el aerogel es un aislante térmico excelente. Por eso se usa en trajes y equipos que deben soportar temperaturas extremas. Su uso más famoso fue en el espacio: la NASA equipó la sonda Stardust con aerogel de sílice para atrapar partículas de polvo de un cometa sin destruirlas, ya que el material las frena poco a poco. Durante un tiempo, el aerogel de sílice fue el sólido menos denso conocido, aunque en 2012 y 2013 otros materiales de carbono, el aerografito y el aerografeno, lo superaron. Que un sólido sea casi todo aire y aun así funcione como material muestra lo sorprendente que puede ser la química de los materiales.",
+   "sources": [
+    {
+     "t": "Wikipedia — Aerogel",
+     "org": "Wikipedia en inglés",
+     "title": "Aerogel",
+     "u": "https://en.wikipedia.org/wiki/Aerogel",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-superconductividad",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Física",
+   "title": "Hay materiales por los que la electricidad fluye sin ninguna resistencia",
+   "desc": "La superconductividad se descubrió en 1911 en el mercurio enfriado a unos −269 °C. Hoy se usa en las máquinas de resonancia magnética.",
+   "body": "Cuando la electricidad pasa por un cable normal, una parte de la energía se pierde en forma de calor por la resistencia del material. Pero algunos materiales, enfriados por debajo de cierta temperatura crítica, pierden por completo su resistencia eléctrica. Es la superconductividad. En un anillo superconductor, una corriente puede seguir circulando sin necesidad de una fuente de energía.\n\nLa descubrió el físico neerlandés Heike Kamerlingh Onnes el 8 de abril de 1911, al enfriar mercurio sólido a 4,2 kelvin, unos −269 °C. A esa temperatura, la resistencia del mercurio desapareció de golpe. En 1933, Walther Meissner y Robert Ochsenfeld descubrieron otra propiedad sorprendente: los superconductores expulsan los campos magnéticos, lo que permite hacer levitar un imán sobre ellos.",
+   "deep": "Durante décadas, la superconductividad exigía temperaturas cercanas al cero absoluto, algo muy caro de lograr. En 1986, Georg Bednorz y Alex Müller descubrieron unos materiales cerámicos que se volvían superconductores a temperaturas más altas, y poco después aparecieron otros que lo hacían por encima de los 90 kelvin, lo que permitió enfriarlos con nitrógeno líquido, mucho más barato. Hoy los imanes superconductores se usan en las máquinas de resonancia magnética de los hospitales y en los aceleradores de partículas, y se estudian para trenes de levitación magnética. El sueño de un superconductor que funcione a temperatura ambiente sigue sin cumplirse.",
+   "sources": [
+    {
+     "t": "Wikipedia — Superconductivity",
+     "org": "Wikipedia en inglés",
+     "title": "Superconductivity",
+     "u": "https://en.wikipedia.org/wiki/Superconductivity",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-fusion-nif",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Física",
+   "title": "En 2022, un experimento de fusión nuclear produjo más energía de la que recibió",
+   "desc": "El National Ignition Facility, en California, usó 192 láseres. Fue un hito histórico, aunque todavía lejos de producir electricidad útil.",
+   "body": "La fusión nuclear es la reacción que hace brillar al Sol: núcleos ligeros se unen y liberan una enorme cantidad de energía. Reproducirla en la Tierra de forma útil es uno de los grandes retos de la ciencia. El 5 de diciembre de 2022, el National Ignition Facility, del Laboratorio Nacional Lawrence Livermore, en California, logró un hito: por primera vez, una reacción de fusión produjo más energía de la que los láseres depositaron en el combustible.\n\nEl experimento usa 192 haces de láser que comprimen y calientan una diminuta cápsula de combustible. Ese día, los láseres entregaron 2,05 megajulios y la fusión liberó 3,15 megajulios, una ganancia de aproximadamente 1,5.",
+   "deep": "Pero hay un matiz importante. Esa ganancia solo compara la energía de fusión con la energía que los láseres llevaron al objetivo. Para producir el pulso de láser hicieron falta unos 300 megajulios, de modo que la energía de fusión obtenida fue menos del 1 % de la que consumió la instalación. Es decir, todavía estamos muy lejos de una central eléctrica de fusión. Aun así, el resultado demostró que la «ignición» es posible, y el laboratorio siguió mejorándolo: en 2023 obtuvo 3,88 megajulios, en febrero de 2024 alcanzó 5,2 y en 2025 llegó a 8,6. La fusión promete una energía abundante, pero el camino hasta las casas todavía es largo.",
+   "sources": [
+    {
+     "t": "Wikipedia — National Ignition Facility",
+     "org": "Wikipedia en inglés",
+     "title": "National Ignition Facility",
+     "u": "https://en.wikipedia.org/wiki/National_Ignition_Facility",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-boson-higgs",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Física",
+   "title": "La «partícula de Dios» no tiene nada que ver con Dios, y a los físicos no les gusta ese nombre",
+   "desc": "El bosón de Higgs se predijo en 1964 y se detectó en el CERN en 2012. Su apodo viene del título de un libro de divulgación.",
+   "body": "El bosón de Higgs es una partícula fundamental relacionada con un mecanismo que explica cómo algunas partículas adquieren masa. Lo propusieron en 1964 Peter Higgs y otros cinco científicos, trabajando en tres equipos distintos. Durante casi medio siglo fue una predicción teórica sin confirmar.\n\nEl 4 de julio de 2012, los experimentos ATLAS y CMS del Gran Colisionador de Hadrones del CERN, cerca de Ginebra, anunciaron por separado el hallazgo de una nueva partícula compatible con el bosón de Higgs. Tiene una masa de unos 125 gigaelectronvoltios. Al año siguiente, Peter Higgs y François Englert recibieron el Premio Nobel de Física por su predicción.",
+   "deep": "Muchas personas conocen el bosón por su apodo, la «partícula de Dios». El nombre se popularizó en los medios a partir del libro de divulgación «The God Particle», publicado en 1993 por el físico Leon Lederman. Pero no tiene ningún significado religioso, y muchos físicos, empezando por el propio Peter Higgs, criticaron ese apodo por considerarlo engañoso. Su descubrimiento confirmó una pieza clave del modelo estándar, la teoría que describe las partículas que forman la materia y las fuerzas que actúan entre ellas. Para encontrarlo hizo falta el Gran Colisionador de Hadrones, el mayor acelerador de partículas del mundo, que hace chocar protones a velocidades cercanas a la de la luz.",
+   "sources": [
+    {
+     "t": "Wikipedia — Higgs boson",
+     "org": "Wikipedia en inglés",
+     "title": "Higgs boson",
+     "u": "https://en.wikipedia.org/wiki/Higgs_boson",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ondas-gravitacionales",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Física",
+   "title": "En 2015 se «escuchó» por primera vez el choque de dos agujeros negros",
+   "desc": "El detector LIGO captó ondas gravitacionales, una predicción de Einstein de 1916. La señal había viajado unos 1.400 millones de años.",
+   "body": "En 1916, Albert Einstein predijo, a partir de su teoría de la relatividad general, que los objetos muy masivos al acelerarse generan ondas en el propio espacio-tiempo: las ondas gravitacionales. Durante casi un siglo nadie pudo detectarlas, porque son increíblemente débiles cuando llegan a la Tierra.\n\nEl 14 de septiembre de 2015, los dos detectores del observatorio LIGO, en Hanford, Washington, y en Livingston, Luisiana, captaron por primera vez una de esas ondas. La señal llegó a Livingston 7 milisegundos antes que a Hanford. Procedía de la fusión de dos agujeros negros de unas 36 y 29 veces la masa del Sol, ocurrida a unos 1.400 millones de años luz.",
+   "deep": "Al unirse, los dos agujeros negros formaron uno de unas 62 masas solares. La masa que «faltaba», unas 3 veces la del Sol, se convirtió en energía en forma de ondas gravitacionales. Medirlas fue un desafío extraordinario: la onda alteró la longitud del detector en una cantidad equivalente a una milésima parte del ancho de un protón. El descubrimiento se anunció el 11 de febrero de 2016, y en 2017 Rainer Weiss, Barry Barish y Kip Thorne recibieron el Premio Nobel de Física. Desde entonces se han detectado muchas otras ondas, lo que abrió una nueva forma de observar el universo, no con luz, sino con las vibraciones del espacio-tiempo.",
+   "sources": [
+    {
+     "t": "Wikipedia — First observation of gravitational waves",
+     "org": "Wikipedia en inglés",
+     "title": "First observation of gravitational waves",
+     "u": "https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-reloj-atomico",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Medición del tiempo",
+   "title": "Un segundo dura exactamente 9.192.631.770 vibraciones de un átomo",
+   "desc": "Desde finales de los años sesenta, el segundo se define con el átomo de cesio. Los relojes atómicos permiten que funcione el GPS.",
+   "body": "Durante siglos, el tiempo se midió con el movimiento de la Tierra: un día, una vuelta del planeta. Pero la rotación terrestre no es perfectamente regular. Hoy el segundo se define con algo mucho más estable: la frecuencia de una transición del átomo de cesio-133, fijada exactamente en 9.192.631.770 ciclos por segundo.\n\nEl primer reloj atómico de cesio práctico lo construyeron en 1955 Louis Essen y Jack Parry en el Laboratorio Nacional de Física del Reino Unido. Desde entonces, la precisión no ha dejado de mejorar. Los mejores relojes de cesio tienen una incertidumbre de alrededor de una parte en diez mil billones.",
+   "deep": "Los relojes ópticos, que usan átomos que vibran a frecuencias mucho más altas, son todavía más precisos. Uno desarrollado en la Universidad de Wisconsin-Madison, por ejemplo, no perdería un segundo en 300.000 millones de años, mucho más que la edad del universo. Se espera que el segundo se redefina con relojes ópticos hacia 2030 o 2034. Esta precisión tiene usos muy prácticos: los satélites de GPS llevan relojes atómicos a bordo, y un error de una milmillonésima de segundo equivale a un error de unos 30 centímetros en la posición. Sin relojes atómicos, el mapa de tu teléfono no sabría dónde estás.",
+   "sources": [
+    {
+     "t": "Wikipedia — Atomic clock",
+     "org": "Wikipedia en inglés",
+     "title": "Atomic clock",
+     "u": "https://en.wikipedia.org/wiki/Atomic_clock",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-metro-meridiano",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Física",
+   "title": "El metro nació de medir el planeta: la diezmillonésima parte de la distancia del polo al ecuador",
+   "desc": "En 1790, la Francia revolucionaria definió el metro a partir de la Tierra. Dos astrónomos midieron durante años el meridiano entre Dunkerque y Barcelona.",
+   "body": "Antes del metro, cada región usaba sus propias medidas, lo que complicaba el comercio y la ciencia. En 1790, durante la Revolución francesa, la Academia de Ciencias de Francia propuso una unidad universal basada en la propia Tierra: el metro sería la diezmillonésima parte de la distancia entre el Polo Norte y el ecuador, medida a lo largo del meridiano que pasa por París.\n\nPara calcularla, los astrónomos Jean-Baptiste Delambre y Pierre Méchain midieron el arco de meridiano entre Dunkerque, en Francia, y Barcelona, en España. El trabajo terminó en 1799, con una corrección por la forma no perfectamente esférica de la Tierra. Con ese resultado se fabricó una barra de platino, el «metro de los Archivos», que se convirtió en el patrón.",
+   "deep": "La historia del metro siguió cambiando. En 1889, tras la Convención del Metro de 1875, una barra de platino e iridio se convirtió en el prototipo internacional. En 1960 el metro se redefinió a partir de la longitud de onda de la luz emitida por el kriptón-86. Y desde 1983 se define como la distancia que recorre la luz en el vacío en 1/299.792.458 de segundo. Así, el metro pasó de depender del tamaño de la Tierra a depender de una constante universal, la velocidad de la luz. Hoy la mayoría de los países del mundo usan el sistema métrico.",
+   "sources": [
+    {
+     "t": "Wikipedia — History of the metre",
+     "org": "Wikipedia en inglés",
+     "title": "History of the metre",
+     "u": "https://en.wikipedia.org/wiki/History_of_the_metre",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-oro-estrellas-neutrones",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Química",
+   "title": "Parte del oro del universo se forma cuando chocan dos estrellas de neutrones",
+   "desc": "En 2017 se observó por primera vez uno de esos choques. Se calcula que produjo metales pesados equivalentes a miles de veces la masa de la Tierra.",
+   "body": "El 17 de agosto de 2017, los detectores de ondas gravitacionales LIGO y Virgo captaron una señal distinta a las anteriores: no venía de agujeros negros, sino de la fusión de dos estrellas de neutrones, los restos ultradensos de estrellas que explotaron. El choque ocurrió en la galaxia NGC 4993, a unos 130 millones de años luz.\n\nEsta vez la señal no llegó sola. 1,7 segundos después de las ondas gravitacionales se detectó un breve estallido de rayos gamma, y unas 11 horas más tarde los telescopios localizaron una «kilonova», un resplandor producido por el material expulsado en el choque. Más de 70 observatorios de los siete continentes y del espacio estudiaron el evento.",
+   "deep": "Lo más llamativo fue lo que se formó en esa explosión. Según las estimaciones, el choque produjo elementos pesados equivalentes a unas 16.000 veces la masa de la Tierra, de los cuales unas 10 masas terrestres serían oro y platino. Esto confirmó que estas colisiones son una de las fábricas cósmicas de los elementos más pesados de la tabla periódica. Los átomos de oro que hay en la Tierra se formaron en procesos así mucho antes de que existiera el sistema solar. Es decir, parte del oro de un anillo o de una cadena pudo nacer en el choque violento de dos estrellas muertas, hace miles de millones de años.",
+   "sources": [
+    {
+     "t": "Wikipedia — GW170817",
+     "org": "Wikipedia en inglés",
+     "title": "GW170817",
+     "u": "https://en.wikipedia.org/wiki/GW170817",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-becquerel",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Historia de la ciencia",
+   "title": "La radiactividad se descubrió gracias a unos días nublados",
+   "desc": "En 1896, Henri Becquerel guardó en un cajón unas placas fotográficas junto a sales de uranio porque no había sol. Al revelarlas, estaban marcadas.",
+   "body": "En 1896, el físico francés Henri Becquerel investigaba si ciertos materiales, al recibir la luz del Sol, emitían algún tipo de radiación. Su plan era exponer al sol sales de uranio colocadas sobre placas fotográficas envueltas, para ver si las velaban.\n\nPero a finales de febrero el cielo de París estuvo nublado varios días, así que guardó las placas con las sales en un cajón. El 1 de marzo decidió revelarlas de todos modos, y descubrió imágenes muy marcadas. La emisión no dependía de la luz del Sol: el uranio emitía radiación por sí mismo. Había descubierto la radiactividad.",
+   "deep": "El hallazgo abrió un campo enorme. Marie y Pierre Curie continuaron la investigación y descubrieron nuevos elementos radiactivos, como el polonio y el radio. En 1903, Becquerel compartió con ellos el Premio Nobel de Física. En su honor, la unidad de radiactividad del Sistema Internacional se llama becquerel. Los primeros investigadores desconocían los peligros de la radiación: Becquerel llevó un trozo de radio en el bolsillo del chaleco y sufrió una quemadura en la piel. Esa observación contribuyó a desarrollar la radioterapia, que hoy se usa para tratar el cáncer. Un experimento frustrado por el mal tiempo terminó cambiando la física y la medicina.",
+   "sources": [
+    {
+     "t": "Wikipedia — Henri Becquerel",
+     "org": "Wikipedia en inglés",
+     "title": "Henri Becquerel",
+     "u": "https://en.wikipedia.org/wiki/Henri_Becquerel",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-escala-scoville",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Química de los alimentos",
+   "title": "El picante se medía con catadores que probaban chile diluido en agua con azúcar",
+   "desc": "La escala Scoville nació en 1912. Un jalapeño puede tener hasta 10.000 unidades; la capsaicina pura, 16 millones.",
+   "body": "El picor de los chiles se debe sobre todo a la capsaicina, una sustancia química que estimula los receptores del dolor y del calor en la boca. En 1912, el farmacéutico estadounidense Wilbur Scoville ideó una forma de medirlo: la escala que lleva su nombre.\n\nSu método era sorprendentemente artesanal. Se disolvía chile seco en alcohol para extraer las sustancias picantes y luego se diluía en agua con azúcar. Un grupo de cinco catadores entrenados probaba diluciones cada vez más suaves, hasta que al menos tres ya no notaban picor. Cuantas más veces había que diluir, más picante era el chile.",
+   "deep": "Con esta escala, un jalapeño tiene entre 2.500 y 10.000 unidades Scoville; un habanero, entre 100.000 y 350.000, y el Carolina Reaper, uno de los chiles más picantes conocidos, entre 1,5 y 2,5 millones. La capsaicina pura llega a 16 millones. El método original tenía problemas: dependía de la sensibilidad de cada persona, los catadores se cansaban rápido y los resultados podían variar hasta un 50 % entre laboratorios. Por eso, desde los años ochenta se usa una técnica de laboratorio, la cromatografía líquida de alta resolución, que mide directamente la concentración de las sustancias picantes. Aun así, los resultados se siguen expresando en unidades Scoville.",
+   "sources": [
+    {
+     "t": "Wikipedia — Scoville scale",
+     "org": "Wikipedia en inglés",
+     "title": "Scoville scale",
+     "u": "https://en.wikipedia.org/wiki/Scoville_scale",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-sal-yodada",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Química de los alimentos",
+   "title": "Añadir yodo a la sal es una de las medidas de salud más eficaces de la historia",
+   "desc": "La falta de yodo es la principal causa evitable de discapacidad intelectual. Suiza empezó a yodar la sal en 1922.",
+   "body": "La sal yodada es sal de mesa a la que se añaden pequeñas cantidades de compuestos de yodo. Parece un detalle, pero tiene una gran importancia: el cuerpo necesita yodo para que la glándula tiroides funcione bien. La falta de yodo causa problemas como el bocio, un agrandamiento de la tiroides, y está considerada la principal causa evitable de discapacidad intelectual y del desarrollo.\n\nSuiza fue pionera: introdujo la sal yodada como el primer programa de fortificación de alimentos del mundo, que se extendió por sus cantones a partir de 1922. En Estados Unidos, la sal yodada salió a la venta en el estado de Míchigan el 1 de mayo de 1924, y ese mismo año la empresa Morton empezó a distribuirla en todo el país.",
+   "deep": "Los efectos fueron notables. Un estudio de 2017 relacionó la llegada de la sal yodada a Estados Unidos con un aumento del coeficiente intelectual en la cuarta parte de la población con más carencia de yodo. Otro estudio de 2013 estimó una subida media de 3,5 puntos a nivel nacional. Aun así, la carencia de yodo sigue afectando a unos 2.000 millones de personas en el mundo. Por eso muchos países mantienen programas para que la sal de mesa lleve yodo. Es un ejemplo de cómo una medida barata y sencilla, aplicada a un alimento que todo el mundo consume, puede mejorar la salud de poblaciones enteras.",
+   "sources": [
+    {
+     "t": "Wikipedia — Iodised salt",
+     "org": "Wikipedia en inglés",
+     "title": "Iodised salt",
+     "u": "https://en.wikipedia.org/wiki/Iodised_salt",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-reaccion-maillard",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Química de los alimentos",
+   "title": "El sabor de la carne dorada, el pan tostado y el café viene de la misma reacción química",
+   "desc": "La reacción de Maillard, descrita en 1912, ocurre cuando los azúcares y los aminoácidos se calientan juntos. No es lo mismo que caramelizar.",
+   "body": "¿Por qué un filete a la plancha sabe tan distinto de uno hervido? ¿Por qué la corteza del pan es más sabrosa que la miga? La respuesta es la reacción de Maillard, descrita por primera vez en 1912 por el químico francés Louis-Camille Maillard, que en realidad intentaba reproducir la formación de proteínas.\n\nEn esta reacción, los aminoácidos, que forman las proteínas, reaccionan con ciertos azúcares y producen compuestos marrones llamados melanoidinas, además de cientos de moléculas de aroma y sabor. Ocurre con rapidez entre unos 140 y 165 °C. Por eso aparece al sellar carne, hornear pan, tostar café, freír cebolla o hacer papas fritas, pero no al hervir, porque el agua no supera los 100 °C.",
+   "deep": "A menudo se confunde con la caramelización, pero son procesos distintos. La caramelización es el dorado de los azúcares solos, que se vuelve más importante a temperaturas más altas. La reacción de Maillard, en cambio, necesita aminoácidos. La ciencia ha encontrado un aspecto menos favorable: a temperaturas altas, esta reacción puede formar acrilamida, una sustancia considerada probablemente cancerígena. Para reducirla se recomienda no tostar en exceso los alimentos. Por eso se aconseja que las papas fritas o el pan tostado queden dorados y no quemados. La reacción de Maillard demuestra que cocinar es, en buena parte, química aplicada.",
+   "sources": [
+    {
+     "t": "Wikipedia — Maillard reaction",
+     "org": "Wikipedia en inglés",
+     "title": "Maillard reaction",
+     "u": "https://en.wikipedia.org/wiki/Maillard_reaction",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-curva-keeling",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Medio ambiente",
+   "title": "Desde 1958, un volcán de Hawái registra cómo sube el CO₂ del aire",
+   "desc": "Charles David Keeling empezó a medir el dióxido de carbono en Mauna Loa. Su gráfica muestra una subida constante y una «respiración» anual de las plantas.",
+   "body": "En marzo de 1958, el científico estadounidense Charles David Keeling empezó a medir la concentración de dióxido de carbono, CO₂, en el aire desde el observatorio de Mauna Loa, en Hawái, un lugar alejado de ciudades y fábricas. Aquel primer valor fue de 313 partes por millón. Keeling dirigió las mediciones hasta su muerte en 2005, y después su hijo Ralph continuó el trabajo.\n\nLa gráfica resultante, conocida como curva de Keeling, muestra dos cosas. La primera, una subida constante año tras año: en noviembre de 2018 ya rondaba las 406 partes por millón, con un aumento de unas 2,5 partes por millón al año. La segunda, un patrón en forma de sierra que se repite cada año.",
+   "deep": "Ese dientes de sierra es como la respiración del planeta. El CO₂ alcanza su máximo en mayo; luego baja durante la primavera y el verano del hemisferio norte, cuando las plantas crecen y absorben dióxido de carbono, y toca fondo en septiembre. En otoño e invierno vuelve a subir, cuando la materia vegetal se descompone. La variación anual es de unas 6 partes por millón. Para poner la cifra en contexto, el hielo antiguo de los polos muestra que durante miles de años la concentración se mantuvo entre unas 275 y 285 partes por millón, y que empezó a subir con fuerza a comienzos del siglo XIX, con la industrialización. La curva de Keeling es una de las pruebas más claras del aumento del CO₂ causado por la actividad humana.",
+   "sources": [
+    {
+     "t": "Wikipedia — Keeling Curve",
+     "org": "Wikipedia en inglés",
+     "title": "Keeling Curve",
+     "u": "https://en.wikipedia.org/wiki/Keeling_Curve",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-eunice-foote",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Grandes científicas",
+   "title": "Una mujer describió el efecto del CO₂ en el clima tres años antes que el científico al que se le atribuyó",
+   "desc": "En 1856, Eunice Foote demostró que el dióxido de carbono retiene el calor del sol. Su trabajo lo presentó un hombre y quedó olvidado durante más de un siglo.",
+   "body": "En 1856, la científica estadounidense Eunice Newton Foote hizo un experimento sencillo: llenó cilindros de vidrio con distintos gases y los expuso al sol. El que contenía dióxido de carbono se calentó más y tardó más en enfriarse. A partir de ahí propuso que cambios en la cantidad de CO₂ de la atmósfera podrían modificar la temperatura de la Tierra.\n\nSu trabajo se presentó ese año en la reunión de la Asociación Estadounidense para el Avance de la Ciencia, pero no lo leyó ella: lo presentó el científico Joseph Henry. Sus hallazgos se adelantaron tres años al trabajo de 1859 del físico irlandés John Tyndall, a quien durante mucho tiempo se atribuyó el descubrimiento del papel del CO₂ en el calentamiento.",
+   "deep": "Hay un matiz: el aparato de Foote no podía distinguir la radiación infrarroja que emite la Tierra, que es el mecanismo exacto del efecto invernadero; Tyndall sí estudió ese fenómeno. Aun así, Foote fue la primera en relacionar el CO₂ con un posible cambio del clima. Su trabajo cayó en el olvido. Algunos estudiosos lo recuperaron en los años setenta, pero el interés creció sobre todo a partir de un artículo de 2011 y de un simposio celebrado en 2018. Foote también luchó por los derechos de las mujeres: en 1848 firmó la Declaración de Sentimientos de la Convención de Seneca Falls, un documento fundacional del movimiento feminista en Estados Unidos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Eunice Newton Foote",
+     "org": "Wikipedia en inglés",
+     "title": "Eunice Newton Foote",
+     "u": "https://en.wikipedia.org/wiki/Eunice_Newton_Foote",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-lise-meitner",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Grandes científicas",
+   "title": "La física que explicó la fisión nuclear se quedó sin el Nobel",
+   "desc": "Lise Meitner huyó de la Alemania nazi y, con su sobrino, explicó la fisión. El Nobel fue solo para Otto Hahn. Hoy un elemento lleva su nombre.",
+   "body": "Lise Meitner fue una física austriaca de origen judío que trabajó durante décadas en Berlín con el químico Otto Hahn. Tras la anexión de Austria por la Alemania nazi en 1938, se quedó sin nacionalidad y perdió su puesto. Entre el 13 y el 14 de julio de 1938 huyó a los Países Bajos con la ayuda del físico Dirk Coster, y después se instaló en Suecia.\n\nDesde el exilio siguió en contacto con Hahn. En diciembre de 1938, Hahn y Fritz Strassmann obtuvieron un resultado desconcertante: al bombardear uranio con neutrones aparecía bario, un elemento mucho más ligero. Meitner y su sobrino, Otto Robert Frisch, explicaron la física de lo que ocurría: el núcleo de uranio se partía en dos. Frisch lo confirmó en enero de 1939, y llamaron al proceso «fisión».",
+   "deep": "En 1944, el Premio Nobel de Química se concedió solo a Otto Hahn por el descubrimiento de la fisión. Meitner no lo compartió, y críticos posteriores calificaron su exclusión de injusta. Fue nominada 19 veces al Nobel de Química y 30 veces al de Física, sin ganarlo nunca. Rechazó una oferta para unirse al proyecto de la bomba atómica en Los Álamos y dijo que no quería tener nada que ver con una bomba. En 1997, el elemento 109 de la tabla periódica fue bautizado meitnerio en su honor. Es uno de los pocos elementos que llevan el nombre de una mujer.",
+   "sources": [
+    {
+     "t": "Wikipedia — Lise Meitner",
+     "org": "Wikipedia en inglés",
+     "title": "Lise Meitner",
+     "u": "https://en.wikipedia.org/wiki/Lise_Meitner",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-chien-shiung-wu",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Grandes científicas",
+   "title": "Su experimento derribó una ley de la física, pero el Nobel fue para otros",
+   "desc": "Chien-Shiung Wu demostró en 1956-1957 que la naturaleza distingue entre izquierda y derecha. Los teóricos que lo habían propuesto ganaron el Nobel.",
+   "body": "Chien-Shiung Wu nació el 31 de mayo de 1912 en China y se convirtió en una de las físicas experimentales más importantes del siglo XX en Estados Unidos. Durante la Segunda Guerra Mundial trabajó en el Proyecto Manhattan, en el enriquecimiento de uranio y en un problema que alteraba el funcionamiento de un reactor nuclear.\n\nSu trabajo más famoso fue el llamado experimento de Wu, en 1956 y 1957. Con cobalto-60 enfriado a temperaturas muy bajas, demostró que la paridad no se conserva en las interacciones nucleares débiles. Dicho de forma sencilla: la naturaleza, en ciertos procesos, distingue entre izquierda y derecha, algo que los físicos daban por imposible.",
+   "deep": "La idea había sido propuesta por los físicos teóricos Tsung-Dao Lee y Chen-Ning Yang, y el experimento de Wu fue la confirmación. En 1957, Lee y Yang recibieron el Premio Nobel de Física. Wu no fue incluida, una omisión que muchos consideran uno de los ejemplos más claros de falta de reconocimiento a las mujeres en la ciencia. Con los años sí llegaron otros honores: en 1978 fue la primera persona en recibir el Premio Wolf de Física. La llamaron «la primera dama de la física» y «la Marie Curie china». Su historia recuerda que en la ciencia una teoría solo se acepta cuando un experimento la confirma.",
+   "sources": [
+    {
+     "t": "Wikipedia — Chien-Shiung Wu",
+     "org": "Wikipedia en inglés",
+     "title": "Chien-Shiung Wu",
+     "u": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-mary-anning",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Grandes científicas",
+   "title": "Con 12 años ayudó a desenterrar un reptil marino gigante y cambió la paleontología",
+   "desc": "Mary Anning buscaba fósiles en las playas de Lyme Regis, en Inglaterra. La Sociedad Geológica de Londres no admitía mujeres.",
+   "body": "Mary Anning nació el 21 de mayo de 1799 en Lyme Regis, un pueblo costero del sur de Inglaterra cuyos acantilados están llenos de fósiles. Su familia era pobre y se ganaba la vida vendiendo los fósiles que encontraba en la playa a turistas y coleccionistas.\n\nCuando tenía unos 12 años, después de que su hermano encontrara un cráneo, Mary desenterró el resto del esqueleto: era el primer ictiosaurio, un reptil marino prehistórico, identificado correctamente. El 10 de diciembre de 1823 encontró el primer esqueleto completo de un plesiosaurio, y en 1828, el primer esqueleto de pterosaurio hallado fuera de Alemania.",
+   "deep": "También hizo aportes científicos: sugirió al geólogo William Buckland que unas piedras llamadas «bezoares» eran en realidad excrementos fosilizados, que Buckland bautizó como coprolitos. Pese a todo, la Sociedad Geológica de Londres no admitía mujeres como miembros, ni siquiera como invitadas a sus reuniones, y muchas veces otros se llevaron el mérito de sus hallazgos. Murió en 1847. En 2010, 163 años después, la Royal Society la incluyó entre las diez mujeres británicas que más influyeron en la historia de la ciencia. Se dice a menudo que el trabalenguas inglés «She sells seashells» se inspiró en ella, pero no hay pruebas de ello.",
+   "sources": [
+    {
+     "t": "Wikipedia — Mary Anning",
+     "org": "Wikipedia en inglés",
+     "title": "Mary Anning",
+     "u": "https://en.wikipedia.org/wiki/Mary_Anning",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-cecilia-payne",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Grandes científicas",
+   "title": "Una joven astrónoma descubrió de qué están hechas las estrellas y le dijeron que se equivocaba",
+   "desc": "En 1925, Cecilia Payne demostró que las estrellas son sobre todo hidrógeno y helio. Un astrónomo famoso la convenció de suavizar su conclusión.",
+   "body": "En 1925, la astrónoma británica Cecilia Payne presentó su tesis doctoral en Radcliffe College, la institución para mujeres asociada a Harvard. En ella demostró que las estrellas están formadas sobre todo por hidrógeno y helio, con un enorme predominio del hidrógeno. Era una idea revolucionaria, porque entonces se creía que las estrellas tenían una composición parecida a la de la Tierra.\n\nEl influyente astrónomo Henry Norris Russell le insistió en que no hiciera esa afirmación, porque contradecía lo que todo el mundo creía. Payne mantuvo sus cálculos, pero añadió en la tesis que sus resultados eran «casi con seguridad no reales». En 1929, Russell llegó a la misma conclusión por otros medios, y durante años él se llevó la mayor parte del mérito.",
+   "deep": "El astrónomo Otto Struve llegó a calificar su trabajo como la tesis doctoral más brillante jamás escrita en astronomía. Payne había estudiado antes en la Universidad de Cambridge, pero no recibió un título oficial, porque esa universidad no concedía títulos a las mujeres hasta 1948. Con los años abrió camino: en 1956 se convirtió en la primera mujer ascendida a catedrática dentro de la Facultad de Artes y Ciencias de Harvard, y después fue la primera mujer en dirigir un departamento de esa universidad. Hoy sabemos que el hidrógeno es el elemento más abundante del universo, algo que ella descubrió cuando nadie quería creerlo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Cecilia Payne-Gaposchkin",
+     "org": "Wikipedia en inglés",
+     "title": "Cecilia Payne-Gaposchkin",
+     "u": "https://en.wikipedia.org/wiki/Cecilia_Payne-Gaposchkin",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ytterby",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Química",
+   "title": "Un pequeño pueblo de Suecia dio nombre a cuatro elementos químicos",
+   "desc": "De una mina de Ytterby salieron el itrio, el iterbio, el terbio y el erbio. En la misma cantera se descubrieron otros cuatro elementos.",
+   "body": "Ytterby es un pequeño pueblo en una isla del archipiélago de Estocolmo, en Suecia. Desde el siglo XVII se extraían allí cuarzo y feldespato, y la mina de feldespato funcionó 177 años, hasta 1933, más que ninguna otra en el país. Pero su verdadera fama es química: ningún otro lugar del mundo ha dado nombre a tantos elementos de la tabla periódica.\n\nCuatro elementos llevan el nombre del pueblo: el itrio, el iterbio, el terbio y el erbio. Todo empezó en 1787, cuando el teniente Carl Axel Arrhenius encontró en la cantera un mineral negro desconocido. Al estudiarlo, los químicos fueron descubriendo, uno tras otro, nuevos elementos escondidos en él.",
+   "deep": "Además de los cuatro que llevan su nombre, en esa misma cantera se encontraron por primera vez otros cuatro: el holmio, el escandio, el tulio y el gadolinio. La mayoría pertenecen al grupo de las llamadas tierras raras, metales que hoy son esenciales para fabricar imanes potentes, pantallas, láseres y muchos aparatos electrónicos. Después de cerrar, la mina se usó como depósito de combustible hasta 1995. Que un solo mineral de una pequeña cantera sueca contuviera tantos elementos nuevos muestra cómo la química del siglo XIX avanzó a base de análisis pacientes. Si alguna vez ves «itrio» o «erbio» en la composición de un aparato, ya sabes de dónde vienen sus nombres.",
+   "sources": [
+    {
+     "t": "Wikipedia — Ytterby",
+     "org": "Wikipedia en inglés",
+     "title": "Ytterby",
+     "u": "https://en.wikipedia.org/wiki/Ytterby",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-tecnecio",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Química",
+   "title": "El primer elemento químico fabricado por el ser humano se usa hoy en hospitales",
+   "desc": "El tecnecio se obtuvo en 1937 a partir de un material de un acelerador. Su nombre significa «artificial» en griego.",
+   "body": "Cuando Dmitri Mendeléyev organizó su tabla periódica, dejó un hueco para un elemento que aún no se conocía y predijo sus propiedades. Lo llamó «eka-manganeso». Durante décadas, varios científicos aseguraron haberlo encontrado en la naturaleza, sin pruebas sólidas.\n\nEl elemento 43 se confirmó finalmente en 1937. Los científicos Carlo Perrier y Emilio Segrè, de la Universidad de Palermo, en Italia, lo identificaron en una lámina de molibdeno que había sido bombardeada en un ciclotrón, un acelerador de partículas, y que les envió el físico Ernest Lawrence desde Berkeley. Fue el primer elemento obtenido de forma predominantemente artificial, y por eso se le llamó tecnecio, del griego «technetos», artificial.",
+   "deep": "El tecnecio no tiene isótopos estables: todas sus formas se desintegran con el tiempo. Sus variantes más duraderas tienen vidas medias de unos 4,2 millones de años, demasiado cortas en comparación con la edad de la Tierra, por eso prácticamente no se encuentra en la corteza terrestre. Lo curioso es que este elemento «artificial» se ha vuelto muy útil: una de sus formas, el tecnecio-99m, que se desintegra en unas 6 horas, se usa muchísimo en medicina nuclear como trazador para obtener imágenes del interior del cuerpo. Un hueco en la tabla de Mendeléyev terminó convertido en una herramienta de diagnóstico.",
+   "sources": [
+    {
+     "t": "Wikipedia — Technetium",
+     "org": "Wikipedia en inglés",
+     "title": "Technetium",
+     "u": "https://en.wikipedia.org/wiki/Technetium",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-escala-ph",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Química",
+   "title": "La escala del pH se inventó en el laboratorio de una cervecería",
+   "desc": "El químico danés Søren Sørensen la presentó en 1909 en el Laboratorio Carlsberg. Nadie sabe con certeza qué significa la «p».",
+   "body": "El pH mide lo ácida o básica que es una sustancia. Lo introdujo en 1909 el químico danés Søren Sørensen, que trabajaba en el Laboratorio Carlsberg, vinculado a la famosa cervecera de Copenhague. Su forma moderna se revisó en 1924. Curiosamente, el significado de la letra «p» sigue siendo un misterio: se ha propuesto que significa «potencia» o «potencial», pero Sørensen nunca lo explicó.\n\nLa escala suele ir de 0 a 14. A 25 °C, un pH de 7 es neutro; por debajo de 7, la sustancia es ácida, y por encima, básica o alcalina. Algunas soluciones muy concentradas pueden salirse de ese rango.",
+   "deep": "Lo más importante, y lo menos intuitivo, es que la escala es logarítmica: cada unidad representa un cambio de diez veces en la concentración de iones de hidrógeno. Así, una sustancia con pH 3 es diez veces más ácida que una con pH 4 y cien veces más que una con pH 5. Algunos ejemplos: el jugo de naranja tiene un pH de entre 3,3 y 4,2; el ácido del estómago, entre 1 y 1,5; la sangre se mantiene en un rango muy estrecho, entre 7,34 y 7,45, y la lejía ronda 12,5. Que la sangre se mantenga casi neutra no es casualidad: el cuerpo tiene sistemas que la regulan constantemente, porque cambios pequeños pueden ser peligrosos.",
+   "sources": [
+    {
+     "t": "Wikipedia — pH",
+     "org": "Wikipedia en inglés",
+     "title": "pH",
+     "u": "https://en.wikipedia.org/wiki/PH",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-celsius-al-reves",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Física",
+   "title": "La escala de Celsius estaba al revés: el agua hervía a 0 grados",
+   "desc": "En 1742, Anders Celsius puso el 0 en el punto de ebullición y el 100 en el de congelación. Otros científicos la invirtieron poco después.",
+   "body": "Hoy todos sabemos que el agua se congela a 0 °C y hierve a 100 °C. Pero cuando el astrónomo sueco Anders Celsius propuso su escala en 1742, lo hizo al revés: el 0 correspondía al punto de ebullición del agua y el 100 al de congelación. Con su escala original, un día caluroso tendría una temperatura más baja que un día frío.\n\nLa escala se invirtió muy pronto. El francés Jean-Pierre Christin lo hizo en 1743 y el naturalista sueco Carl Linneo, en 1744. Otros científicos, como Mårten Strömer, desarrollaron la misma versión de forma independiente.",
+   "deep": "Durante mucho tiempo la unidad se llamó «grado centígrado», porque la escala tenía cien divisiones. En 1948, los organismos internacionales adoptaron oficialmente el nombre «grado Celsius», para honrar a su creador y para evitar confusiones con una unidad de medida de ángulos que también se llamaba centígrado. Hoy la escala Celsius se define a partir del kelvin, la unidad de temperatura del Sistema Internacional. Ambas unidades tienen el mismo tamaño, pero empiezan en puntos distintos: el cero absoluto, la temperatura más baja posible, es 0 kelvin, o −273,15 °C. Y para pasar de grados Celsius a Fahrenheit, hay que multiplicar por 9/5 y sumar 32.",
+   "sources": [
+    {
+     "t": "Wikipedia — Celsius",
+     "org": "Wikipedia en inglés",
+     "title": "Celsius",
+     "u": "https://en.wikipedia.org/wiki/Celsius",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-fahrenheit",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Física",
+   "title": "El 0 de la escala Fahrenheit no es el agua congelada, sino una mezcla de hielo y sal",
+   "desc": "Daniel Gabriel Fahrenheit creó su escala en 1724. Hoy la usan sobre todo Estados Unidos y algunos pequeños países.",
+   "body": "La escala Fahrenheit la propuso en 1724 el físico Daniel Gabriel Fahrenheit. Para fijar su punto 0 usó una mezcla congelante de hielo, agua y sal, una salmuera que alcanza temperaturas más bajas que el agua sola. Para la temperatura del cuerpo humano fijó al principio 90 grados y después 96.\n\nMás tarde la escala se ajustó para que el agua se congelara a 32 °F y hirviera a 212 °F, con 180 grados de diferencia entre ambos puntos. Con esa revisión, la temperatura normal del cuerpo quedó en unos 98,6 °F. Hoy, como la escala Celsius, se define formalmente a partir del kelvin.",
+   "deep": "Aunque la mayor parte del mundo usa grados Celsius, la escala Fahrenheit sigue siendo la habitual en Estados Unidos y sus territorios, como Puerto Rico, además de Palaos, los Estados Federados de Micronesia, las Islas Marshall y las Islas Caimán. Otros países del Caribe y de Centroamérica, como Bahamas, Belice, Antigua y Barbuda y San Cristóbal y Nieves, usan las dos escalas a la vez. Por eso, cuando un pronóstico de Estados Unidos anuncia 90 grados, no significa un calor imposible, sino unos 32 °C. Para convertir de Fahrenheit a Celsius, se resta 32 y se multiplica por 5/9.",
+   "sources": [
+    {
+     "t": "Wikipedia — Fahrenheit",
+     "org": "Wikipedia en inglés",
+     "title": "Fahrenheit",
+     "u": "https://en.wikipedia.org/wiki/Fahrenheit",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-crispr",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Biología",
+   "title": "Las «tijeras» para editar genes se copiaron del sistema de defensa de las bacterias",
+   "desc": "CRISPR es un mecanismo con el que las bacterias se defienden de los virus. En 2020, dos científicas ganaron el Nobel por convertirlo en una herramienta.",
+   "body": "Las bacterias también sufren infecciones de virus. Para defenderse, muchas tienen un sistema llamado CRISPR: guardan en su propio ADN fragmentos del material genético de los virus que las atacaron, como una especie de archivo de enemigos. Si el virus vuelve, la bacteria lo reconoce y corta su ADN. En 2007, el investigador Philippe Horvath demostró cómo funcionaba ese mecanismo.\n\nEn 2012, el equipo de Emmanuelle Charpentier y Jennifer Doudna mostró que una proteína de ese sistema, llamada Cas9, podía programarse con una molécula guía para cortar el ADN en el lugar exacto que se quisiera. Así nació una herramienta para editar genes mucho más sencilla y precisa que las anteriores. En 2020, ambas recibieron el Premio Nobel de Química; fueron las dos primeras mujeres en compartir ese premio sin un coganador masculino.",
+   "deep": "La herramienta ya ha llegado a los pacientes. En noviembre de 2023, el Reino Unido aprobó Casgevy, el primer medicamento basado en CRISPR del mundo, para tratar la anemia de células falciformes y la beta talasemia, dos enfermedades hereditarias de la sangre; Estados Unidos lo aprobó el 8 de diciembre de ese año. Pero la técnica también ha generado polémica: en el llamado caso He Jiankui, un científico chino editó embriones humanos, lo que llevó al nacimiento de bebés modificados genéticamente y provocó una condena casi unánime de la comunidad científica. CRISPR muestra cómo un descubrimiento de ciencia básica sobre bacterias puede transformar la medicina, y también plantea grandes preguntas éticas.",
+   "sources": [
+    {
+     "t": "Wikipedia — CRISPR gene editing",
+     "org": "Wikipedia en inglés",
+     "title": "CRISPR gene editing",
+     "u": "https://en.wikipedia.org/wiki/CRISPR_gene_editing",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-mendel-guisantes",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Biología",
+   "title": "Un fraile descubrió las leyes de la herencia cultivando unas 28.000 plantas, y nadie le hizo caso",
+   "desc": "Gregor Mendel experimentó con guisantes entre 1856 y 1863. Su trabajo se ignoró hasta 1900, cuando tres científicos lo redescubrieron.",
+   "body": "Gregor Mendel era un fraile agustino del monasterio de Santo Tomás, en Brno, en la actual República Checa. Entre 1856 y 1863, en el huerto del monasterio, hizo experimentos con unas 28.000 plantas, la mayoría de guisantes. Cruzaba plantas con características distintas, como el color o la forma de las semillas, y contaba con paciencia cómo aparecían esos rasgos en las generaciones siguientes.\n\nAsí descubrió que los rasgos se heredan siguiendo reglas matemáticas: hoy se conocen como leyes de Mendel y son la base de la genética. Presentó su trabajo en 1865 y se publicó en 1866, pero la comunidad científica prácticamente lo ignoró.",
+   "deep": "Mendel llegó a ser abad del monasterio, y las tareas administrativas acabaron casi por completo con su trabajo científico. Murió sin ver reconocida su aportación. En 1900, varios científicos, entre ellos Hugo de Vries y Carl Correns, llegaron por su cuenta a resultados similares y rescataron su trabajo. Hubo después una polémica: en 1936, el estadístico Ronald Fisher sostuvo que los datos de Mendel eran «demasiado buenos para ser verdad». Investigadores posteriores rechazaron la acusación de fraude, aunque el debate sobre cómo obtuvo resultados tan exactos sigue abierto. Lo que nadie discute es que aquel fraile, con guisantes y paciencia, fundó una ciencia.",
+   "sources": [
+    {
+     "t": "Wikipedia — Gregor Mendel",
+     "org": "Wikipedia en inglés",
+     "title": "Gregor Mendel",
+     "u": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-leeuwenhoek",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Biología",
+   "title": "El primer ser humano que vio bacterias era un comerciante de telas sin estudios científicos",
+   "desc": "Antonie van Leeuwenhoek fabricó sus propios microscopios en Delft. En 1676 describió los «animálculos», los microbios.",
+   "body": "Antonie van Leeuwenhoek nació en 1632 en Delft, en los Países Bajos, y desde 1654 tuvo su propia tienda de telas. No tenía formación científica ni sabía latín, el idioma de la ciencia de su época. Pero tenía una enorme curiosidad y una gran habilidad manual: fabricó más de 500 lentes y al menos 25 microscopios de una sola lente, de los que se conservan nueve, capaces de aumentar hasta 275 veces.\n\nCon ellos observó un mundo que nadie había visto. Mirando gotas de agua y otras muestras descubrió seres diminutos que llamó, en neerlandés, algo así como «animalitos»; en las traducciones se les llamó «animálculos». Sus primeras observaciones de organismos unicelulares, enviadas por carta a la Royal Society de Londres, están fechadas el 9 de octubre de 1676.",
+   "deep": "Siguió haciendo descubrimientos: describió los espermatozoides en 1677 y las bacterias en 1683, además de los glóbulos rojos y la estructura de las fibras musculares. Sus cartas se publicaron en la revista de la Royal Society, que lo eligió miembro en febrero de 1680, aunque él nunca asistió a una reunión. Hoy se le conoce como el padre de la microbiología. Su historia demuestra que la ciencia no siempre necesita títulos: un comerciante con buenas lentes, paciencia y curiosidad abrió la puerta a la biología de lo invisible, que siglos después permitiría entender las infecciones.",
+   "sources": [
+    {
+     "t": "Wikipedia — Antonie van Leeuwenhoek",
+     "org": "Wikipedia en inglés",
+     "title": "Antonie van Leeuwenhoek",
+     "u": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-oveja-dolly",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Biología",
+   "title": "La oveja Dolly debe su nombre a una cantante de country",
+   "desc": "Nacida en 1996 en Escocia, fue el primer mamífero clonado a partir de una célula adulta. Hicieron falta 277 intentos.",
+   "body": "Dolly nació el 5 de julio de 1996 en el Instituto Roslin, en Escocia, y se convirtió en el primer mamífero clonado a partir de una célula de un animal adulto. La célula procedía de una glándula mamaria de otra oveja. Por eso los científicos le pusieron el nombre de la cantante estadounidense Dolly Parton, en una broma sobre el origen de la célula.\n\nConseguirlo no fue fácil: de 277 intentos de clonación, Dolly fue el único cordero que llegó a la edad adulta. Su existencia se anunció al mundo el 22 de febrero de 1997 y provocó un intenso debate sobre los límites de la ciencia y la posibilidad de clonar seres humanos.",
+   "deep": "Dolly tuvo una vida bastante normal para una oveja: tuvo seis corderos, entre ellos mellizos y trillizos. Fue sacrificada el 14 de febrero de 2003, con seis años, porque sufría una enfermedad pulmonar progresiva y una artritis grave. Su enfermedad pulmonar era un tipo de cáncer común en las ovejas, y los científicos del Instituto Roslin no la relacionaron con el hecho de haber sido clonada. Su cuerpo fue disecado y hoy se exhibe en el Museo Nacional de Escocia, en Edimburgo. Desde entonces se han clonado muchos otros animales, pero Dolly sigue siendo el símbolo de la clonación.",
+   "sources": [
+    {
+     "t": "Wikipedia — Dolly (sheep)",
+     "org": "Wikipedia en inglés",
+     "title": "Dolly (sheep)",
+     "u": "https://en.wikipedia.org/wiki/Dolly_(sheep)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-genoma-humano",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Biología",
+   "title": "El genoma humano se «terminó» en 2003, pero no estuvo completo hasta 2022",
+   "desc": "El Proyecto Genoma Humano leyó alrededor del 92 % de nuestro ADN. Las partes más difíciles se completaron casi veinte años después.",
+   "body": "El Proyecto Genoma Humano fue uno de los mayores esfuerzos científicos de la historia: leer el orden de las letras químicas de nuestro ADN. Empezó oficialmente en 1990 y se declaró completado el 14 de abril de 2003, dos años antes de lo previsto, con un coste de unos 2.700 millones de dólares, algo menos de lo presupuestado.\n\nHubo además una carrera: en 1998, una empresa privada, Celera Genomics, lanzó su propio proyecto, más rápido y barato, con unos 300 millones de dólares. Esa competencia empujó al proyecto público a publicar sus datos rápidamente y de forma gratuita.",
+   "deep": "Pero aquel genoma «terminado» de 2003 cubría alrededor del 92 % del total: faltaban las regiones más repetitivas y difíciles de leer. El primer genoma humano realmente completo, de extremo a extremo, se publicó en enero de 2022, y el cromosoma Y se completó en agosto de 2023. Hoy sabemos que el genoma humano tiene unos 3.100 millones de pares de bases y entre 19.000 y 20.000 genes que fabrican proteínas, muchos menos de los que se calculaban antes del proyecto. Esa cifra sorprendió a los científicos: los seres humanos no tenemos muchos más genes que otros animales mucho más sencillos. La complejidad depende más de cómo se regulan los genes que de su número.",
+   "sources": [
+    {
+     "t": "Wikipedia — Human Genome Project",
+     "org": "Wikipedia en inglés",
+     "title": "Human Genome Project",
+     "u": "https://en.wikipedia.org/wiki/Human_Genome_Project",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-escala-richter",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Fenómenos naturales",
+   "verdict": "matizado",
+   "title": "«Los terremotos se miden en la escala de Richter»",
+   "desc": "Ya casi no. Desde 1979, los sismólogos usan la escala de magnitud de momento, que mide mejor los grandes terremotos. La prensa sigue diciendo «Richter».",
+   "body": "Cada vez que hay un terremoto, muchas noticias dicen que tuvo «7 grados en la escala de Richter». Pero esa escala, creada en 1935 por el sismólogo Charles Richter, tiene un problema: se diseñó para terremotos moderados y relativamente cercanos, y subestima los grandes sismos. A partir de cierto tamaño, la escala «se satura» y deja de reflejar la diferencia entre un terremoto muy fuerte y uno enorme.\n\nPor eso, en 1979, los sismólogos Thomas Hanks y Hiroo Kanamori definieron la escala de magnitud de momento, que se basa en la energía total liberada por la ruptura de la falla y no se satura. Hoy es la escala que usan los servicios sismológicos para los terremotos importantes.",
+   "deep": "El uso de la expresión «escala de Richter» en los medios es, en realidad, un anacronismo: casi siempre se refieren a la magnitud de momento. Ambas escalas son logarítmicas, lo que significa algo muy importante: cada punto más en la magnitud equivale a unas 32 veces más energía liberada. Así, un terremoto de magnitud 8 libera unas 32 veces más energía que uno de magnitud 7 y unas mil veces más que uno de magnitud 6. El terremoto más potente registrado con instrumentos fue el de Valdivia, en Chile, en 1960, con una magnitud estimada de alrededor de 9,5. Conviene recordar también que la magnitud mide la energía del sismo, mientras que los daños dependen de la distancia, la profundidad y la calidad de las construcciones.",
+   "sources": [
+    {
+     "t": "Wikipedia — Moment magnitude scale",
+     "org": "Wikipedia en inglés",
+     "title": "Moment magnitude scale",
+     "u": "https://en.wikipedia.org/wiki/Moment_magnitude_scale",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-rutherford-nucleo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Física",
+   "title": "Disparando partículas contra una lámina de oro se descubrió que el átomo es casi todo vacío",
+   "desc": "Entre 1908 y 1910, algunas partículas rebotaron contra el oro. En 1911, Ernest Rutherford propuso que el átomo tiene un núcleo diminuto.",
+   "body": "A comienzos del siglo XX, el modelo más aceptado del átomo era el de J. J. Thomson, conocido como «budín de pasas»: una esfera de carga positiva repartida, con los electrones incrustados como pasas. Para ponerlo a prueba, Hans Geiger y Ernest Marsden, que trabajaban en el laboratorio de Ernest Rutherford, dispararon partículas alfa contra láminas muy finas de oro.\n\nSi el modelo de Thomson era correcto, las partículas debían atravesar el oro casi sin desviarse. Y la mayoría lo hacía. Pero, para sorpresa de todos, unas pocas se desviaban mucho e incluso rebotaban hacia atrás. Era como si chocaran contra algo muy pequeño y muy denso.",
+   "deep": "En un artículo de mayo de 1911, Rutherford propuso la explicación: el átomo tiene un núcleo central diminuto, con carga positiva, que concentra casi toda su masa, y alrededor hay sobre todo espacio vacío por el que se mueven los electrones. Por eso la mayoría de las partículas pasaban sin problema, y solo las pocas que se acercaban al núcleo rebotaban. Este modelo nuclear reemplazó al del «budín de pasas», y poco después Niels Bohr lo perfeccionó. La conclusión es sorprendente: la materia sólida que tocamos cada día, incluida nuestra mano, está hecha de átomos que son, en su inmensa mayor parte, espacio vacío.",
+   "sources": [
+    {
+     "t": "Wikipedia — Rutherford model",
+     "org": "Wikipedia en inglés",
+     "title": "Rutherford model",
+     "u": "https://en.wikipedia.org/wiki/Rutherford_model",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-haber-bosch",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Química",
+   "title": "Casi la mitad del nitrógeno de tu cuerpo pasó por una fábrica química",
+   "desc": "El proceso Haber-Bosch convierte el nitrógeno del aire en amoníaco para fertilizantes. Se considera uno de los inventos que más cambiaron el siglo XX.",
+   "body": "Las plantas necesitan nitrógeno para crecer, y aunque el aire está lleno de él, la mayoría no puede aprovecharlo directamente. Durante siglos, los agricultores dependieron del estiércol y de depósitos naturales para abonar sus campos. En 1909, el químico alemán Fritz Haber y su ayudante Robert Le Rossignol lograron en el laboratorio fabricar amoníaco a partir del nitrógeno del aire, combinándolo con hidrógeno sobre un catalizador de hierro.\n\nLa empresa BASF encargó a Carl Bosch llevar el proceso a escala industrial. Lo consiguió, y en 1913 empezó la producción industrial de amoníaco en la planta de Oppau, en Alemania. Ambos recibieron el Premio Nobel de Química: Haber en 1918 y Bosch en 1931.",
+   "deep": "El amoníaco es la base de los fertilizantes nitrogenados, que permitieron multiplicar las cosechas. Por eso se ha llamado a este proceso el «detonador de la explosión demográfica». Según se estima, casi la mitad del nitrógeno de los tejidos humanos procede de él: comemos alimentos cultivados con esos fertilizantes. Pero tiene un coste: la producción de amoníaco consume entre el 1 y el 2 % de la energía del mundo y genera alrededor del 3 % de las emisiones mundiales de carbono. Y tuvo una cara oscura: durante la Primera Guerra Mundial, el mismo proceso suministró materias primas para fabricar explosivos. Un invento puede alimentar al mundo y, a la vez, servir para la guerra.",
+   "sources": [
+    {
+     "t": "Wikipedia — Haber process",
+     "org": "Wikipedia en inglés",
+     "title": "Haber process",
+     "u": "https://en.wikipedia.org/wiki/Haber_process",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-fosforo-orina",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Química",
+   "title": "El fósforo se descubrió hirviendo orina para buscar la piedra filosofal",
+   "desc": "En 1669, el alquimista Hennig Brand obtuvo una sustancia que brillaba en la oscuridad. Su nombre significa «portador de luz».",
+   "body": "En 1669, en Hamburgo, el alquimista alemán Hennig Brand buscaba la piedra filosofal, la sustancia legendaria que supuestamente convertía los metales en oro. Su materia prima era poco glamurosa: orina. Dejaba que se pudriera, la hervía hasta formar una pasta, la calentaba a altas temperaturas y hacía pasar los vapores por agua.\n\nNo encontró oro, pero obtuvo una sustancia blanca y cerosa que brillaba en la oscuridad y ardía con intensidad. La llamó en latín «phosphorus mirabilis», algo así como «milagroso portador de luz». El nombre viene del griego «Phosphoros», portador de luz, que era también el nombre del lucero del alba.",
+   "deep": "El fósforo fue el primer elemento descubierto en el sentido moderno: no se conocía desde la Antigüedad, como el oro o el hierro, sino que alguien lo encontró en un momento concreto de la historia. Funcionó porque la orina contiene fosfatos disueltos, compuestos de fósforo que el cuerpo elimina. Hoy sabemos que el fósforo es esencial para la vida: forma parte del ADN, de los huesos y de la molécula que almacena energía en las células. Su brillo en la oscuridad, que tanto asombró a Brand, se debe a que reacciona lentamente con el oxígeno del aire. La búsqueda de un tesoro imposible terminó dando a la química un elemento real.",
+   "sources": [
+    {
+     "t": "Wikipedia — Phosphorus",
+     "org": "Wikipedia en inglés",
+     "title": "Phosphorus",
+     "u": "https://en.wikipedia.org/wiki/Phosphorus",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-positron",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Física",
+   "title": "La antimateria existe y los hospitales la usan para hacer diagnósticos",
+   "desc": "Paul Dirac predijo el «antielectrón» y Carl Anderson lo descubrió en 1932. Hoy los escáneres PET funcionan con positrones.",
+   "body": "En 1928, el físico británico Paul Dirac desarrolló una ecuación para describir el electrón que tenía una consecuencia extraña: implicaba la existencia de una partícula gemela con carga positiva. En 1931 la describió como un «antielectrón». Sonaba a ciencia ficción, pero era una predicción concreta.\n\nEl 2 de agosto de 1932, el físico estadounidense Carl Anderson detectó esa partícula al estudiar los rayos cósmicos con una cámara de niebla, un aparato que deja ver el rastro de las partículas. La llamó positrón. Fue la primera partícula de antimateria descubierta, y en 1936 Anderson recibió el Premio Nobel de Física.",
+   "deep": "Cuando un positrón se encuentra con un electrón, ambos se destruyen y su masa se convierte en energía, normalmente en forma de rayos gamma. Lejos de ser solo una curiosidad, este fenómeno se usa a diario en medicina. La tomografía por emisión de positrones, conocida como PET, introduce en el cuerpo un trazador que emite positrones. Al aniquilarse con los electrones del cuerpo, producen rayos gamma que el escáner detecta, y con ellos construye imágenes en tres dimensiones de la actividad del organismo. Se usa, por ejemplo, para estudiar tumores o el funcionamiento del cerebro. Así, la antimateria, predicha con una ecuación, terminó ayudando a diagnosticar enfermedades.",
+   "sources": [
+    {
+     "t": "Wikipedia — Positron",
+     "org": "Wikipedia en inglés",
+     "title": "Positron",
+     "u": "https://en.wikipedia.org/wiki/Positron",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-neutrinos",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Física",
+   "title": "Miles de millones de partículas del Sol atraviesan tu cuerpo cada segundo",
+   "desc": "Los neutrinos casi no interactúan con la materia. Se propusieron en 1930 y se detectaron por primera vez en 1956.",
+   "body": "En este momento, unos 65.000 millones de neutrinos procedentes del Sol atraviesan cada centímetro cuadrado de tu piel cada segundo, en el lado de la Tierra que mira al Sol. No los notas porque los neutrinos casi nunca interactúan con la materia: normalmente atraviesan objetos, personas e incluso el planeta entero sin dejar rastro.\n\nEl físico Wolfgang Pauli propuso su existencia en 1930 para resolver un problema: en cierto tipo de desintegración radiactiva parecía «desaparecer» energía, y Pauli sugirió que se la llevaba una partícula invisible. El nombre «neutrino», que en italiano significa algo así como «neutroncito», lo popularizó el físico Enrico Fermi en 1932.",
+   "deep": "Detectar una partícula tan escurridiza costó más de dos décadas. En 1956, Clyde Cowan y Frederick Reines lo lograron usando los antineutrinos que producía un reactor nuclear. Durante mucho tiempo se pensó que los neutrinos no tenían masa, pero los experimentos demostraron que cambian de un tipo a otro mientras viajan, lo que solo es posible si tienen algo de masa. Por ese descubrimiento, Takaaki Kajita y Arthur McDonald recibieron el Premio Nobel de Física en 2015. Para detectarlos hoy se construyen enormes detectores, a menudo bajo tierra o bajo el hielo, porque solo así se captan las pocas interacciones que llegan a producirse.",
+   "sources": [
+    {
+     "t": "Wikipedia — Neutrino",
+     "org": "Wikipedia en inglés",
+     "title": "Neutrino",
+     "u": "https://en.wikipedia.org/wiki/Neutrino",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-thomson-electron",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Física",
+   "title": "El padre ganó el Nobel por demostrar que el electrón es una partícula y el hijo, por demostrar que es una onda",
+   "desc": "J. J. Thomson descubrió el electrón en 1897. Su hijo George demostró su naturaleza ondulatoria y también ganó el Nobel.",
+   "body": "En 1897, el físico británico J. J. Thomson demostró que los rayos catódicos, un tipo de radiación que se producía en tubos de vacío, estaban formados por partículas diminutas con carga negativa. Las llamó «corpúsculos»; hoy las conocemos como electrones. Fueron las primeras partículas subatómicas descubiertas, y demostraron que el átomo no era indivisible. Thomson recibió el Premio Nobel de Física en 1906.\n\nTreinta años después llegó un giro curioso. Su hijo, George Paget Thomson, compartió el Premio Nobel de Física de 1937 por demostrar que los electrones se difractan al atravesar cristales, como lo hacen las ondas. Es decir, el padre fue premiado por mostrar que el electrón es una partícula, y el hijo, por mostrar que también se comporta como una onda.",
+   "deep": "Ambos tenían razón. Es una de las ideas centrales de la física cuántica: las partículas como el electrón tienen una doble naturaleza y pueden comportarse como partículas o como ondas, según el experimento. J. J. Thomson fue además un maestro extraordinario: siete de sus alumnos ganaron el Premio Nobel, entre ellos Ernest Rutherford, que descubrió el núcleo atómico, y Lawrence Bragg. Thomson también propuso un modelo del átomo, el llamado «budín de pasas», que su propio alumno Rutherford terminaría reemplazando. En la ciencia, superar al maestro es la mejor forma de honrarlo.",
+   "sources": [
+    {
+     "t": "Wikipedia — J. J. Thomson",
+     "org": "Wikipedia en inglés",
+     "title": "J. J. Thomson",
+     "u": "https://en.wikipedia.org/wiki/J._J._Thomson",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-priestley-soda",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Química",
+   "title": "El agua con gas la inventó el mismo científico que aisló el oxígeno",
+   "desc": "Joseph Priestley creó el agua carbonatada en 1767 junto a una cervecería. En 1774 aisló el oxígeno, aunque otro químico lo había hecho antes.",
+   "body": "El químico inglés Joseph Priestley vivía en Leeds junto a una cervecería. Durante la fermentación de la cerveza se desprende dióxido de carbono, y Priestley aprovechó ese suministro constante de gas para experimentar. En 1767 logró disolverlo en agua y creó así el agua carbonatada, el agua con gas, antecesora de todos los refrescos.\n\nSiete años después, en 1774, hizo un descubrimiento aún más importante: al calentar óxido de mercurio con luz solar concentrada obtuvo un gas nuevo, que llamó «aire desflogistizado». Era el oxígeno. Lo probó con ratones, que sobrevivieron más tiempo de lo esperado, y luego lo respiró él mismo.",
+   "deep": "Sin embargo, el químico sueco Carl Wilhelm Scheele había aislado el oxígeno antes, aunque publicó su trabajo después que Priestley. Y fue el francés Antoine Lavoisier quien le dio el nombre de oxígeno y explicó su papel en la combustión. Priestley era también un pensador religioso y político, simpatizante de las revoluciones de Estados Unidos y de Francia. En 1791, una multitud quemó su casa de Birmingham y destruyó su laboratorio en los llamados disturbios de Priestley. Huyó a Londres y en 1794 emigró a Estados Unidos, donde se instaló en Pensilvania. Cada vez que abres una bebida con gas, estás disfrutando de un experimento del siglo XVIII.",
+   "sources": [
+    {
+     "t": "Wikipedia — Joseph Priestley",
+     "org": "Wikipedia en inglés",
+     "title": "Joseph Priestley",
+     "u": "https://en.wikipedia.org/wiki/Joseph_Priestley",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-condensado-bose-einstein",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Física",
+   "title": "Existe un «quinto estado de la materia» que solo aparece a temperaturas casi imposibles",
+   "desc": "El condensado de Bose-Einstein se predijo en los años veinte y se logró en 1995, enfriando átomos a 170 milmillonésimas de grado sobre el cero absoluto.",
+   "body": "Solemos hablar de sólidos, líquidos, gases y, a veces, plasma. Pero hay un estado de la materia mucho más extraño: el condensado de Bose-Einstein. Lo predijo Albert Einstein en 1924 y 1925, a partir de los trabajos del físico indio Satyendra Nath Bose. En ese estado, a temperaturas extremadamente bajas, muchos átomos se comportan como si fueran uno solo.\n\nDurante 70 años fue solo una predicción, porque alcanzar esas temperaturas parecía imposible. El 5 de junio de 1995, Eric Cornell y Carl Wieman, en Colorado, Estados Unidos, lo consiguieron con átomos de rubidio enfriados a 170 nanokelvin, es decir, 170 milmillonésimas de grado por encima del cero absoluto. Poco después, Wolfgang Ketterle lo logró con átomos de sodio en el MIT.",
+   "deep": "Los tres compartieron el Premio Nobel de Física en 2001. Por sus propiedades tan particulares, al condensado de Bose-Einstein se le ha llamado a veces el «quinto estado de la materia». En él, los efectos de la física cuántica, que normalmente solo se ven a escala atómica, se vuelven visibles a una escala mucho mayor. En junio de 2020, el Laboratorio de Átomos Fríos de la Estación Espacial Internacional creó un condensado de rubidio en órbita y pudo observarlo durante más de un segundo, algo más difícil en la Tierra por la gravedad. Estos experimentos ayudan a estudiar la física cuántica y podrían servir para sensores extremadamente precisos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Bose–Einstein condensate",
+     "org": "Wikipedia en inglés",
+     "title": "Bose–Einstein condensate",
+     "u": "https://en.wikipedia.org/wiki/Bose%E2%80%93Einstein_condensate",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-kevlar",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Materiales",
+   "title": "La fibra de los chalecos antibalas casi termina en la basura",
+   "desc": "Stephanie Kwolek creó el kevlar en 1965 con una solución turbia que parecía un fracaso. Es cinco veces más resistente que el acero a igual peso.",
+   "body": "En 1965, la química estadounidense Stephanie Kwolek trabajaba en la empresa DuPont buscando una fibra ligera y resistente para fabricar neumáticos. En uno de sus experimentos obtuvo una solución de polímero turbia y poco espesa, muy distinta de lo que se esperaba. Parecía un fracaso, y estuvo a punto de descartarse.\n\nPero se decidió probarla. El técnico Charles Smullen la hiló y comprobó que la fibra resultante no se rompía, a diferencia del nailon. Así nació el kevlar. Su relación entre resistencia y peso es unas cinco veces mayor que la del acero: a igual peso, aguanta mucho más.",
+   "deep": "El kevlar moderno se presentó hacia 1971, y su primer uso comercial fue en neumáticos de carreras a comienzos de esa década, en sustitución del acero. Pero su aplicación más conocida llegó después: los chalecos antibalas. Hoy también se usa en neumáticos de bicicleta, velas de barcos de competición, parches de tambores y cuerdas de amarre, entre muchos otros productos. La historia del kevlar es otro ejemplo de un descubrimiento que casi se pierde porque no se parecía a lo que se buscaba. En la ciencia, un resultado inesperado no siempre es un error: a veces es la pista de algo nuevo. Ese material, que casi acaba en la basura, ha salvado muchas vidas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Kevlar",
+     "org": "Wikipedia en inglés",
+     "title": "Kevlar",
+     "u": "https://en.wikipedia.org/wiki/Kevlar",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-alfred-nobel",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Historia de la ciencia",
+   "title": "Los premios Nobel los financió el inventor de la dinamita",
+   "desc": "Alfred Nobel patentó la dinamita en 1867 y dejó casi toda su fortuna para crear los premios. Una historia famosa sobre su motivo podría ser un mito.",
+   "body": "Alfred Nobel fue un químico, ingeniero e inventor sueco que registró 355 patentes a lo largo de su vida. Su invento más famoso fue la dinamita, que patentó en 1867: una mezcla de nitroglicerina con un material absorbente que la hacía mucho más segura de manipular. La nitroglicerina era tan peligrosa que en 1864 una explosión en una fábrica de Estocolmo mató a cinco personas, entre ellas su hermano menor, Emil.\n\nLa dinamita y otros explosivos lo hicieron muy rico. El 27 de noviembre de 1895, en París, firmó un testamento sorprendente: dejó alrededor del 94 % de su fortuna, unos 31 millones de coronas suecas de la época, para crear cinco premios que reconocieran a quienes hubieran aportado el mayor beneficio a la humanidad.",
+   "deep": "Los primeros premios Nobel se entregaron en 1901. Sobre su motivación se cuenta una historia famosa: en 1888, cuando murió su hermano Ludvig, algunos periódicos habrían publicado por error la necrológica de Alfred, y uno lo habría llamado «el mercader de la muerte». Según el relato, eso lo llevó a querer cambiar su legado. Pero los historiadores dudan de que esa necrológica existiera realmente, así que conviene tomar la anécdota con cautela. Lo que sí es seguro es el resultado: hoy los premios de física, química, medicina, literatura y paz llevan el nombre del hombre que hizo su fortuna con los explosivos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Alfred Nobel",
+     "org": "Wikipedia en inglés",
+     "title": "Alfred Nobel",
+     "u": "https://en.wikipedia.org/wiki/Alfred_Nobel",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
   }
  ],
  "questions": [
@@ -43851,6 +45704,806 @@ window.SQ_CONTENT = {
    ],
    "a": 0,
    "exp": "Era un agente doble serbio; coincidió con Ian Fleming en el casino de Estoril en 1941."
+  },
+  {
+   "id": "q633",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-pasteurizacion",
+   "q": "¿Para qué bebida desarrolló Pasteur originalmente la pasteurización?",
+   "o": [
+    "Para el vino y la cerveza",
+    "Para la leche",
+    "Para el agua potable",
+    "Para el jugo de naranja"
+   ],
+   "a": 0,
+   "exp": "En 1864 buscaba evitar que el vino se agriara; la leche llegó después."
+  },
+  {
+   "id": "q634",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-lavoisier",
+   "q": "¿Qué ley ayudó a establecer Antoine Lavoisier?",
+   "o": [
+    "La conservación de la masa",
+    "La gravitación universal",
+    "La relatividad",
+    "La evolución"
+   ],
+   "a": 0,
+   "exp": "En una reacción química, la masa total se mantiene igual."
+  },
+  {
+   "id": "q635",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-kilogramo-2019",
+   "q": "¿Con qué se define el kilogramo desde 2019?",
+   "o": [
+    "Con la constante de Planck",
+    "Con un cilindro de metal",
+    "Con un litro de agua",
+    "Con la velocidad del sonido"
+   ],
+   "a": 0,
+   "exp": "Antes dependía de un objeto guardado en Francia; ahora, de una constante de la naturaleza."
+  },
+  {
+   "id": "q636",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-einstein-1905",
+   "q": "¿Por qué trabajo recibió Einstein el Premio Nobel?",
+   "o": [
+    "Por el efecto fotoeléctrico",
+    "Por la relatividad",
+    "Por la bomba atómica",
+    "Por los agujeros negros"
+   ],
+   "a": 0,
+   "exp": "El Nobel de 1921 premió su explicación del efecto fotoeléctrico, publicada en 1905."
+  },
+  {
+   "id": "q637",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-galileo-pisa",
+   "q": "¿Qué dejó caer el astronauta David Scott en la Luna en 1971?",
+   "o": [
+    "Un martillo y una pluma",
+    "Dos bolas de plomo",
+    "Una manzana",
+    "Una bandera"
+   ],
+   "a": 0,
+   "exp": "Llegaron al suelo a la vez porque en la Luna casi no hay aire."
+  },
+  {
+   "id": "q638",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-arquimedes-eureka",
+   "q": "¿Quién contó por primera vez la historia de Arquímedes en la bañera?",
+   "o": [
+    "Vitruvio, unos 200 años después",
+    "El propio Arquímedes",
+    "Aristóteles",
+    "Galileo"
+   ],
+   "a": 0,
+   "exp": "No hay registros de la época de Arquímedes; por eso se considera una leyenda."
+  },
+  {
+   "id": "q639",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-tycho-nariz",
+   "q": "¿De qué material resultó ser la nariz postiza de Tycho Brahe?",
+   "o": [
+    "De latón",
+    "De oro",
+    "De madera",
+    "De cera"
+   ],
+   "a": 0,
+   "exp": "Se creyó durante siglos que era de oro y plata; un análisis de 2012 encontró latón."
+  },
+  {
+   "id": "q640",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-agua-pesada",
+   "q": "¿Qué le pasa a un cubito de hielo de agua pesada en un vaso de agua normal?",
+   "o": [
+    "Se hunde",
+    "Flota",
+    "Explota",
+    "Se vuelve azul"
+   ],
+   "a": 0,
+   "exp": "El agua pesada es aproximadamente un 10,6 % más densa que el agua normal."
+  },
+  {
+   "id": "q641",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-grafeno",
+   "q": "¿Con qué herramienta sencilla se aisló por primera vez el grafeno en 2004?",
+   "o": [
+    "Con cinta adhesiva",
+    "Con un láser gigante",
+    "Con un microscopio de luz",
+    "Con un imán"
+   ],
+   "a": 0,
+   "exp": "Andre Geim y Konstantin Novoselov despegaron capas de grafito; ganaron el Nobel en 2010."
+  },
+  {
+   "id": "q642",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-velcro",
+   "q": "¿Qué inspiró la invención del velcro?",
+   "o": [
+    "Unos frutos con ganchitos pegados a la ropa y a un perro",
+    "Las patas de una araña",
+    "Las escamas de un pez",
+    "Las alas de un murciélago"
+   ],
+   "a": 0,
+   "exp": "George de Mestral los observó al microscopio en 1941."
+  },
+  {
+   "id": "q643",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-microondas",
+   "q": "¿Qué notó Percy Spencer que lo llevó a inventar el horno microondas?",
+   "o": [
+    "Que una barra de dulce se derretía cerca de un radar",
+    "Que el agua hervía sola",
+    "Que una bombilla se encendía",
+    "Que su reloj se detenía"
+   ],
+   "a": 0,
+   "exp": "El primer horno comercial, de 1947, pesaba unos 340 kilos."
+  },
+  {
+   "id": "q644",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-aerogel",
+   "q": "¿Para qué usó la NASA el aerogel en la sonda Stardust?",
+   "o": [
+    "Para atrapar polvo de un cometa",
+    "Como combustible",
+    "Para fabricar los paneles solares",
+    "Como pintura"
+   ],
+   "a": 0,
+   "exp": "El aerogel frena las partículas poco a poco sin destruirlas."
+  },
+  {
+   "id": "q645",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-superconductividad",
+   "q": "¿En qué material se descubrió la superconductividad en 1911?",
+   "o": [
+    "En el mercurio",
+    "En el oro",
+    "En el cobre",
+    "En el grafeno"
+   ],
+   "a": 0,
+   "exp": "Heike Kamerlingh Onnes lo enfrió a unos −269 °C y su resistencia desapareció."
+  },
+  {
+   "id": "q646",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-fusion-nif",
+   "q": "¿Cuántos láseres usa el National Ignition Facility para provocar la fusión?",
+   "o": [
+    "192",
+    "2",
+    "12",
+    "1.000"
+   ],
+   "a": 0,
+   "exp": "En 2022 logró por primera vez más energía de fusión que la que entregaron los láseres al combustible."
+  },
+  {
+   "id": "q647",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-boson-higgs",
+   "q": "¿Dónde se detectó el bosón de Higgs en 2012?",
+   "o": [
+    "En el CERN, cerca de Ginebra",
+    "En la NASA",
+    "En la Estación Espacial",
+    "En Japón"
+   ],
+   "a": 0,
+   "exp": "Lo anunciaron los experimentos ATLAS y CMS del Gran Colisionador de Hadrones."
+  },
+  {
+   "id": "q648",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-ondas-gravitacionales",
+   "q": "¿Qué produjo las primeras ondas gravitacionales detectadas en 2015?",
+   "o": [
+    "La fusión de dos agujeros negros",
+    "Una explosión solar",
+    "Un terremoto",
+    "Un cometa"
+   ],
+   "a": 0,
+   "exp": "Einstein las había predicho en 1916; las captó el observatorio LIGO."
+  },
+  {
+   "id": "q649",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-reloj-atomico",
+   "q": "¿Qué átomo se usa para definir el segundo?",
+   "o": [
+    "El cesio-133",
+    "El hidrógeno",
+    "El oro",
+    "El carbono-14"
+   ],
+   "a": 0,
+   "exp": "Un segundo equivale a 9.192.631.770 ciclos de una transición de ese átomo."
+  },
+  {
+   "id": "q650",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-metro-meridiano",
+   "q": "¿Cómo se definió originalmente el metro en 1790?",
+   "o": [
+    "Como la diezmillonésima parte de la distancia del polo al ecuador",
+    "Como el largo del pie de un rey",
+    "Como un paso humano",
+    "Como la altura de la torre Eiffel"
+   ],
+   "a": 0,
+   "exp": "Delambre y Méchain midieron el meridiano entre Dunkerque y Barcelona."
+  },
+  {
+   "id": "q651",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-oro-estrellas-neutrones",
+   "q": "¿Qué tipo de choque cósmico observado en 2017 produjo grandes cantidades de oro?",
+   "o": [
+    "El de dos estrellas de neutrones",
+    "El de dos planetas",
+    "El de un cometa con el Sol",
+    "El de dos lunas"
+   ],
+   "a": 0,
+   "exp": "Se estima que produjo unas 10 masas terrestres de oro y platino."
+  },
+  {
+   "id": "q652",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-becquerel",
+   "q": "¿Qué material usaba Becquerel cuando descubrió la radiactividad?",
+   "o": [
+    "Sales de uranio",
+    "Oro",
+    "Sal de mesa",
+    "Carbón"
+   ],
+   "a": 0,
+   "exp": "Las guardó con placas fotográficas en un cajón por el mal tiempo, y las placas quedaron marcadas."
+  },
+  {
+   "id": "q653",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-escala-scoville",
+   "q": "¿Qué sustancia da el picor a los chiles?",
+   "o": [
+    "La capsaicina",
+    "La cafeína",
+    "La sal",
+    "El azúcar"
+   ],
+   "a": 0,
+   "exp": "La capsaicina pura alcanza 16 millones de unidades Scoville."
+  },
+  {
+   "id": "q654",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-sal-yodada",
+   "q": "¿Qué glándula necesita el yodo para funcionar bien?",
+   "o": [
+    "La tiroides",
+    "El páncreas",
+    "El hígado",
+    "Las amígdalas"
+   ],
+   "a": 0,
+   "exp": "La falta de yodo puede causar bocio y problemas de desarrollo."
+  },
+  {
+   "id": "q655",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-reaccion-maillard",
+   "q": "¿Qué hace falta, además de azúcares, para la reacción de Maillard?",
+   "o": [
+    "Aminoácidos",
+    "Sal",
+    "Agua fría",
+    "Vinagre"
+   ],
+   "a": 0,
+   "exp": "La caramelización, en cambio, solo necesita azúcares."
+  },
+  {
+   "id": "q656",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-curva-keeling",
+   "q": "¿Dónde se mide el CO₂ del aire desde 1958 en la famosa curva de Keeling?",
+   "o": [
+    "En Mauna Loa, Hawái",
+    "En la Antártida",
+    "En París",
+    "En el Everest"
+   ],
+   "a": 0,
+   "exp": "La curva muestra una subida constante y un patrón anual por el crecimiento de las plantas."
+  },
+  {
+   "id": "q657",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-eunice-foote",
+   "q": "¿Qué demostró Eunice Foote en 1856?",
+   "o": [
+    "Que el CO₂ retiene más el calor del sol",
+    "Que la Tierra es redonda",
+    "Que existe el oxígeno",
+    "Que la luz es una onda"
+   ],
+   "a": 0,
+   "exp": "Se adelantó tres años al trabajo de John Tyndall, pero quedó olvidada durante más de un siglo."
+  },
+  {
+   "id": "q658",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-lise-meitner",
+   "q": "¿Qué elemento químico lleva el nombre de Lise Meitner?",
+   "o": [
+    "El meitnerio",
+    "El curio",
+    "El einstenio",
+    "El nobelio"
+   ],
+   "a": 0,
+   "exp": "Es el elemento 109; Meitner explicó la fisión nuclear junto a su sobrino Otto Frisch."
+  },
+  {
+   "id": "q659",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-chien-shiung-wu",
+   "q": "¿Qué premio fue la primera en recibir Chien-Shiung Wu en 1978?",
+   "o": [
+    "El Premio Wolf de Física",
+    "El Nobel de Física",
+    "El Nobel de la Paz",
+    "El Óscar"
+   ],
+   "a": 0,
+   "exp": "El Nobel de 1957 fue para los teóricos Lee y Yang, no para ella."
+  },
+  {
+   "id": "q660",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-mary-anning",
+   "q": "¿Qué encontró Mary Anning cuando tenía unos 12 años?",
+   "o": [
+    "El esqueleto de un ictiosaurio",
+    "Un tesoro pirata",
+    "Un meteorito",
+    "Una momia"
+   ],
+   "a": 0,
+   "exp": "La Sociedad Geológica de Londres no admitía mujeres, pese a sus grandes hallazgos."
+  },
+  {
+   "id": "q661",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-cecilia-payne",
+   "q": "¿Qué descubrió Cecilia Payne sobre las estrellas en 1925?",
+   "o": [
+    "Que están hechas sobre todo de hidrógeno y helio",
+    "Que están hechas de hierro",
+    "Que son planetas lejanos",
+    "Que no tienen temperatura"
+   ],
+   "a": 0,
+   "exp": "Un astrónomo influyente la convenció de suavizar su conclusión, que resultó correcta."
+  },
+  {
+   "id": "q662",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-ytterby",
+   "q": "¿Cuántos elementos químicos llevan el nombre del pueblo sueco de Ytterby?",
+   "o": [
+    "Cuatro",
+    "Uno",
+    "Diez",
+    "Ninguno"
+   ],
+   "a": 0,
+   "exp": "Son el itrio, el iterbio, el terbio y el erbio."
+  },
+  {
+   "id": "q663",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-tecnecio",
+   "q": "¿Qué significa el nombre «tecnecio»?",
+   "o": [
+    "Artificial",
+    "Brillante",
+    "Pesado",
+    "Invisible"
+   ],
+   "a": 0,
+   "exp": "Fue el primer elemento obtenido de forma artificial, en 1937."
+  },
+  {
+   "id": "q664",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-escala-ph",
+   "q": "Si la escala del pH es logarítmica, ¿cuántas veces más ácida es una sustancia de pH 3 que una de pH 4?",
+   "o": [
+    "Diez veces",
+    "Una vez",
+    "Dos veces",
+    "Mil veces"
+   ],
+   "a": 0,
+   "exp": "Cada unidad equivale a un cambio de diez veces en la concentración de iones de hidrógeno."
+  },
+  {
+   "id": "q665",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-celsius-al-reves",
+   "q": "En la escala original de Anders Celsius, ¿a cuántos grados hervía el agua?",
+   "o": [
+    "A 0 grados",
+    "A 100 grados",
+    "A 212 grados",
+    "A 50 grados"
+   ],
+   "a": 0,
+   "exp": "Su escala estaba al revés; la invirtieron otros científicos en 1743 y 1744."
+  },
+  {
+   "id": "q666",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-fahrenheit",
+   "q": "¿A cuántos grados Fahrenheit se congela el agua?",
+   "o": [
+    "32 °F",
+    "0 °F",
+    "100 °F",
+    "212 °F"
+   ],
+   "a": 0,
+   "exp": "El 0 de la escala se fijó con una mezcla de hielo, agua y sal."
+  },
+  {
+   "id": "q667",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-crispr",
+   "q": "¿De dónde procede el sistema CRISPR que se usa para editar genes?",
+   "o": [
+    "De la defensa de las bacterias contra los virus",
+    "Del sistema inmunitario humano",
+    "De las plantas",
+    "De los hongos"
+   ],
+   "a": 0,
+   "exp": "Emmanuelle Charpentier y Jennifer Doudna ganaron el Nobel de Química en 2020."
+  },
+  {
+   "id": "q668",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-mendel-guisantes",
+   "q": "¿Con qué plantas experimentó sobre todo Gregor Mendel?",
+   "o": [
+    "Con guisantes",
+    "Con rosas",
+    "Con trigo",
+    "Con cactus"
+   ],
+   "a": 0,
+   "exp": "Su trabajo sobre la herencia se ignoró hasta 1900."
+  },
+  {
+   "id": "q669",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-leeuwenhoek",
+   "q": "¿A qué se dedicaba Antonie van Leeuwenhoek, el padre de la microbiología?",
+   "o": [
+    "Era comerciante de telas",
+    "Era médico",
+    "Era profesor universitario",
+    "Era astrónomo"
+   ],
+   "a": 0,
+   "exp": "Fabricó sus propios microscopios y vio por primera vez bacterias y otros microbios."
+  },
+  {
+   "id": "q670",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-oveja-dolly",
+   "q": "¿Por qué fue famosa la oveja Dolly?",
+   "o": [
+    "Fue el primer mamífero clonado a partir de una célula adulta",
+    "Fue la oveja más grande del mundo",
+    "Viajó al espacio",
+    "Vivió 50 años"
+   ],
+   "a": 0,
+   "exp": "Nació en 1996 en Escocia; hicieron falta 277 intentos."
+  },
+  {
+   "id": "q671",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-genoma-humano",
+   "q": "¿Cuántos genes que fabrican proteínas tiene aproximadamente el ser humano?",
+   "o": [
+    "Entre 19.000 y 20.000",
+    "Unos 100",
+    "Más de un millón",
+    "Exactamente 46"
+   ],
+   "a": 0,
+   "exp": "Son muchos menos de los que se calculaban antes del Proyecto Genoma Humano."
+  },
+  {
+   "id": "q672",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-escala-richter",
+   "q": "¿Cuánta más energía libera, aproximadamente, un terremoto por cada punto más de magnitud?",
+   "o": [
+    "Unas 32 veces más",
+    "El doble",
+    "Diez veces menos",
+    "Lo mismo"
+   ],
+   "a": 0,
+   "exp": "Por eso un terremoto de magnitud 8 es mucho más potente que uno de 7."
+  },
+  {
+   "id": "q673",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-rutherford-nucleo",
+   "q": "¿Contra qué material dispararon partículas alfa en el experimento que reveló el núcleo atómico?",
+   "o": [
+    "Contra una lámina de oro",
+    "Contra un bloque de hielo",
+    "Contra un espejo",
+    "Contra una placa de plomo gruesa"
+   ],
+   "a": 0,
+   "exp": "Unas pocas partículas rebotaron, lo que llevó a Rutherford a proponer el núcleo en 1911."
+  },
+  {
+   "id": "q674",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-haber-bosch",
+   "q": "¿Qué fabrica el proceso Haber-Bosch a partir del nitrógeno del aire?",
+   "o": [
+    "Amoníaco",
+    "Oxígeno",
+    "Petróleo",
+    "Agua"
+   ],
+   "a": 0,
+   "exp": "El amoníaco es la base de los fertilizantes que multiplicaron las cosechas."
+  },
+  {
+   "id": "q675",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-fosforo-orina",
+   "q": "¿De qué obtuvo Hennig Brand el fósforo en 1669?",
+   "o": [
+    "De la orina",
+    "Del agua de mar",
+    "De las rocas volcánicas",
+    "Del oro"
+   ],
+   "a": 0,
+   "exp": "Buscaba la piedra filosofal y encontró una sustancia que brillaba en la oscuridad."
+  },
+  {
+   "id": "q676",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-positron",
+   "q": "¿Qué prueba médica usa antimateria para obtener imágenes del cuerpo?",
+   "o": [
+    "La tomografía por emisión de positrones (PET)",
+    "La radiografía simple",
+    "El electrocardiograma",
+    "El análisis de sangre"
+   ],
+   "a": 0,
+   "exp": "Los positrones se aniquilan con electrones y producen rayos gamma que el escáner detecta."
+  },
+  {
+   "id": "q677",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-neutrinos",
+   "q": "¿Por qué no notamos los neutrinos que nos atraviesan?",
+   "o": [
+    "Porque casi nunca interactúan con la materia",
+    "Porque son muy lentos",
+    "Porque solo existen de noche",
+    "Porque la piel los bloquea"
+   ],
+   "a": 0,
+   "exp": "Atraviesan personas e incluso el planeta entero sin dejar rastro."
+  },
+  {
+   "id": "q678",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-thomson-electron",
+   "q": "¿Qué partícula descubrió J. J. Thomson en 1897?",
+   "o": [
+    "El electrón",
+    "El protón",
+    "El neutrón",
+    "El neutrino"
+   ],
+   "a": 0,
+   "exp": "Su hijo George ganó otro Nobel por demostrar que el electrón también se comporta como una onda."
+  },
+  {
+   "id": "q679",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-priestley-soda",
+   "q": "¿Qué bebida inventó Joseph Priestley en 1767?",
+   "o": [
+    "El agua con gas",
+    "El café instantáneo",
+    "La cerveza sin alcohol",
+    "El té helado"
+   ],
+   "a": 0,
+   "exp": "Usó el dióxido de carbono de una cervecería vecina; en 1774 aisló el oxígeno."
+  },
+  {
+   "id": "q680",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-condensado-bose-einstein",
+   "q": "¿Cuándo se logró por primera vez un condensado de Bose-Einstein?",
+   "o": [
+    "En 1995",
+    "En 1925",
+    "En 1850",
+    "En 2020"
+   ],
+   "a": 0,
+   "exp": "Eric Cornell y Carl Wieman enfriaron átomos de rubidio a 170 nanokelvin."
+  },
+  {
+   "id": "q681",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-kevlar",
+   "q": "¿Qué científica creó el kevlar en 1965?",
+   "o": [
+    "Stephanie Kwolek",
+    "Marie Curie",
+    "Rosalind Franklin",
+    "Ada Lovelace"
+   ],
+   "a": 0,
+   "exp": "Su solución turbia parecía un fracaso, pero dio una fibra cinco veces más resistente que el acero a igual peso."
+  },
+  {
+   "id": "q682",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-alfred-nobel",
+   "q": "¿Qué inventó Alfred Nobel, creador de los premios Nobel?",
+   "o": [
+    "La dinamita",
+    "La bombilla",
+    "El teléfono",
+    "La pólvora"
+   ],
+   "a": 0,
+   "exp": "Dejó alrededor del 94 % de su fortuna para crear los premios, entregados desde 1901."
   }
  ],
  "series": [
