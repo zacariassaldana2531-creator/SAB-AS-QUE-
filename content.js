@@ -1,4 +1,4 @@
-/* Lumbrario — Base de contenido v6 (614 contenidos, 696 preguntas).
+/* Lumbrario — Base de contenido v6 (664 contenidos, 746 preguntas).
  * Cada contenido tiene fuentes verificadas automáticamente contra el texto de la fuente.
  * Tipos: "articulo" | "curiosidad" | "mito". Estado: "publicado" | "borrador". Nivel: 1-3.
  * Este archivo lo puede regenerar el panel admin (admin.html → Publicar → Descargar content.js).
@@ -36068,6 +36068,1877 @@ window.SQ_CONTENT = {
      "note": "Publicación, con datos verificados contra las fuentes"
     }
    ]
+  },
+  {
+   "id": "c-piedra-rosetta",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Antiguo Egipto",
+   "title": "Una piedra con el mismo texto en tres escrituras permitió leer los jeroglíficos",
+   "desc": "La piedra de Rosetta se halló en 1799. Gracias a ella, Champollion descifró en 1822 la escritura del antiguo Egipto.",
+   "body": "En julio de 1799, durante la campaña de Napoleón en Egipto, el oficial francés Pierre-François Bouchard encontró una losa de piedra oscura cerca de la ciudad de Rashid, que los europeos llamaban Rosetta, en el delta del Nilo. Tenía grabado un mismo texto en tres escrituras: jeroglíficos egipcios, demótico, que era la escritura cotidiana de Egipto, y griego antiguo.\n\nEl texto era un decreto del año 196 a. C. en honor del faraón Ptolomeo V. Como los estudiosos podían leer el griego, la piedra ofrecía una especie de diccionario para descifrar los jeroglíficos, que nadie sabía leer desde hacía más de mil años.",
+   "deep": "El británico Thomas Young identificó algunos signos fonéticos y los relacionó con el texto demótico. Pero fue el francés Jean-François Champollion quien, en 1822, anunció que había descifrado la escritura jeroglífica, a partir de los nombres griegos y extranjeros del texto. Así se abrió la puerta a toda la historia escrita del antiguo Egipto. La piedra, sin embargo, no está en Egipto: los británicos se la llevaron en 1801 tras la capitulación francesa de Alejandría, y desde 1802 se exhibe en el Museo Británico de Londres, donde es la pieza más visitada. Egipto ha pedido su devolución; en 2005 el museo le regaló una réplica de tamaño real.",
+   "sources": [
+    {
+     "t": "Wikipedia — Rosetta Stone",
+     "org": "Wikipedia en inglés",
+     "title": "Rosetta Stone",
+     "u": "https://en.wikipedia.org/wiki/Rosetta_Stone",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-machu-picchu",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "América antigua",
+   "title": "Cuando Hiram Bingham «descubrió» Machu Picchu, ya había una familia cultivando allí",
+   "desc": "La ciudadela inca se construyó hacia 1450. En 1911 Bingham la dio a conocer al mundo, pero no fue el primero en llegar.",
+   "body": "Machu Picchu es una ciudadela inca construida hacia 1450 a 2.430 metros de altura, en la cordillera de los Andes, a unos 80 kilómetros de Cusco, en Perú. Se cree que fue una residencia del emperador Pachacútec, aunque no hay documentos de la época que lo confirmen. Probablemente se abandonó a mediados del siglo XVI, con el derrumbe del poder inca y las epidemias.\n\nDurante mucho tiempo se dijo que el explorador estadounidense Hiram Bingham la descubrió en 1911. Pero la historia es más compleja. Registros españoles de finales del siglo XVI ya mencionan el lugar. En 1902, el peruano Agustín Lizárraga lo había visitado. Y cuando Bingham llegó, una pareja quechua estaba cultivando las terrazas.",
+   "deep": "Lo que sí hizo Bingham fue dar a conocer Machu Picchu al resto del mundo, gracias a sus fotografías y publicaciones. Desde entonces se convirtió en un símbolo de Perú y de toda América. La UNESCO la declaró Patrimonio de la Humanidad en 1983, y en 2007 fue elegida una de las nuevas siete maravillas del mundo en una votación popular. Su enorme popularidad tiene un costo: para proteger el lugar, se limita el número de visitantes diarios. El límite, de 2.500 personas desde 2011, se amplió a 4.500 en 2024, con hasta 5.600 en temporada alta. La palabra «descubrir» dice mucho sobre desde dónde se cuenta la historia.",
+   "sources": [
+    {
+     "t": "Wikipedia — Machu Picchu",
+     "org": "Wikipedia en inglés",
+     "title": "Machu Picchu",
+     "u": "https://en.wikipedia.org/wiki/Machu_Picchu",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-tenochtitlan",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "América antigua",
+   "title": "La capital azteca era una ciudad construida sobre un lago",
+   "desc": "Tenochtitlan se fundó en 1325 en una isla del lago de Texcoco. Pudo superar los 200.000 habitantes. Sobre sus ruinas está la Ciudad de México.",
+   "body": "Tenochtitlan, la capital de los mexicas o aztecas, se fundó hacia 1325 en un pequeño islote del lago de Texcoco, en el valle de México. A partir de ese pequeño trozo de tierra, sus habitantes construyeron una de las mayores ciudades del mundo de su época: según la mayoría de las estimaciones, superaba los 200.000 habitantes, y algunas fuentes hablan de hasta 400.000.\n\nPara ganar terreno al lago y cultivar, usaron las chinampas, parcelas agrícolas elevadas sobre el agua, a menudo mal llamadas «jardines flotantes». Grandes calzadas unían la ciudad con tierra firme por el norte, el sur y el oeste, y tenían puentes que dejaban pasar las canoas y que podían retirarse para defenderse.",
+   "deep": "En agosto de 1521, las fuerzas españolas de Hernán Cortés y sus aliados tlaxcaltecas tomaron la ciudad tras un largo asedio, lo que puso fin a la capital del imperio azteca. Los españoles construyeron la Ciudad de México sobre sus ruinas, y con el tiempo el lago se fue desecando. Pero la antigua ciudad no desapareció del todo: en 1978, unos trabajadores de la compañía eléctrica encontraron una enorme piedra con la imagen de la diosa Coyolxauhqui, lo que llevó a excavar el Templo Mayor, el gran santuario de Tenochtitlan. Hoy sus restos pueden visitarse en pleno centro de la Ciudad de México, junto a la catedral.",
+   "sources": [
+    {
+     "t": "Wikipedia — Tenochtitlan",
+     "org": "Wikipedia en inglés",
+     "title": "Tenochtitlan",
+     "u": "https://en.wikipedia.org/wiki/Tenochtitlan",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-marco-polo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Edad Media",
+   "title": "El famoso libro de viajes de Marco Polo se escribió en una cárcel",
+   "desc": "Marco Polo pasó unos 24 años fuera de Venecia. Al volver, cayó prisionero y dictó sus aventuras a un compañero de celda.",
+   "body": "En 1271, el joven veneciano Marco Polo partió con su padre, Niccolò, y su tío, Maffeo, en un viaje a través de Asia. Llegó a la corte de Kublai Kan, el emperador mongol de China, y pasó unos 17 años a su servicio como enviado, recorriendo amplias regiones del imperio. Regresó a Venecia en 1295, tras unos 24 años de ausencia, con una considerable fortuna.\n\nPoco después participó en una campaña naval de Venecia contra Génova y fue capturado. Estuvo preso hasta 1299. En la cárcel conoció a Rustichello de Pisa, un escritor, y le dictó el relato de sus viajes. Así nació el libro conocido como «Los viajes de Marco Polo» o «El libro de las maravillas».",
+   "deep": "El libro tuvo una enorme influencia en la imagen que Europa tenía de Asia. Cristóbal Colón tenía un ejemplar con anotaciones escritas a mano, y la obra inspiró sus viajes. Aun así, desde hace tiempo hay escépticos que dudan de que Marco Polo llegara realmente a China, porque su relato no menciona cosas tan llamativas como la Gran Muralla o el té. La mayoría de los estudiosos modernos, sin embargo, defienden que su relato es creíble en lo esencial. Sea como sea, un libro dictado en prisión terminó influyendo en la época de los grandes viajes de exploración.",
+   "sources": [
+    {
+     "t": "Wikipedia — Marco Polo",
+     "org": "Wikipedia en inglés",
+     "title": "Marco Polo",
+     "u": "https://en.wikipedia.org/wiki/Marco_Polo",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-primera-vuelta-mundo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Exploraciones",
+   "title": "Magallanes no completó la primera vuelta al mundo: la terminó Elcano con 18 hombres",
+   "desc": "La expedición salió de España en 1519 con cinco barcos y unos 270 hombres. Solo volvió una nave, en 1522.",
+   "body": "El 20 de septiembre de 1519, una expedición al servicio de la Corona española partió de Sanlúcar de Barrameda con cinco barcos y unos 270 hombres, bajo el mando del navegante portugués Fernando de Magallanes. Su objetivo era llegar a las islas de las especias navegando hacia el oeste. Fue la primera travesía europea del océano Pacífico.\n\nMagallanes nunca terminó el viaje: murió en abril de 1521 en una batalla en la isla de Mactán, en Filipinas. El marino español Juan Sebastián Elcano tomó el mando y dirigió el regreso. El 6 de septiembre de 1522, la nave Victoria llegó a Sanlúcar de Barrameda con solo 18 hombres, y completó así la primera vuelta al mundo.",
+   "deep": "El viaje dejó una curiosidad que asombró a los marinos. Al llegar a las islas de Cabo Verde, en el camino de vuelta, descubrieron que su diario de a bordo iba un día por detrás de la fecha local, a pesar de haberlo llevado con cuidado. No era un error: al dar la vuelta al mundo navegando hacia el oeste, habían «perdido» un día, el mismo efecto que hoy explica la línea internacional de cambio de fecha. La principal fuente sobre la expedición es el diario del italiano Antonio Pigafetta, uno de los supervivientes. La hazaña demostró en la práctica el tamaño del planeta y que todos los océanos estaban conectados.",
+   "sources": [
+    {
+     "t": "Wikipedia — Magellan expedition",
+     "org": "Wikipedia en inglés",
+     "title": "Magellan expedition",
+     "u": "https://en.wikipedia.org/wiki/Magellan_expedition",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-juana-de-arco",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Edad Media",
+   "title": "Una campesina de 17 años cambió el curso de la guerra de los Cien Años",
+   "desc": "Juana de Arco ayudó a liberar Orleans en 1429. Fue quemada en 1431, a los 19 años, y declarada inocente 25 años después.",
+   "body": "Juana de Arco nació hacia 1412 en Domrémy, en el noreste de Francia, en una familia campesina con algunas propiedades. Aseguraba que las voces de san Miguel, santa Margarita y santa Catalina le pedían ayudar a liberar a Francia del dominio inglés, en plena guerra de los Cien Años.\n\nEn 1429, con unos 17 años, se unió a las tropas que acudían a socorrer la ciudad de Orleans, sitiada por los ingleses. Nueve días después de su llegada, los ingleses levantaron el asedio. Ese mismo año insistió en que el delfín Carlos fuera coronado en la catedral de Reims, lo que ocurrió en julio de 1429.",
+   "deep": "En mayo de 1430, Juana fue capturada por los borgoñones, aliados de los ingleses, que pagaron su rescate y se hicieron cargo de ella. Fue juzgada por herejía, con acusaciones que incluían vestir ropa de hombre, y quemada en la hoguera en Ruan el 30 de mayo de 1431, con unos 19 años. En 1456, un nuevo juicio anuló la condena y declaró injusto el proceso original. La Iglesia católica la canonizó en 1920, y hoy es una de las santas patronas de Francia. Su figura se convirtió en un símbolo nacional y ha inspirado innumerables obras de teatro, novelas y películas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Joan of Arc",
+     "org": "Wikipedia en inglés",
+     "title": "Joan of Arc",
+     "u": "https://en.wikipedia.org/wiki/Joan_of_Arc",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-guerreros-terracota",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Antigüedad",
+   "title": "Unos campesinos que cavaban un pozo encontraron un ejército de 8.000 soldados de barro",
+   "desc": "Los guerreros de terracota protegían la tumba del primer emperador de China. Cada rostro parece distinto, y la tumba del emperador sigue sin abrirse.",
+   "body": "El 29 de marzo de 1974, unos campesinos que cavaban un pozo cerca de la ciudad china de Xi'an encontraron fragmentos de figuras de barro. Era el comienzo de uno de los mayores hallazgos arqueológicos del siglo XX: el ejército de terracota de Qin Shi Huang, el primer emperador de China, enterrado con él hacia el 210 a. C. para protegerlo en el más allá.\n\nSegún estimaciones de 2007, en tres fosas hay más de 8.000 soldados, 130 carros con 520 caballos y 150 caballos de caballería. Los rostros parecen distintos en cada figura: los investigadores identificaron unas diez formas básicas de cara que luego se personalizaban. Originalmente estaban pintados con colores vivos, pero la pintura se desprende rápidamente al contacto con el aire seco.",
+   "deep": "La mayoría de las figuras llevaban armas reales, y se han recuperado más de 40.000 armas de bronce. La UNESCO declaró el mausoleo Patrimonio de la Humanidad en 1987. Pero lo más intrigante sigue bajo tierra: la tumba del emperador nunca se ha abierto, en parte por el temor a dañarla. El historiador chino Sima Qian escribió que en su interior había ríos de mercurio, y los análisis del suelo han encontrado mercurio, lo que parece respaldar su relato. Por ahora, los arqueólogos prefieren esperar a tener técnicas que permitan explorarla sin destruir lo que contiene.",
+   "sources": [
+    {
+     "t": "Wikipedia — Terracotta Army",
+     "org": "Wikipedia en inglés",
+     "title": "Terracotta Army",
+     "u": "https://en.wikipedia.org/wiki/Terracotta_Army",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-incendio-londres",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Edad Moderna",
+   "title": "Un incendio que empezó en una panadería destruyó casi toda Londres en 1666",
+   "desc": "El fuego destruyó más de 13.000 casas y la catedral de San Pablo. Las muertes registradas fueron muy pocas, pero los historiadores dudan de esa cifra.",
+   "body": "Poco después de la medianoche del domingo 2 de septiembre de 1666, se declaró un incendio en la panadería de Thomas Farriner, en Pudding Lane, en Londres. La ciudad tenía calles estrechas y casas de madera, y el fuego se extendió durante cuatro días, hasta el 5 de septiembre.\n\nAl principio, el alcalde, Thomas Bloodworth, no le dio importancia y retrasó la demolición de casas para crear cortafuegos; según se cuenta, dijo con desprecio que «una mujer podría apagarlo» y se marchó. El incendio destruyó entre 13.200 y 13.500 casas, 86 iglesias parroquiales y la antigua catedral de San Pablo.",
+   "deep": "Oficialmente se registraron muy pocas muertes, tradicionalmente seis. Pero el historiador Neil Hanson sostiene que la cifra real probablemente fue de varios cientos o más, porque no se contaban las muertes de los pobres. El arquitecto Christopher Wren propuso un nuevo diseño de la ciudad, que nunca se aplicó: Londres se reconstruyó sobre su antiguo trazado medieval, pero con ladrillo y piedra. Wren y Robert Hooke diseñaron el Monumento al Gran Incendio, construido cerca de Pudding Lane entre 1671 y 1676. Se dice a menudo que el incendio acabó con la peste en Londres, pero se considera un mito.",
+   "sources": [
+    {
+     "t": "Wikipedia — Great Fire of London",
+     "org": "Wikipedia en inglés",
+     "title": "Great Fire of London",
+     "u": "https://en.wikipedia.org/wiki/Great_Fire_of_London",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-petra",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Antigüedad",
+   "title": "Petra, la ciudad tallada en la roca, sobrevivió en el desierto gracias a su control del agua",
+   "desc": "Fue la capital de los nabateos, en la actual Jordania. Un viajero suizo la dio a conocer en Europa en 1812, disfrazado de árabe.",
+   "body": "Petra, en la actual Jordania, fue la capital del reino nabateo y un gran centro comercial en las rutas del incienso. Sus habitantes la llamaban Raqmu. Está tallada en acantilados de arenisca de tonos rosados, por lo que se la conoce como la «ciudad rosa». Su monumento más famoso es el Tesoro, Al-Khazneh, que aparece al final de un estrecho desfiladero llamado el Siq y que posiblemente fue el mausoleo del rey Aretas IV.\n\nLo más admirable de Petra no se ve a simple vista: en un entorno desértico, los nabateos construyeron presas, cisternas y canales para controlar las inundaciones repentinas y almacenar agua para las sequías. Ese dominio del agua permitió que floreciera una ciudad en medio del desierto.",
+   "deep": "En el año 106, Roma se anexionó el territorio y lo convirtió en la provincia de Arabia Pétrea. Con los siglos, Petra perdió importancia y quedó olvidada para los europeos. En 1812, el viajero suizo Johann Ludwig Burckhardt llegó hasta ella disfrazado de habitante local y hablando solo en árabe, y la dio a conocer en Europa. La UNESCO la declaró Patrimonio de la Humanidad en 1985, y en 2007 fue elegida una de las nuevas siete maravillas del mundo en una votación popular. Su imagen se hizo mundialmente famosa al aparecer en la película «Indiana Jones y la última cruzada».",
+   "sources": [
+    {
+     "t": "Wikipedia — Petra",
+     "org": "Wikipedia en inglés",
+     "title": "Petra",
+     "u": "https://en.wikipedia.org/wiki/Petra",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-gran-hambruna-irlanda",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "historia",
+   "sub": "Edad contemporánea",
+   "title": "Una plaga de la papa llevó a Irlanda a perder hasta una cuarta parte de su población",
+   "desc": "Entre 1845 y 1852 murió alrededor de un millón de personas y emigró otro millón. Mientras tanto, se exportaban alimentos a Inglaterra.",
+   "body": "Entre 1845 y 1852, Irlanda sufrió la Gran Hambruna. Una plaga causada por el organismo Phytophthora infestans destruyó las cosechas de papa, el alimento básico de gran parte de la población rural. Pero no fue solo una catástrofe natural: los historiadores señalan que los fallos de la política del Gobierno británico agravaron la crisis.\n\nMurieron alrededor de un millón de personas, aunque la cifra exacta es incierta porque los registros eran incompletos. Más de un millón emigró, sobre todo a Estados Unidos, Canadá y Gran Bretaña; entre 1845 y 1855 salieron de Irlanda al menos 2,1 millones de personas. Entre 1841 y 1871, la población de la isla cayó entre un 20 y un 25 %.",
+   "deep": "Uno de los aspectos más dolorosos es que, durante la hambruna, se siguieron enviando desde Irlanda a Inglaterra grandes cantidades de alimentos, algo que todavía genera resentimiento. En medio de la tragedia hubo también gestos de solidaridad: en 1847, el pueblo choctaw de Estados Unidos reunió 170 dólares para ayudar a los irlandeses. La Gran Hambruna marcó la identidad irlandesa y provocó una disminución de la población que se prolongó durante un siglo. También explica por qué hoy hay tantos descendientes de irlandeses en Estados Unidos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Great Famine (Ireland)",
+     "org": "Wikipedia en inglés",
+     "title": "Great Famine (Ireland)",
+     "u": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ruta-seda",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Antigüedad",
+   "title": "La Ruta de la Seda nunca fue una sola ruta, y su nombre es del siglo XIX",
+   "desc": "Era una red de caminos terrestres y marítimos de más de 6.400 kilómetros. Por ella viajaron la seda, el papel, las religiones y también la peste.",
+   "body": "Cuando se habla de la Ruta de la Seda se imagina un único camino entre China y Europa. En realidad, fue siempre una red de rutas terrestres y marítimas, y las mercancías solían pasar por muchas manos intermediarias antes de llegar a su destino. Las rutas terrestres se extendían más de 6.400 kilómetros, conectando Oriente y Occidente.\n\nSu origen se sitúa en la expansión de la dinastía Han hacia Asia Central, impulsada en parte por el enviado chino Zhang Qian, que comenzó a formar esa red hacia el 114 a. C. El nombre, en cambio, es mucho más reciente: lo popularizó en 1877 el geógrafo alemán Ferdinand von Richthofen.",
+   "deep": "Por esas rutas no solo viajó la seda. También circularon el té, la porcelana, el papel y la pólvora, y con ellos religiones, sobre todo el budismo, filosofías y conocimientos científicos. Pero también se propagaron enfermedades, como la peste, que pudo contribuir a la llegada de la peste negra a Europa. A partir de 1453, el control otomano de las rutas terrestres empujó a las potencias europeas a buscar caminos por mar, lo que ayudó a iniciar la era de los grandes viajes de exploración. En 2014, la UNESCO declaró Patrimonio de la Humanidad un tramo de esta red, el corredor de Chang'an-Tianshan. La Ruta de la Seda fue, en el fondo, una de las primeras formas de globalización.",
+   "sources": [
+    {
+     "t": "Wikipedia — Silk Road",
+     "org": "Wikipedia en inglés",
+     "title": "Silk Road",
+     "u": "https://en.wikipedia.org/wiki/Silk_Road",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-codigo-hammurabi",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Antigüedad",
+   "title": "El famoso «ojo por ojo» del Código de Hammurabi castigaba distinto según la clase social",
+   "desc": "Escrito hacia el 1753 a. C. en Babilonia, tiene 282 leyes grabadas en una piedra de 2,25 metros. Hoy está en el Louvre.",
+   "body": "El Código de Hammurabi es una de las colecciones de leyes más famosas de la Antigüedad. Se escribió hacia el 1753 a. C., al final del reinado de Hammurabi, rey de Babilonia, en lengua acadia. Está grabado en una estela de basalto de 2,25 metros de altura, con un relieve que muestra al rey ante el dios del sol, Shamash.\n\nLos estudiosos cuentan 282 leyes, redactadas como casos concretos: «si alguien hace esto, entonces le ocurrirá aquello». Tratan de delitos, familia, propiedad y comercio. Su principio más conocido es la ley del talión, el «ojo por ojo», según la cual el castigo debía ser equivalente al daño.",
+   "deep": "Pero ese principio no se aplicaba igual a todos: los castigos y las compensaciones variaban según la clase social de la víctima y del culpable. La estela tiene además su propia historia de viajes. Se encontró entre 1901 y 1902 en Susa, en el actual Irán, lejos de Babilonia. Se cree que el rey elamita Shutruk-Nakhunte se la llevó allí como botín de guerra. Hoy se conserva en el Museo del Louvre, en París. Aunque a menudo se dice que es el código de leyes más antiguo, no lo es: existen colecciones anteriores, como el Código de Ur-Nammu. Aun así, es uno de los textos legales más completos que conservamos del mundo antiguo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Code of Hammurabi",
+     "org": "Wikipedia en inglés",
+     "title": "Code of Hammurabi",
+     "u": "https://en.wikipedia.org/wiki/Code_of_Hammurabi",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ostracismo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Antigüedad",
+   "title": "En la antigua Atenas se podía expulsar a un político votando con trozos de cerámica",
+   "desc": "El ostracismo desterraba durante diez años a quien recibiera más votos. De ahí viene la palabra que usamos hoy.",
+   "body": "En la democracia de Atenas existía un procedimiento curioso: el ostracismo. Una vez al año como máximo, los ciudadanos podían votar para expulsar de la ciudad durante diez años a una persona que consideraran peligrosa, a menudo un político al que se veía como un posible tirano. Según Plutarco, la votación solo era válida si se alcanzaba un mínimo de 6.000 votos.\n\nPara votar, cada ciudadano escribía un nombre en un «ostrakon», un trozo de cerámica rota, que se usaba como material de escritura barato. De esos fragmentos viene la palabra «ostracismo», que hoy usamos para hablar de aislar o excluir a alguien.",
+   "deep": "No se presentaba ninguna acusación ni había defensa. Pero el castigo era limitado: el desterrado conservaba sus bienes y su posición, y podía volver al cabo de diez años. Se cuenta una anécdota famosa sobre Arístides, apodado «el Justo», desterrado en el año 482 a. C.: un votante analfabeto que no lo conocía le pidió que escribiera en su trozo de cerámica el nombre de Arístides, porque estaba cansado de oír que lo llamaban «el Justo». Arístides, según el relato, lo escribió. El último ostracismo conocido fue el de Hipérbolo, hacia el 417 a. C., y después el procedimiento dejó de usarse. Los arqueólogos han encontrado miles de esos trozos de cerámica con nombres grabados.",
+   "sources": [
+    {
+     "t": "Wikipedia — Ostracism",
+     "org": "Wikipedia en inglés",
+     "title": "Ostracism",
+     "u": "https://en.wikipedia.org/wiki/Ostracism",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-hormigon-romano",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "historia",
+   "sub": "Roma antigua",
+   "title": "El hormigón romano puede «curarse» solo, y por eso sigue en pie dos mil años después",
+   "desc": "Los romanos mezclaban cal con ceniza volcánica. Un estudio de 2023 descubrió que tiene grumos de cal que sellan las grietas.",
+   "body": "Los antiguos romanos usaban un hormigón, el «opus caementicium», de forma generalizada desde aproximadamente el 150 a. C. Combinaba un cemento que fraguaba con agua y un árido de piedras. Donde podían, usaban puzolana, una arena volcánica abundante en la bahía de Nápoles, que el arquitecto Vitruvio recomendaba para las construcciones.\n\nCon ese material construyeron obras que siguen en pie. La cúpula del Panteón de Roma, por ejemplo, es la mayor y más antigua cúpula de hormigón sin armadura de acero del mundo. Los científicos llevan años intentando entender por qué el hormigón romano dura tanto, cuando muchos hormigones modernos se deterioran en unas décadas.",
+   "deep": "Una parte de la respuesta está en el mar. En los puertos romanos, el agua de mar reaccionaba con la ceniza volcánica y la cal, y formaba cristales minerales que podrían resistir las fracturas. Por eso se le ha llegado a considerar candidato a uno de los materiales de construcción más duraderos de la historia. En 2023, otro estudio encontró una pieza más del enigma: el hormigón romano contiene pequeños grumos de cal, probablemente porque se mezclaba en caliente con cal viva. Cuando el agua se filtra por una grieta, reacciona con esos grumos y forma cristales de carbonato de calcio que vuelven a sellarla. Es decir, el material tiene una capacidad de autorreparación.",
+   "sources": [
+    {
+     "t": "Wikipedia — Roman concrete",
+     "org": "Wikipedia en inglés",
+     "title": "Roman concrete",
+     "u": "https://en.wikipedia.org/wiki/Roman_concrete",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-voto-mujer-nueva-zelanda",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Edad contemporánea",
+   "title": "Nueva Zelanda fue el primer país donde todas las mujeres pudieron votar en elecciones nacionales",
+   "desc": "Ocurrió el 19 de septiembre de 1893, tras una campaña de recogida de firmas liderada por Kate Sheppard.",
+   "body": "El 19 de septiembre de 1893, Nueva Zelanda se convirtió en el primer país en el que todas las mujeres podían votar en las elecciones parlamentarias. Ese día, el gobernador dio la aprobación real a la ley electoral, que reconocía el derecho al voto a todas las mujeres mayores de 21 años.\n\nEl logro fue el resultado de una larga campaña. Las sufragistas, encabezadas por Kate Sheppard, presentaron al Parlamento varias peticiones: más de 9.000 firmas en 1891, casi 20.000 en 1892 y unas 32.000 en 1893, alrededor de una cuarta parte de la población femenina adulta de origen europeo.",
+   "deep": "Las mujeres votaron por primera vez en unas elecciones nacionales el 28 de noviembre de 1893, y en las circunscripciones maoríes, el 20 de diciembre. Sin embargo, el derecho a votar no incluía el derecho a ser elegidas: las mujeres no pudieron presentarse como candidatas al Parlamento hasta 1919. Ese año se presentaron tres, y ninguna resultó elegida. Las mujeres maoríes también pudieron votar desde aquellas primeras elecciones de 1893, en las circunscripciones reservadas a su pueblo. El ejemplo de Nueva Zelanda inspiró a los movimientos sufragistas de otros países, en los que la lucha por el voto femenino se prolongó durante décadas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Women's suffrage in New Zealand",
+     "org": "Wikipedia en inglés",
+     "title": "Women's suffrage in New Zealand",
+     "u": "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-fiebre-oro-california",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Edad contemporánea",
+   "title": "En la fiebre del oro de California, los que más ganaron no fueron los mineros",
+   "desc": "En 1848 se encontró oro en Sutter's Mill. Llegaron unas 300.000 personas, pero los comerciantes ganaron más que la mayoría de los buscadores.",
+   "body": "El 24 de enero de 1848, James W. Marshall encontró oro en Sutter's Mill, un aserradero cerca de Coloma, en California. La noticia desató una de las migraciones más grandes de la historia de Estados Unidos: hacia 1855 habían llegado unas 300.000 personas, entre buscadores de oro, comerciantes y otros inmigrantes, aproximadamente la mitad por mar y la otra mitad por tierra.\n\nSan Francisco se transformó por completo: pasó de unos 200 habitantes en 1846 a unos 36.000 en 1852. California se convirtió en el estado número 31 de Estados Unidos el 9 de septiembre de 1850.",
+   "deep": "Pero la mayoría de los mineros obtuvo ganancias modestas o incluso perdió dinero. Quienes más se enriquecieron fueron, en general, los comerciantes que vendían herramientas, ropa y comida a los buscadores. Samuel Brannan fue el más rico de los primeros tiempos, y en 1853 un comerciante llamado Levi Strauss empezó a vender tela vaquera en San Francisco. La fiebre del oro tuvo también una cara trágica: aceleró el declive de la población indígena de California por enfermedades, hambre y violencia. El historiador Benjamin Madley estima que entre 9.400 y 16.000 indígenas fueron asesinados entre 1846 y 1873.",
+   "sources": [
+    {
+     "t": "Wikipedia — California gold rush",
+     "org": "Wikipedia en inglés",
+     "title": "California gold rush",
+     "u": "https://en.wikipedia.org/wiki/California_gold_rush",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-canal-panama",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Edad contemporánea",
+   "title": "El peaje más barato del Canal de Panamá lo pagó un hombre que lo cruzó nadando",
+   "desc": "Francia fracasó al construirlo y murieron unos 22.000 trabajadores. Estados Unidos lo terminó en 1914 y Panamá lo controla desde 1999.",
+   "body": "El primer intento de construir un canal en Panamá fue francés. En 1881, la compañía de Ferdinand de Lesseps, el mismo que había construido el canal de Suez, comenzó las obras. Pero en 1889 quebró. Se calcula que unos 22.000 trabajadores murieron por enfermedades y accidentes.\n\nEstados Unidos retomó el proyecto en 1904, y el canal se inauguró el 15 de agosto de 1914. Tiene 82 kilómetros de largo. Como el terreno no es llano, un sistema de esclusas eleva los barcos 26 metros hasta el lago Gatún, un gran lago artificial de agua dulce, y luego los vuelve a bajar al otro océano.",
+   "deep": "Panamá asumió el control total del canal al mediodía del 31 de diciembre de 1999. En 2016 empezó a funcionar un tercer carril de esclusas más grandes, para barcos de mayor tamaño. Una travesía media entre las esclusas exteriores dura alrededor de 11 horas. El canal tiene también sus récords curiosos. El peaje más caro de un tránsito regular lo pagó en 2010 el crucero Norwegian Pearl: 375.600 dólares. Y el más barato de la historia lo pagó en 1928 el aventurero estadounidense Richard Halliburton, que cruzó el canal nadando y pagó 36 centavos, calculados según su peso, como si fuera un barco.",
+   "sources": [
+    {
+     "t": "Wikipedia — Panama Canal",
+     "org": "Wikipedia en inglés",
+     "title": "Panama Canal",
+     "u": "https://en.wikipedia.org/wiki/Panama_Canal",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-canal-suez",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Edad contemporánea",
+   "title": "El canal de Suez estuvo cerrado ocho años y 15 barcos quedaron atrapados dentro",
+   "desc": "Se inauguró en 1869 y no tiene esclusas. Por él pasa alrededor del 8 % del comercio marítimo mundial.",
+   "body": "El canal de Suez, en Egipto, une el mar Mediterráneo con el mar Rojo y permite a los barcos viajar entre Europa y Asia sin rodear África. Lo impulsó el diplomático francés Ferdinand de Lesseps, que en 1858 fundó la compañía para construirlo, y se inauguró oficialmente el 17 de noviembre de 1869. Su construcción tuvo un alto coste humano: hasta 1864 se usó trabajo forzado, y decenas de miles de trabajadores murieron, muchos por enfermedades.\n\nMide unos 193 kilómetros y, a diferencia del de Panamá, no tiene esclusas, porque el terreno es llano y casi no hay diferencia de nivel entre los dos mares.",
+   "deep": "Su historia está llena de episodios dramáticos. En julio de 1956, el presidente egipcio Gamal Abdel Nasser lo nacionalizó, lo que desencadenó la crisis de Suez. En 1967, durante la guerra de los Seis Días, Egipto lo cerró, y permaneció cerrado ocho años; quince barcos quedaron atrapados en su interior y se les llamó la «flota amarilla», por la arena del desierto que los cubrió. Más recientemente, en marzo de 2021, el enorme portacontenedores Ever Given encalló y bloqueó el canal durante unos seis días, lo que mostró al mundo lo dependiente que es el comercio global de este paso: por él circula alrededor del 8 % del comercio marítimo mundial.",
+   "sources": [
+    {
+     "t": "Wikipedia — Suez Canal",
+     "org": "Wikipedia en inglés",
+     "title": "Suez Canal",
+     "u": "https://en.wikipedia.org/wiki/Suez_Canal",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-estatua-libertad",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Edad contemporánea",
+   "title": "La Estatua de la Libertad no siempre fue verde: al principio tenía color de cobre",
+   "desc": "Fue un regalo de Francia, inaugurado en 1886. Su estructura interna la diseñó Gustave Eiffel, y a sus pies hay una cadena rota.",
+   "body": "La Estatua de la Libertad fue un regalo del pueblo francés a Estados Unidos. Los franceses pagaron la estatua y los estadounidenses, el pedestal. La diseñó el escultor Frédéric Auguste Bartholdi, y su estructura interna de hierro, que sostiene la piel de cobre, es obra de Gustave Eiffel, el mismo ingeniero de la famosa torre de París. Se inauguró el 28 de octubre de 1886 en la bahía de Nueva York.\n\nAl principio no era verde: tenía el color marrón rojizo y brillante del cobre nuevo. Con los años, el cobre reaccionó con el aire y la humedad y formó una capa verde, una pátina. Empezó a extenderse hacia 1900, y en 1906 ya la cubría por completo. Esa capa, además, protege al metal.",
+   "deep": "La estatua de cobre mide 46 metros, y desde el suelo hasta la antorcha hay 93 metros. Llegó desmontada a Nueva York en barco en junio de 1885. Sus detalles tienen significado: en la mano izquierda sostiene una tablilla con la inscripción «JULY IV MDCCLXXVI», el 4 de julio de 1776, fecha de la Declaración de Independencia de Estados Unidos. Y su pie izquierdo pisa una cadena y un grillete rotos, un símbolo de la abolición de la esclavitud. Para millones de inmigrantes que llegaban por mar, fue la primera imagen de su nuevo país.",
+   "sources": [
+    {
+     "t": "Wikipedia — Statue of Liberty",
+     "org": "Wikipedia en inglés",
+     "title": "Statue of Liberty",
+     "u": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-hermanos-wright",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Edad contemporánea",
+   "title": "El primer vuelo de los hermanos Wright duró 12 segundos y recorrió menos que un avión de pasajeros",
+   "desc": "El 17 de diciembre de 1903, Orville Wright voló 37 metros. Los hermanos tenían un taller de bicicletas.",
+   "body": "Wilbur y Orville Wright eran dos hermanos que tenían un taller de bicicletas en Dayton, Ohio. Ese trabajo les dio habilidad mecánica y una idea clave: un vehículo inestable, como una bicicleta, puede mantenerse en equilibrio con práctica y control. A finales de 1901 construyeron en su taller un pequeño túnel de viento para probar decenas de alas en miniatura.\n\nEl 17 de diciembre de 1903, en Kill Devil Hills, cerca de Kitty Hawk, en Carolina del Norte, lograron el primer vuelo controlado y sostenido de un avión con motor más pesado que el aire. Orville pilotó el primero: duró 12 segundos y recorrió unos 37 metros. Ese día hicieron cuatro vuelos; el más largo, de Wilbur, duró 59 segundos y cubrió unos 260 metros.",
+   "deep": "Tres días antes, el 14 de diciembre, Wilbur había ganado a cara o cruz el derecho a intentarlo primero, pero el avión perdió sustentación al despegar. El gran aporte de los Wright no fue solo volar, sino su sistema de control en los tres ejes, que permitía dirigir el avión y que sigue siendo el estándar en la aviación actual. El Flyer, su avión original, se vendió al Instituto Smithsonian por un dólar en 1948, tras la muerte de Orville,. Para hacerse una idea, aquel primer vuelo fue más corto que la longitud de muchos aviones de pasajeros actuales.",
+   "sources": [
+    {
+     "t": "Wikipedia — Wright brothers",
+     "org": "Wikipedia en inglés",
+     "title": "Wright brothers",
+     "u": "https://en.wikipedia.org/wiki/Wright_brothers",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ciudad-colonial-primeras",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "República Dominicana",
+   "title": "En la Ciudad Colonial de Santo Domingo están la primera calle y la fortaleza europea más antigua de América",
+   "desc": "Fundada en 1496, la ciudad conserva la calle Las Damas, la Fortaleza Ozama y la Catedral Primada. Es Patrimonio de la Humanidad desde 1990.",
+   "body": "Santo Domingo fue fundada el 5 de agosto de 1496 por Bartolomé Colón, hermano de Cristóbal Colón. En 1502, el gobernador Nicolás de Ovando la trasladó a la orilla occidental del río Ozama, donde está hoy la Ciudad Colonial. Allí se conservan varias de las construcciones europeas más antiguas del continente americano.\n\nLa calle Las Damas se considera la primera calle construida en el Nuevo Mundo. Empieza junto a la Fortaleza Ozama, levantada entre 1502 y 1508 por iniciativa de Ovando, que es la fortificación militar europea más antigua de América. Su torre principal, la Torre del Homenaje, servía para vigilar el río Ozama y el mar Caribe, y la fortaleza tenía calabozos para prisioneros. En 1965 dejó de ser un recinto militar y se convirtió en un espacio público.",
+   "deep": "Muy cerca se alza la Catedral Primada de América. Su construcción comenzó en 1512, la primera piedra se colocó en 1521, y fue consagrada en 1541. En 1546, el papa Pablo III, a petición del emperador Carlos V, le concedió el título de catedral metropolitana y primada de las Indias, de ahí su nombre. Combina estilos: su puerta principal es plateresca y dos de sus tres puertas son góticas. Durante un tiempo guardó los restos de Cristóbal Colón, que después se trasladaron al Faro a Colón. Otro edificio emblemático es el Alcázar de Colón, que perteneció a Diego Colón, hijo del almirante. La UNESCO declaró la Ciudad Colonial Patrimonio de la Humanidad el 8 de diciembre de 1990.",
+   "sources": [
+    {
+     "t": "Wikipedia — Ciudad Colonial (Santo Domingo)",
+     "org": "Wikipedia en español",
+     "title": "Ciudad Colonial (Santo Domingo)",
+     "u": "https://es.wikipedia.org/wiki/Ciudad_Colonial_(Santo_Domingo)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Wikipedia — Fortaleza Ozama",
+     "org": "Wikipedia en español",
+     "title": "Fortaleza Ozama",
+     "u": "https://es.wikipedia.org/wiki/Fortaleza_Ozama",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Wikipedia — Catedral Primada de América",
+     "org": "Wikipedia en español",
+     "title": "Catedral Primada de América",
+     "u": "https://es.wikipedia.org/wiki/Catedral_Primada_de_Am%C3%A9rica",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-meridiano-greenwich",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "historia",
+   "sub": "República Dominicana",
+   "title": "Solo un país votó en contra de que el meridiano cero pasara por Greenwich: la República Dominicana",
+   "desc": "En la Conferencia Internacional del Meridiano de 1884, la votación quedó 22 a favor, 1 en contra y 2 abstenciones. El voto en contra fue de Santo Domingo.",
+   "body": "En el siglo XIX, cada país solía medir la longitud geográfica desde su propio meridiano de referencia: París, Cádiz, Washington… Eso complicaba la navegación y el comercio. Para resolverlo, en octubre de 1884 se reunió en Washington la Conferencia Internacional del Meridiano, convocada a petición del presidente estadounidense Chester A. Arthur. Asistieron 41 delegados de 26 países.\n\nLos delegados recomendaron adoptar el meridiano que pasa por el observatorio de Greenwich, en Londres, como el meridiano cero de longitud para todo el mundo. La votación quedó así: 22 votos a favor, 2 abstenciones, las de Francia y Brasil, y un solo voto en contra: el de Santo Domingo, es decir, la República Dominicana.",
+   "deep": "Francia, que tenía su propio meridiano en París, se resistió durante décadas: siguió usando la hora de París hasta 1911. La conferencia también propuso un «día universal», que empezaría a la medianoche en Greenwich y se contaría de 0 a 24 horas. Contra lo que mucha gente cree, la conferencia no estableció los husos horarios; esos se fueron adoptando después, país por país. Hoy el meridiano de Greenwich es la referencia de los mapas, de los sistemas de navegación por satélite y de la hora mundial. Y en los registros de aquella decisión histórica figura un detalle curioso: el único «no» fue dominicano.",
+   "sources": [
+    {
+     "t": "Wikipedia — International Meridian Conference",
+     "org": "Wikipedia en inglés",
+     "title": "International Meridian Conference",
+     "u": "https://en.wikipedia.org/wiki/International_Meridian_Conference",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-big-ben",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Edad contemporánea",
+   "title": "El reloj del Big Ben se ajusta poniendo o quitando monedas en su péndulo",
+   "desc": "Big Ben es el apodo de la gran campana y, por extensión, de la torre. Su campana se agrietó en 1859 y nunca se reparó.",
+   "body": "Mucha gente llama Big Ben a la famosa torre del reloj del Parlamento británico, en Londres. En realidad, Big Ben es el apodo de la Gran Campana, y por extensión se usa también para la torre, que oficialmente se llamaba Torre del Reloj. En 2012 se le cambió el nombre a Torre Isabel, en honor del jubileo de diamante de la reina Isabel II.\n\nLa construcción de la torre empezó en 1843 y el reloj se instaló en abril de 1859. La Gran Campana pesa unas 13,7 toneladas. En septiembre de 1859, poco después de empezar a sonar, se agrietó, y nunca se reparó: por eso su sonido tiene un tono particular.",
+   "deep": "El reloj tiene un sistema de ajuste sorprendentemente sencillo: unas viejas monedas de un penique colocadas sobre el péndulo. Añadir o quitar una moneda cambia la velocidad del reloj en unos 0,4 segundos al día. Entre 2017 y noviembre de 2022, las campanadas estuvieron en silencio casi todo el tiempo por una gran restauración. Sobre el origen del nombre «Big Ben» hay dos teorías: unos creen que honra a sir Benjamin Hall, que supervisó las obras, y otros, a Ben Caunt, un boxeador famoso de la época. Ninguna de las dos se ha podido demostrar. Lo que sí es seguro es que se ha convertido en uno de los símbolos más reconocidos del Reino Unido.",
+   "sources": [
+    {
+     "t": "Wikipedia — Big Ben",
+     "org": "Wikipedia en inglés",
+     "title": "Big Ben",
+     "u": "https://en.wikipedia.org/wiki/Big_Ben",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-neron-lira",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Roma antigua",
+   "verdict": "matizado",
+   "title": "«Nerón tocaba la lira mientras Roma ardía»",
+   "desc": "Es un rumor que nunca se confirmó. Cuando empezó el incendio, Nerón estaba a unos 56 kilómetros, y después abrió sus jardines a los damnificados.",
+   "body": "El gran incendio de Roma empezó la noche del 18 al 19 de julio del año 64, cerca del Circo Máximo. Ardió durante seis días, se reavivó y siguió otros tres. De los 14 distritos de la ciudad, tres quedaron completamente arrasados, siete muy dañados y solo cuatro se salvaron. Pronto circuló un rumor: que el emperador Nerón había cantado o tocado la lira mientras contemplaba el desastre.\n\nEse rumor nunca se confirmó. Cuando empezó el fuego, Nerón estaba en su villa de Antium, a unos 56 kilómetros, y es posible que regresara a la ciudad antes de que se apagara el fuego. Allí abrió jardines y edificios públicos para dar refugio a quienes habían perdido su casa. La expresión popular de que «tocaba el violín» es, además, un anacronismo: el violín no existía en la Roma antigua.",
+   "deep": "Otro rumor afirmaba que el propio Nerón había provocado el incendio para despejar terreno y construir su lujoso palacio, la Domus Aurea. Pero buena parte de ese terreno ya le pertenecía. Según el historiador Tácito, Nerón culpó a la comunidad cristiana del incendio, lo que dio inicio a la primera persecución de cristianos en el imperio. Hoy los historiadores destacan otras causas del desastre: la enorme densidad de población de Roma, las construcciones apiñadas y la escasa preparación de la ciudad ante las catástrofes. Nerón tuvo un gobierno con muchas sombras, pero la escena de la lira junto al fuego pertenece más a la leyenda que a la historia.",
+   "sources": [
+    {
+     "t": "Wikipedia — Great Fire of Rome",
+     "org": "Wikipedia en inglés",
+     "title": "Great Fire of Rome",
+     "u": "https://en.wikipedia.org/wiki/Great_Fire_of_Rome",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-pulgar-gladiadores",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Roma antigua",
+   "verdict": "matizado",
+   "title": "«Pulgar abajo significaba la muerte del gladiador»",
+   "desc": "No se sabe con certeza. La idea la popularizó un cuadro de 1872, y algunos estudiosos creen que el pulgar hacia arriba era el que pedía la muerte.",
+   "body": "En las películas de romanos, el público del anfiteatro decide la suerte del gladiador vencido: pulgar hacia arriba para perdonarle la vida, pulgar hacia abajo para que muera. Pero los historiadores no saben con certeza cuál era el gesto. Las fuentes latinas hablan de «pollice verso», que significa «con el pulgar girado», sin explicar hacia dónde.\n\nLa imagen que hoy tenemos en la cabeza se popularizó gracias a un cuadro: «Pollice verso», pintado en 1872 por el artista francés Jean-Léon Gérôme, en el que el público señala con el pulgar hacia abajo. La obra fue tan influyente que fijó la idea en la cultura popular, y desde entonces la han repetido películas como «Gladiator», del año 2000.",
+   "deep": "Los estudiosos han propuesto varias interpretaciones: que el pulgar se giraba hacia arriba, hacia abajo, se ponía en horizontal o se escondía dentro del puño. El investigador Anthony Corbeill llegó a la conclusión de que un pulgar levantado hacia arriba señalaba la muerte, mientras que apretar el pulgar contra el puño cerrado era un gesto de clemencia. Es decir, podría ser exactamente al revés de lo que vemos en el cine. Como no hay una descripción clara en las fuentes antiguas, el debate sigue abierto. Lo que sí sabemos es que el gesto famoso de los «pulgares» de las películas se basa en un cuadro del siglo XIX, no en una prueba histórica.",
+   "sources": [
+    {
+     "t": "Wikipedia — Pollice verso",
+     "org": "Wikipedia en inglés",
+     "title": "Pollice verso",
+     "u": "https://en.wikipedia.org/wiki/Pollice_verso",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-queja-ea-nasir",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Antigüedad",
+   "title": "La reclamación de un cliente más antigua conocida tiene unos 3.750 años",
+   "desc": "En una tablilla de arcilla, un hombre llamado Nanni se queja de que un comerciante le vendió cobre de mala calidad y trató mal a su enviado.",
+   "body": "Hacia el año 1750 a. C., un hombre llamado Nanni envió una tablilla de arcilla escrita en escritura cuneiforme a un comerciante de cobre llamado Ea-nasir, en la ciudad sumeria de Ur, en la actual Irak. No era una carta amable: era una reclamación en toda regla.\n\nNanni se quejaba de que Ea-nasir le había vendido lingotes de cobre de mala calidad. Él ya había pagado, pero se negaba a aceptar ese cobre. Y añadía otra queja: su sirviente, enviado a resolver el asunto, había sido tratado con desprecio. Exigía que le devolvieran su dinero.",
+   "deep": "La tablilla la encontró el arqueólogo británico sir Leonard Woolley durante las excavaciones de Ur, realizadas entre 1922 y 1934 por la Universidad de Pensilvania y el Museo Británico. El Libro Guinness de los récords la considera la reclamación de un cliente por escrito más antigua conocida. Normalmente se guarda en el Museo Británico, aunque está prestada a un museo de Abu Dabi hasta aproximadamente 2027. En febrero de 2015, la historia se convirtió en un fenómeno de internet, y Ea-nasir pasó a ser famoso como «el peor comerciante de la historia». La tablilla demuestra algo muy humano: hace casi cuatro mil años, la gente ya se enfadaba por un mal servicio al cliente.",
+   "sources": [
+    {
+     "t": "Wikipedia — Complaint tablet to Ea-nasir",
+     "org": "Wikipedia en inglés",
+     "title": "Complaint tablet to Ea-nasir",
+     "u": "https://en.wikipedia.org/wiki/Complaint_tablet_to_Ea-nasir",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-olimpiadas-antiguas",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Antigüedad",
+   "title": "En los primeros Juegos Olímpicos solo había una prueba: una carrera de unos 190 metros",
+   "desc": "Según la tradición empezaron en el 776 a. C. Los atletas competían desnudos y el premio era una corona de olivo.",
+   "body": "Los Juegos Olímpicos antiguos se celebraban cada cuatro años en Olimpia, un santuario griego dedicado a Zeus. La tradición sitúa los primeros en el año 776 a. C., aunque la fecha exacta se discute. Al principio había una sola prueba: el «stadion», una carrera de unos 190 metros. De su nombre procede la palabra «estadio».\n\nCon el tiempo se añadieron otras competiciones, entre ellas las carreras de carros. Durante la mayor parte de su historia, los atletas compitieron desnudos. Los ganadores no recibían medallas, sino coronas de hojas de olivo.",
+   "deep": "Las mujeres casadas tenían prohibido asistir, aunque es posible que las jóvenes solteras pudieran mirar. Aun así, una mujer figura en la lista de campeones: Cinisca de Esparta, dueña de un carro de caballos que ganó una carrera; en esas pruebas, el título se otorgaba al propietario del carro, no al conductor. Durante los juegos se declaraba una tregua sagrada para que los atletas y los peregrinos pudieran viajar con seguridad. Los últimos juegos registrados con seguridad se celebraron en el año 393, bajo el emperador Teodosio I, aunque es posible que continuaran un tiempo más. Los Juegos modernos, inspirados en los antiguos, recuperaron la tradición más de mil quinientos años después.",
+   "sources": [
+    {
+     "t": "Wikipedia — Ancient Olympic Games",
+     "org": "Wikipedia en inglés",
+     "title": "Ancient Olympic Games",
+     "u": "https://en.wikipedia.org/wiki/Ancient_Olympic_Games",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-chernobil",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "historia",
+   "sub": "Siglo XX",
+   "title": "El mundo supo del accidente de Chernóbil porque saltaron las alarmas en una central de Suecia",
+   "desc": "El reactor 4 explotó el 26 de abril de 1986 durante una prueba. La Unión Soviética solo lo admitió cuando Suecia detectó la radiación.",
+   "body": "El 26 de abril de 1986, el reactor número 4 de la central nuclear de Chernóbil, cerca de la ciudad de Prípiat, en la actual Ucrania, explotó durante una prueba de seguridad. Dos ingenieros murieron en las explosiones, y otras 28 personas murieron de síndrome de radiación aguda en los tres meses siguientes.\n\nLas autoridades soviéticas tardaron en reaccionar. Los habitantes de Prípiat empezaron a ser evacuados el 27 de abril, y 36 horas después del accidente se estableció una zona de exclusión de 10 kilómetros, con unas 49.000 personas evacuadas al principio. Más tarde la zona se amplió a 30 kilómetros.",
+   "deep": "El 28 de abril, en la central nuclear de Forsmark, en Suecia, saltaron las alarmas por un nivel de radiación anormal. La Unión Soviética negó al principio que hubiera ocurrido un accidente, y solo lo reconoció cuando Suecia indicó que alertaría al Organismo Internacional de Energía Atómica. Las estimaciones de muertes a largo plazo varían mucho: desde unas 4.000, según la ONU, hasta 16.000 en toda Europa. En 2016 se terminó el Nuevo Confinamiento Seguro, una gigantesca estructura que se deslizó sobre el viejo sarcófago para cubrir el reactor. Paradójicamente, sin presencia humana, la zona de exclusión se ha convertido en un bosque con abundante vida salvaje.",
+   "sources": [
+    {
+     "t": "Wikipedia — Chernobyl disaster",
+     "org": "Wikipedia en inglés",
+     "title": "Chernobyl disaster",
+     "u": "https://en.wikipedia.org/wiki/Chernobyl_disaster",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-escritura-cuneiforme",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Antigüedad",
+   "title": "La escritura nació para llevar cuentas, no para contar historias",
+   "desc": "La escritura cuneiforme surgió en Sumeria hacia el 3300 a. C. a partir de fichas de arcilla para registrar ganado y mercancías. Se usó durante más de 3.000 años.",
+   "body": "La escritura cuneiforme es uno de los sistemas de escritura más antiguos del mundo. Surgió en la ciudad de Uruk, en Sumeria, en la actual Irak, a finales del cuarto milenio antes de Cristo; los primeros documentos indiscutibles son de hacia el 3300 a. C. Su origen fue práctico: se desarrolló a partir de pequeñas fichas de arcilla que servían para registrar ganado y mercancías. Es decir, la escritura nació para llevar la contabilidad.\n\nAl principio se dibujaban pictogramas sobre arcilla con una caña afilada. Más tarde se empezó a usar un punzón con punta en forma de cuña, que dejaba marcas triangulares; de ahí el nombre «cuneiforme», del latín «cuneus», cuña.",
+   "deep": "Fue un sistema extraordinariamente duradero: se usó durante más de tres mil años para escribir muchas lenguas distintas, como el sumerio, el acadio, el hitita y el elamita. El último texto conocido es un texto astronómico de Uruk del año 79 o 80 d. C. Después se olvidó por completo, hasta que en el siglo XIX los estudiosos lo descifraron, en buena parte gracias a la inscripción trilingüe de Behistún, en Irán; hacia 1857 ya podía leerse. Se calcula que se han excavado entre 500.000 y 2 millones de tablillas, pero solo se han leído o publicado entre 30.000 y 100.000. Gran parte de la historia de Mesopotamia sigue esperando a que alguien la lea.",
+   "sources": [
+    {
+     "t": "Wikipedia — Cuneiform",
+     "org": "Wikipedia en inglés",
+     "title": "Cuneiform",
+     "u": "https://en.wikipedia.org/wiki/Cuneiform",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-diario-ana-frank",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Segunda Guerra Mundial",
+   "title": "El diario de Ana Frank fue un regalo de cumpleaños y se salvó gracias a dos mujeres que lo guardaron",
+   "desc": "Ana lo recibió al cumplir 13 años, en 1942. Su familia se escondió dos años en Ámsterdam. Solo sobrevivió su padre, que publicó el diario en 1947.",
+   "body": "El 12 de junio de 1942, Ana Frank, una niña judía que vivía en Ámsterdam, recibió como regalo por su 13.º cumpleaños un cuaderno en blanco. Lo convirtió en su diario. Pocas semanas después, el 6 de julio de 1942, ella y su familia se escondieron de los nazis en unas habitaciones ocultas en la parte trasera de un edificio, el llamado «anexo secreto».\n\nVivieron allí escondidos más de dos años, hasta el 4 de agosto de 1944, cuando fueron descubiertos y detenidos. Ana fue deportada y murió de tifus en el campo de concentración de Bergen-Belsen a comienzos de 1945, con 15 años.",
+   "deep": "El diario sobrevivió gracias a dos mujeres que ayudaban a la familia, Miep Gies y Bep Voskuijl, que recuperaron los cuadernos tras la detención. Gies se los entregó después a Otto Frank, el padre de Ana y el único superviviente de la familia. Otto publicó el diario en neerlandés el 25 de junio de 1947, con el título «Het Achterhuis», «La casa de atrás». Desde entonces se ha publicado en más de 70 idiomas y se ha convertido en uno de los testimonios más conocidos del Holocausto. En 2009, la UNESCO incluyó los cuadernos del diario en su registro Memoria del Mundo. A través de la voz de una adolescente, millones de lectores han conocido el horror de la persecución nazi.",
+   "sources": [
+    {
+     "t": "Wikipedia — The Diary of a Young Girl",
+     "org": "Wikipedia en inglés",
+     "title": "The Diary of a Young Girl",
+     "u": "https://en.wikipedia.org/wiki/The_Diary_of_a_Young_Girl",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ferrocarril-1825",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Revolución industrial",
+   "title": "En el primer tren público de vapor, la mayoría de los pasajeros viajó en vagones de carbón",
+   "desc": "El ferrocarril de Stockton y Darlington se inauguró en 1825 en Inglaterra. Iba a unos 13 kilómetros por hora de media.",
+   "body": "El 27 de septiembre de 1825 se inauguró en el noreste de Inglaterra el ferrocarril de Stockton y Darlington, el primer ferrocarril público del mundo que usó locomotoras de vapor. La línea original tenía unos 40 kilómetros. El tren inaugural lo encabezó la locomotora Locomotion No. 1, construida en los talleres de Newcastle que había cofundado el ingeniero George Stephenson.\n\nAquel primer viaje fue muy distinto de lo que imaginamos hoy. El tren llevó entre 450 y 600 personas, y la mayoría viajó en vagones de carbón a los que se habían añadido asientos. En las bajadas alcanzaba entre 16 y 19 kilómetros por hora, y su velocidad media en el primer tramo, contando las paradas, fue de unos 13 kilómetros por hora.",
+   "deep": "Durante los primeros años, los coches de pasajeros los tiraban caballos; los vagones de pasajeros arrastrados por máquinas de vapor llegaron en 1833. Aun así, el ferrocarril de Stockton y Darlington demostró que el vapor podía mover cargas y personas por tierra de forma eficaz, y abrió el camino a la expansión del tren por todo el mundo durante el siglo XIX. El ferrocarril transformó el comercio, acortó distancias y cambió para siempre la forma de viajar. En 2025 se celebró su bicentenario con un tren réplica que recorrió durante tres días el trayecto entre Darlington y Stockton.",
+   "sources": [
+    {
+     "t": "Wikipedia — Stockton and Darlington Railway",
+     "org": "Wikipedia en inglés",
+     "title": "Stockton and Darlington Railway",
+     "u": "https://en.wikipedia.org/wiki/Stockton_and_Darlington_Railway",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-luditas",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "historia",
+   "sub": "Revolución industrial",
+   "title": "Los luditas no odiaban las máquinas: protestaban por sus condiciones de trabajo",
+   "desc": "Entre 1811 y 1816, tejedores ingleses destruyeron máquinas en nombre de un personaje legendario, Ned Ludd. El Gobierno respondió con miles de soldados.",
+   "body": "En marzo de 1811, en Nottingham, Inglaterra, grupos de trabajadores textiles empezaron a destruir máquinas en ataques organizados. El movimiento se extendió hasta 1816 por el noroeste y por Yorkshire. Sus integrantes firmaban sus cartas amenazantes a los dueños de fábricas con el nombre de Ned Ludd, un tejedor legendario. De ahí su nombre: luditas.\n\nHoy llamamos «ludita» a alguien que se opone a las nuevas tecnologías. Pero los luditas originales no rechazaban las máquinas por principio. Protestaban por los salarios bajos, la pérdida de empleos, el trabajo infantil y las malas condiciones laborales, y atacaban a los patronos que se saltaban las prácticas laborales habituales.",
+   "deep": "La respuesta del Gobierno británico fue durísima. En 1812 se aprobó una ley que castigaba con la pena de muerte la destrucción de telares mecánicos. En 1813 se celebró un juicio masivo en York, con ejecuciones y deportaciones a colonias penales. El historiador Eric Hobsbawm señaló que los 12.000 soldados enviados contra los luditas superaban en número al ejército con el que Wellington había desembarcado en la península ibérica en 1808 para luchar contra Napoleón. La historia de los luditas sigue citándose en los debates actuales sobre la automatización y la inteligencia artificial: la cuestión no es solo la tecnología, sino quién se beneficia de ella.",
+   "sources": [
+    {
+     "t": "Wikipedia — Luddite",
+     "org": "Wikipedia en inglés",
+     "title": "Luddite",
+     "u": "https://en.wikipedia.org/wiki/Luddite",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-lei-aurea",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "historia",
+   "sub": "América Latina",
+   "title": "Brasil fue el último país de América en abolir la esclavitud, en 1888",
+   "desc": "La princesa Isabel firmó la «Ley Áurea» el 13 de mayo de 1888. Al año siguiente cayó la monarquía.",
+   "body": "Brasil recibió alrededor del 40 % de los diez millones de africanos esclavizados que fueron llevados por la fuerza al continente americano. La esclavitud fue la base de su economía durante siglos, y el país fue el último de América en abolirla.\n\nAntes hubo leyes parciales. La Ley del Vientre Libre, de 1871, declaraba libres a los hijos de madres esclavizadas, y la Ley de los Sexagenarios, de 1885, liberaba a los esclavizados al cumplir 60 años. Finalmente, el 13 de mayo de 1888, la princesa Isabel, que gobernaba como regente mientras su padre, el emperador Pedro II, estaba en Europa, firmó la Ley Áurea, que declaró extinguida la esclavitud sin condiciones. Fue una ley muy breve, pero puso fin a más de tres siglos de esclavitud en el país.",
+   "deep": "La ley no compensó a los dueños de esclavos, pero tampoco dio ninguna indemnización ni ayuda del Estado a las personas liberadas, que quedaron en una situación muy precaria. La abolición enfureció a los propietarios de esclavos y a las clases altas, que retiraron su apoyo a la monarquía. Se considera una de las causas, aunque no la única, de que en 1889 se derrocara al emperador y se proclamara la república.",
+   "sources": [
+    {
+     "t": "Wikipedia — Lei Áurea",
+     "org": "Wikipedia en inglés",
+     "title": "Lei Áurea",
+     "u": "https://en.wikipedia.org/wiki/Lei_%C3%81urea",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-quipu",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "historia",
+   "sub": "América antigua",
+   "title": "Los incas llevaban la contabilidad de un imperio con cuerdas y nudos",
+   "desc": "Los quipus registraban números en un sistema decimal. Algunos podrían guardar información no numérica que nadie ha logrado descifrar.",
+   "body": "El imperio inca no tenía escritura en el sentido habitual, pero gobernaba un territorio enorme y necesitaba registrar impuestos, censos y trabajos. Para ello usaba los quipus: conjuntos de cuerdas de colores con nudos. Los encargados de hacerlos y leerlos se llamaban quipucamayocs.\n\nLos nudos seguían un sistema decimal posicional, como el nuestro. Grupos de nudos simples marcaban las decenas, centenas y posiciones superiores; nudos largos indicaban las unidades del 2 al 9; un nudo en forma de ocho representaba el 1, y la ausencia de nudo, el cero. Así podían registrar cifras con precisión.",
+   "deep": "Según un estudio de 2021, se conocen algo menos de 1.400 quipus anteriores a la llegada de los españoles. Muchos se perdieron: en 1583, el Tercer Concilio de Lima ordenó quemar algunos por considerarlos objetos idólatras. Algunos investigadores creen que ciertos rasgos de las cuerdas y los nudos podrían guardar información no numérica, quizá incluso relatos, pero ese posible sistema sigue sin descifrarse. Los incas no inventaron el método: los primeros quipus indiscutibles son de la cultura wari, entre los años 600 y 1000, aunque podría haber precursores más antiguos. Los quipus demuestran que hay muchas maneras de guardar información además de escribir con letras.",
+   "sources": [
+    {
+     "t": "Wikipedia — Quipu",
+     "org": "Wikipedia en inglés",
+     "title": "Quipu",
+     "u": "https://en.wikipedia.org/wiki/Quipu",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-gran-zimbabue",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "historia",
+   "sub": "África",
+   "title": "Un país africano tomó su nombre de una ciudad de piedra que el régimen colonial atribuía a extranjeros",
+   "desc": "Gran Zimbabue se construyó entre los siglos XI y XV sin argamasa. El Gobierno de Rodesia presionó para negar que la hubieran levantado africanos.",
+   "body": "Gran Zimbabue es un conjunto de ruinas de piedra en el sur de África, construido entre los siglos XI y XV por los antepasados del pueblo shona. Sus muros están hechos de piedra seca, sin ningún tipo de argamasa. Los del Gran Recinto alcanzan unos 11 metros de altura y se extienden a lo largo de unos 250 metros.\n\nFue un importante centro comercial: allí se han encontrado porcelana china y cuentas de vidrio persas, prueba de sus vínculos con las rutas comerciales del océano Índico. Las estimaciones tradicionales hablaban de hasta 18.000 habitantes en su apogeo, aunque un estudio más reciente concluye que probablemente nunca superó los 10.000.",
+   "deep": "Su historia tiene también un capítulo político. Durante el régimen colonial de Rodesia, el Gobierno presionó a los arqueólogos para que negaran que la ciudad la hubieran construido africanos negros, y se difundieron teorías que la atribuían a pueblos extranjeros. Los estudios científicos demostraron su origen africano, que fue consenso académico hacia los años cincuenta. En 1980, al independizarse, el país adoptó el nombre de Zimbabue en honor de estas ruinas. Allí se encontraron ocho aves talladas en esteatita, una piedra blanda, que se convirtieron en símbolo nacional: el pájaro de Zimbabue aparece hoy en la bandera del país. La arqueología, en este caso, sirvió para devolver a un pueblo su propia historia.",
+   "sources": [
+    {
+     "t": "Wikipedia — Great Zimbabwe",
+     "org": "Wikipedia en inglés",
+     "title": "Great Zimbabwe",
+     "u": "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-manuscritos-tombuctu",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "historia",
+   "sub": "África",
+   "title": "Cientos de miles de manuscritos africanos se salvaron de la destrucción sacándolos a escondidas de Tombuctú",
+   "desc": "Entre 2012 y 2013, rebeldes islamistas quemaron o robaron más de 4.000 manuscritos. Unos 350.000 se pusieron a salvo en Bamako.",
+   "body": "Tombuctú, en Malí, fue durante siglos un gran centro de comercio y de saber en el oeste de África. Sus familias y bibliotecas conservaron una enorme cantidad de manuscritos sobre arte, medicina, filosofía, ciencia y derecho. Entre ellos hay incluso textos de astronomía, como el relato de un cronista sobre una lluvia de meteoritos en 1593. Nadie sabe con exactitud cuántos existen.\n\nEn 2012, la ciudad cayó en manos de rebeldes islamistas del grupo Ansar Dine. Durante la ocupación, que se prolongó hasta 2013, quemaron o robaron 4.203 manuscritos de Tombuctú. Según los informes, al retirarse prendieron fuego a un instituto y a una biblioteca.",
+   "deep": "Pero la pérdida pudo ser mucho mayor. El investigador Abdel Kader Haidara y Stephanie Diakité organizaron una operación para sacar los manuscritos de la ciudad y llevarlos a Bamako, la capital del país. Familias de Tombuctú escondieron los documentos antes de su traslado. Así se pusieron a salvo unos 350.000 manuscritos, y en 2022 todavía había 300.000 en Bamako. La historia de los manuscritos de Tombuctú desmiente una idea muy extendida: que África no tenía tradición escrita. Durante siglos, en el corazón del Sahel, se escribieron y copiaron obras de saber. Y su rescate es un ejemplo de cómo la gente común puede proteger el patrimonio cultural en tiempos de guerra.",
+   "sources": [
+    {
+     "t": "Wikipedia — Timbuktu manuscripts",
+     "org": "Wikipedia en inglés",
+     "title": "Timbuktu manuscripts",
+     "u": "https://en.wikipedia.org/wiki/Timbuktu_manuscripts",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-barco-vasa",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Edad Moderna",
+   "title": "El buque de guerra más imponente de Suecia se hundió a los 1.300 metros de su primer viaje",
+   "desc": "El Vasa naufragó en 1628 por exceso de peso en la parte alta. Se rescató en 1961 casi intacto y hoy es un museo.",
+   "body": "El 10 de agosto de 1628, el Vasa, un enorme buque de guerra sueco, zarpó del puerto de Estocolmo en su viaje inaugural ante una multitud. Recorrió unos 1.300 metros, una ráfaga de viento poco más fuerte que una brisa lo hizo escorar, y se hundió. Murieron unas 30 personas.\n\nEl problema estaba en su diseño: tenía demasiado peso en la parte superior, por lo que era peligrosamente inestable. El rey Gustavo II Adolfo, que entonces dirigía un ejército en Polonia, había exigido repetidamente que el barco se hiciera a la mar cuanto antes, lo que contribuyó a que no se corrigieran sus defectos.",
+   "deep": "Durante más de tres siglos, el Vasa permaneció en el fondo del puerto. Lo localizaron a finales de los años cincuenta y lo reflotaron en 1961, con el casco en gran parte intacto. ¿Por qué se conservó tan bien? Porque las aguas frías y poco saladas del mar Báltico no tienen la broma, un molusco que suele destruir la madera sumergida. Desde 1961, más de 45 millones de personas lo han visitado, la mayoría en el Museo Vasa de Estocolmo. Paradójicamente, un barco que fracasó en su único viaje se ha convertido en una lección sobre lo que pasa cuando la prisa se impone a la ingeniería.",
+   "sources": [
+    {
+     "t": "Wikipedia — Vasa (ship)",
+     "org": "Wikipedia en inglés",
+     "title": "Vasa (ship)",
+     "u": "https://en.wikipedia.org/wiki/Vasa_(ship)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-olimpiadas-1896",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Edad contemporánea",
+   "title": "En los primeros Juegos Olímpicos modernos, los ganadores recibían plata y no oro",
+   "desc": "Se celebraron en Atenas en 1896, con unos 241 atletas, todos hombres. Un aguador griego ganó el maratón.",
+   "body": "Los primeros Juegos Olímpicos modernos internacionales se celebraron en Atenas, Grecia, del 6 al 15 de abril de 1896. Los organizó el Comité Olímpico Internacional, creado por el aristócrata francés Pierre de Coubertin. Según el comité, participaron 241 atletas de 14 países, aunque ambas cifras se discuten. Todos eran hombres.\n\nLos premios no eran como los de hoy. Los ganadores recibían una medalla de plata, una rama de olivo y un diploma; los segundos, una medalla de cobre y una rama de laurel, y los terceros no recibían ningún premio. Las medallas de oro, plata y bronce para esos juegos las asignó el comité de forma retroactiva, mucho después.",
+   "deep": "El 6 de abril, el estadounidense James Connolly ganó el triple salto y se convirtió en el primer campeón olímpico en más de 1.500 años. Pero el gran héroe de aquellos juegos fue griego: Spyridon Louis, un aguador desconocido, ganó el maratón. Su victoria, en unos juegos celebrados en Grecia, lo convirtió en un héroe nacional para todo el país. Desde aquellos juegos modestos, el movimiento olímpico ha crecido hasta reunir a miles de deportistas de casi todos los países del mundo.",
+   "sources": [
+    {
+     "t": "Wikipedia — 1896 Summer Olympics",
+     "org": "Wikipedia en inglés",
+     "title": "1896 Summer Olympics",
+     "u": "https://en.wikipedia.org/wiki/1896_Summer_Olympics",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-muro-adriano",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Roma antigua",
+   "title": "El Muro de Adriano nunca marcó la frontera entre Inglaterra y Escocia",
+   "desc": "Roma lo empezó en el año 122 y cruzaba 117 kilómetros del norte de Britania. Inspiró el Muro de «Juego de tronos».",
+   "body": "En el año 122, el emperador romano Adriano ordenó construir una gran fortificación defensiva en la provincia de Britania. El muro recorre unos 117 kilómetros de costa a costa del norte de la actual Inglaterra, desde Wallsend, junto al río Tyne, hasta Bowness-on-Solway.\n\nEra un muro de piedra con fuertes, pequeños fortines cada milla romana y torres de vigilancia. Sus puertas probablemente servían también como puestos de aduana para controlar el paso de personas y mercancías. Más tarde, Roma construyó más al norte otro muro, de turba, el Muro de Antonino, en lo que hoy es el centro de Escocia, que lo reemplazó brevemente antes de ser abandonado.",
+   "deep": "A menudo se dice que el Muro de Adriano marca la frontera entre Inglaterra y Escocia, pero no es así: está completamente dentro de Inglaterra y nunca ha sido esa frontera. La UNESCO lo declaró Patrimonio de la Humanidad en 1987. Su fama ha llegado a la cultura popular: el escritor George R. R. Martin reconoció que el gigantesco Muro de su saga «Canción de hielo y fuego», adaptada en la serie «Juego de tronos», se inspiró en el Muro de Adriano. Casi dos mil años después, los restos de esta fortificación siguen atravesando colinas y campos del norte de Inglaterra.",
+   "sources": [
+    {
+     "t": "Wikipedia — Hadrian's Wall",
+     "org": "Wikipedia en inglés",
+     "title": "Hadrian's Wall",
+     "u": "https://en.wikipedia.org/wiki/Hadrian%27s_Wall",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-plaga-baile-1518",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Edad Moderna",
+   "title": "En 1518, cientos de personas bailaron sin parar durante semanas en Estrasburgo",
+   "desc": "La «plaga del baile» empezó con una mujer en la calle. Las autoridades contrataron músicos para curarla, y lo empeoraron.",
+   "body": "Hacia el 14 de julio de 1518, en la ciudad de Estrasburgo, que entonces formaba parte del Sacro Imperio Romano Germánico y hoy está en Francia, una mujer conocida como Frau Troffea empezó a bailar en plena calle y no podía parar. Pronto se le unieron otras personas, entre ellas su marido. Según las estimaciones, llegaron a verse afectadas entre 50 y 400 personas.\n\nMuchos bailarines caían rendidos de agotamiento, y algunos sufrieron ataques al corazón. Las autoridades reaccionaron de una forma que hoy parece increíble: pensaron que la solución era que siguieran bailando hasta sacarse la enfermedad del cuerpo. Habilitaron salones, contrataron músicos y gente fuerte para sostener a los bailarines. La medida fue contraproducente, y más tarde el consejo prohibió bailar y tocar música en público.",
+   "deep": "Los afectados fueron enviados a un santuario de san Vito, y el brote terminó en septiembre. Algunas fuentes hablan de hasta 15 muertos al día en el momento álgido, pero los registros de Estrasburgo de la época no mencionan muertes, así que la cifra sigue en discusión. ¿Qué pasó? La explicación más aceptada es una enfermedad psicógena masiva, un fenómeno en el que el estrés y el miedo extremos se contagian y provocan síntomas físicos reales en un grupo de personas. También se propuso un envenenamiento por un hongo del centeno, el cornezuelo, pero el historiador John Waller considera insostenible esa teoría. Es uno de los episodios más extraños de la historia europea.",
+   "sources": [
+    {
+     "t": "Wikipedia — Dancing plague of 1518",
+     "org": "Wikipedia en inglés",
+     "title": "Dancing plague of 1518",
+     "u": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-gran-exposicion-1851",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Revolución industrial",
+   "title": "La primera Exposición Universal estrenó los baños públicos con cisterna, y costaban un penique",
+   "desc": "La Gran Exposición de Londres de 1851 se celebró en el Palacio de Cristal. La visitaron unos seis millones de personas.",
+   "body": "Del 1 de mayo al 15 de octubre de 1851, Londres celebró la Gran Exposición de los Trabajos de la Industria de Todas las Naciones, considerada la primera exposición universal. Se organizó en Hyde Park, impulsada sobre todo por el príncipe Alberto, el esposo de la reina Victoria, junto a Henry Cole y otros organizadores. Su objetivo era mostrar los avances de la industria de la época.\n\nEl edificio fue toda una novedad: el Palacio de Cristal, diseñado por Joseph Paxton, una enorme estructura de hierro fundido y vidrio. La exposición recibió unos seis millones de visitantes, alrededor de un tercio de la población de Inglaterra y Gales de entonces.",
+   "deep": "Entre sus innovaciones hubo una muy práctica: George Jennings instaló los primeros baños públicos con cisterna, que costaban un penique. De ahí viene la expresión inglesa «spend a penny», gastar un penique, que todavía se usa como forma educada de decir que se va al baño. La exposición dejó un beneficio de 186.000 libras, que ayudó a fundar en Londres el Museo de Victoria y Alberto, el Museo de Ciencias y el Museo de Historia Natural. El Palacio de Cristal se trasladó en 1854 a Sydenham Hill, en el sur de Londres, donde fue destruido por un incendio el 30 de noviembre de 1936. Aquella primera feria inauguró una tradición que continúa con las exposiciones universales actuales.",
+   "sources": [
+    {
+     "t": "Wikipedia — The Great Exhibition",
+     "org": "Wikipedia en inglés",
+     "title": "The Great Exhibition",
+     "u": "https://en.wikipedia.org/wiki/The_Great_Exhibition",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-viernes-13-templarios",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Edad Media",
+   "verdict": "matizado",
+   "title": "«La mala suerte del viernes 13 viene de la detención de los templarios»",
+   "desc": "No hay pruebas. No hay registros que relacionen el viernes con el 13 antes del siglo XIX. Y en el mundo hispano, el día de mala suerte es el martes 13.",
+   "body": "Cada vez que un mes tiene un viernes 13, alguien recuerda la misma historia: que la superstición nació el viernes 13 de octubre de 1307, cuando el rey de Francia ordenó detener a los caballeros templarios. Es una explicación atractiva, pero los historiadores no la respaldan.\n\nEl viernes y el número 13 se consideraban por separado de mala suerte en algunas tradiciones, pero no hay ningún registro que los combine como un día especialmente desafortunado antes del siglo XIX. Es decir, la superstición parece mucho más reciente de lo que se cree. Sus verdaderos orígenes no están claros, y la relación con los templarios se considera una explicación poco fiable surgida a posteriori.",
+   "deep": "Además, la superstición cambia según el país. En España y América Latina, el día de mala suerte no es el viernes 13, sino el martes 13. En Italia, el día temido es el viernes 17, y el 13 suele considerarse de buena suerte. El miedo al viernes 13 tiene incluso un nombre técnico: parascevedecatriafobia. Según una estimación de un centro especializado en fobias, afecta a entre 17 y 21 millones de estadounidenses. Que la fecha de mala suerte cambie de un país a otro es la mejor prueba de que se trata de una costumbre cultural, no de un hecho histórico ni de una realidad.",
+   "sources": [
+    {
+     "t": "Wikipedia — Friday the 13th",
+     "org": "Wikipedia en inglés",
+     "title": "Friday the 13th",
+     "u": "https://en.wikipedia.org/wiki/Friday_the_13th",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-revolucion-octubre-noviembre",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Siglo XX",
+   "title": "La Revolución de Octubre ocurrió en noviembre",
+   "desc": "Rusia usaba todavía el calendario juliano: el 25 de octubre de 1917 era el 7 de noviembre en el resto del mundo.",
+   "body": "La Revolución de Octubre, que llevó a los bolcheviques al poder en Rusia en 1917, tiene una curiosidad en su propio nombre. Comenzó el 25 de octubre según el calendario juliano, que Rusia todavía usaba. Pero en el calendario gregoriano, el que usaba la mayor parte del mundo y usamos hoy, esa fecha era el 7 de noviembre.\n\nLa revolución la encabezaron los bolcheviques de Vladímir Lenin, y la organizó León Trotski, presidente del sóviet de Petrogrado. En la madrugada del 26 de octubre, según el calendario juliano, tomaron el Palacio de Invierno, sede del Gobierno provisional. Después, cuando la Unión Soviética modernizó su calendario, el 7 de noviembre se convirtió en la fiesta nacional del país a partir de 1918.",
+   "deep": "La imagen épica del asalto al Palacio de Invierno, con masas de revolucionarios luchando, es en gran parte una construcción posterior. Los relatos soviéticos presentaron combates heroicos, y la película «Octubre», de Serguéi Eisenstein, fijó esa imagen en la memoria colectiva. En realidad, el asalto final apenas encontró resistencia, y la primera fase de la toma de Petrogrado se produjo casi sin víctimas. La revolución dio paso a una guerra civil y al nacimiento de la Unión Soviética. Todavía hoy, el 7 de noviembre es festivo en Bielorrusia y en Transnistria.",
+   "sources": [
+    {
+     "t": "Wikipedia — October Revolution",
+     "org": "Wikipedia en inglés",
+     "title": "October Revolution",
+     "u": "https://en.wikipedia.org/wiki/October_Revolution",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-mary-rose",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Edad Moderna",
+   "title": "El barco favorito de Enrique VIII se hundió y, 437 años después, lo sacaron del mar con su perro a bordo",
+   "desc": "El Mary Rose naufragó en 1545 y se rescató en 1982. De sus al menos 400 tripulantes sobrevivieron menos de 35.",
+   "body": "El Mary Rose fue un buque de guerra del rey Enrique VIII de Inglaterra. Se botó en julio de 1511 en Portsmouth y participó en varias guerras. El 19 de julio de 1545, durante un enfrentamiento con una flota de invasión francesa frente a Spithead, en el estrecho de Solent, se hundió. De una tripulación de al menos 400 hombres, sobrevivieron menos de 35.\n\nEl barco permaneció en el fondo del mar durante más de cuatro siglos. Los restos se localizaron en 1971 y se reflotaron el 11 de octubre de 1982, en una de las operaciones de rescate marítimo más complejas y costosas de la historia.",
+   "deep": "Lo que salió del mar fue una auténtica cápsula del tiempo de la época Tudor. Se recuperaron más de 26.000 objetos y piezas de madera, desde armas y herramientas hasta objetos personales de los marineros, además de los restos de aproximadamente la mitad de la tripulación. Entre los hallazgos más queridos está el esqueleto de Hatch, un perro que vivía a bordo para cazar ratas, que hoy se exhibe en el Museo del Mary Rose, en el antiguo astillero de Portsmouth. Gracias al barco, los historiadores saben con un detalle excepcional cómo vivían, trabajaban y combatían los marineros ingleses del siglo XVI.",
+   "sources": [
+    {
+     "t": "Wikipedia — Mary Rose",
+     "org": "Wikipedia en inglés",
+     "title": "Mary Rose",
+     "u": "https://en.wikipedia.org/wiki/Mary_Rose",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-penny-black",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Edad contemporánea",
+   "title": "Los sellos del Reino Unido no llevan el nombre del país desde el primero, de 1840",
+   "desc": "El Penny Black fue el primer sello postal adhesivo del mundo. Su color negro tenía un problema: el matasellos rojo casi no se veía.",
+   "body": "Antes de 1840, en el Reino Unido normalmente pagaba el correo quien recibía la carta, y el precio dependía de la distancia. El reformador Rowland Hill propuso un sistema nuevo: que el remitente pagara por adelantado una tarifa fija de un penique, sin importar la distancia, para cartas de hasta media onza. Para demostrar que se había pagado se creó el sello.\n\nEl Penny Black, el primer sello postal adhesivo del mundo usado en un sistema de correos público, se puso a la venta el 1 de mayo de 1840, aunque no fue válido hasta el 6 de mayo. Mostraba de perfil a la reina Victoria, a partir de un retrato de 1834. Se imprimieron unos 68,8 millones, y se calcula que sobreviven alrededor de 1,3 millones.",
+   "deep": "Como fue el primero, no necesitaba decir de qué país era. Esa tradición se mantiene: los sellos británicos nunca han llevado impreso el nombre del país, y es la imagen del monarca la que identifica al Reino Unido. El Penny Black tenía un problema: el matasellos rojo que se usaba para inutilizarlo casi no se veía sobre el fondo negro y se podía borrar con facilidad, lo que permitía reutilizar los sellos. Por eso, en febrero de 1841 se sustituyó por el Penny Red, un sello rojo. Aquel pequeño invento de 1840 se extendió rápidamente por todo el mundo y transformó las comunicaciones.",
+   "sources": [
+    {
+     "t": "Wikipedia — Penny Black",
+     "org": "Wikipedia en inglés",
+     "title": "Penny Black",
+     "u": "https://en.wikipedia.org/wiki/Penny_Black",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-tratado-tordesillas",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Exploraciones",
+   "title": "En 1494, España y Portugal se repartieron el mundo con una línea en el mapa",
+   "desc": "El Tratado de Tordesillas dividió las tierras por descubrir. Gracias a él, Portugal se quedó con la parte oriental de Brasil.",
+   "body": "Tras el primer viaje de Colón, España y Portugal compitieron por las nuevas tierras. En 1493, el papa Alejandro VI otorgó a Castilla, mediante la bula Inter caetera, las tierras situadas al oeste de una línea trazada a 100 leguas de las Azores y Cabo Verde. Como el documento no tenía en cuenta a Portugal, ambas coronas negociaron directamente.\n\nEl 7 de junio de 1494 firmaron el Tratado de Tordesillas, en esa localidad española. Movieron la línea más al oeste: 270 leguas más allá de la del papa. Las tierras no cristianas descubiertas al este de esa línea serían para Portugal, y las del oeste, para Castilla.",
+   "deep": "Esa línea tuvo consecuencias enormes. En 1500, el navegante portugués Pedro Álvares Cabral llegó a la costa de Brasil, que quedaba al este de la línea, y Portugal reclamó esa parte del actual Brasil. Las demás potencias europeas no reconocieron el reparto: Inglaterra, los Países Bajos y Francia lo ignoraron. El rey Francisco I de Francia bromeó con que quería ver la cláusula del testamento de Adán que lo excluía del mundo. En 1529, el Tratado de Zaragoza trazó una segunda línea en el otro lado del planeta para resolver la disputa por las islas de las especias; Portugal pagó a España 350.000 ducados de oro. Así, dos reinos de la península ibérica dibujaron fronteras sobre continentes que apenas conocían.",
+   "sources": [
+    {
+     "t": "Wikipedia — Treaty of Tordesillas",
+     "org": "Wikipedia en inglés",
+     "title": "Treaty of Tordesillas",
+     "u": "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-schliemann-troya",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "historia",
+   "sub": "Antigüedad",
+   "title": "El «tesoro de Príamo» que encontró Schliemann en Troya era siglos más antiguo que Príamo",
+   "desc": "El empresario Heinrich Schliemann excavó la colina de Hisarlik en busca de la Troya de Homero. Destruyó capas enteras y adornó su propia historia.",
+   "body": "Heinrich Schliemann fue un empresario alemán que se convirtió en arqueólogo aficionado, obsesionado con demostrar que la Troya de la «Ilíada» de Homero había existido. El arqueólogo aficionado británico Frank Calvert había identificado la colina de Hisarlik, en la actual Turquía, como el lugar de Troya, y le sugirió excavar allí, en terrenos que pertenecían a su familia. Schliemann empezó a cavar en 1870.\n\nEn junio de 1873 encontró un conjunto de objetos de oro y lo llamó «el tesoro de Príamo», el rey de Troya en la leyenda. Pero aquel tesoro procedía de una capa varios siglos más antigua que la Troya de la guerra de Troya. Además, la historia de que su esposa, Sophia, sacó el oro escondido en su chal era falsa: él mismo admitió más tarde que se la había inventado.",
+   "deep": "Sus excavaciones tuvieron un coste enorme: con sus métodos bruscos y sus pobres registros, destruyó capas importantes del yacimiento, y los arqueólogos posteriores lo criticaron con dureza. También se cuestionó su honestidad y se señalaron exageraciones sobre su pasado; un artículo de National Geographic de 2004 llegó a calificarlo de embaucador. El tesoro tuvo su propia odisea: las tropas soviéticas se lo llevaron de Berlín en 1945, y el Museo Pushkin de Moscú no admitió que lo tenía hasta 1994. Aun así, Schliemann contribuyó a que el mundo se interesara por la arqueología, y Troya sigue siendo un yacimiento clave.",
+   "sources": [
+    {
+     "t": "Wikipedia — Heinrich Schliemann",
+     "org": "Wikipedia en inglés",
+     "title": "Heinrich Schliemann",
+     "u": "https://en.wikipedia.org/wiki/Heinrich_Schliemann",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-revolucion-claveles",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Siglo XX",
+   "title": "Una dictadura cayó en Portugal con canciones en la radio y claveles en los fusiles",
+   "desc": "El 25 de abril de 1974, unos militares derrocaron al régimen del Estado Novo. Casi no se disparó un tiro.",
+   "body": "Portugal vivió durante décadas bajo una dictadura, el Estado Novo. El 25 de abril de 1974, un grupo de oficiales del Ejército, el Movimiento de las Fuerzas Armadas, derrocó al Gobierno de Marcelo Caetano con un golpe que pronto recibió el apoyo masivo de la población.\n\nLa señal para empezar fueron dos canciones emitidas por la radio. A las 22:55 del 24 de abril sonó «E depois do adeus», que puso en alerta a los rebeldes, y a las 00:20 del 25 de abril, «Grândola, Vila Morena», de Zeca Afonso, la segunda señal para iniciar las operaciones.",
+   "deep": "Una trabajadora de un restaurante, Celeste Caeiro, ofreció claveles a los soldados, y otras personas los colocaron en los cañones de los fusiles. Esa imagen dio nombre a la revolución. Casi no se dispararon tiros: murieron seis personas en total, cuatro de ellas civiles abatidos cuando la policía política disparó contra una multitud. El cambio tuvo consecuencias más allá de Portugal: el fin de la guerra colonial llevó a la independencia de Guinea-Bisáu, Cabo Verde, Mozambique, Santo Tomé y Príncipe y Angola. Hoy el 25 de abril es fiesta nacional en Portugal, el Día de la Libertad.",
+   "sources": [
+    {
+     "t": "Wikipedia — Carnation Revolution",
+     "org": "Wikipedia en inglés",
+     "title": "Carnation Revolution",
+     "u": "https://en.wikipedia.org/wiki/Carnation_Revolution",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-otzi",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Antigüedad",
+   "title": "Un hombre de hace 5.300 años apareció en los Alpes con 61 tatuajes y una flecha en el hombro",
+   "desc": "Ötzi, el «hombre de hielo», lo encontraron dos excursionistas en 1991. Al principio no se sabía si estaba en Austria o en Italia.",
+   "body": "El 19 de septiembre de 1991, dos excursionistas alemanes, Helmut y Erika Simon, encontraron un cuerpo atrapado en el hielo de los Alpes de Ötztal, en la frontera entre Austria e Italia. Pensaron que era un montañero muerto recientemente. En realidad, era un hombre que había vivido hacia el 3300 a. C. y que murió alrededor del 3230 a. C., con unos 45 años. Lo llamaron Ötzi.\n\nEl hielo lo conservó de forma extraordinaria, junto con su ropa y su equipo. Llevaba un hacha de cobre con mango de tejo, una herramienta muy valiosa y un símbolo de estatus. Tenía 61 tatuajes, que quizá se relacionaban con el alivio del dolor. Los análisis de su estómago revelaron su última comida: carne de íbice y de ciervo, trigo antiguo y otras plantas.",
+   "deep": "Durante años se pensó que había muerto de frío. Pero en 2001, las radiografías y los escáneres revelaron una punta de flecha clavada en su hombro izquierdo, y los investigadores creen que murió desangrado: Ötzi fue, probablemente, víctima de un asesinato. Su hallazgo provocó incluso una disputa fronteriza, porque no estaba claro si el lugar estaba en Austria o en Italia; una medición posterior lo situó en territorio italiano. Desde 1998 se exhibe en el Museo Arqueológico del Tirol del Sur, en Bolzano, Italia. Es una de las ventanas más directas que tenemos a la vida en la Europa de la Edad del Cobre.",
+   "sources": [
+    {
+     "t": "Wikipedia — Ötzi",
+     "org": "Wikipedia en inglés",
+     "title": "Ötzi",
+     "u": "https://en.wikipedia.org/wiki/%C3%96tzi",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-lindbergh",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Siglo XX",
+   "title": "El primer vuelo en solitario sobre el Atlántico se hizo en un avión sin ventana delantera",
+   "desc": "Charles Lindbergh voló de Nueva York a París en 1927 en 33 horas y media. El tanque de combustible le tapaba la vista al frente.",
+   "body": "El 20 y 21 de mayo de 1927, el piloto estadounidense Charles Lindbergh hizo el primer vuelo sin escalas y en solitario entre Nueva York y París, a bordo del avión Spirit of St. Louis. Despegó del aeródromo Roosevelt, en Nueva York, y aterrizó en el aeropuerto de Le Bourget, en París, tras 33 horas y 30 minutos de vuelo y unos 5.800 kilómetros.\n\nLa hazaña le valió el Premio Orteig, de 25.000 dólares, que se ofrecía a quien lograra ese vuelo. Pero lo más curioso era el diseño de su avión: la cabina no tenía parabrisas delantero. Lindbergh solo veía por las ventanillas laterales.",
+   "deep": "La razón era el combustible. Para cruzar el océano hacía falta mucha gasolina, y el depósito principal se colocó delante del piloto, con el tanque de aceite haciendo de cortafuegos. Esa posición mejoraba el equilibrio del avión y reducía el riesgo de que el piloto quedara aplastado entre el motor y el depósito en caso de accidente. A cambio, Lindbergh no podía ver hacia delante. Se instaló un periscopio para mirar al frente, aunque no está claro si llegó a usarlo durante el vuelo. Hoy el Spirit of St. Louis se exhibe de forma permanente en el Museo Nacional del Aire y el Espacio, en Washington.",
+   "sources": [
+    {
+     "t": "Wikipedia — Spirit of St. Louis",
+     "org": "Wikipedia en inglés",
+     "title": "Spirit of St. Louis",
+     "u": "https://en.wikipedia.org/wiki/Spirit_of_St._Louis",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
   }
  ],
  "questions": [
@@ -47263,6 +49134,806 @@ window.SQ_CONTENT = {
    ],
    "a": 0,
    "exp": "Se creó en 2018 dentro del Departamento de Seguridad Nacional."
+  },
+  {
+   "id": "q697",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-piedra-rosetta",
+   "q": "¿Por qué fue clave la piedra de Rosetta?",
+   "o": [
+    "Tenía el mismo texto en jeroglíficos, demótico y griego",
+    "Era el mapa de una pirámide",
+    "Contenía un tesoro",
+    "Era la tumba de un faraón"
+   ],
+   "a": 0,
+   "exp": "Gracias a ella, Champollion descifró los jeroglíficos en 1822."
+  },
+  {
+   "id": "q698",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-machu-picchu",
+   "q": "¿Quién vivía en Machu Picchu cuando llegó Hiram Bingham en 1911?",
+   "o": [
+    "Una pareja quechua que cultivaba las terrazas",
+    "Nadie, estaba oculta",
+    "Un grupo de monjes",
+    "Soldados españoles"
+   ],
+   "a": 0,
+   "exp": "Bingham la dio a conocer al mundo, pero no fue el primero en llegar."
+  },
+  {
+   "id": "q699",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-tenochtitlan",
+   "q": "¿Sobre qué se construyó Tenochtitlan, la capital azteca?",
+   "o": [
+    "Sobre una isla en un lago",
+    "En la cima de una montaña",
+    "En un desierto",
+    "Junto al océano Pacífico"
+   ],
+   "a": 0,
+   "exp": "Se fundó hacia 1325 en el lago de Texcoco; hoy la Ciudad de México está encima."
+  },
+  {
+   "id": "q700",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-marco-polo",
+   "q": "¿Dónde dictó Marco Polo el relato de sus viajes?",
+   "o": [
+    "En una cárcel",
+    "En la corte de Kublai Kan",
+    "En un barco",
+    "En un monasterio"
+   ],
+   "a": 0,
+   "exp": "Se lo dictó a Rustichello de Pisa, su compañero de prisión en Génova."
+  },
+  {
+   "id": "q701",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-primera-vuelta-mundo",
+   "q": "¿Quién completó la primera vuelta al mundo tras la muerte de Magallanes?",
+   "o": [
+    "Juan Sebastián Elcano",
+    "Cristóbal Colón",
+    "Vasco da Gama",
+    "Américo Vespucio"
+   ],
+   "a": 0,
+   "exp": "La nave Victoria volvió a España en 1522 con 18 hombres."
+  },
+  {
+   "id": "q702",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-juana-de-arco",
+   "q": "¿Qué ciudad francesa ayudó a liberar Juana de Arco en 1429?",
+   "o": [
+    "Orleans",
+    "París",
+    "Marsella",
+    "Lyon"
+   ],
+   "a": 0,
+   "exp": "Tenía unos 17 años; fue quemada en 1431 y rehabilitada en 1456."
+  },
+  {
+   "id": "q703",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-guerreros-terracota",
+   "q": "¿Cómo se descubrió el ejército de terracota en 1974?",
+   "o": [
+    "Unos campesinos cavaban un pozo",
+    "Lo buscaba un equipo de arqueólogos",
+    "Un terremoto lo dejó al descubierto",
+    "Apareció en un mapa antiguo"
+   ],
+   "a": 0,
+   "exp": "Son más de 8.000 soldados que protegían la tumba del primer emperador de China."
+  },
+  {
+   "id": "q704",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-incendio-londres",
+   "q": "¿Dónde empezó el Gran Incendio de Londres de 1666?",
+   "o": [
+    "En una panadería",
+    "En el palacio real",
+    "En un barco",
+    "En una iglesia"
+   ],
+   "a": 0,
+   "exp": "Fue en la panadería de Thomas Farriner, en Pudding Lane."
+  },
+  {
+   "id": "q705",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-petra",
+   "q": "¿Qué pueblo construyó la ciudad de Petra?",
+   "o": [
+    "Los nabateos",
+    "Los romanos",
+    "Los egipcios",
+    "Los persas"
+   ],
+   "a": 0,
+   "exp": "Está tallada en arenisca rosada, en la actual Jordania."
+  },
+  {
+   "id": "q706",
+   "cat": "historia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-gran-hambruna-irlanda",
+   "q": "¿Qué cultivo destruyó la plaga que causó la Gran Hambruna irlandesa?",
+   "o": [
+    "La papa",
+    "El trigo",
+    "El arroz",
+    "El maíz"
+   ],
+   "a": 0,
+   "exp": "Entre 1845 y 1852 murió alrededor de un millón de personas."
+  },
+  {
+   "id": "q707",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-ruta-seda",
+   "q": "¿Quién popularizó el nombre «Ruta de la Seda» en 1877?",
+   "o": [
+    "El geógrafo alemán Ferdinand von Richthofen",
+    "Marco Polo",
+    "Gengis Kan",
+    "Cristóbal Colón"
+   ],
+   "a": 0,
+   "exp": "La red de rutas era mucho más antigua, de la época de la dinastía Han."
+  },
+  {
+   "id": "q708",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-codigo-hammurabi",
+   "q": "¿Dónde se conserva hoy la estela del Código de Hammurabi?",
+   "o": [
+    "En el Museo del Louvre, en París",
+    "En Babilonia",
+    "En el Museo Británico",
+    "En el Vaticano"
+   ],
+   "a": 0,
+   "exp": "Se encontró en Susa, en el actual Irán, adonde se la llevaron como botín."
+  },
+  {
+   "id": "q709",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-ostracismo",
+   "q": "¿Con qué votaban los atenienses para desterrar a alguien mediante el ostracismo?",
+   "o": [
+    "Con trozos de cerámica",
+    "Con piedras blancas y negras",
+    "Levantando la mano",
+    "Con monedas"
+   ],
+   "a": 0,
+   "exp": "El nombre se escribía en un «ostrakon»; de ahí viene la palabra ostracismo."
+  },
+  {
+   "id": "q710",
+   "cat": "historia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-hormigon-romano",
+   "q": "¿Qué ingrediente volcánico usaban los romanos en su hormigón?",
+   "o": [
+    "La puzolana, una arena volcánica",
+    "Lava fundida",
+    "Azufre",
+    "Obsidiana"
+   ],
+   "a": 0,
+   "exp": "Un estudio de 2023 mostró que su hormigón puede sellar sus propias grietas."
+  },
+  {
+   "id": "q711",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-voto-mujer-nueva-zelanda",
+   "q": "¿Qué país fue el primero en el que todas las mujeres pudieron votar en elecciones nacionales?",
+   "o": [
+    "Nueva Zelanda",
+    "Estados Unidos",
+    "Francia",
+    "Reino Unido"
+   ],
+   "a": 0,
+   "exp": "Ocurrió en 1893, tras la campaña liderada por Kate Sheppard."
+  },
+  {
+   "id": "q712",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-fiebre-oro-california",
+   "q": "Durante la fiebre del oro de California, ¿quiénes ganaron más en general?",
+   "o": [
+    "Los comerciantes",
+    "Los mineros",
+    "Los soldados",
+    "Los pescadores"
+   ],
+   "a": 0,
+   "exp": "Entre ellos estaba Levi Strauss, que empezó a vender tela vaquera en 1853."
+  },
+  {
+   "id": "q713",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-canal-panama",
+   "q": "¿Cuánto pagó Richard Halliburton por cruzar nadando el Canal de Panamá en 1928?",
+   "o": [
+    "36 centavos",
+    "Nada",
+    "1.000 dólares",
+    "375.600 dólares"
+   ],
+   "a": 0,
+   "exp": "Es el peaje más barato de la historia del canal."
+  },
+  {
+   "id": "q714",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-canal-suez",
+   "q": "¿Qué barco bloqueó el canal de Suez durante unos seis días en 2021?",
+   "o": [
+    "El Ever Given",
+    "El Titanic",
+    "El Victoria",
+    "El Queen Mary"
+   ],
+   "a": 0,
+   "exp": "Por el canal pasa alrededor del 8 % del comercio marítimo mundial."
+  },
+  {
+   "id": "q715",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-estatua-libertad",
+   "q": "¿De qué color era originalmente la Estatua de la Libertad?",
+   "o": [
+    "Marrón rojizo, como el cobre nuevo",
+    "Verde",
+    "Blanco",
+    "Dorado"
+   ],
+   "a": 0,
+   "exp": "La pátina verde la cubrió por completo hacia 1906."
+  },
+  {
+   "id": "q716",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-hermanos-wright",
+   "q": "¿Cuánto duró el primer vuelo de los hermanos Wright en 1903?",
+   "o": [
+    "12 segundos",
+    "12 minutos",
+    "1 hora",
+    "5 segundos"
+   ],
+   "a": 0,
+   "exp": "Lo pilotó Orville y recorrió unos 37 metros."
+  },
+  {
+   "id": "q717",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-ciudad-colonial-primeras",
+   "q": "¿Qué calle de Santo Domingo se considera la primera construida en el Nuevo Mundo?",
+   "o": [
+    "La calle Las Damas",
+    "La calle El Conde",
+    "La avenida Duarte",
+    "La avenida Winston Churchill"
+   ],
+   "a": 0,
+   "exp": "Empieza junto a la Fortaleza Ozama, la fortificación europea más antigua de América."
+  },
+  {
+   "id": "q718",
+   "cat": "historia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-meridiano-greenwich",
+   "q": "¿Qué país votó en contra de que el meridiano cero pasara por Greenwich en 1884?",
+   "o": [
+    "La República Dominicana (Santo Domingo)",
+    "Francia",
+    "Brasil",
+    "España"
+   ],
+   "a": 0,
+   "exp": "Francia y Brasil se abstuvieron; el único voto en contra fue el de Santo Domingo."
+  },
+  {
+   "id": "q719",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-big-ben",
+   "q": "¿Qué es realmente el Big Ben?",
+   "o": [
+    "El apodo de la gran campana del reloj",
+    "El nombre del río de Londres",
+    "Un rey británico",
+    "El nombre del Parlamento"
+   ],
+   "a": 0,
+   "exp": "Por extensión se usa también para la torre, que desde 2012 se llama Torre Isabel."
+  },
+  {
+   "id": "q720",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-neron-lira",
+   "q": "¿Dónde estaba Nerón cuando empezó el gran incendio de Roma?",
+   "o": [
+    "En su villa de Antium, a unos 56 kilómetros",
+    "En el Coliseo",
+    "En Grecia",
+    "En el Senado"
+   ],
+   "a": 0,
+   "exp": "El rumor de que cantó mientras Roma ardía nunca se confirmó."
+  },
+  {
+   "id": "q721",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-pulgar-gladiadores",
+   "q": "¿Qué popularizó la idea de que el pulgar hacia abajo condenaba al gladiador?",
+   "o": [
+    "Un cuadro de Jean-Léon Gérôme de 1872",
+    "Un texto de Julio César",
+    "Una moneda romana",
+    "Una ley del Senado"
+   ],
+   "a": 0,
+   "exp": "Algunos estudiosos creen que el pulgar hacia arriba era el que pedía la muerte."
+  },
+  {
+   "id": "q722",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-queja-ea-nasir",
+   "q": "¿De qué se quejaba Nanni en la famosa tablilla a Ea-nasir?",
+   "o": [
+    "De que le vendió cobre de mala calidad",
+    "De que no le pagó un caballo",
+    "De un impuesto injusto",
+    "De un vecino ruidoso"
+   ],
+   "a": 0,
+   "exp": "Es la reclamación de un cliente por escrito más antigua conocida, de hacia 1750 a. C."
+  },
+  {
+   "id": "q723",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-olimpiadas-antiguas",
+   "q": "¿Qué premio recibían los ganadores de los Juegos Olímpicos antiguos?",
+   "o": [
+    "Una corona de hojas de olivo",
+    "Una medalla de oro",
+    "Un caballo",
+    "Una estatua de plata"
+   ],
+   "a": 0,
+   "exp": "Al principio la única prueba era una carrera de unos 190 metros, el stadion."
+  },
+  {
+   "id": "q724",
+   "cat": "historia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-chernobil",
+   "q": "¿Qué país detectó la radiación de Chernóbil y obligó a la Unión Soviética a admitir el accidente?",
+   "o": [
+    "Suecia",
+    "Estados Unidos",
+    "Japón",
+    "Brasil"
+   ],
+   "a": 0,
+   "exp": "Las alarmas saltaron en la central de Forsmark el 28 de abril de 1986."
+  },
+  {
+   "id": "q725",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-escritura-cuneiforme",
+   "q": "¿Para qué se usaron, en su origen, las fichas de arcilla de las que nació la escritura cuneiforme?",
+   "o": [
+    "Para llevar cuentas de ganado y mercancías",
+    "Para escribir poemas",
+    "Para rezar",
+    "Para jugar"
+   ],
+   "a": 0,
+   "exp": "Surgió en Sumeria hacia el 3300 a. C. y se usó más de tres mil años."
+  },
+  {
+   "id": "q726",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-diario-ana-frank",
+   "q": "¿Cómo consiguió Ana Frank el cuaderno que se convirtió en su diario?",
+   "o": [
+    "Fue un regalo por su 13.º cumpleaños",
+    "Lo encontró en el escondite",
+    "Se lo dio un soldado",
+    "Lo compró en el colegio"
+   ],
+   "a": 0,
+   "exp": "Su padre, único superviviente de la familia, lo publicó en 1947."
+  },
+  {
+   "id": "q727",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-ferrocarril-1825",
+   "q": "¿En qué viajó la mayoría de los pasajeros del primer tren público de vapor en 1825?",
+   "o": [
+    "En vagones de carbón con asientos",
+    "En coches de lujo",
+    "En el techo del tren",
+    "A caballo junto al tren"
+   ],
+   "a": 0,
+   "exp": "El ferrocarril de Stockton y Darlington se inauguró en Inglaterra en 1825."
+  },
+  {
+   "id": "q728",
+   "cat": "historia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-luditas",
+   "q": "¿Contra qué protestaban realmente los luditas?",
+   "o": [
+    "Contra los salarios bajos y las malas condiciones de trabajo",
+    "Contra la electricidad",
+    "Contra los trenes",
+    "Contra los impuestos al té"
+   ],
+   "a": 0,
+   "exp": "No rechazaban las máquinas por principio; el Gobierno envió 12.000 soldados contra ellos."
+  },
+  {
+   "id": "q729",
+   "cat": "historia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-lei-aurea",
+   "q": "¿Cuál fue el último país de América en abolir la esclavitud?",
+   "o": [
+    "Brasil",
+    "Estados Unidos",
+    "Cuba",
+    "México"
+   ],
+   "a": 0,
+   "exp": "La Ley Áurea se firmó el 13 de mayo de 1888."
+  },
+  {
+   "id": "q730",
+   "cat": "historia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-quipu",
+   "q": "¿Qué usaban los incas para registrar números e impuestos?",
+   "o": [
+    "Quipus, cuerdas con nudos",
+    "Tablillas de arcilla",
+    "Papiros",
+    "Monedas grabadas"
+   ],
+   "a": 0,
+   "exp": "Los nudos seguían un sistema decimal, con un espacio vacío para el cero."
+  },
+  {
+   "id": "q731",
+   "cat": "historia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-gran-zimbabue",
+   "q": "¿Qué tienen de especial los muros de piedra de Gran Zimbabue?",
+   "o": [
+    "Se construyeron sin argamasa",
+    "Son de mármol",
+    "Están bajo el agua",
+    "Los hicieron los romanos"
+   ],
+   "a": 0,
+   "exp": "El país adoptó su nombre en 1980 en honor de estas ruinas."
+  },
+  {
+   "id": "q732",
+   "cat": "historia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-manuscritos-tombuctu",
+   "q": "¿Adónde se llevaron a escondidas los manuscritos de Tombuctú para salvarlos?",
+   "o": [
+    "A Bamako, la capital de Malí",
+    "A París",
+    "A El Cairo",
+    "A Londres"
+   ],
+   "a": 0,
+   "exp": "Unos 350.000 manuscritos se pusieron a salvo durante la ocupación de 2012-2013."
+  },
+  {
+   "id": "q733",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-barco-vasa",
+   "q": "¿Por qué se hundió el buque Vasa en 1628?",
+   "o": [
+    "Tenía demasiado peso en la parte alta",
+    "Chocó con un iceberg",
+    "Lo atacó un barco enemigo",
+    "Se incendió"
+   ],
+   "a": 0,
+   "exp": "Se reflotó en 1961 casi intacto y hoy es un museo en Estocolmo."
+  },
+  {
+   "id": "q734",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-olimpiadas-1896",
+   "q": "¿Qué medalla recibían los ganadores en los Juegos Olímpicos de 1896?",
+   "o": [
+    "Plata",
+    "Oro",
+    "Bronce",
+    "Ninguna"
+   ],
+   "a": 0,
+   "exp": "Los segundos recibían una de cobre; el oro se asignó de forma retroactiva."
+  },
+  {
+   "id": "q735",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-muro-adriano",
+   "q": "¿Marca el Muro de Adriano la frontera actual entre Inglaterra y Escocia?",
+   "o": [
+    "No, está completamente dentro de Inglaterra",
+    "Sí, exactamente",
+    "Sí, pero solo en parte",
+    "No, está en Gales"
+   ],
+   "a": 0,
+   "exp": "Roma lo empezó en el año 122; inspiró el Muro de «Juego de tronos»."
+  },
+  {
+   "id": "q736",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-plaga-baile-1518",
+   "q": "¿Qué hicieron las autoridades de Estrasburgo para «curar» la plaga del baile de 1518?",
+   "o": [
+    "Contrataron músicos para que siguieran bailando",
+    "Encarcelaron a los bailarines",
+    "Llamaron a un ejército",
+    "Cerraron la ciudad"
+   ],
+   "a": 0,
+   "exp": "La medida empeoró las cosas y luego prohibieron la música en público."
+  },
+  {
+   "id": "q737",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-gran-exposicion-1851",
+   "q": "¿En qué edificio se celebró la Gran Exposición de Londres de 1851?",
+   "o": [
+    "En el Palacio de Cristal",
+    "En el Palacio de Buckingham",
+    "En la Torre de Londres",
+    "En la catedral de San Pablo"
+   ],
+   "a": 0,
+   "exp": "Lo diseñó Joseph Paxton con hierro y vidrio."
+  },
+  {
+   "id": "q738",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-viernes-13-templarios",
+   "q": "En España y América Latina, ¿qué día se considera de mala suerte?",
+   "o": [
+    "El martes 13",
+    "El viernes 13",
+    "El lunes 1",
+    "El domingo 7"
+   ],
+   "a": 0,
+   "exp": "En Italia es el viernes 17; la relación con los templarios no tiene pruebas."
+  },
+  {
+   "id": "q739",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-revolucion-octubre-noviembre",
+   "q": "¿Por qué la Revolución de Octubre se celebraba en noviembre?",
+   "o": [
+    "Porque Rusia usaba el calendario juliano",
+    "Porque se aplazó un mes",
+    "Por un error de imprenta",
+    "Porque empezó en octubre y terminó en noviembre"
+   ],
+   "a": 0,
+   "exp": "El 25 de octubre juliano equivalía al 7 de noviembre gregoriano."
+  },
+  {
+   "id": "q740",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-mary-rose",
+   "q": "¿Qué animal se encontró a bordo del Mary Rose, hundido en 1545?",
+   "o": [
+    "Un perro que cazaba ratas",
+    "Un loro",
+    "Un caballo",
+    "Un mono"
+   ],
+   "a": 0,
+   "exp": "Se llamaba Hatch y su esqueleto se exhibe en un museo de Portsmouth."
+  },
+  {
+   "id": "q741",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-penny-black",
+   "q": "¿Qué tienen de particular los sellos del Reino Unido?",
+   "o": [
+    "No llevan el nombre del país",
+    "Son todos negros",
+    "No llevan precio",
+    "Son triangulares"
+   ],
+   "a": 0,
+   "exp": "El primero, el Penny Black de 1840, no lo necesitaba, y la tradición se mantuvo."
+  },
+  {
+   "id": "q742",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-tratado-tordesillas",
+   "q": "¿Qué dos reinos se repartieron las tierras por descubrir en el Tratado de Tordesillas de 1494?",
+   "o": [
+    "España y Portugal",
+    "Inglaterra y Francia",
+    "España y Francia",
+    "Portugal y los Países Bajos"
+   ],
+   "a": 0,
+   "exp": "Gracias a ese reparto, Portugal reclamó la parte oriental de Brasil."
+  },
+  {
+   "id": "q743",
+   "cat": "historia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-schliemann-troya",
+   "q": "¿Qué problema tenía el «tesoro de Príamo» descubierto por Schliemann?",
+   "o": [
+    "Era siglos más antiguo que la Troya de la guerra",
+    "Era falso",
+    "Era de plástico",
+    "Estaba en Grecia"
+   ],
+   "a": 0,
+   "exp": "Además, Schliemann destruyó capas del yacimiento con sus métodos bruscos."
+  },
+  {
+   "id": "q744",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-revolucion-claveles",
+   "q": "¿Qué flor dio nombre a la revolución portuguesa de 1974?",
+   "o": [
+    "El clavel",
+    "La rosa",
+    "El tulipán",
+    "La margarita"
+   ],
+   "a": 0,
+   "exp": "La gente puso claveles en los fusiles de los soldados; casi no hubo disparos."
+  },
+  {
+   "id": "q745",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-otzi",
+   "q": "¿Qué revelaron los escáneres de 2001 sobre Ötzi, el hombre de hielo?",
+   "o": [
+    "Que tenía una punta de flecha en el hombro",
+    "Que era una mujer",
+    "Que era un astronauta",
+    "Que tenía 20 años"
+   ],
+   "a": 0,
+   "exp": "Probablemente murió desangrado; vivió hacia el 3300 a. C."
+  },
+  {
+   "id": "q746",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-lindbergh",
+   "q": "¿Qué tenía de especial el avión de Lindbergh, el Spirit of St. Louis?",
+   "o": [
+    "No tenía parabrisas delantero",
+    "No tenía motor",
+    "Tenía dos pilotos",
+    "Era de papel"
+   ],
+   "a": 0,
+   "exp": "El depósito de combustible estaba delante del piloto y le tapaba la vista."
   }
  ],
  "series": [
