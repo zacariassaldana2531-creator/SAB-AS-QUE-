@@ -1,0 +1,69 @@
+@c-nadia-comaneci
+cat: cultura
+type: curiosidad
+sub: Deporte
+level: 1
+claim: hecho
+title: El marcador olímpico mostró un 1,00 porque nadie creía posible un 10 perfecto
+desc: Nadia Comăneci logró el primer 10 de la gimnasia olímpica en Montreal 1976, con 14 años. El tablero solo tenía espacio para tres cifras.
+b: El 18 de julio de 1976, en los Juegos Olímpicos de Montreal, la gimnasta rumana Nadia Comăneci, de solo 14 años, hizo algo que nunca se había visto: obtuvo la primera puntuación perfecta, un 10, en la historia de la gimnasia olímpica. Lo consiguió en las barras asimétricas.
+b: El marcador oficial no estaba preparado para mostrar un 10. Como nadie esperaba que alguien alcanzara la perfección, el tablero solo podía mostrar tres cifras, y la nota apareció como «1,00».
+d: No fue una casualidad. En aquellos Juegos, Comăneci obtuvo siete dieces en total y ganó tres medallas de oro: en el concurso completo, en la barra de equilibrio y en las barras asimétricas. Se convirtió en una estrella mundial y en un símbolo de la gimnasia. Su vida dio después un giro dramático: en noviembre de 1989, poco antes de la revolución que derribó el régimen comunista de Rumania, huyó del país y terminó instalándose en Estados Unidos. Su hazaña de Montreal sigue siendo uno de los momentos más famosos de la historia olímpica. Aquel «1,00» se convirtió en una imagen famosa de lo que significa superar todas las expectativas.
+src: https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci | Wikipedia en inglés | Nadia Comăneci
+q: ¿Qué nota mostró el marcador cuando Nadia Comăneci obtuvo el primer 10 olímpico? | 1,00 ; 10,00 ; 0 ; 9,99 | 0 | El tablero solo tenía espacio para tres cifras.
+
+@c-jesse-owens
+cat: cultura
+type: curiosidad
+sub: Deporte
+level: 1
+claim: hecho
+title: Jesse Owens ganó cuatro oros en la Alemania nazi, pero su presidente no lo invitó a la Casa Blanca
+desc: En Berlín 1936 ganó 100 y 200 metros, salto de longitud y relevos. Un año antes había batido cinco récords mundiales en 45 minutos.
+b: En los Juegos Olímpicos de Berlín de 1936, celebrados en la Alemania de Adolf Hitler, el atleta afroamericano Jesse Owens ganó cuatro medallas de oro: en los 100 metros, los 200 metros, el salto de longitud y el relevo 4 por 100. Su éxito desmentía las ideas nazis sobre la supuesta superioridad racial.
+b: Un año antes ya había demostrado su talento de forma asombrosa: en el campeonato universitario Big Ten de 1935, en Ann Arbor, batió cinco récords mundiales e igualó un sexto en solo 45 minutos.
+d: Alrededor de Berlín circulan algunos mitos. Se dice a menudo que Hitler se negó a darle la mano. En realidad, según los relatos, Hitler solo estrechaba la mano de los ganadores alemanes y luego dejó el estadio, y el propio Owens contó que Hitler lo saludó con la mano y declaró: «Hitler no me desairó». Más dolorosa fue la actitud de su propio país: el presidente Franklin D. Roosevelt nunca lo invitó a la Casa Blanca, a pesar de sus cuatro oros, en una época de fuerte segregación racial en Estados Unidos. También es famosa la historia de su amistad con el saltador alemán Luz Long, aunque Owens reconoció más tarde que Long no le había dado consejos durante la competición, como se había contado.
+src: https://en.wikipedia.org/wiki/Jesse_Owens | Wikipedia en inglés | Jesse Owens
+q: ¿Cuántas medallas de oro ganó Jesse Owens en los Juegos de Berlín de 1936? | Cuatro ; Una ; Dos ; Diez | 0 | Ganó 100 m, 200 m, salto de longitud y relevo 4 por 100.
+
+@c-felix-sanchez
+cat: cultura
+type: curiosidad
+sub: República Dominicana
+level: 1
+claim: hecho
+title: El primer oro olímpico de la República Dominicana lo ganó un atleta nacido en Nueva York
+desc: Félix Sánchez ganó los 400 metros con vallas en Atenas 2004 y repitió en Londres 2012, con 34 años. Encadenó 43 victorias seguidas.
+b: Félix Sánchez nació el 30 de agosto de 1977 en la ciudad de Nueva York, hijo de padres dominicanos, y creció en San Diego, California. Aunque se formó en Estados Unidos, decidió competir por la República Dominicana. Su especialidad eran los 400 metros con vallas, una de las pruebas más exigentes del atletismo.
+b: Entre 2001 y 2004 fue prácticamente imbatible: ganó 43 carreras seguidas de 400 metros con vallas. En ese tiempo fue campeón mundial en Edmonton 2001 y en París 2003. Sus apodos lo dicen todo: «Super Félix», «el Invencible» o «Superman».
+d: En los Juegos Olímpicos de Atenas 2004 ganó la medalla de oro, la primera de la historia olímpica de la República Dominicana. Ocho años después, cuando muchos lo daban por retirado, volvió a ganar el oro en los Juegos de Londres 2012, con 34 años, y se convirtió en el hombre de mayor edad en ganar esa prueba olímpica. Su nombre está unido a uno de los grandes recintos deportivos del país: el Estadio Olímpico Félix Sánchez, en Santo Domingo. Después de él, Marileidy Paulino también sería campeona olímpica, en los 400 metros de París 2024.
+src: https://en.wikipedia.org/wiki/F%C3%A9lix_S%C3%A1nchez_(hurdler) | Wikipedia en inglés | Félix Sánchez (hurdler)
+q: ¿Quién ganó el primer oro olímpico de la historia de la República Dominicana? | Félix Sánchez ; Marileidy Paulino ; Juan Marichal ; Pedro Martínez | 0 | Ganó los 400 m con vallas en Atenas 2004 y repitió en Londres 2012.
+
+@c-marileidy-paulino
+cat: cultura
+type: curiosidad
+sub: República Dominicana
+level: 1
+claim: hecho
+title: Una atleta de un pueblo de Peravia ganó el oro olímpico de 400 metros con récord olímpico
+desc: Marileidy Paulino venció en París 2024 con 48,17 segundos. Antes había sido subcampeona en Tokio y campeona del mundo en 2023.
+b: Marileidy Paulino nació en el pueblo de Don Gregorio, en Nizao, provincia Peravia, en la República Dominicana. Es velocista especializada en los 400 metros lisos, una prueba que exige velocidad y una enorme resistencia, porque se corre una vuelta completa a la pista prácticamente a toda velocidad.
+b: Su carrera fue de menos a más. En los Juegos Olímpicos de Tokio 2020 ganó dos medallas de plata: en los 400 metros y en el relevo mixto de 4 por 400. En 2023 se proclamó campeona del mundo de 400 metros en Budapest, lo que la convirtió en una de las grandes favoritas para los siguientes Juegos Olímpicos.
+d: Su gran momento llegó en los Juegos Olímpicos de París 2024: ganó la medalla de oro de los 400 metros con un tiempo de 48,17 segundos, nuevo récord olímpico. Según los registros, es apenas la tercera persona de la República Dominicana que gana una medalla de oro olímpica, después de Félix Sánchez, que lo logró en 2004 y 2012. Su historia, la de una joven de un pequeño pueblo que llegó a lo más alto del atletismo mundial, es un ejemplo para muchos jóvenes deportistas dominicanos.
+src: https://en.wikipedia.org/wiki/Marileidy_Paulino | Wikipedia en inglés | Marileidy Paulino
+q: ¿En qué prueba ganó Marileidy Paulino el oro olímpico en París 2024? | En los 400 metros ; En el maratón ; En el salto de longitud ; En los 100 metros | 0 | Lo logró con 48,17 segundos, récord olímpico.
+
+@c-tenis-puntuacion
+cat: cultura
+type: curiosidad
+sub: Deporte
+level: 1
+claim: hecho
+title: Nadie sabe con certeza por qué el tenis cuenta 15, 30 y 40
+desc: La explicación del reloj es poco probable. Una teoría más sólida la relaciona con las monedas medievales y las apuestas.
+b: El sistema de puntuación del tenis es famoso por lo extraño: en lugar de contar 1, 2, 3, se cuenta 15, 30 y 40. Su origen es incierto. La referencia más antigua conocida es una balada de 1435 que menciona «quarante cinq», es decir, 45 en francés, que con el tiempo se convirtió en el 40 actual.
+b: Una explicación muy repetida dice que los puntos imitaban las marcas de un reloj, de cuarto en cuarto de hora, y que el 45 se cambió por 40 para no pasar de 60. Pero los historiadores la consideran poco creíble para la Edad Media, porque los relojes con minutero no fueron comunes hasta alrededor de 1690.
+d: Otra teoría sostiene que el jugador que ganaba un punto avanzaba un tramo hacia la red en el antiguo juego de pelota, pero las canchas de entonces no tenían una medida estándar, así que tampoco convence. La explicación que se considera más probable relaciona el sistema de cuatro puntos de 15 con los sistemas monetarios medievales, porque los jugadores solían apostar en los partidos. Tampoco está claro por qué el cero se llama «love» en inglés: unos creen que viene de jugar «por amor», sin apostar nada, y otros, del francés «l'œuf», el huevo, por su parecido con el cero. A veces, las reglas que usamos a diario tienen orígenes que nadie recuerda.
+src: https://en.wikipedia.org/wiki/Tennis_scoring_system | Wikipedia en inglés | Tennis scoring system
+q: ¿Qué explicación del 15-30-40 del tenis se considera poco creíble? | La del reloj, porque el minutero no era común en la Edad Media ; La de las apuestas ; La de las monedas ; Ninguna | 0 | La más probable lo relaciona con los sistemas monetarios medievales y las apuestas.

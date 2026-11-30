@@ -1,11 +1,11 @@
-/* Lumbrario — Base de contenido v6 (783 contenidos, 865 preguntas).
+/* Lumbrario — Base de contenido v6 (801 contenidos, 883 preguntas).
  * Cada contenido tiene fuentes verificadas automáticamente contra el texto de la fuente.
  * Tipos: "articulo" | "curiosidad" | "mito". Estado: "publicado" | "borrador". Nivel: 1-3.
  * Este archivo lo puede regenerar el panel admin (admin.html → Publicar → Descargar content.js).
  */
 window.SQ_CONTENT = {
  "version": 6,
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "categories": [
   {
    "id": "ciencia",
@@ -42334,6 +42334,673 @@ window.SQ_CONTENT = {
      "note": "Publicación, con datos verificados contra las fuentes"
     }
    ]
+  },
+  {
+   "id": "c-mundial-1930",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-30",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Deporte",
+   "title": "En el primer Mundial de fútbol, cada equipo de la final puso el balón en un tiempo",
+   "desc": "Se jugó en Uruguay en 1930, con 13 selecciones invitadas y sin eliminatorias. Solo cuatro equipos europeos hicieron el largo viaje en barco.",
+   "body": "La primera Copa Mundial de la FIFA se celebró en Uruguay del 13 al 30 de julio de 1930. No hubo eliminatorias: la FIFA invitó a todos sus miembros, y participaron 13 selecciones. Pero solo cuatro equipos europeos, Bélgica, Francia, Rumania y Yugoslavia, se animaron a hacer la larga travesía en barco hasta Sudamérica, en parte por la crisis económica de la Gran Depresión.\n\nPara el torneo se construyó el Estadio Centenario de Montevideo, que acogió 10 de los 18 partidos, incluida la final.",
+   "deep": "La final enfrentó a Uruguay y Argentina, dos vecinos y grandes rivales. Había un problema curioso: cada equipo quería jugar con su propio balón. La FIFA lo resolvió de forma salomónica: Argentina pondría el balón en el primer tiempo y Uruguay, en el segundo. Uruguay ganó 4 a 2 y se convirtió en el primer campeón del mundo de la historia. Desde aquel torneo modesto, con solo 13 equipos, el Mundial ha crecido hasta convertirse en uno de los acontecimientos deportivos más seguidos del planeta, con eliminatorias en todos los continentes. Desde aquel torneo modesto, el Mundial ha crecido hasta ser uno de los acontecimientos deportivos más vistos del planeta.",
+   "sources": [
+    {
+     "t": "Wikipedia — 1930 FIFA World Cup",
+     "org": "Wikipedia en inglés",
+     "title": "1930 FIFA World Cup",
+     "u": "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-30",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-30",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-maracanazo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-30",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Deporte",
+   "title": "Brasil cambió el color de su camiseta por una derrota: el Maracanazo de 1950",
+   "desc": "Le bastaba un empate en su propio estadio ante más de 170.000 personas, pero Uruguay ganó 2 a 1. Desde entonces Brasil viste de amarillo.",
+   "body": "El 16 de julio de 1950, en el estadio Maracaná de Río de Janeiro, se jugó el partido decisivo del Mundial entre Brasil y Uruguay. A Brasil, anfitrión y gran favorito, le bastaba con empatar para ser campeón, mientras que Uruguay estaba obligado a ganar. La asistencia oficial fue de 173.850 espectadores, aunque algunas estimaciones hablan de hasta 220.000.\n\nBrasil se adelantó con un gol de Friaça, pero Juan Alberto Schiaffino empató, y a falta de unos 11 minutos Alcides Ghiggia marcó el gol de la victoria uruguaya. Uruguay ganó 2 a 1, en lo que se considera una de las mayores sorpresas de la historia del fútbol. Para Uruguay era su segundo título mundial, tras el de 1930. El partido pasó a la historia como el «Maracanazo».",
+   "deep": "La derrota fue un trauma nacional en Brasil. El equipo vestía entonces de blanco, y la camiseta fue criticada por poco patriótica. Brasil la abandonó y adoptó el famoso uniforme amarillo, que usó por primera vez en 1954. Es decir, la célebre camiseta amarilla de Pelé y de tantos campeones nació de aquella derrota. El portero brasileño, Moacir Barbosa, cargó durante años con la culpa del gol de Ghiggia. El Maracanazo demuestra que en el fútbol no hay favoritos seguros.",
+   "sources": [
+    {
+     "t": "Wikipedia — Uruguay v Brazil (1950 FIFA World Cup)",
+     "org": "Wikipedia en inglés",
+     "title": "Uruguay v Brazil (1950 FIFA World Cup)",
+     "u": "https://en.wikipedia.org/wiki/Uruguay_v_Brazil_(1950_FIFA_World_Cup)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-30",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-30",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-copa-jules-rimet",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-30",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Deporte",
+   "title": "Un perro llamado Pickles encontró la Copa del Mundo robada en 1966",
+   "desc": "El trofeo Jules Rimet se robó en Londres y apareció en un jardín. En 1983 volvieron a robarlo en Brasil y nunca se recuperó.",
+   "body": "El trofeo original de la Copa del Mundo, la Copa Jules Rimet, que lleva el nombre del dirigente francés que impulsó el torneo, vivió más aventuras que muchos jugadores. Durante la Segunda Guerra Mundial, el dirigente italiano Ottorino Barassi la escondió en una caja de zapatos debajo de su cama para que no cayera en manos de los nazis.\n\nEn marzo de 1966, pocos meses antes del Mundial de Inglaterra, la copa fue robada de una exposición en Londres. Una semana después, un perro llamado Pickles la encontró, ante la sorpresa de todos, envuelta entre los arbustos de un jardín mientras paseaba con su dueño.",
+   "deep": "En 1970, Brasil ganó su tercer Mundial y, según las reglas, se quedó con el trofeo original para siempre. Pero la historia no terminó bien: en diciembre de 1983, la copa fue robada otra vez de la sede de la Confederación Brasileña de Fútbol, en Río de Janeiro, y nunca se ha recuperado. Desde 1974 se usa un trofeo nuevo, la Copa Mundial de la FIFA, que ya no se entrega en propiedad a ningún país y se guarda se guarda en el Museo Mundial del Fútbol de la FIFA, en Zúrich.",
+   "sources": [
+    {
+     "t": "Wikipedia — FIFA World Cup Trophy",
+     "org": "Wikipedia en inglés",
+     "title": "FIFA World Cup Trophy",
+     "u": "https://en.wikipedia.org/wiki/FIFA_World_Cup_Trophy",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-30",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-30",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-maraton-42",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-30",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Deporte",
+   "title": "El maratón mide 42,195 kilómetros por la familia real británica",
+   "desc": "En los Juegos de Londres de 1908, el recorrido iba del castillo de Windsor al palco real del estadio. Esa distancia se volvió la oficial.",
+   "body": "El maratón se inspira en una leyenda griega: la de Filípides, un mensajero que habría corrido desde Maratón hasta Atenas tras la batalla del año 490 a. C. para anunciar la victoria. Los historiadores debaten si esa carrera ocurrió realmente.\n\nEn los primeros Juegos Olímpicos modernos, en 1896, el maratón medía unos 40 kilómetros, aproximadamente la distancia entre Maratón y Atenas. Pero la distancia no era fija: cambiaba de una edición a otra.",
+   "deep": "La cifra exacta actual tiene un origen curioso. En los Juegos de Londres de 1908, el recorrido empezó en el castillo de Windsor y terminó frente al palco real del estadio de White City, lo que dio una distancia de 42,195 kilómetros. En mayo de 1921, la federación internacional de atletismo adoptó esa longitud como oficial. Por eso, los corredores de todo el mundo recorren hoy esos 195 metros «extra» por una decisión relacionada con la comodidad de la familia real británica. Las mujeres tuvieron que esperar mucho para competir: el maratón femenino no entró en los Juegos Olímpicos hasta Los Ángeles 1984, y lo ganó la estadounidense Joan Benoit. Hoy el maratón es una de las pruebas más populares del atletismo, y miles de aficionados lo corren en ciudades de todo el mundo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Marathon",
+     "org": "Wikipedia en inglés",
+     "title": "Marathon",
+     "u": "https://en.wikipedia.org/wiki/Marathon",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-30",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-30",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-baloncesto-melocotones",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-30",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Deporte",
+   "title": "El baloncesto se inventó en 1891 con un balón de fútbol y dos cestos de melocotones",
+   "desc": "James Naismith lo creó para un gimnasio cubierto en invierno. Como entrenador universitario, fue el único con balance negativo en la historia de su equipo.",
+   "body": "En diciembre de 1891, el profesor de educación física James Naismith, nacido en Canadá, trabajaba en la escuela de la YMCA de Springfield, en Massachusetts. Necesitaba un juego que se pudiera practicar bajo techo durante el invierno. Así inventó el baloncesto y escribió sus 13 reglas originales.\n\nUsó un balón de fútbol y, como canastas, dos cestos de melocotones. En realidad había pedido unas cajas, pero el conserje le llevó cestos. De ahí viene el nombre del deporte en inglés, «basketball», que significa algo así como «pelota de cesto». Los cestos tenían fondo, así que al principio había que recuperar el balón después de cada canasta.",
+   "deep": "Hay una ironía en la historia de Naismith: el inventor del baloncesto no fue un gran entrenador. Dirigió al equipo de la Universidad de Kansas entre 1898 y 1907, con un balance de 55 victorias y 60 derrotas, el único entrenador con balance negativo en la historia de ese programa. En 1936, el baloncesto se convirtió en deporte olímpico en los Juegos de Berlín, y Naismith, que asistió como invitado, entregó las medallas a Estados Unidos, Canadá y México, los tres primeros clasificados.",
+   "sources": [
+    {
+     "t": "Wikipedia — James Naismith",
+     "org": "Wikipedia en inglés",
+     "title": "James Naismith",
+     "u": "https://en.wikipedia.org/wiki/James_Naismith",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-30",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-30",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-nadia-comaneci",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-30",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Deporte",
+   "title": "El marcador olímpico mostró un 1,00 porque nadie creía posible un 10 perfecto",
+   "desc": "Nadia Comăneci logró el primer 10 de la gimnasia olímpica en Montreal 1976, con 14 años. El tablero solo tenía espacio para tres cifras.",
+   "body": "El 18 de julio de 1976, en los Juegos Olímpicos de Montreal, la gimnasta rumana Nadia Comăneci, de solo 14 años, hizo algo que nunca se había visto: obtuvo la primera puntuación perfecta, un 10, en la historia de la gimnasia olímpica. Lo consiguió en las barras asimétricas.\n\nEl marcador oficial no estaba preparado para mostrar un 10. Como nadie esperaba que alguien alcanzara la perfección, el tablero solo podía mostrar tres cifras, y la nota apareció como «1,00».",
+   "deep": "No fue una casualidad. En aquellos Juegos, Comăneci obtuvo siete dieces en total y ganó tres medallas de oro: en el concurso completo, en la barra de equilibrio y en las barras asimétricas. Se convirtió en una estrella mundial y en un símbolo de la gimnasia. Su vida dio después un giro dramático: en noviembre de 1989, poco antes de la revolución que derribó el régimen comunista de Rumania, huyó del país y terminó instalándose en Estados Unidos. Su hazaña de Montreal sigue siendo uno de los momentos más famosos de la historia olímpica. Aquel «1,00» se convirtió en una imagen famosa de lo que significa superar todas las expectativas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Nadia Comăneci",
+     "org": "Wikipedia en inglés",
+     "title": "Nadia Comăneci",
+     "u": "https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-30",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-30",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-jesse-owens",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-30",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Deporte",
+   "title": "Jesse Owens ganó cuatro oros en la Alemania nazi, pero su presidente no lo invitó a la Casa Blanca",
+   "desc": "En Berlín 1936 ganó 100 y 200 metros, salto de longitud y relevos. Un año antes había batido cinco récords mundiales en 45 minutos.",
+   "body": "En los Juegos Olímpicos de Berlín de 1936, celebrados en la Alemania de Adolf Hitler, el atleta afroamericano Jesse Owens ganó cuatro medallas de oro: en los 100 metros, los 200 metros, el salto de longitud y el relevo 4 por 100. Su éxito desmentía las ideas nazis sobre la supuesta superioridad racial.\n\nUn año antes ya había demostrado su talento de forma asombrosa: en el campeonato universitario Big Ten de 1935, en Ann Arbor, batió cinco récords mundiales e igualó un sexto en solo 45 minutos.",
+   "deep": "Alrededor de Berlín circulan algunos mitos. Se dice a menudo que Hitler se negó a darle la mano. En realidad, según los relatos, Hitler solo estrechaba la mano de los ganadores alemanes y luego dejó el estadio, y el propio Owens contó que Hitler lo saludó con la mano y declaró: «Hitler no me desairó». Más dolorosa fue la actitud de su propio país: el presidente Franklin D. Roosevelt nunca lo invitó a la Casa Blanca, a pesar de sus cuatro oros, en una época de fuerte segregación racial en Estados Unidos. También es famosa la historia de su amistad con el saltador alemán Luz Long, aunque Owens reconoció más tarde que Long no le había dado consejos durante la competición, como se había contado.",
+   "sources": [
+    {
+     "t": "Wikipedia — Jesse Owens",
+     "org": "Wikipedia en inglés",
+     "title": "Jesse Owens",
+     "u": "https://en.wikipedia.org/wiki/Jesse_Owens",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-30",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-30",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-felix-sanchez",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-30",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "República Dominicana",
+   "title": "El primer oro olímpico de la República Dominicana lo ganó un atleta nacido en Nueva York",
+   "desc": "Félix Sánchez ganó los 400 metros con vallas en Atenas 2004 y repitió en Londres 2012, con 34 años. Encadenó 43 victorias seguidas.",
+   "body": "Félix Sánchez nació el 30 de agosto de 1977 en la ciudad de Nueva York, hijo de padres dominicanos, y creció en San Diego, California. Aunque se formó en Estados Unidos, decidió competir por la República Dominicana. Su especialidad eran los 400 metros con vallas, una de las pruebas más exigentes del atletismo.\n\nEntre 2001 y 2004 fue prácticamente imbatible: ganó 43 carreras seguidas de 400 metros con vallas. En ese tiempo fue campeón mundial en Edmonton 2001 y en París 2003. Sus apodos lo dicen todo: «Super Félix», «el Invencible» o «Superman».",
+   "deep": "En los Juegos Olímpicos de Atenas 2004 ganó la medalla de oro, la primera de la historia olímpica de la República Dominicana. Ocho años después, cuando muchos lo daban por retirado, volvió a ganar el oro en los Juegos de Londres 2012, con 34 años, y se convirtió en el hombre de mayor edad en ganar esa prueba olímpica. Su nombre está unido a uno de los grandes recintos deportivos del país: el Estadio Olímpico Félix Sánchez, en Santo Domingo. Después de él, Marileidy Paulino también sería campeona olímpica, en los 400 metros de París 2024.",
+   "sources": [
+    {
+     "t": "Wikipedia — Félix Sánchez (hurdler)",
+     "org": "Wikipedia en inglés",
+     "title": "Félix Sánchez (hurdler)",
+     "u": "https://en.wikipedia.org/wiki/F%C3%A9lix_S%C3%A1nchez_(hurdler)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-30",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-30",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-marileidy-paulino",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-30",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "República Dominicana",
+   "title": "Una atleta de un pueblo de Peravia ganó el oro olímpico de 400 metros con récord olímpico",
+   "desc": "Marileidy Paulino venció en París 2024 con 48,17 segundos. Antes había sido subcampeona en Tokio y campeona del mundo en 2023.",
+   "body": "Marileidy Paulino nació en el pueblo de Don Gregorio, en Nizao, provincia Peravia, en la República Dominicana. Es velocista especializada en los 400 metros lisos, una prueba que exige velocidad y una enorme resistencia, porque se corre una vuelta completa a la pista prácticamente a toda velocidad.\n\nSu carrera fue de menos a más. En los Juegos Olímpicos de Tokio 2020 ganó dos medallas de plata: en los 400 metros y en el relevo mixto de 4 por 400. En 2023 se proclamó campeona del mundo de 400 metros en Budapest, lo que la convirtió en una de las grandes favoritas para los siguientes Juegos Olímpicos.",
+   "deep": "Su gran momento llegó en los Juegos Olímpicos de París 2024: ganó la medalla de oro de los 400 metros con un tiempo de 48,17 segundos, nuevo récord olímpico. Según los registros, es apenas la tercera persona de la República Dominicana que gana una medalla de oro olímpica, después de Félix Sánchez, que lo logró en 2004 y 2012. Su historia, la de una joven de un pequeño pueblo que llegó a lo más alto del atletismo mundial, es un ejemplo para muchos jóvenes deportistas dominicanos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Marileidy Paulino",
+     "org": "Wikipedia en inglés",
+     "title": "Marileidy Paulino",
+     "u": "https://en.wikipedia.org/wiki/Marileidy_Paulino",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-30",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-30",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-tenis-puntuacion",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-30",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Deporte",
+   "title": "Nadie sabe con certeza por qué el tenis cuenta 15, 30 y 40",
+   "desc": "La explicación del reloj es poco probable. Una teoría más sólida la relaciona con las monedas medievales y las apuestas.",
+   "body": "El sistema de puntuación del tenis es famoso por lo extraño: en lugar de contar 1, 2, 3, se cuenta 15, 30 y 40. Su origen es incierto. La referencia más antigua conocida es una balada de 1435 que menciona «quarante cinq», es decir, 45 en francés, que con el tiempo se convirtió en el 40 actual.\n\nUna explicación muy repetida dice que los puntos imitaban las marcas de un reloj, de cuarto en cuarto de hora, y que el 45 se cambió por 40 para no pasar de 60. Pero los historiadores la consideran poco creíble para la Edad Media, porque los relojes con minutero no fueron comunes hasta alrededor de 1690.",
+   "deep": "Otra teoría sostiene que el jugador que ganaba un punto avanzaba un tramo hacia la red en el antiguo juego de pelota, pero las canchas de entonces no tenían una medida estándar, así que tampoco convence. La explicación que se considera más probable relaciona el sistema de cuatro puntos de 15 con los sistemas monetarios medievales, porque los jugadores solían apostar en los partidos. Tampoco está claro por qué el cero se llama «love» en inglés: unos creen que viene de jugar «por amor», sin apostar nada, y otros, del francés «l'œuf», el huevo, por su parecido con el cero. A veces, las reglas que usamos a diario tienen orígenes que nadie recuerda.",
+   "sources": [
+    {
+     "t": "Wikipedia — Tennis scoring system",
+     "org": "Wikipedia en inglés",
+     "title": "Tennis scoring system",
+     "u": "https://en.wikipedia.org/wiki/Tennis_scoring_system",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-30",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-30",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-van-gogh-un-cuadro",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-30",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arte",
+   "verdict": "matizado",
+   "title": "«Van Gogh solo vendió un cuadro en toda su vida»",
+   "desc": "Es una frase muy repetida, pero las fuentes indican que vendió al menos dos. El cuadro famoso es «El viñedo rojo», comprado en 1890 por 400 francos.",
+   "body": "Se suele contar que Vincent van Gogh murió pobre y sin reconocimiento, después de haber vendido un solo cuadro en toda su vida. La obra que se menciona es «El viñedo rojo», que se expuso en 1890 en la exposición del grupo Les XX, en Bruselas. Allí la compró la pintora belga Anna Boch por 400 francos.\n\nLa historia es atractiva porque contrasta con lo que vino después: hoy los cuadros de Van Gogh están entre los más valiosos del mundo. Pero no es del todo exacta. Varias fuentes señalan que Van Gogh vendió al menos dos obras en vida, de modo que la idea de una sola venta es una simplificación.",
+   "deep": "Lo que sí es cierto es que su éxito comercial en vida fue muy escaso comparado con su fama posterior. Murió en julio de 1890, pocos meses después de aquella exposición de Bruselas, y su reconocimiento creció enormemente en los años siguientes. «El viñedo rojo» tuvo después su propio recorrido: en 1909 lo compró el coleccionista ruso Iván Morózov, y tras la Revolución rusa fue nacionalizado. Hoy cuelga en el Museo Pushkin de Moscú. El mito de la única venta resume una verdad, que Van Gogh fue poco valorado en vida, pero exagera los detalles.",
+   "sources": [
+    {
+     "t": "Wikipedia — The Red Vineyard",
+     "org": "Wikipedia en inglés",
+     "title": "The Red Vineyard",
+     "u": "https://en.wikipedia.org/wiki/The_Red_Vineyard",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-30",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-30",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-salvator-mundi",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-30",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arte",
+   "title": "El cuadro más caro de la historia se compró en 2005 por 1.175 dólares",
+   "desc": "El «Salvator Mundi», atribuido a Leonardo da Vinci, se subastó en 2017 por 450,3 millones. Su autoría se discute y no se ha vuelto a exhibir.",
+   "body": "En 2005, en una venta de bienes de una herencia en Nueva Orleans, alguien compró por 1.175 dólares una pintura muy deteriorada y repintada que representaba a Cristo como «Salvador del mundo», «Salvator Mundi» en latín. Tras una larga restauración, varios expertos la atribuyeron a Leonardo da Vinci.\n\nEl 15 de noviembre de 2017, la casa de subastas Christie's la vendió en Nueva York por 450,3 millones de dólares, el precio más alto jamás pagado por un cuadro en una subasta pública. El comprador oficial fue el príncipe saudí Badr bin Abdullah, que según se informó actuaba en nombre del príncipe heredero de Arabia Saudí, Mohammed bin Salmán.",
+   "deep": "Pero el cuadro sigue rodeado de dudas. Su atribución a Leonardo está discutida: algunos expertos la aceptan, mientras otros creen que gran parte la pintaron sus discípulos o que la restauración fue tan profunda que es imposible saberlo con certeza. Además, desde la subasta no se ha vuelto a exponer en público. Según los informes, estaría guardado en Arabia Saudí a la espera de un futuro museo en Al-Ula, pero su paradero no se ha confirmado oficialmente. Así, la pintura más cara de la historia es también una de las más misteriosas: nadie sabe con certeza quién la pintó ni dónde está exactamente.",
+   "sources": [
+    {
+     "t": "Wikipedia — Salvator Mundi (Leonardo)",
+     "org": "Wikipedia en inglés",
+     "title": "Salvator Mundi (Leonardo)",
+     "u": "https://en.wikipedia.org/wiki/Salvator_Mundi_(Leonardo)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-30",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-30",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-banksy-trituradora",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-30",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arte",
+   "title": "Un cuadro de Banksy se trituró solo tras venderse en subasta, y luego valió 18 veces más",
+   "desc": "En 2018, «Niña con globo» se destruyó a medias justo después de venderse por 1,04 millones de libras. En 2021 se revendió por 18,6 millones.",
+   "body": "En octubre de 2018, en la casa de subastas Sotheby's de Londres, se vendió una obra del misterioso artista callejero Banksy, «Niña con globo», por 1,04 millones de libras. En cuanto el martillo marcó la venta, ocurrió algo increíble: el cuadro empezó a deslizarse hacia abajo a través del marco y salió cortado en tiras. Banksy había escondido una trituradora dentro del marco.\n\nEl artista explicó después que la trituradora se detuvo a mitad de camino por accidente: su intención era destruir el lienzo entero. La organización que representa a Banksy rebautizó la obra dañada como «El amor está en la papelera», y la compradora aceptó quedarse con ella al precio original.",
+   "deep": "La broma, que parecía una crítica al mercado del arte, tuvo un efecto paradójico: en lugar de perder valor, la obra se hizo mucho más famosa. En octubre de 2021 volvió a subastarse en Sotheby's y se vendió por 18,6 millones de libras, un récord para el artista. Es decir, la obra medio destruida valió unas 18 veces más que la original intacta. El episodio se convirtió en uno de los momentos más comentados del arte contemporáneo. Su trituradora demostró que, en el arte actual, la historia que rodea a una obra puede valer tanto como la obra misma.",
+   "sources": [
+    {
+     "t": "Wikipedia — Love Is in the Bin",
+     "org": "Wikipedia en inglés",
+     "title": "Love Is in the Bin",
+     "u": "https://en.wikipedia.org/wiki/Love_Is_in_the_Bin",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-30",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-30",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-fuente-duchamp",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-30",
+   "level": 2,
+   "cat": "cultura",
+   "sub": "Arte",
+   "title": "La obra de arte más influyente del siglo XX, según 500 expertos, es un urinario",
+   "desc": "En 1917, Marcel Duchamp presentó un urinario firmado «R. Mutt» con el título «Fuente». El original se perdió.",
+   "body": "En 1917, el artista francés Marcel Duchamp presentó a la primera exposición de la Sociedad de Artistas Independientes de Nueva York un objeto sorprendente: un urinario de porcelana, colocado de lado y firmado «R. Mutt». Lo tituló «Fuente». Pero aquella pieza no se exhibió: el comité no la rechazó formalmente, pero la escondió detrás de un tabique.\n\nCon aquel gesto, Duchamp planteaba una pregunta provocadora: ¿qué convierte un objeto en arte? ¿La habilidad manual del artista o su decisión de presentarlo como arte? A este tipo de obras, objetos cotidianos elevados a la categoría de arte, se las llamó «ready-mades».",
+   "deep": "El urinario original se perdió. Las «Fuentes» que hoy se ven en los museos son 16 réplicas autorizadas que se fabricaron en los años cincuenta y sesenta. Aun así, su influencia ha sido enorme: en 2004, una encuesta entre 500 profesionales británicos del arte la eligió como la obra de arte más influyente del siglo XX. Su autoría tiene además un giro inesperado: algunos investigadores proponen que la obra la creó en realidad la artista Elsa von Freytag-Loringhoven, porque en una carta de 1917 Duchamp contó que se la había enviado «una amiga». El debate sigue abierto.",
+   "sources": [
+    {
+     "t": "Wikipedia — Fountain (Duchamp)",
+     "org": "Wikipedia en inglés",
+     "title": "Fountain (Duchamp)",
+     "u": "https://en.wikipedia.org/wiki/Fountain_(Duchamp)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-30",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-30",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-venus-milo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-30",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arte",
+   "title": "La Venus de Milo la encontró un campesino en 1820, y probablemente sostenía una manzana",
+   "desc": "Lleva en el Louvre desde 1821. Durante la Segunda Guerra Mundial la escondieron en un castillo para protegerla.",
+   "body": "El 8 de abril de 1820, un campesino griego encontró en la isla de Milos, en el mar Egeo, una estatua de mármol de una mujer semidesnuda. Era la que hoy conocemos como Venus de Milo, una de las esculturas más famosas del mundo. Desde 1821 se exhibe en el Museo del Louvre, en París.\n\nProbablemente representa a Afrodita, la diosa griega del amor y la belleza, a la que los romanos llamaban Venus. Se atribuye a Alejandro de Antioquía, aunque la inscripción que lo respaldaba se perdió y esa autoría se discute. La mayoría de los expertos la fechan hacia el 160 a 110 a. C. Mide 2,04 metros de altura.",
+   "deep": "Su rasgo más conocido es la ausencia de los brazos, que nunca se encontraron. Durante dos siglos se ha especulado sobre qué estaba haciendo. La reconstrucción más aceptada la muestra sosteniendo una manzana, un atributo de Afrodita en la mitología griega, aunque no existe forma de saberlo con total certeza. Durante la Segunda Guerra Mundial, el Louvre la retiró de sus salas para protegerla y la guardó en el castillo de Valençay, en el centro de Francia.",
+   "sources": [
+    {
+     "t": "Wikipedia — Venus de Milo",
+     "org": "Wikipedia en inglés",
+     "title": "Venus de Milo",
+     "u": "https://en.wikipedia.org/wiki/Venus_de_Milo",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-30",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-30",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-frida-kahlo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-30",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arte",
+   "title": "Frida Kahlo empezó a pintar en la cama, con un espejo sobre el caballete, tras un grave accidente",
+   "desc": "Con 18 años, un pasamanos de hierro le atravesó la pelvis en un choque de autobús. En 1939 fue la primera artista mexicana en la colección del Louvre.",
+   "body": "La pintora mexicana Frida Kahlo tuvo una vida marcada por el dolor físico. A los seis años contrajo poliomielitis, que le dejó la pierna derecha más delgada y corta que la izquierda. En 1925, con 18 años, sufrió un terrible accidente de autobús: un pasamanos de hierro le atravesó la pelvis y le causó dolores durante el resto de su vida.\n\nMientras se recuperaba en la cama, empezó a pintar. Le colocaron un espejo sobre el caballete para que pudiera verse y retratarse a sí misma. Así nació una de las características más conocidas de su obra: los autorretratos. Las estimaciones de su producción total van de menos de 150 a unas 200 pinturas, muchas de ellas autorretratos.",
+   "deep": "Se casó con el famoso muralista Diego Rivera en 1929, se divorció de él en 1939 y volvió a casarse con él en 1940. Ese mismo 1939, el Museo del Louvre compró su cuadro «El marco», y Frida se convirtió en la primera artista mexicana en su colección. Su casa familiar, la Casa Azul, en Coyoacán, en la Ciudad de México, abrió como museo en 1958. Su fama no ha dejado de crecer: su autorretrato de 1940 «El sueño (La cama)» tiene el récord de la obra más cara de una mujer artista vendida en subasta, con 54,7 millones de dólares.",
+   "sources": [
+    {
+     "t": "Wikipedia — Frida Kahlo",
+     "org": "Wikipedia en inglés",
+     "title": "Frida Kahlo",
+     "u": "https://en.wikipedia.org/wiki/Frida_Kahlo",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-30",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-30",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-joven-perla",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-30",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arte",
+   "title": "«La joven de la perla» se compró en 1881 por dos florines, y quizá la perla no sea una perla",
+   "desc": "El cuadro de Vermeer no es un retrato de una persona concreta, sino un estudio de un rostro. Un astrofísico cree que el pendiente parece de estaño pulido.",
+   "body": "«La joven de la perla» es uno de los cuadros más famosos del mundo. Lo pintó el neerlandés Johannes Vermeer hacia 1665, al óleo sobre lienzo, y hoy se encuentra en el museo Mauritshuis, en La Haya.\n\nCuriosamente, no es un retrato en el sentido habitual. Es una «tronie», un tipo de obra neerlandesa del siglo XVII que estudiaba un rostro o un personaje, sin intención de retratar a una persona concreta. Su historia comercial también sorprende: en una subasta de 1881 se compró por apenas 2 florines, más una comisión de 30 céntimos.",
+   "deep": "El famoso pendiente esconde un pequeño misterio. En 2014, el astrofísico Vincent Icke señaló que parece más bien de estaño pulido que una perla real. Además, la perla no tiene contorno ni gancho para colgarla de la oreja, por lo que podría ser una ilusión creada con unas pocas pinceladas de luz. Vermeer usó un pigmento muy caro, el ultramar natural, en el rostro y las telas. En 2018, un equipo internacional dirigido por Abbie Vandivere estudió el cuadro con técnicas modernas y concluyó que Vermeer pintó a una persona real en un espacio real, aunque su identidad sigue siendo desconocida.",
+   "sources": [
+    {
+     "t": "Wikipedia — Girl with a Pearl Earring",
+     "org": "Wikipedia en inglés",
+     "title": "Girl with a Pearl Earring",
+     "u": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-30",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-30",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-las-meninas",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-30",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arte",
+   "title": "En «Las meninas», los reyes aparecen solo en un espejo, como si estuvieran donde está el espectador",
+   "desc": "Velázquez pintó el cuadro en 1656 y se incluyó a sí mismo trabajando. La cruz roja de su pecho se añadió después de su muerte.",
+   "body": "«Las meninas» es una de las obras más estudiadas de la historia del arte. La pintó Diego Velázquez en 1656, al óleo sobre un lienzo enorme de 318 por 276 centímetros, y hoy está en el Museo del Prado, en Madrid. En el centro aparece la infanta Margarita, una niña de cinco años, rodeada de sus damas de compañía, las meninas.\n\nVelázquez se pintó a sí mismo dentro del cuadro, trabajando ante un gran lienzo. Y en la pared del fondo hay un espejo que refleja al rey Felipe IV y a la reina Mariana. El efecto es sorprendente: parece que los reyes están de pie justo donde se encuentra quien mira el cuadro, como si los personajes nos estuvieran mirando a nosotros.",
+   "deep": "Ese juego entre quien mira y quien es mirado ha hecho del cuadro un enigma que fascina a artistas y filósofos desde hace siglos. Tiene además un detalle añadido después: la cruz roja de la Orden de Santiago que lleva Velázquez en el pecho no estaba en la versión original. Según el biógrafo Antonio Palomino, se añadió tras la muerte del pintor. La obra inspiró a muchos artistas posteriores. En 1957, Pablo Picasso pintó nada menos que 58 interpretaciones de «Las meninas», en las que la descompuso y la reinventó con su estilo. Más de tres siglos después de pintado, el cuadro sigue planteando preguntas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Las Meninas",
+     "org": "Wikipedia en inglés",
+     "title": "Las Meninas",
+     "u": "https://en.wikipedia.org/wiki/Las_Meninas",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-30",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-30",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
   }
  ],
  "questions": [
@@ -56233,6 +56900,294 @@ window.SQ_CONTENT = {
    ],
    "a": 0,
    "exp": "Es uno de los últimos mamíferos terrestres nativos de la isla, junto con el solenodonte."
+  },
+  {
+   "id": "q867",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-mundial-1930",
+   "q": "¿Qué país ganó el primer Mundial de fútbol, en 1930?",
+   "o": [
+    "Uruguay",
+    "Argentina",
+    "Brasil",
+    "Italia"
+   ],
+   "a": 0,
+   "exp": "Venció 4 a 2 a Argentina en Montevideo; cada equipo puso el balón en un tiempo."
+  },
+  {
+   "id": "q868",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-maracanazo",
+   "q": "¿Qué cambió Brasil después de perder el Maracanazo de 1950?",
+   "o": [
+    "El color de su camiseta, de blanco a amarillo",
+    "Su himno",
+    "Su bandera",
+    "Su estadio"
+   ],
+   "a": 0,
+   "exp": "Uruguay ganó 2 a 1 en Río, ante más de 170.000 espectadores."
+  },
+  {
+   "id": "q869",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-copa-jules-rimet",
+   "q": "¿Quién encontró la Copa Jules Rimet robada en Londres en 1966?",
+   "o": [
+    "Un perro llamado Pickles",
+    "Scotland Yard",
+    "Un jugador inglés",
+    "Un niño"
+   ],
+   "a": 0,
+   "exp": "En 1983 la robaron de nuevo en Brasil y nunca apareció."
+  },
+  {
+   "id": "q870",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-maraton-42",
+   "q": "¿Por qué el maratón mide 42,195 kilómetros?",
+   "o": [
+    "Por el recorrido de Londres 1908, de Windsor al palco real",
+    "Por la distancia exacta de Maratón a Atenas",
+    "Por un error de medición en 1896",
+    "Por una ley griega"
+   ],
+   "a": 0,
+   "exp": "Esa longitud se adoptó como oficial en 1921."
+  },
+  {
+   "id": "q871",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-baloncesto-melocotones",
+   "q": "¿Qué se usó como canasta en el primer partido de baloncesto?",
+   "o": [
+    "Cestos de melocotones",
+    "Aros de metal",
+    "Cubos de basura",
+    "Sombreros"
+   ],
+   "a": 0,
+   "exp": "James Naismith inventó el juego en 1891 en Springfield."
+  },
+  {
+   "id": "q872",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-nadia-comaneci",
+   "q": "¿Qué nota mostró el marcador cuando Nadia Comăneci obtuvo el primer 10 olímpico?",
+   "o": [
+    "1,00",
+    "10,00",
+    "0",
+    "9,99"
+   ],
+   "a": 0,
+   "exp": "El tablero solo tenía espacio para tres cifras."
+  },
+  {
+   "id": "q873",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-jesse-owens",
+   "q": "¿Cuántas medallas de oro ganó Jesse Owens en los Juegos de Berlín de 1936?",
+   "o": [
+    "Cuatro",
+    "Una",
+    "Dos",
+    "Diez"
+   ],
+   "a": 0,
+   "exp": "Ganó 100 m, 200 m, salto de longitud y relevo 4 por 100."
+  },
+  {
+   "id": "q874",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-felix-sanchez",
+   "q": "¿Quién ganó el primer oro olímpico de la historia de la República Dominicana?",
+   "o": [
+    "Félix Sánchez",
+    "Marileidy Paulino",
+    "Juan Marichal",
+    "Pedro Martínez"
+   ],
+   "a": 0,
+   "exp": "Ganó los 400 m con vallas en Atenas 2004 y repitió en Londres 2012."
+  },
+  {
+   "id": "q875",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-marileidy-paulino",
+   "q": "¿En qué prueba ganó Marileidy Paulino el oro olímpico en París 2024?",
+   "o": [
+    "En los 400 metros",
+    "En el maratón",
+    "En el salto de longitud",
+    "En los 100 metros"
+   ],
+   "a": 0,
+   "exp": "Lo logró con 48,17 segundos, récord olímpico."
+  },
+  {
+   "id": "q876",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-tenis-puntuacion",
+   "q": "¿Qué explicación del 15-30-40 del tenis se considera poco creíble?",
+   "o": [
+    "La del reloj, porque el minutero no era común en la Edad Media",
+    "La de las apuestas",
+    "La de las monedas",
+    "Ninguna"
+   ],
+   "a": 0,
+   "exp": "La más probable lo relaciona con los sistemas monetarios medievales y las apuestas."
+  },
+  {
+   "id": "q877",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-van-gogh-un-cuadro",
+   "q": "¿Cuántos cuadros vendió realmente Van Gogh en vida, según varias fuentes?",
+   "o": [
+    "Al menos dos",
+    "Ninguno",
+    "Exactamente uno",
+    "Más de cien"
+   ],
+   "a": 0,
+   "exp": "El más famoso es «El viñedo rojo», comprado por Anna Boch en 1890."
+  },
+  {
+   "id": "q878",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-salvator-mundi",
+   "q": "¿Por cuánto se vendió el «Salvator Mundi» en 2017?",
+   "o": [
+    "450,3 millones de dólares",
+    "1.175 dólares",
+    "10 millones de dólares",
+    "1.000 millones de euros"
+   ],
+   "a": 0,
+   "exp": "Es el precio más alto pagado por un cuadro en subasta, aunque su autoría se discute."
+  },
+  {
+   "id": "q879",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-banksy-trituradora",
+   "q": "¿Qué le pasó al cuadro «Niña con globo» de Banksy al venderse en 2018?",
+   "o": [
+    "Se trituró a medias dentro de su marco",
+    "Se incendió",
+    "Desapareció",
+    "Se cayó al suelo"
+   ],
+   "a": 0,
+   "exp": "Rebautizada como «El amor está en la papelera», se revendió en 2021 por 18,6 millones de libras."
+  },
+  {
+   "id": "q880",
+   "cat": "cultura",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-fuente-duchamp",
+   "q": "¿Qué objeto presentó Marcel Duchamp como obra de arte en 1917 con el título «Fuente»?",
+   "o": [
+    "Un urinario de porcelana",
+    "Una fuente de jardín",
+    "Una botella",
+    "Una rueda de bicicleta"
+   ],
+   "a": 0,
+   "exp": "Una encuesta de 2004 la eligió la obra más influyente del siglo XX."
+  },
+  {
+   "id": "q881",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-venus-milo",
+   "q": "¿Qué sostenía probablemente la Venus de Milo en sus brazos perdidos?",
+   "o": [
+    "Una manzana",
+    "Una espada",
+    "Un niño",
+    "Un espejo"
+   ],
+   "a": 0,
+   "exp": "Se encontró en la isla de Milos en 1820 y está en el Louvre desde 1821."
+  },
+  {
+   "id": "q882",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-frida-kahlo",
+   "q": "¿Cómo empezó a pintar Frida Kahlo sus autorretratos?",
+   "o": [
+    "En la cama, con un espejo sobre el caballete",
+    "En la escuela de arte",
+    "Copiando fotografías",
+    "En París"
+   ],
+   "a": 0,
+   "exp": "Empezó tras un grave accidente de autobús en 1925."
+  },
+  {
+   "id": "q883",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-joven-perla",
+   "q": "¿Por cuánto se compró «La joven de la perla» en una subasta de 1881?",
+   "o": [
+    "Por unos 2 florines",
+    "Por un millón de florines",
+    "Por una casa",
+    "Se regaló"
+   ],
+   "a": 0,
+   "exp": "La pintó Vermeer hacia 1665; hoy está en el Mauritshuis de La Haya."
+  },
+  {
+   "id": "q884",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-las-meninas",
+   "q": "¿Dónde aparecen los reyes en el cuadro «Las meninas»?",
+   "o": [
+    "Reflejados en un espejo del fondo",
+    "En el centro",
+    "En un balcón",
+    "No aparecen"
+   ],
+   "a": 0,
+   "exp": "Velázquez lo pintó en 1656; Picasso hizo 58 versiones en 1957."
   }
  ],
  "series": [

@@ -1,0 +1,41 @@
+@c-frida-kahlo
+cat: cultura
+type: curiosidad
+sub: Arte
+level: 1
+claim: hecho
+title: Frida Kahlo empezó a pintar en la cama, con un espejo sobre el caballete, tras un grave accidente
+desc: Con 18 años, un pasamanos de hierro le atravesó la pelvis en un choque de autobús. En 1939 fue la primera artista mexicana en la colección del Louvre.
+b: La pintora mexicana Frida Kahlo tuvo una vida marcada por el dolor físico. A los seis años contrajo poliomielitis, que le dejó la pierna derecha más delgada y corta que la izquierda. En 1925, con 18 años, sufrió un terrible accidente de autobús: un pasamanos de hierro le atravesó la pelvis y le causó dolores durante el resto de su vida.
+b: Mientras se recuperaba en la cama, empezó a pintar. Le colocaron un espejo sobre el caballete para que pudiera verse y retratarse a sí misma. Así nació una de las características más conocidas de su obra: los autorretratos. Las estimaciones de su producción total van de menos de 150 a unas 200 pinturas, muchas de ellas autorretratos.
+d: Se casó con el famoso muralista Diego Rivera en 1929, se divorció de él en 1939 y volvió a casarse con él en 1940. Ese mismo 1939, el Museo del Louvre compró su cuadro «El marco», y Frida se convirtió en la primera artista mexicana en su colección. Su casa familiar, la Casa Azul, en Coyoacán, en la Ciudad de México, abrió como museo en 1958. Su fama no ha dejado de crecer: su autorretrato de 1940 «El sueño (La cama)» tiene el récord de la obra más cara de una mujer artista vendida en subasta, con 54,7 millones de dólares.
+src: https://en.wikipedia.org/wiki/Frida_Kahlo | Wikipedia en inglés | Frida Kahlo
+q: ¿Cómo empezó a pintar Frida Kahlo sus autorretratos? | En la cama, con un espejo sobre el caballete ; En la escuela de arte ; Copiando fotografías ; En París | 0 | Empezó tras un grave accidente de autobús en 1925.
+
+@c-joven-perla
+cat: cultura
+type: curiosidad
+sub: Arte
+level: 1
+claim: hecho
+title: «La joven de la perla» se compró en 1881 por dos florines, y quizá la perla no sea una perla
+desc: El cuadro de Vermeer no es un retrato de una persona concreta, sino un estudio de un rostro. Un astrofísico cree que el pendiente parece de estaño pulido.
+b: «La joven de la perla» es uno de los cuadros más famosos del mundo. Lo pintó el neerlandés Johannes Vermeer hacia 1665, al óleo sobre lienzo, y hoy se encuentra en el museo Mauritshuis, en La Haya.
+b: Curiosamente, no es un retrato en el sentido habitual. Es una «tronie», un tipo de obra neerlandesa del siglo XVII que estudiaba un rostro o un personaje, sin intención de retratar a una persona concreta. Su historia comercial también sorprende: en una subasta de 1881 se compró por apenas 2 florines, más una comisión de 30 céntimos.
+d: El famoso pendiente esconde un pequeño misterio. En 2014, el astrofísico Vincent Icke señaló que parece más bien de estaño pulido que una perla real. Además, la perla no tiene contorno ni gancho para colgarla de la oreja, por lo que podría ser una ilusión creada con unas pocas pinceladas de luz. Vermeer usó un pigmento muy caro, el ultramar natural, en el rostro y las telas. En 2018, un equipo internacional dirigido por Abbie Vandivere estudió el cuadro con técnicas modernas y concluyó que Vermeer pintó a una persona real en un espacio real, aunque su identidad sigue siendo desconocida.
+src: https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring | Wikipedia en inglés | Girl with a Pearl Earring
+q: ¿Por cuánto se compró «La joven de la perla» en una subasta de 1881? | Por unos 2 florines ; Por un millón de florines ; Por una casa ; Se regaló | 0 | La pintó Vermeer hacia 1665; hoy está en el Mauritshuis de La Haya.
+
+@c-las-meninas
+cat: cultura
+type: curiosidad
+sub: Arte
+level: 1
+claim: hecho
+title: En «Las meninas», los reyes aparecen solo en un espejo, como si estuvieran donde está el espectador
+desc: Velázquez pintó el cuadro en 1656 y se incluyó a sí mismo trabajando. La cruz roja de su pecho se añadió después de su muerte.
+b: «Las meninas» es una de las obras más estudiadas de la historia del arte. La pintó Diego Velázquez en 1656, al óleo sobre un lienzo enorme de 318 por 276 centímetros, y hoy está en el Museo del Prado, en Madrid. En el centro aparece la infanta Margarita, una niña de cinco años, rodeada de sus damas de compañía, las meninas.
+b: Velázquez se pintó a sí mismo dentro del cuadro, trabajando ante un gran lienzo. Y en la pared del fondo hay un espejo que refleja al rey Felipe IV y a la reina Mariana. El efecto es sorprendente: parece que los reyes están de pie justo donde se encuentra quien mira el cuadro, como si los personajes nos estuvieran mirando a nosotros.
+d: Ese juego entre quien mira y quien es mirado ha hecho del cuadro un enigma que fascina a artistas y filósofos desde hace siglos. Tiene además un detalle añadido después: la cruz roja de la Orden de Santiago que lleva Velázquez en el pecho no estaba en la versión original. Según el biógrafo Antonio Palomino, se añadió tras la muerte del pintor. La obra inspiró a muchos artistas posteriores. En 1957, Pablo Picasso pintó nada menos que 58 interpretaciones de «Las meninas», en las que la descompuso y la reinventó con su estilo. Más de tres siglos después de pintado, el cuadro sigue planteando preguntas.
+src: https://en.wikipedia.org/wiki/Las_Meninas | Wikipedia en inglés | Las Meninas
+q: ¿Dónde aparecen los reyes en el cuadro «Las meninas»? | Reflejados en un espejo del fondo ; En el centro ; En un balcón ; No aparecen | 0 | Velázquez lo pintó en 1656; Picasso hizo 58 versiones en 1957.

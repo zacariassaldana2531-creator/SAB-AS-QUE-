@@ -1,0 +1,69 @@
+@c-mundial-1930
+cat: cultura
+type: curiosidad
+sub: Deporte
+level: 1
+claim: hecho
+title: En el primer Mundial de fútbol, cada equipo de la final puso el balón en un tiempo
+desc: Se jugó en Uruguay en 1930, con 13 selecciones invitadas y sin eliminatorias. Solo cuatro equipos europeos hicieron el largo viaje en barco.
+b: La primera Copa Mundial de la FIFA se celebró en Uruguay del 13 al 30 de julio de 1930. No hubo eliminatorias: la FIFA invitó a todos sus miembros, y participaron 13 selecciones. Pero solo cuatro equipos europeos, Bélgica, Francia, Rumania y Yugoslavia, se animaron a hacer la larga travesía en barco hasta Sudamérica, en parte por la crisis económica de la Gran Depresión.
+b: Para el torneo se construyó el Estadio Centenario de Montevideo, que acogió 10 de los 18 partidos, incluida la final.
+d: La final enfrentó a Uruguay y Argentina, dos vecinos y grandes rivales. Había un problema curioso: cada equipo quería jugar con su propio balón. La FIFA lo resolvió de forma salomónica: Argentina pondría el balón en el primer tiempo y Uruguay, en el segundo. Uruguay ganó 4 a 2 y se convirtió en el primer campeón del mundo de la historia. Desde aquel torneo modesto, con solo 13 equipos, el Mundial ha crecido hasta convertirse en uno de los acontecimientos deportivos más seguidos del planeta, con eliminatorias en todos los continentes. Desde aquel torneo modesto, el Mundial ha crecido hasta ser uno de los acontecimientos deportivos más vistos del planeta.
+src: https://en.wikipedia.org/wiki/1930_FIFA_World_Cup | Wikipedia en inglés | 1930 FIFA World Cup
+q: ¿Qué país ganó el primer Mundial de fútbol, en 1930? | Uruguay ; Argentina ; Brasil ; Italia | 0 | Venció 4 a 2 a Argentina en Montevideo; cada equipo puso el balón en un tiempo.
+
+@c-maracanazo
+cat: cultura
+type: curiosidad
+sub: Deporte
+level: 1
+claim: hecho
+title: Brasil cambió el color de su camiseta por una derrota: el Maracanazo de 1950
+desc: Le bastaba un empate en su propio estadio ante más de 170.000 personas, pero Uruguay ganó 2 a 1. Desde entonces Brasil viste de amarillo.
+b: El 16 de julio de 1950, en el estadio Maracaná de Río de Janeiro, se jugó el partido decisivo del Mundial entre Brasil y Uruguay. A Brasil, anfitrión y gran favorito, le bastaba con empatar para ser campeón, mientras que Uruguay estaba obligado a ganar. La asistencia oficial fue de 173.850 espectadores, aunque algunas estimaciones hablan de hasta 220.000.
+b: Brasil se adelantó con un gol de Friaça, pero Juan Alberto Schiaffino empató, y a falta de unos 11 minutos Alcides Ghiggia marcó el gol de la victoria uruguaya. Uruguay ganó 2 a 1, en lo que se considera una de las mayores sorpresas de la historia del fútbol. Para Uruguay era su segundo título mundial, tras el de 1930. El partido pasó a la historia como el «Maracanazo».
+d: La derrota fue un trauma nacional en Brasil. El equipo vestía entonces de blanco, y la camiseta fue criticada por poco patriótica. Brasil la abandonó y adoptó el famoso uniforme amarillo, que usó por primera vez en 1954. Es decir, la célebre camiseta amarilla de Pelé y de tantos campeones nació de aquella derrota. El portero brasileño, Moacir Barbosa, cargó durante años con la culpa del gol de Ghiggia. El Maracanazo demuestra que en el fútbol no hay favoritos seguros.
+src: https://en.wikipedia.org/wiki/Uruguay_v_Brazil_(1950_FIFA_World_Cup) | Wikipedia en inglés | Uruguay v Brazil (1950 FIFA World Cup)
+q: ¿Qué cambió Brasil después de perder el Maracanazo de 1950? | El color de su camiseta, de blanco a amarillo ; Su himno ; Su bandera ; Su estadio | 0 | Uruguay ganó 2 a 1 en Río, ante más de 170.000 espectadores.
+
+@c-copa-jules-rimet
+cat: cultura
+type: curiosidad
+sub: Deporte
+level: 1
+claim: hecho
+title: Un perro llamado Pickles encontró la Copa del Mundo robada en 1966
+desc: El trofeo Jules Rimet se robó en Londres y apareció en un jardín. En 1983 volvieron a robarlo en Brasil y nunca se recuperó.
+b: El trofeo original de la Copa del Mundo, la Copa Jules Rimet, que lleva el nombre del dirigente francés que impulsó el torneo, vivió más aventuras que muchos jugadores. Durante la Segunda Guerra Mundial, el dirigente italiano Ottorino Barassi la escondió en una caja de zapatos debajo de su cama para que no cayera en manos de los nazis.
+b: En marzo de 1966, pocos meses antes del Mundial de Inglaterra, la copa fue robada de una exposición en Londres. Una semana después, un perro llamado Pickles la encontró, ante la sorpresa de todos, envuelta entre los arbustos de un jardín mientras paseaba con su dueño.
+d: En 1970, Brasil ganó su tercer Mundial y, según las reglas, se quedó con el trofeo original para siempre. Pero la historia no terminó bien: en diciembre de 1983, la copa fue robada otra vez de la sede de la Confederación Brasileña de Fútbol, en Río de Janeiro, y nunca se ha recuperado. Desde 1974 se usa un trofeo nuevo, la Copa Mundial de la FIFA, que ya no se entrega en propiedad a ningún país y se guarda se guarda en el Museo Mundial del Fútbol de la FIFA, en Zúrich.
+src: https://en.wikipedia.org/wiki/FIFA_World_Cup_Trophy | Wikipedia en inglés | FIFA World Cup Trophy
+q: ¿Quién encontró la Copa Jules Rimet robada en Londres en 1966? | Un perro llamado Pickles ; Scotland Yard ; Un jugador inglés ; Un niño | 0 | En 1983 la robaron de nuevo en Brasil y nunca apareció.
+
+@c-maraton-42
+cat: cultura
+type: curiosidad
+sub: Deporte
+level: 1
+claim: hecho
+title: El maratón mide 42,195 kilómetros por la familia real británica
+desc: En los Juegos de Londres de 1908, el recorrido iba del castillo de Windsor al palco real del estadio. Esa distancia se volvió la oficial.
+b: El maratón se inspira en una leyenda griega: la de Filípides, un mensajero que habría corrido desde Maratón hasta Atenas tras la batalla del año 490 a. C. para anunciar la victoria. Los historiadores debaten si esa carrera ocurrió realmente.
+b: En los primeros Juegos Olímpicos modernos, en 1896, el maratón medía unos 40 kilómetros, aproximadamente la distancia entre Maratón y Atenas. Pero la distancia no era fija: cambiaba de una edición a otra.
+d: La cifra exacta actual tiene un origen curioso. En los Juegos de Londres de 1908, el recorrido empezó en el castillo de Windsor y terminó frente al palco real del estadio de White City, lo que dio una distancia de 42,195 kilómetros. En mayo de 1921, la federación internacional de atletismo adoptó esa longitud como oficial. Por eso, los corredores de todo el mundo recorren hoy esos 195 metros «extra» por una decisión relacionada con la comodidad de la familia real británica. Las mujeres tuvieron que esperar mucho para competir: el maratón femenino no entró en los Juegos Olímpicos hasta Los Ángeles 1984, y lo ganó la estadounidense Joan Benoit. Hoy el maratón es una de las pruebas más populares del atletismo, y miles de aficionados lo corren en ciudades de todo el mundo.
+src: https://en.wikipedia.org/wiki/Marathon | Wikipedia en inglés | Marathon
+q: ¿Por qué el maratón mide 42,195 kilómetros? | Por el recorrido de Londres 1908, de Windsor al palco real ; Por la distancia exacta de Maratón a Atenas ; Por un error de medición en 1896 ; Por una ley griega | 0 | Esa longitud se adoptó como oficial en 1921.
+
+@c-baloncesto-melocotones
+cat: cultura
+type: curiosidad
+sub: Deporte
+level: 1
+claim: hecho
+title: El baloncesto se inventó en 1891 con un balón de fútbol y dos cestos de melocotones
+desc: James Naismith lo creó para un gimnasio cubierto en invierno. Como entrenador universitario, fue el único con balance negativo en la historia de su equipo.
+b: En diciembre de 1891, el profesor de educación física James Naismith, nacido en Canadá, trabajaba en la escuela de la YMCA de Springfield, en Massachusetts. Necesitaba un juego que se pudiera practicar bajo techo durante el invierno. Así inventó el baloncesto y escribió sus 13 reglas originales.
+b: Usó un balón de fútbol y, como canastas, dos cestos de melocotones. En realidad había pedido unas cajas, pero el conserje le llevó cestos. De ahí viene el nombre del deporte en inglés, «basketball», que significa algo así como «pelota de cesto». Los cestos tenían fondo, así que al principio había que recuperar el balón después de cada canasta.
+d: Hay una ironía en la historia de Naismith: el inventor del baloncesto no fue un gran entrenador. Dirigió al equipo de la Universidad de Kansas entre 1898 y 1907, con un balance de 55 victorias y 60 derrotas, el único entrenador con balance negativo en la historia de ese programa. En 1936, el baloncesto se convirtió en deporte olímpico en los Juegos de Berlín, y Naismith, que asistió como invitado, entregó las medallas a Estados Unidos, Canadá y México, los tres primeros clasificados.
+src: https://en.wikipedia.org/wiki/James_Naismith | Wikipedia en inglés | James Naismith
+q: ¿Qué se usó como canasta en el primer partido de baloncesto? | Cestos de melocotones ; Aros de metal ; Cubos de basura ; Sombreros | 0 | James Naismith inventó el juego en 1891 en Springfield.

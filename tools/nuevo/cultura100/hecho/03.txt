@@ -1,0 +1,70 @@
+@m-van-gogh-un-cuadro
+cat: cultura
+type: mito
+verdict: matizado
+sub: Arte
+level: 1
+claim: hecho
+title: «Van Gogh solo vendió un cuadro en toda su vida»
+desc: Es una frase muy repetida, pero las fuentes indican que vendió al menos dos. El cuadro famoso es «El viñedo rojo», comprado en 1890 por 400 francos.
+b: Se suele contar que Vincent van Gogh murió pobre y sin reconocimiento, después de haber vendido un solo cuadro en toda su vida. La obra que se menciona es «El viñedo rojo», que se expuso en 1890 en la exposición del grupo Les XX, en Bruselas. Allí la compró la pintora belga Anna Boch por 400 francos.
+b: La historia es atractiva porque contrasta con lo que vino después: hoy los cuadros de Van Gogh están entre los más valiosos del mundo. Pero no es del todo exacta. Varias fuentes señalan que Van Gogh vendió al menos dos obras en vida, de modo que la idea de una sola venta es una simplificación.
+d: Lo que sí es cierto es que su éxito comercial en vida fue muy escaso comparado con su fama posterior. Murió en julio de 1890, pocos meses después de aquella exposición de Bruselas, y su reconocimiento creció enormemente en los años siguientes. «El viñedo rojo» tuvo después su propio recorrido: en 1909 lo compró el coleccionista ruso Iván Morózov, y tras la Revolución rusa fue nacionalizado. Hoy cuelga en el Museo Pushkin de Moscú. El mito de la única venta resume una verdad, que Van Gogh fue poco valorado en vida, pero exagera los detalles.
+src: https://en.wikipedia.org/wiki/The_Red_Vineyard | Wikipedia en inglés | The Red Vineyard
+q: ¿Cuántos cuadros vendió realmente Van Gogh en vida, según varias fuentes? | Al menos dos ; Ninguno ; Exactamente uno ; Más de cien | 0 | El más famoso es «El viñedo rojo», comprado por Anna Boch en 1890.
+
+@c-salvator-mundi
+cat: cultura
+type: curiosidad
+sub: Arte
+level: 1
+claim: hecho
+title: El cuadro más caro de la historia se compró en 2005 por 1.175 dólares
+desc: El «Salvator Mundi», atribuido a Leonardo da Vinci, se subastó en 2017 por 450,3 millones. Su autoría se discute y no se ha vuelto a exhibir.
+b: En 2005, en una venta de bienes de una herencia en Nueva Orleans, alguien compró por 1.175 dólares una pintura muy deteriorada y repintada que representaba a Cristo como «Salvador del mundo», «Salvator Mundi» en latín. Tras una larga restauración, varios expertos la atribuyeron a Leonardo da Vinci.
+b: El 15 de noviembre de 2017, la casa de subastas Christie's la vendió en Nueva York por 450,3 millones de dólares, el precio más alto jamás pagado por un cuadro en una subasta pública. El comprador oficial fue el príncipe saudí Badr bin Abdullah, que según se informó actuaba en nombre del príncipe heredero de Arabia Saudí, Mohammed bin Salmán.
+d: Pero el cuadro sigue rodeado de dudas. Su atribución a Leonardo está discutida: algunos expertos la aceptan, mientras otros creen que gran parte la pintaron sus discípulos o que la restauración fue tan profunda que es imposible saberlo con certeza. Además, desde la subasta no se ha vuelto a exponer en público. Según los informes, estaría guardado en Arabia Saudí a la espera de un futuro museo en Al-Ula, pero su paradero no se ha confirmado oficialmente. Así, la pintura más cara de la historia es también una de las más misteriosas: nadie sabe con certeza quién la pintó ni dónde está exactamente.
+src: https://en.wikipedia.org/wiki/Salvator_Mundi_(Leonardo) | Wikipedia en inglés | Salvator Mundi (Leonardo)
+q: ¿Por cuánto se vendió el «Salvator Mundi» en 2017? | 450,3 millones de dólares ; 1.175 dólares ; 10 millones de dólares ; 1.000 millones de euros | 0 | Es el precio más alto pagado por un cuadro en subasta, aunque su autoría se discute.
+
+@c-banksy-trituradora
+cat: cultura
+type: curiosidad
+sub: Arte
+level: 1
+claim: hecho
+title: Un cuadro de Banksy se trituró solo tras venderse en subasta, y luego valió 18 veces más
+desc: En 2018, «Niña con globo» se destruyó a medias justo después de venderse por 1,04 millones de libras. En 2021 se revendió por 18,6 millones.
+b: En octubre de 2018, en la casa de subastas Sotheby's de Londres, se vendió una obra del misterioso artista callejero Banksy, «Niña con globo», por 1,04 millones de libras. En cuanto el martillo marcó la venta, ocurrió algo increíble: el cuadro empezó a deslizarse hacia abajo a través del marco y salió cortado en tiras. Banksy había escondido una trituradora dentro del marco.
+b: El artista explicó después que la trituradora se detuvo a mitad de camino por accidente: su intención era destruir el lienzo entero. La organización que representa a Banksy rebautizó la obra dañada como «El amor está en la papelera», y la compradora aceptó quedarse con ella al precio original.
+d: La broma, que parecía una crítica al mercado del arte, tuvo un efecto paradójico: en lugar de perder valor, la obra se hizo mucho más famosa. En octubre de 2021 volvió a subastarse en Sotheby's y se vendió por 18,6 millones de libras, un récord para el artista. Es decir, la obra medio destruida valió unas 18 veces más que la original intacta. El episodio se convirtió en uno de los momentos más comentados del arte contemporáneo. Su trituradora demostró que, en el arte actual, la historia que rodea a una obra puede valer tanto como la obra misma.
+src: https://en.wikipedia.org/wiki/Love_Is_in_the_Bin | Wikipedia en inglés | Love Is in the Bin
+q: ¿Qué le pasó al cuadro «Niña con globo» de Banksy al venderse en 2018? | Se trituró a medias dentro de su marco ; Se incendió ; Desapareció ; Se cayó al suelo | 0 | Rebautizada como «El amor está en la papelera», se revendió en 2021 por 18,6 millones de libras.
+
+@c-fuente-duchamp
+cat: cultura
+type: curiosidad
+sub: Arte
+level: 2
+claim: hecho
+title: La obra de arte más influyente del siglo XX, según 500 expertos, es un urinario
+desc: En 1917, Marcel Duchamp presentó un urinario firmado «R. Mutt» con el título «Fuente». El original se perdió.
+b: En 1917, el artista francés Marcel Duchamp presentó a la primera exposición de la Sociedad de Artistas Independientes de Nueva York un objeto sorprendente: un urinario de porcelana, colocado de lado y firmado «R. Mutt». Lo tituló «Fuente». Pero aquella pieza no se exhibió: el comité no la rechazó formalmente, pero la escondió detrás de un tabique.
+b: Con aquel gesto, Duchamp planteaba una pregunta provocadora: ¿qué convierte un objeto en arte? ¿La habilidad manual del artista o su decisión de presentarlo como arte? A este tipo de obras, objetos cotidianos elevados a la categoría de arte, se las llamó «ready-mades».
+d: El urinario original se perdió. Las «Fuentes» que hoy se ven en los museos son 16 réplicas autorizadas que se fabricaron en los años cincuenta y sesenta. Aun así, su influencia ha sido enorme: en 2004, una encuesta entre 500 profesionales británicos del arte la eligió como la obra de arte más influyente del siglo XX. Su autoría tiene además un giro inesperado: algunos investigadores proponen que la obra la creó en realidad la artista Elsa von Freytag-Loringhoven, porque en una carta de 1917 Duchamp contó que se la había enviado «una amiga». El debate sigue abierto.
+src: https://en.wikipedia.org/wiki/Fountain_(Duchamp) | Wikipedia en inglés | Fountain (Duchamp)
+q: ¿Qué objeto presentó Marcel Duchamp como obra de arte en 1917 con el título «Fuente»? | Un urinario de porcelana ; Una fuente de jardín ; Una botella ; Una rueda de bicicleta | 0 | Una encuesta de 2004 la eligió la obra más influyente del siglo XX.
+
+@c-venus-milo
+cat: cultura
+type: curiosidad
+sub: Arte
+level: 1
+claim: hecho
+title: La Venus de Milo la encontró un campesino en 1820, y probablemente sostenía una manzana
+desc: Lleva en el Louvre desde 1821. Durante la Segunda Guerra Mundial la escondieron en un castillo para protegerla.
+b: El 8 de abril de 1820, un campesino griego encontró en la isla de Milos, en el mar Egeo, una estatua de mármol de una mujer semidesnuda. Era la que hoy conocemos como Venus de Milo, una de las esculturas más famosas del mundo. Desde 1821 se exhibe en el Museo del Louvre, en París.
+b: Probablemente representa a Afrodita, la diosa griega del amor y la belleza, a la que los romanos llamaban Venus. Se atribuye a Alejandro de Antioquía, aunque la inscripción que lo respaldaba se perdió y esa autoría se discute. La mayoría de los expertos la fechan hacia el 160 a 110 a. C. Mide 2,04 metros de altura.
+d: Su rasgo más conocido es la ausencia de los brazos, que nunca se encontraron. Durante dos siglos se ha especulado sobre qué estaba haciendo. La reconstrucción más aceptada la muestra sosteniendo una manzana, un atributo de Afrodita en la mitología griega, aunque no existe forma de saberlo con total certeza. Durante la Segunda Guerra Mundial, el Louvre la retiró de sus salas para protegerla y la guardó en el castillo de Valençay, en el centro de Francia.
+src: https://en.wikipedia.org/wiki/Venus_de_Milo | Wikipedia en inglés | Venus de Milo
+q: ¿Qué sostenía probablemente la Venus de Milo en sus brazos perdidos? | Una manzana ; Una espada ; Un niño ; Un espejo | 0 | Se encontró en la isla de Milos en 1820 y está en el Louvre desde 1821.
