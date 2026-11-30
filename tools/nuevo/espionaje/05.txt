@@ -1,0 +1,84 @@
+@c-mss-china
+cat: espionaje
+type: curiosidad
+sub: Asia y Oceanía
+level: 2
+claim: hecho
+title: El servicio secreto de China tiene una cuenta en redes sociales con millones de visitas
+desc: El Ministerio de Seguridad del Estado se creó en 1983. En los últimos años publica avisos sobre espionaje en WeChat, e incluso un presentador creado con inteligencia artificial.
+b: El Ministerio de Seguridad del Estado de China, conocido por sus siglas en inglés, MSS, se creó el 1 de julio de 1983 a partir de la fusión de un departamento de investigación con las secciones de contraespionaje del Ministerio de Seguridad Pública. Fue el primer órgano de inteligencia chino situado bajo el Consejo de Estado, el Gobierno, y no directamente bajo el Partido Comunista.
+b: Es el principal servicio civil de inteligencia y seguridad del país. Se ocupa de la inteligencia exterior, el contraespionaje, las operaciones encubiertas y la seguridad política del Partido Comunista. Su sede está en el distrito de Haidian, en Pekín. Una ley de inteligencia nacional aprobada en 2017 le dio amplios poderes dentro y fuera del país.
+d: A diferencia de la mayoría de los servicios secretos, en los últimos años el MSS ha adoptado una sorprendente presencia pública: su canal oficial en la aplicación WeChat publica avisos sobre espionaje extranjero que reciben millones de visitas, y en octubre de 2025 presentó un presentador generado por inteligencia artificial, el «Agente 012339». Fuera de China, el MSS ha aparecido en varios casos. En marzo de 2024, Estados Unidos y el Reino Unido sancionaron a una empresa pantalla del MSS por instalar programas maliciosos en infraestructuras críticas y por un ataque informático a la Comisión Electoral británica. En 2023, una investigación periodística informó de que un exsenador belga había recibido pagos del MSS para influir en debates de la Unión Europea. China suele rechazar estas acusaciones.
+src: https://en.wikipedia.org/wiki/Ministry_of_State_Security_(China) | Wikipedia en inglés | Ministry of State Security (China)
+q: ¿En qué año se creó el Ministerio de Seguridad del Estado de China? | En 1983 ; En 1949 ; En 2010 ; En 1911 | 0 | Es el principal servicio civil de inteligencia de China; hoy tiene incluso un canal público en WeChat.
+
+@c-raw-india
+cat: espionaje
+type: curiosidad
+sub: Asia y Oceanía
+level: 2
+claim: hecho
+title: India creó su servicio de inteligencia exterior después de perder una guerra
+desc: La debilidad de la inteligencia india en la guerra con China de 1962 llevó a crear, en 1968, el Ala de Investigación y Análisis.
+b: El Ala de Investigación y Análisis, conocida por sus siglas en inglés, R&AW o RAW, es el servicio de inteligencia exterior de la India. Se creó el 21 de septiembre de 1968, durante el Gobierno de Indira Gandhi. Hasta entonces, la inteligencia exterior dependía de la Oficina de Inteligencia, el servicio interior.
+b: Su creación se relaciona con varios golpes: la guerra con China de 1962, que dejó al descubierto la debilidad de la inteligencia exterior india; la guerra con Pakistán de 1965, después de la cual los militares pidieron más información, y una rebelión en el estado de Mizoram en 1966. Aun así, ninguna fuente oficial pública explica las razones de su creación. Su primer jefe fue R. N. Kao, que había diseñado el proyecto.
+d: Su papel más conocido fue en la guerra de 1971 entre la India y Pakistán, que terminó con la independencia de Bangladés. La RAW ayudó a formar la guerrilla bangladesí Mukti Bahini, a la que proporcionó información, entrenamiento y munición. Según las fuentes, un topo infiltrado en la oficina del presidente paquistaní Yahya Khan avisó a la India de los ataques aéreos paquistaníes una semana antes de que empezara la guerra. Hoy su jefe trabaja bajo el secretario del Gabinete y colabora con el asesor de Seguridad Nacional para aconsejar al primer ministro. Su lema, en sánscrito, puede traducirse como «el dharma protege a quien lo protege».
+src: https://en.wikipedia.org/wiki/Research_and_Analysis_Wing | Wikipedia en inglés | Research and Analysis Wing
+q: ¿Cómo se llama el servicio de inteligencia exterior de la India? | RAW (Ala de Investigación y Análisis) ; ISI ; Mossad ; SVR | 0 | Se creó en 1968 y tuvo un papel clave en la guerra de 1971, que llevó a la independencia de Bangladés.
+
+@c-isi-pakistan
+cat: espionaje
+type: curiosidad
+sub: Asia y Oceanía
+level: 2
+claim: hecho
+title: La inteligencia de Pakistán colaboró con la CIA para armar a los muyahidines afganos
+desc: El ISI se creó en 1948. En los años ochenta canalizó la ayuda a los combatientes que luchaban contra los soviéticos en Afganistán.
+b: El Servicio de Inteligencia Interservicios de Pakistán, el ISI, se creó en 1948, poco después de la independencia del país y de la primera guerra por Cachemira con la India. Su sede está en Islamabad. Algunos expertos lo consideran la mayor agencia de inteligencia del mundo por número total de personal, con estimaciones de unos 10.000 oficiales y empleados.
+b: Su momento de mayor protagonismo internacional llegó en los años ochenta, durante la guerra soviética en Afganistán. El ISI apoyó a los muyahidines afganos que combatían a las tropas soviéticas, en estrecha colaboración con la CIA y con el MI6 británico, en la llamada Operación Ciclón, que financió y entrenó a esos grupos.
+d: El ISI es también uno de los servicios de inteligencia más polémicos. Muchos analistas, sobre todo indios y estadounidenses, creen que apoya a grupos armados, y se le han atribuido vínculos con los talibanes y con organizaciones como Jaish-e-Mohammed; otros analistas consideran esas acusaciones sin fundamento. Pakistán niega apoyar a los grupos separatistas armados en Cachemira, o afirma que solo les ofrece apoyo moral. Su historia ilustra cómo las alianzas de la Guerra Fría tuvieron consecuencias duraderas: algunos de los grupos armados apoyados en Afganistán en los años ochenta siguieron activos décadas después. Las tensiones con la India, el gran rival del país, siguen siendo el centro de su actividad.
+src: https://en.wikipedia.org/wiki/Inter-Services_Intelligence | Wikipedia en inglés | Inter-Services Intelligence
+q: ¿Con qué agencia colaboró el ISI paquistaní para apoyar a los muyahidines afganos en los años ochenta? | Con la CIA ; Con el KGB ; Con el Mossad ; Con Interpol | 0 | Fue la Operación Ciclón, contra las tropas soviéticas en Afganistán.
+
+@c-nis-corea
+cat: espionaje
+type: curiosidad
+sub: Asia y Oceanía
+level: 2
+claim: hecho
+title: En 1979, el jefe del espionaje surcoreano mató al presidente del país
+desc: La KCIA, antecesora del actual Servicio Nacional de Inteligencia, se creó en 1961. Su director Kim Jae-gyu asesinó al presidente Park Chung-hee.
+b: La Agencia Central de Inteligencia de Corea, la KCIA, se fundó el 13 de junio de 1961, poco después del golpe militar que llevó al poder a Park Chung-hee. La fundó Kim Jong-pil, uno de los artífices de ese golpe, con unos 3.000 miembros iniciales. Durante los años de gobierno autoritario de Park, la agencia se convirtió en un instrumento temido de vigilancia y represión.
+b: En 1979 ocurrió lo impensable: el propio director de la KCIA, Kim Jae-gyu, asesinó al presidente Park Chung-hee. Tras el magnicidio, la agencia fue purgada. En 1981 pasó a llamarse Agencia de Planificación de la Seguridad Nacional y, en 1999, adoptó su nombre actual: Servicio Nacional de Inteligencia, el NIS.
+d: Su principal tarea es vigilar a Corea del Norte: advertir de provocaciones y amenazas, informar la política hacia el norte y apoyar una futura reunificación. No siempre ha acertado: fue muy criticado por no saber de antemano que el líder norcoreano Kim Jong-il había muerto en 2011. Su historia democrática también tiene manchas. Agentes del NIS manipularon la opinión pública en redes sociales para favorecer a Park Geun-hye, hija de Park Chung-hee, en las elecciones presidenciales de 2012; el exdirector Won Sei-hoon fue condenado a prisión y la agencia reconoció su implicación en 2017. Una reforma aprobada en 2020 transfirió a la policía la investigación de actividades vinculadas a Corea del Norte dentro del país, con efecto desde 2024.
+src: https://en.wikipedia.org/wiki/National_Intelligence_Service_(South_Korea) | Wikipedia en inglés | National Intelligence Service (South Korea)
+q: ¿Qué hizo en 1979 el director de la agencia de inteligencia surcoreana, Kim Jae-gyu? | Asesinó al presidente Park Chung-hee ; Desertó a Corea del Norte ; Fundó la agencia ; Ganó las elecciones | 0 | Tras el magnicidio, la agencia fue purgada y luego rebautizada; hoy se llama NIS.
+
+@c-asis-australia
+cat: espionaje
+type: curiosidad
+sub: Asia y Oceanía
+level: 2
+claim: hecho
+title: Un ejercicio de espías australianos acabó con agentes armados irrumpiendo en un hotel real
+desc: La ASIS, el servicio secreto exterior de Australia, existió en secreto durante 20 años. En 1983, un simulacro en Melbourne salió muy mal.
+b: El Servicio Australiano de Inteligencia Secreta, la ASIS, se creó el 13 de mayo de 1952 por decisión del primer ministro Robert Menzies. Durante dos décadas, su existencia fue un secreto incluso para buena parte del Gobierno. En 1972 la prensa la reveló, y en 1977 el primer ministro Malcolm Fraser anunció públicamente su existencia y funciones.
+b: El 30 de noviembre de 1983, la ASIS protagonizó uno de los episodios más bochornosos de la historia del espionaje. Durante un ejercicio de entrenamiento en el hotel Sheraton de Melbourne, varios agentes armados irrumpieron en habitaciones y pasaron a la fuerza junto al personal del hotel, y el gerente fue agredido. Una investigación posterior concluyó que el ejercicio había estado «mal planificado, mal supervisado y mal ejecutado».
+d: El director general de la ASIS dimitió en febrero de 1984. El escándalo tuvo consecuencias duraderas: con el tiempo, la Ley de Servicios de Inteligencia de 2001 convirtió a la ASIS en un organismo regulado por ley, fijó sus funciones y sus límites y prohibió el uso de armas, salvo en defensa propia; una reforma de 2004 permitió a sus agentes portar armas solo para protegerse. Hoy la ASIS es el servicio de inteligencia exterior de Australia, se dedica sobre todo a la inteligencia humana y depende del Ministerio de Asuntos Exteriores y Comercio. Australia forma parte, junto a Estados Unidos, el Reino Unido, Canadá y Nueva Zelanda, de la alianza de inteligencia de los Cinco Ojos.
+src: https://en.wikipedia.org/wiki/Australian_Secret_Intelligence_Service | Wikipedia en inglés | Australian Secret Intelligence Service
+src: https://en.wikipedia.org/wiki/Five_Eyes | Wikipedia en inglés | Five Eyes
+q: ¿Dónde ocurrió el fallido ejercicio de espías australianos de 1983? | En un hotel de Melbourne ; En la embajada rusa ; En la Ópera de Sídney ; En un barco | 0 | Agentes armados irrumpieron en el hotel Sheraton; el director del servicio dimitió.
+
+@c-inteligencia-sudafrica
+cat: espionaje
+type: curiosidad
+sub: Oriente Medio y África
+level: 2
+claim: hecho
+title: Sudáfrica unificó sus servicios de inteligencia en 2009 tras el fin del apartheid
+desc: La Agencia de Seguridad del Estado nació de la fusión de cinco organismos. Su lejano antecesor, la BOSS del apartheid, cayó por un escándalo de propaganda.
+b: Durante el apartheid, el régimen sudafricano contó con un temido servicio de inteligencia, la Oficina de Seguridad del Estado, conocida por sus siglas en inglés, BOSS. Su final llegó con el llamado «escándalo de la información», en el que se descubrió que se habían usado fondos secretos para manipular la cobertura de los medios de comunicación.
+b: Tras el fin del apartheid y la llegada de la democracia en 1994, Sudáfrica reorganizó sus servicios. En octubre de 2009 se creó la Agencia de Seguridad del Estado, la SSA, con la fusión de cinco organismos, entre ellos la Agencia Nacional de Inteligencia y el Servicio Secreto Sudafricano.
+d: La SSA informa al Gobierno sobre amenazas internas y externas a la estabilidad nacional, al orden constitucional y a la seguridad pública, y se centra en el terrorismo, el sabotaje, la subversión, el espionaje y el crimen organizado. Su responsable político es un ministro de la Presidencia. La historia de la inteligencia sudafricana ilustra un problema que comparten muchos países que salen de una dictadura o de un régimen autoritario, como ocurrió en Brasil, en la República Dominicana o en Corea del Sur: cómo transformar un aparato creado para vigilar y reprimir a los opositores en un servicio al servicio de un Estado democrático, sometido a la ley y al control parlamentario. En todos esos casos, los servicios cambiaron de nombre, pero el desafío de controlarlos sigue vigente.
+src: https://en.wikipedia.org/wiki/State_Security_Agency_(South_Africa) | Wikipedia en inglés | State Security Agency (South Africa)
+q: ¿Cuándo se creó la actual Agencia de Seguridad del Estado de Sudáfrica? | En 2009 ; En 1948 ; En 1994 ; En 2020 | 0 | Nació de la fusión de cinco organismos; su lejano antecesor del apartheid fue la BOSS.

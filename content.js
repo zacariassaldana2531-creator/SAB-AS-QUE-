@@ -1,4 +1,4 @@
-/* Lumbrario — Base de contenido v6 (512 contenidos, 591 preguntas).
+/* Lumbrario — Base de contenido v6 (550 contenidos, 632 preguntas).
  * Cada contenido tiene fuentes verificadas automáticamente contra el texto de la fuente.
  * Tipos: "articulo" | "curiosidad" | "mito". Estado: "publicado" | "borrador". Nivel: 1-3.
  * Este archivo lo puede regenerar el panel admin (admin.html → Publicar → Descargar content.js).
@@ -43,6 +43,13 @@ window.SQ_CONTENT = {
    "icon": "🕊️",
    "color": "#c75b5b",
    "desc": "Guerras del pasado y conflictos actuales: causas, consecuencias y datos verificados."
+  },
+  {
+   "id": "espionaje",
+   "name": "Espionaje e inteligencia",
+   "icon": "🕵️",
+   "color": "#4a6fa5",
+   "desc": "Agencias de inteligencia, policía internacional y unidades especiales de todo el mundo: cómo funcionan y sus historias reales."
   },
   {
    "id": "psicologia",
@@ -32060,6 +32067,1619 @@ window.SQ_CONTENT = {
      "note": "Publicación, con datos verificados contra las fuentes"
     }
    ]
+  },
+  {
+   "id": "a-inteligencia-policia-interpol",
+   "type": "articulo",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Cómo funciona",
+   "title": "CIA, Interpol, SWAT: no son lo mismo. Guía para no confundirlos",
+   "desc": "Las agencias de inteligencia recogen información secreta; la policía investiga y detiene; Interpol coordina, y los SWAT son unidades tácticas de policía.",
+   "intro": "En las películas, un agente de la CIA persigue criminales, Interpol hace detenciones y los SWAT investigan conspiraciones. En la vida real, cada organismo hace un trabajo muy distinto. Entender esas diferencias ayuda a leer mejor las noticias, y las películas.",
+   "sections": [
+    {
+     "h": "Agencias de inteligencia",
+     "p": [
+      "Una agencia de inteligencia recoge y analiza información, muchas veces secreta, para que el Gobierno tome decisiones de seguridad. Algunas trabajan hacia el exterior, como la CIA estadounidense o el MI6 británico, y otras dentro del propio país, como el MI5 británico. Muchas no tienen poder para detener a nadie: la CIA, por ejemplo, no tiene funciones policiales, y el MI5 nunca ha tenido poder de arresto."
+     ]
+    },
+    {
+     "h": "Las formas de obtener información",
+     "p": [
+      "Los especialistas distinguen varias fuentes. La inteligencia humana, o HUMINT, procede de personas: agentes, informantes o desertores. La inteligencia de señales, o SIGINT, procede de interceptar comunicaciones, y en ella se especializan agencias como la NSA estadounidense o el GCHQ británico. A ellas se suman la información de imágenes por satélite y la de fuentes abiertas, como prensa, internet y documentos públicos."
+     ]
+    },
+    {
+     "h": "La policía",
+     "p": [
+      "La policía investiga delitos, reúne pruebas para los tribunales y detiene a los sospechosos. Algunos organismos combinan las dos cosas: el FBI estadounidense es a la vez el principal cuerpo policial federal del país y su servicio de inteligencia y seguridad interior."
+     ]
+    },
+    {
+     "h": "Interpol y Europol",
+     "p": [
+      "Interpol no es una policía mundial ni tiene agentes con poder de arresto. Es una organización de 196 países que facilita la cooperación entre policías nacionales mediante bases de datos, comunicaciones y avisos internacionales. Europol hace un papel parecido en la Unión Europea, y tampoco puede detener a nadie."
+     ]
+    },
+    {
+     "h": "Los SWAT y las unidades especiales",
+     "p": [
+      "SWAT significa «armas y tácticas especiales» en inglés. Son unidades de la policía, nacidas en Estados Unidos en los años sesenta, preparadas para situaciones de alto riesgo, como rehenes o personas atrincheradas. Otros países tienen unidades parecidas, como el GSG 9 alemán o el GIGN francés, y también existen unidades militares de fuerzas especiales, como el SAS británico."
+     ]
+    }
+   ],
+   "facts": [
+    "La CIA depende desde 2004 del Director de Inteligencia Nacional de Estados Unidos.",
+    "Interpol tiene su sede en Lyon, Francia, y Europol en La Haya, Países Bajos."
+   ],
+   "conclusion": "Informar, investigar, coordinar y actuar son tareas distintas, y cada organismo tiene unas competencias y unos límites legales propios.",
+   "sources": [
+    {
+     "t": "Wikipedia — Central Intelligence Agency",
+     "org": "Wikipedia en inglés",
+     "title": "Central Intelligence Agency",
+     "u": "https://en.wikipedia.org/wiki/Central_Intelligence_Agency",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Wikipedia — Interpol",
+     "org": "Wikipedia en inglés",
+     "title": "Interpol",
+     "u": "https://en.wikipedia.org/wiki/Interpol",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Wikipedia — SWAT",
+     "org": "Wikipedia en inglés",
+     "title": "SWAT",
+     "u": "https://en.wikipedia.org/wiki/SWAT",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Wikipedia — MI5",
+     "org": "Wikipedia en inglés",
+     "title": "MI5",
+     "u": "https://en.wikipedia.org/wiki/MI5",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "a-cia",
+   "type": "articulo",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "América",
+   "title": "La CIA: la agencia de espionaje más famosa del mundo",
+   "desc": "Creada en 1947, recoge información en el extranjero y realiza operaciones encubiertas. Su historia incluye éxitos, fracasos y escándalos.",
+   "intro": "Pocas siglas son tan conocidas como CIA, la Agencia Central de Inteligencia de Estados Unidos. Nacida al comienzo de la Guerra Fría, se convirtió en un símbolo del espionaje, para bien y para mal.",
+   "sections": [
+    {
+     "h": "Su origen",
+     "p": [
+      "Durante la Segunda Guerra Mundial, Estados Unidos tuvo un servicio de inteligencia llamado Oficina de Servicios Estratégicos, el OSS, que el presidente Harry Truman disolvió en septiembre de 1945. Poco después quedó claro que el país necesitaba una agencia permanente. La Ley de Seguridad Nacional, que Truman firmó en julio de 1947, creó la CIA, que empezó a funcionar oficialmente en septiembre de ese año."
+     ]
+    },
+    {
+     "h": "A qué se dedica",
+     "p": [
+      "La CIA recoge y analiza inteligencia sobre el extranjero y realiza operaciones encubiertas. Coordina la inteligencia humana, la obtenida a través de personas, en toda la comunidad de inteligencia estadounidense. No tiene funciones policiales y su recogida de información dentro de Estados Unidos es limitada. Desde 2004 depende del Director de Inteligencia Nacional. Su sede, el Centro George Bush para la Inteligencia, está en Langley, Virginia. Se estima que tiene unos 21.500 empleados."
+     ]
+    },
+    {
+     "h": "Operaciones polémicas",
+     "p": [
+      "En 1953, la CIA participó en la Operación Ajax, que derrocó al primer ministro iraní Mohammad Mosaddeq, y en 1954, en la operación que derrocó al presidente de Guatemala Jacobo Árbenz. En 1961 patrocinó la invasión de bahía de Cochinos, en Cuba, que fracasó en tres días. En 1975, una comisión del Senado, el Comité Church, reveló actividades ilegales de la agencia, como el programa MKUltra de experimentos con drogas en personas."
+     ]
+    },
+    {
+     "h": "Bajo control",
+     "p": [
+      "Desde aquellas revelaciones, el Congreso estadounidense creó comités para supervisar a las agencias de inteligencia. Aun así, la CIA sigue siendo objeto de debate sobre los límites del secreto en una democracia."
+     ]
+    }
+   ],
+   "facts": [
+    "Su presupuesto anual se estimaba en unos 15.000 millones de dólares en 2013, según documentos filtrados.",
+    "La CIA no tiene poder para detener a nadie dentro de Estados Unidos."
+   ],
+   "conclusion": "La CIA ha sido decisiva en muchos momentos de la historia reciente, y su historia muestra tanto el valor de la inteligencia como los riesgos de las operaciones secretas sin control.",
+   "sources": [
+    {
+     "t": "Wikipedia — Central Intelligence Agency",
+     "org": "Wikipedia en inglés",
+     "title": "Central Intelligence Agency",
+     "u": "https://en.wikipedia.org/wiki/Central_Intelligence_Agency",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "a-mi6",
+   "type": "articulo",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Europa",
+   "title": "El MI6: el servicio secreto que inspiró a James Bond",
+   "desc": "Nació en 1909. Su jefe firma con una «C» en tinta verde, y el Gobierno británico no reconoció oficialmente su existencia hasta 1994.",
+   "intro": "El Servicio Secreto de Inteligencia británico, conocido como MI6, es una de las agencias de espionaje más antiguas del mundo y la más famosa gracias a la ficción. Su historia real tiene casi tanto misterio como las novelas.",
+   "sections": [
+    {
+     "h": "Los orígenes",
+     "p": [
+      "El MI6 surgió de la Oficina del Servicio Secreto, creada en 1909 por el Almirantazgo y el Ministerio de Guerra británicos. Su primer director fue Mansfield Smith-Cumming, que firmaba los documentos con una «C» en tinta verde. Desde entonces, todos los jefes del servicio usan ese nombre en clave, «C», para preservar su anonimato."
+     ]
+    },
+    {
+     "h": "Un servicio que no existía",
+     "p": [
+      "Durante décadas, el Gobierno británico no reconoció oficialmente su existencia. Eso cambió en 1994, cuando la Ley de Servicios de Inteligencia le dio por primera vez una base legal. En esos mismos años se trasladó a su famosa sede de Vauxhall Cross, a orillas del Támesis, en Londres, que aparece en varias películas de James Bond."
+     ]
+    },
+    {
+     "h": "Qué hace y qué no",
+     "p": [
+      "El MI6 se dedica solo a la inteligencia exterior: la ley limita sus operaciones a personas fuera de las islas británicas. Dentro del país, la seguridad corresponde al MI5, y la interceptación de comunicaciones y la ciberinteligencia, al GCHQ. Las tres agencias colaboran a menudo."
+     ]
+    },
+    {
+     "h": "Su mayor traición",
+     "p": [
+      "El golpe más duro para el MI6 llegó desde dentro: los llamados Cinco de Cambridge, un grupo de espías al servicio de la Unión Soviética, incluían a dos de sus agentes, Kim Philby y Donald Maclean, además de John Cairncross."
+     ]
+    },
+    {
+     "h": "Una mujer al frente",
+     "p": [
+      "En octubre de 2025, Blaise Metreweli se convirtió en la primera mujer en dirigir el MI6, más de un siglo después de su fundación. En las películas de Bond, el jefe se llama «M», no «C»."
+     ]
+    }
+   ],
+   "facts": [
+    "El agente doble Duško Popov, que trabajó para los británicos en la Segunda Guerra Mundial, se considera una de las inspiraciones de James Bond.",
+    "Ian Fleming, el creador de Bond, no trabajó para el MI6, sino para la inteligencia naval británica."
+   ],
+   "conclusion": "El MI6 pasó de ser un servicio cuya existencia ni se admitía a tener una sede reconocible en todo el mundo, aunque su trabajo sigue siendo, por definición, secreto.",
+   "sources": [
+    {
+     "t": "Wikipedia — Secret Intelligence Service",
+     "org": "Wikipedia en inglés",
+     "title": "Secret Intelligence Service",
+     "u": "https://en.wikipedia.org/wiki/Secret_Intelligence_Service",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "a-kgb",
+   "type": "articulo",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "Europa",
+   "title": "El KGB: el servicio que vigilaba la Unión Soviética y espiaba al mundo",
+   "desc": "Existió de 1954 a 1991 y combinó espionaje exterior, contraespionaje y policía política. Sus herederos son el FSB y el SVR rusos.",
+   "intro": "Durante la Guerra Fría, el KGB fue el gran rival de la CIA. Pero, a diferencia de la agencia estadounidense, no solo espiaba fuera del país: también era la policía secreta que vigilaba a los propios ciudadanos soviéticos.",
+   "sections": [
+    {
+     "h": "Antecesores",
+     "p": [
+      "El KGB, siglas en ruso de Comité para la Seguridad del Estado, se creó el 13 de marzo de 1954, un año después de la muerte de Stalin. Pero tenía una larga lista de antecesores, empezando por la Checa, la policía política fundada tras la revolución de 1917, y siguiendo por otros organismos como el NKVD, responsable de la represión en la época de Stalin."
+     ]
+    },
+    {
+     "h": "Un poder enorme",
+     "p": [
+      "Sus funciones incluían la inteligencia exterior, el contraespionaje, la policía secreta y la seguridad interior, la vigilancia de las fronteras, la protección de los dirigentes soviéticos, la seguridad de las comunicaciones del Gobierno y la persecución de disidentes y movimientos separatistas. Su cuartel general estaba en el edificio de la Lubianka, en Moscú, un nombre que se convirtió en sinónimo de miedo."
+     ]
+    },
+    {
+     "h": "Espías en Occidente",
+     "p": [
+      "El KGB y sus antecesores lograron infiltrar los servicios de inteligencia occidentales. El caso más famoso es el de los Cinco de Cambridge, un grupo de británicos reclutados en los años treinta que llegaron a ocupar puestos clave en el MI6 y el MI5 y pasaron enormes cantidades de información a Moscú."
+     ]
+    },
+    {
+     "h": "El final",
+     "p": [
+      "El KGB se disolvió el 3 de diciembre de 1991, días antes de la desaparición de la propia Unión Soviética. Sus funciones se repartieron entre nuevos organismos rusos: el SVR, el Servicio de Inteligencia Exterior, y el FSB, el Servicio Federal de Seguridad, encargado de la seguridad interior. Rusia mantiene además su inteligencia militar, conocida como GRU."
+     ]
+    }
+   ],
+   "facts": [
+    "El presidente ruso Vladímir Putin fue oficial del KGB antes de entrar en la política.",
+    "Solo la guardia uniformada que protegía a los dirigentes soviéticos sumaba unos 40.000 efectivos."
+   ],
+   "conclusion": "El KGB fue una de las organizaciones de seguridad más poderosas del siglo XX, y su legado sigue presente en los servicios de inteligencia rusos actuales.",
+   "sources": [
+    {
+     "t": "Wikipedia — KGB",
+     "org": "Wikipedia en inglés",
+     "title": "KGB",
+     "u": "https://en.wikipedia.org/wiki/KGB",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Wikipedia — Cambridge Five",
+     "org": "Wikipedia en inglés",
+     "title": "Cambridge Five",
+     "u": "https://en.wikipedia.org/wiki/Cambridge_Five",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-fbi",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "América",
+   "title": "El FBI es a la vez policía federal y servicio de inteligencia",
+   "desc": "Nació en 1908 y J. Edgar Hoover lo dirigió durante 48 años. Hoy tiene unos 38.000 empleados.",
+   "body": "El FBI, la Oficina Federal de Investigación de Estados Unidos, se creó el 26 de julio de 1908 con el nombre de Oficina de Investigación, y adoptó su nombre actual en 1935. Tiene un papel doble poco común: es el principal cuerpo policial federal del país y, al mismo tiempo, su servicio de inteligencia y seguridad interior. Forma parte del Departamento de Justicia y de la comunidad de inteligencia estadounidense, y responde tanto al fiscal general como al Director de Inteligencia Nacional.\n\nSu figura más conocida es J. Edgar Hoover, que lo dirigió de 1924 a 1972: 48 años seguidos, primero al frente de la oficina original y después del FBI. Su larga gestión se volvió muy polémica, sobre todo en sus últimos años. Después de su muerte, el Congreso limitó a diez años el mandato de los directores del FBI.",
+   "deep": "Uno de los episodios más oscuros de su historia es COINTELPRO, un programa de contrainteligencia con el que el FBI vigiló y saboteó a organizaciones políticas disidentes, entre ellas la Conferencia de Liderazgo Cristiano del Sur, el grupo de derechos civiles de Martin Luther King. Hoy el FBI tiene su sede en el edificio J. Edgar Hoover de Washington, cuenta con unos 38.000 empleados y es conocido en todo el mundo por su lista de los «diez fugitivos más buscados». A diferencia de la CIA, que trabaja en el extranjero y no tiene funciones policiales, el FBI investiga delitos federales y puede detener a sospechosos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Federal Bureau of Investigation",
+     "org": "Wikipedia en inglés",
+     "title": "Federal Bureau of Investigation",
+     "u": "https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-nsa",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "América",
+   "title": "La NSA era tan secreta que la llamaban «No Such Agency»: «no existe tal agencia»",
+   "desc": "Creada en 1952, intercepta comunicaciones y protege las del Gobierno de Estados Unidos. Se la considera el mayor empleador de matemáticos del mundo.",
+   "body": "La Agencia de Seguridad Nacional de Estados Unidos, la NSA, se creó el 4 de noviembre de 1952. Su existencia ni siquiera se hizo pública cuando se fundó, y en el mundo de la inteligencia se bromeaba con que sus siglas significaban «No Such Agency», es decir, «no existe tal agencia». Su sede está en Fort Meade, en el estado de Maryland.\n\nSu misión es la inteligencia de señales: interceptar y analizar comunicaciones y señales electrónicas extranjeras. También protege las comunicaciones y los sistemas informáticos del Gobierno estadounidense. Como gran parte de ese trabajo consiste en descifrar códigos, se la ha descrito como el mayor empleador individual de matemáticos del mundo.",
+   "deep": "Su director tiene otro cargo a la vez: comandante del Mando Cibernético de Estados Unidos. La NSA trabaja estrechamente con sus equivalentes del Reino Unido, Canadá, Australia y Nueva Zelanda en la alianza conocida como «Cinco Ojos». Durante décadas operó lejos de la atención pública, hasta que en 2013 el excontratista Edward Snowden filtró miles de documentos que revelaron muchos de sus programas secretos de vigilancia, entre ellos la recogida masiva de registros telefónicos de millones de estadounidenses. Las revelaciones provocaron un intenso debate mundial sobre el equilibrio entre seguridad y privacidad, y en 2020 un tribunal federal estadounidense concluyó que uno de esos programas había sido ilegal.",
+   "sources": [
+    {
+     "t": "Wikipedia — National Security Agency",
+     "org": "Wikipedia en inglés",
+     "title": "National Security Agency",
+     "u": "https://en.wikipedia.org/wiki/National_Security_Agency",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Wikipedia — Edward Snowden",
+     "org": "Wikipedia en inglés",
+     "title": "Edward Snowden",
+     "u": "https://en.wikipedia.org/wiki/Edward_Snowden",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-swat-origen",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Unidades especiales",
+   "title": "Los SWAT nacieron en Los Ángeles en los años sesenta",
+   "desc": "Son unidades de policía para situaciones de alto riesgo, no agencias de espionaje. El primer equipo de la policía de Los Ángeles se creó en 1967.",
+   "body": "SWAT son las siglas en inglés de «Special Weapons and Tactics», armas y tácticas especiales. El inspector de la policía de Los Ángeles Daryl Gates imaginó primero un nombre más agresivo, «Special Weapons Attack Team», equipo de ataque con armas especiales, pero su superior, el subjefe Edward M. Davis, aprobó el nombre actual. La policía de Filadelfia ya había creado en 1964 una unidad de 100 hombres para responder a atracos a bancos en curso.\n\nEl equipo de Los Ángeles se formó en 1967. Sus orígenes se relacionan con los disturbios de Watts de 1965 y con el miedo a tiradores atrincherados, como el que disparó desde una torre de la Universidad de Texas en 1966.",
+   "deep": "Su primera gran intervención fue el 9 de diciembre de 1969, cuando un intento de ejecutar órdenes de arresto en la sede de los Panteras Negras en Los Ángeles terminó en un enfrentamiento de cuatro horas con más de 5.000 disparos. Los seis detenidos fueron absueltos de los cargos más graves, porque el tribunal consideró que habían actuado en defensa propia. Hoy, miles de cuerpos de policía tienen unidades de este tipo, y la palabra SWAT se usa en muchos países, incluso en China, para referirse a las unidades tácticas policiales. Su expansión también ha generado críticas: algunos especialistas hablan de la militarización de la policía y del peligro de las redadas sin aviso, mientras otros lo ven como una profesionalización necesaria.",
+   "sources": [
+    {
+     "t": "Wikipedia — SWAT",
+     "org": "Wikipedia en inglés",
+     "title": "SWAT",
+     "u": "https://en.wikipedia.org/wiki/SWAT",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-argo-canada",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Operaciones famosas",
+   "title": "La CIA sacó a seis diplomáticos de Irán fingiendo rodar una película de ciencia ficción",
+   "desc": "En 1980, seis estadounidenses escondidos por diplomáticos canadienses salieron de Teherán como si fueran un equipo de cine. La historia inspiró la película «Argo».",
+   "body": "El 4 de noviembre de 1979, estudiantes iraníes tomaron la embajada de Estados Unidos en Teherán y retuvieron como rehenes a decenas de personas. Seis diplomáticos estadounidenses lograron escapar y se escondieron durante 79 días en las casas del embajador canadiense, Ken Taylor, y del funcionario canadiense John Sheardown.\n\nPara sacarlos del país, los agentes de la CIA Tony Mendez y Ed Johnson idearon una tapadera insólita: se harían pasar por un equipo de cine que buscaba localizaciones para una película de ciencia ficción ficticia llamada «Argo». Llegaron a crear una productora falsa, «Studio Six Productions». El Gobierno de Canadá entregó a los diplomáticos pasaportes canadienses mediante una orden secreta. El 27 de enero de 1980, los seis salieron de Teherán en un vuelo hacia Zúrich.",
+   "deep": "Durante años, el mundo conoció la operación como «la maniobra canadiense», porque ambos gobiernos ocultaron el papel de la CIA para proteger a los rehenes que seguían en la embajada. La participación de la agencia no se desclasificó del todo hasta 1997. En 2012, la película «Argo», dirigida por Ben Affleck, contó la historia y ganó el Óscar a la mejor película, pero recibió críticas por exagerar el papel de la CIA y reducir el de los canadienses: omitió a los Sheardown y afirmó, erróneamente, que las embajadas británica y neozelandesa habían rechazado a los diplomáticos. El expresidente Jimmy Carter reconoció que el filme centraba la historia en la CIA.",
+   "sources": [
+    {
+     "t": "Wikipedia — Canadian Caper",
+     "org": "Wikipedia en inglés",
+     "title": "Canadian Caper",
+     "u": "https://en.wikipedia.org/wiki/Canadian_Caper",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-abin-brasil",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "América",
+   "title": "Brasil creó su agencia de inteligencia en 1999, tras disolver la de la dictadura",
+   "desc": "La ABIN sustituyó al servicio de información del régimen militar. En 2024 se investigó una «ABIN paralela» que habría espiado a jueces y políticos.",
+   "body": "Durante la dictadura militar brasileña, el país tuvo un poderoso Servicio Nacional de Información, el SNI, usado para vigilar a los opositores. En 1990, el presidente Fernando Collor de Mello lo disolvió. Casi una década después, el 7 de diciembre de 1999, una ley firmada por el presidente Fernando Henrique Cardoso creó la Agencia Brasileña de Inteligencia, la ABIN, que hoy es el principal servicio civil de inteligencia del país y encabeza el Sistema Brasileño de Inteligencia.\n\nLa ABIN forma parte de la Presidencia de la República: su director responde al Gabinete de Seguridad Institucional, y el Congreso la supervisa a través de una comisión mixta. Según algunas fuentes, parte del personal del antiguo SNI siguió trabajando en el nuevo organismo.",
+   "deep": "Su historia reciente está marcada por escándalos. En 2023, dos funcionarios fueron detenidos por presuntamente rastrear teléfonos sin autorización judicial. En 2024, una investigación concluyó que la agencia había vigilado a críticos del entonces presidente Jair Bolsonaro, entre ellos tres jueces del Supremo Tribunal Federal y el presidente de la Cámara de Diputados, en un presunto esquema conocido como la «ABIN paralela». En 2025, el Gobierno admitió que durante el mandato de Bolsonaro se espió a funcionarios paraguayos en el marco de las negociaciones sobre la represa de Itaipú, y en junio de ese año la Policía Federal acusó a 36 personas, entre ellas el director de la agencia. El caso muestra uno de los grandes desafíos de cualquier servicio de inteligencia en democracia: evitar que se use contra rivales políticos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Brazilian Intelligence Agency",
+     "org": "Wikipedia en inglés",
+     "title": "Brazilian Intelligence Agency",
+     "u": "https://en.wikipedia.org/wiki/Brazilian_Intelligence_Agency",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-cni-mexico",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "América",
+   "title": "México sustituyó su agencia de inteligencia en 2018 tras escándalos de espionaje político",
+   "desc": "El CISEN fue reemplazado por el Centro Nacional de Inteligencia. Antes, el Gobierno había comprado el programa espía Pegasus.",
+   "body": "El Centro de Investigación y Seguridad Nacional, el CISEN, fue durante casi tres décadas la principal agencia de inteligencia de México. Se creó el 13 de febrero de 1989 dentro de la Secretaría de Gobernación, como sucesor de organismos anteriores, entre ellos la Dirección Federal de Seguridad. A finales de 2018, al comienzo de su mandato, el presidente Andrés Manuel López Obrador lo disolvió, después de criticar su opacidad y sus escuchas y vigilancia de adversarios políticos y disidentes.\n\nSu sustituto es el Centro Nacional de Inteligencia, el CNI. Aunque cambió de nombre y pasó a depender de la Secretaría de Seguridad y Protección Ciudadana, muchos especialistas lo consideran sobre todo una renovación de marca: mantuvo las funciones, la estructura interna y la mayor parte del personal del CISEN.",
+   "deep": "Uno de los mayores escándalos de la inteligencia mexicana tiene que ver con Pegasus, un programa espía israelí capaz de infectar teléfonos móviles. Durante el Gobierno de Enrique Peña Nieto, el CISEN lo adquirió, y según las investigaciones se usó contra periodistas, activistas de derechos humanos y opositores políticos, entre ellos personas cercanas a López Obrador antes de las elecciones de 2018. El entonces secretario de Gobernación negó la compra, pero en mayo de 2020 la Secretaría de Seguridad la confirmó. En 2021, López Obrador anunció que todos los archivos del CISEN se desclasificarían y quedarían disponibles en el Archivo General de la Nación.",
+   "sources": [
+    {
+     "t": "Wikipedia — National Intelligence Centre (Mexico)",
+     "org": "Wikipedia en inglés",
+     "title": "National Intelligence Centre (Mexico)",
+     "u": "https://en.wikipedia.org/wiki/National_Intelligence_Centre_(Mexico)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-das-colombia",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "América",
+   "title": "Colombia disolvió su agencia de inteligencia en 2011 tras el «Watergate colombiano»",
+   "desc": "El DAS fue acusado de vigilar a opositores políticos y de tener vínculos con paramilitares. Lo sustituyó la Dirección Nacional de Inteligencia.",
+   "body": "El Departamento Administrativo de Seguridad, el DAS, se creó el 18 de julio de 1960 por un decreto del presidente Alberto Lleras Camargo. Durante medio siglo fue el principal organismo de inteligencia de Colombia y se encargaba también de funciones como el control migratorio.\n\nSu caída llegó por una cadena de escándalos. En 2007 fue detenido su exdirector Jorge Noguera por presuntos vínculos con grupos paramilitares; el Tribunal Supremo ordenó su liberación en 2008 por defectos de procedimiento, aunque los cargos podían volver a juzgarse. Ese mismo año, en octubre de 2008, dimitió la directora María del Pilar Hurtado tras las denuncias de que el DAS había vigilado al senador Gustavo Petro y a otros opositores de izquierda del presidente Álvaro Uribe. La prensa bautizó el caso como el «Watergate colombiano».",
+   "deep": "A sus miembros se les acusó también de tratos con paramilitares, guerrilleros y narcotraficantes. El 31 de octubre de 2011, durante el Gobierno de Juan Manuel Santos, el DAS fue disuelto. Sus funciones migratorias y de protección pasaron a otros ministerios, y en su lugar se creó la Dirección Nacional de Inteligencia, la DNI, con el único propósito de recoger inteligencia. El caso del DAS se estudia a menudo como ejemplo de lo que ocurre cuando un servicio de inteligencia escapa al control democrático. Años más tarde, Gustavo Petro, uno de los políticos que había sido vigilado, llegó a la presidencia de Colombia, en 2022.",
+   "sources": [
+    {
+     "t": "Wikipedia — Administrative Department of Security",
+     "org": "Wikipedia en inglés",
+     "title": "Administrative Department of Security",
+     "u": "https://en.wikipedia.org/wiki/Administrative_Department_of_Security",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-dni-dominicana",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "América",
+   "title": "El Departamento Nacional de Investigaciones dominicano nació tras la dictadura de Trujillo",
+   "desc": "El DNI se creó en 1964. Su antecedente fue el temido Servicio de Inteligencia Militar del régimen trujillista.",
+   "body": "Durante la dictadura de Rafael Leónidas Trujillo existió en la República Dominicana un servicio de inteligencia que se convirtió en símbolo de la represión: el Servicio de Inteligencia Militar, conocido como SIM, creado en la década de 1950. Su función real era perseguir y oprimir a los opositores al régimen.\n\nTras el asesinato de Trujillo en 1961 y el fin de la dictadura, el país reorganizó su aparato de inteligencia. El 20 de marzo de 1964, el Gobierno del Triunvirato creó, mediante la Ley 196, el Departamento Nacional de Investigaciones, el DNI, que en sus inicios estaba adscrito a la Presidencia de la República. En 1978, la Ley 857 lo colocó bajo las Fuerzas Armadas.",
+   "deep": "Según su marco legal, el DNI se encarga de investigar a personas, grupos o asociaciones que atenten contra la Constitución, las leyes o las instituciones del Estado, o que intenten establecer un gobierno totalitario. Con el tiempo ha participado también en operaciones contra el narcotráfico, el lavado de activos y el terrorismo. Como ocurre con la mayoría de los servicios de inteligencia del mundo, su funcionamiento se rodea de gran discreción. La historia del SIM y de la represión trujillista, cuyos crímenes se recuerdan cada año, por ejemplo con el aniversario del asesinato de las hermanas Mirabal el 25 de noviembre, explica por qué en la República Dominicana el control democrático de los servicios de inteligencia es un tema especialmente sensible.",
+   "sources": [
+    {
+     "t": "Wikipedia — Departamento Nacional de Investigaciones",
+     "org": "Wikipedia en español",
+     "title": "Departamento Nacional de Investigaciones",
+     "u": "https://es.wikipedia.org/wiki/Departamento_Nacional_de_Investigaciones",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-mi5",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Europa",
+   "title": "El MI5 vigila dentro del Reino Unido, pero nunca ha podido detener a nadie",
+   "desc": "Nació en 1909, el mismo año que el MI6. Su existencia no se reconoció por ley hasta 1989.",
+   "body": "El MI5, oficialmente Servicio de Seguridad, es la agencia británica de contraespionaje y seguridad interior. Se fundó el 7 de octubre de 1909 como la sección interior de la Oficina del Servicio Secreto, la misma de la que salió el MI6, y Vernon Kell dirigió su sección militar hasta los primeros años de la Segunda Guerra Mundial. Mientras el MI6 trabaja en el extranjero, el MI5 se ocupa de las amenazas dentro del país: el terrorismo y el espionaje extranjero; desde 1996 también apoya a la policía contra el crimen organizado grave.\n\nAlgo que sorprende a mucha gente: el MI5 nunca ha tenido poder para detener a nadie. Cuando hace falta una detención, la realiza la policía.",
+   "deep": "Durante gran parte del siglo XX, el Gobierno británico ni siquiera admitía oficialmente su existencia. La Ley del Servicio de Seguridad de 1989 le dio por primera vez una base legal y fue el primer reconocimiento oficial del servicio. En 1991, el MI5 hizo público por primera vez el nombre de su jefe, y entre 1992 y 1996 lo dirigió Stella Rimington, una de las directoras más conocidas de su historia. Desde 1994 su sede está en Thames House, junto al Támesis, en Londres, y en 2023 tenía unos 5.385 empleados. El MI5 sufrió uno de sus peores golpes cuando se descubrió que uno de sus antiguos miembros, el historiador del arte Anthony Blunt, había espiado para la Unión Soviética como parte de los llamados Cinco de Cambridge.",
+   "sources": [
+    {
+     "t": "Wikipedia — MI5",
+     "org": "Wikipedia en inglés",
+     "title": "MI5",
+     "u": "https://en.wikipedia.org/wiki/MI5",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-gchq-bletchley",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Europa",
+   "title": "La agencia que descifró Enigma hoy trabaja en un edificio con forma de rosquilla",
+   "desc": "El GCHQ británico nació en 1919 y, en la Segunda Guerra Mundial, descifró los códigos nazis en Bletchley Park. Hoy publica acertijos para reclutar talento.",
+   "body": "El Cuartel General de Comunicaciones del Gobierno británico, el GCHQ, se fundó el 1 de noviembre de 1919 con el nombre de Escuela Gubernamental de Códigos y Cifrado. Durante la Segunda Guerra Mundial trabajó sobre todo en Bletchley Park, una finca al norte de Londres, donde sus especialistas, entre ellos el matemático Alan Turing, lograron descifrar los códigos alemanes Enigma y Lorenz. En 1946 adoptó su nombre actual.\n\nDesde 1951 tiene su sede en la ciudad de Cheltenham y, desde finales de 2003, en un enorme edificio circular apodado «The Doughnut», la rosquilla. Tiene alrededor de 7.200 empleados y se dedica a la inteligencia de señales y a la ciberseguridad.",
+   "deep": "Durante décadas fue prácticamente desconocido para el público. En 1976, los periodistas Duncan Campbell y Mark Hosenball revelaron su existencia, y el interés de los medios creció en 1983 con el juicio de Geoffrey Prime, un empleado que había espiado para el KGB. Hoy busca justo lo contrario de la invisibilidad: desde 1999 publica acertijos en internet en parte para reclutar talento. Su desafío de 2015 recibió más de 600.000 intentos, y su libro de acertijos de 2016 vendió más de 300.000 ejemplares. Es socio cercano de la NSA estadounidense dentro de la alianza de los Cinco Ojos, y su historia en Bletchley Park se considera uno de los grandes éxitos de la inteligencia de la Segunda Guerra Mundial.",
+   "sources": [
+    {
+     "t": "Wikipedia — GCHQ",
+     "org": "Wikipedia en inglés",
+     "title": "GCHQ",
+     "u": "https://en.wikipedia.org/wiki/GCHQ",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-dgse-rainbow",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "Europa",
+   "title": "En 1985, espías franceses hundieron un barco de Greenpeace en Nueva Zelanda",
+   "desc": "Agentes de la DGSE volaron el Rainbow Warrior en el puerto de Auckland. Murió un fotógrafo. La agencia francesa tiene su sede en un edificio apodado «la Piscina».",
+   "body": "La Dirección General de Seguridad Exterior, la DGSE, es el servicio de inteligencia exterior de Francia y depende del Ministerio de las Fuerzas Armadas. Sus raíces se remontan a 1943, en plena Segunda Guerra Mundial; en 1945 pasó a llamarse SDECE, y el 2 de abril de 1982 adoptó su nombre actual. Su sede está en el bulevar Mortier, en París, y se la conoce como «La Piscine», la piscina, por estar junto a unas piscinas públicas.\n\nSu operación más conocida fue un escándalo. El 10 de julio de 1985, agentes de la DGSE hundieron el Rainbow Warrior, un barco de la organización ecologista Greenpeace, en el puerto de Auckland, en Nueva Zelanda. El barco iba a protestar contra las pruebas nucleares francesas en el Pacífico.",
+   "deep": "Los agentes colocaron explosivos en el casco. El fotógrafo Fernando Pereira, de origen portugués, murió ahogado después de volver al barco a buscar su equipo. La policía neozelandesa detuvo a dos agentes franceses, y el caso provocó una crisis diplomática y política: al principio Francia negó su participación, pero acabó admitiéndola, y el escándalo costó el puesto al ministro de Defensa. El hundimiento de un barco en el puerto de un país amigo y la muerte de un civil convirtieron el caso en uno de los ejemplos más citados de operación secreta que sale mal. Hoy la DGSE construye una nueva sede en el Fuerte Nuevo de Vincennes, en las afueras de París.",
+   "sources": [
+    {
+     "t": "Wikipedia — Directorate-General for External Security",
+     "org": "Wikipedia en inglés",
+     "title": "Directorate-General for External Security",
+     "u": "https://en.wikipedia.org/wiki/Directorate-General_for_External_Security",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-bnd-gehlen",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "Europa",
+   "title": "El servicio secreto alemán nació de una red de espías de Hitler financiada por la CIA",
+   "desc": "El BND se creó en 1956 a partir de la Organización Gehlen, dirigida por un antiguo general de inteligencia del ejército nazi.",
+   "body": "Tras la derrota de Alemania en 1945, Reinhard Gehlen, un general de la Wehrmacht que había dirigido la inteligencia del ejército alemán sobre el frente oriental, ofreció a los estadounidenses su red y sus conocimientos sobre la Unión Soviética. Así nació la Organización Gehlen, que trabajó casi exclusivamente para la CIA, que le proporcionaba financiación, equipos y vehículos.\n\nEl 1 de abril de 1956, la organización se transfirió al Gobierno de Alemania Occidental, con todo su personal, y se convirtió en el Servicio Federal de Inteligencia, el BND, siglas en alemán de Bundesnachrichtendienst. Gehlen fue su primer presidente.",
+   "deep": "Durante más de medio siglo, el BND tuvo su sede en Pullach, cerca de Múnich. En febrero de 2019 se inauguró oficialmente su nueva sede en el centro de Berlín, un enorme complejo cerca del antiguo trazado del muro, pensado para unos 4.000 empleados; en total, el servicio cuenta con unos 6.500. Su relación con Estados Unidos siguió siendo estrecha: durante décadas, la estación de escucha de Bad Aibling, en Baviera, se operó junto con la NSA, y una comisión de investigación del Parlamento alemán examinó a fondo esa colaboración y la vigilancia del BND. El origen del servicio, con antiguos miembros del aparato del Tercer Reich en sus filas, es uno de los capítulos más incómodos de la historia de la posguerra alemana.",
+   "sources": [
+    {
+     "t": "Wikipedia — Federal Intelligence Service",
+     "org": "Wikipedia en inglés",
+     "title": "Federal Intelligence Service",
+     "u": "https://en.wikipedia.org/wiki/Federal_Intelligence_Service",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-gru-skripal",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "Europa",
+   "title": "El Reino Unido acusó a la inteligencia militar rusa de envenenar a un exespía con un agente nervioso",
+   "desc": "En 2018, Serguéi Skripal y su hija fueron envenenados con Novichok en Salisbury. El Gobierno británico atribuyó el ataque a oficiales del GRU.",
+   "body": "El GRU es el servicio de inteligencia militar de Rusia, dependiente del Estado Mayor. Sus raíces se remontan a noviembre de 1918, y se dedica a recoger información en el extranjero y a realizar operaciones encubiertas, con sus propias fuerzas especiales. Aunque desde 2010 su nombre oficial es otro, casi todo el mundo lo sigue llamando GRU.\n\nEn marzo de 2018, Serguéi Skripal, un excoronel del GRU que había colaborado con la inteligencia británica, y su hija Yulia fueron envenenados en la ciudad inglesa de Salisbury con Novichok, un agente nervioso de origen soviético. Ambos sobrevivieron. La fiscalía británica acusó a dos hombres que habían entrado en el país con los nombres de Alexander Petrov y Ruslan Boshirov. Investigaciones posteriores los identificaron como los oficiales del GRU Alexander Mishkin y Anatoliy Chepiga.",
+   "deep": "La primera ministra británica Theresa May afirmó que los sospechosos eran oficiales del GRU y que el ataque había sido aprobado «casi con toda seguridad» en un alto nivel del Estado ruso. Rusia negó su implicación. El caso sacó a la luz la existencia de la Unidad 29155 del GRU, presuntamente dedicada a operaciones encubiertas en Europa y relacionada también con un envenenamiento en Bulgaria en 2015 y con explosiones en un depósito de municiones checo en 2014. Otra unidad del GRU, la 26165, conocida como Fancy Bear, es un grupo de ciberespionaje: en 2018, Estados Unidos acusó formalmente a doce oficiales del GRU de conspirar para interferir en las elecciones presidenciales estadounidenses de 2016. Rusia rechaza estas acusaciones.",
+   "sources": [
+    {
+     "t": "Wikipedia — GRU (Russian Federation)",
+     "org": "Wikipedia en inglés",
+     "title": "GRU (Russian Federation)",
+     "u": "https://en.wikipedia.org/wiki/GRU_(Russian_Federation)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-cinco-cambridge",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "Historias de espías",
+   "title": "Cinco estudiantes de Cambridge se convirtieron en los mayores traidores de la inteligencia británica",
+   "desc": "Reclutados por la inteligencia soviética en los años treinta, llegaron a puestos clave en el MI6 y el MI5. Uno era el conservador de los cuadros de la reina.",
+   "body": "En los años treinta, la inteligencia soviética reclutó a cinco jóvenes británicos que estudiaban en la Universidad de Cambridge: Kim Philby, Donald Maclean, Guy Burgess, Anthony Blunt y John Cairncross. Se atribuye a Blunt, profesor del Trinity College, el reclutamiento de varios de los demás. Con los años, varios de ellos alcanzaron puestos de gran responsabilidad en la diplomacia y en los servicios secretos británicos.\n\nPasaron a Moscú enormes cantidades de información secreta, sobre todo entre 1941 y 1945. Solo Kim Philby, que llegó a ser un alto cargo del MI6, entregó más de 900 documentos británicos a la inteligencia soviética.",
+   "deep": "Su caída fue lenta. En 1951, Burgess avisó a Maclean de que sospechaban de él, y ambos huyeron a la Unión Soviética, aunque su deserción no se confirmó hasta 1956. Philby tuvo que dejar el MI6, pero no huyó hasta 1963, cuando escapó desde Beirut en un carguero soviético. Blunt, que había trabajado en el MI5 y llegó a ser conservador de las colecciones de pintura del rey y después de la reina de Inglaterra, confesó en 1964 a cambio de inmunidad; el país no lo supo hasta noviembre de 1979, cuando la primera ministra Margaret Thatcher lo reveló en el Parlamento. Cairncross fue el último en ser identificado, y su papel no se confirmó hasta 1989 y 1994. El caso dañó la reputación de la élite británica y provocó desconfianza en Estados Unidos hacia la seguridad de su aliado.",
+   "sources": [
+    {
+     "t": "Wikipedia — Cambridge Five",
+     "org": "Wikipedia en inglés",
+     "title": "Cambridge Five",
+     "u": "https://en.wikipedia.org/wiki/Cambridge_Five",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-operacion-mincemeat",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Operaciones famosas",
+   "title": "Un cadáver con documentos falsos engañó a Hitler en 1943",
+   "desc": "La inteligencia británica vistió a un fallecido como oficial y lo dejó en el mar frente a España con planes de invasión falsos. Funcionó.",
+   "body": "En 1943, los Aliados preparaban la invasión de Sicilia, y querían que los alemanes creyeran que el ataque sería en otro lugar. Dos oficiales de la inteligencia británica, Ewen Montagu y Charles Cholmondeley, idearon un plan macabro: vestir el cadáver de un hombre como un oficial ficticio de los Royal Marines, el «comandante William Martin», ponerle encima documentos falsos sobre la invasión y dejarlo flotar en el mar como si hubiera muerto en un accidente aéreo.\n\nEl cuerpo era el de Glyndwr Michael, un hombre sin hogar que había muerto tras ingerir veneno para ratas. En abril de 1943, el submarino británico HMS Seraph lo soltó frente a la costa de Huelva, en España, donde lo encontró un pescador. Los documentos daban a entender que los Aliados invadirían Grecia y Cerdeña, y que Sicilia solo sería una maniobra de distracción.",
+   "deep": "El Gobierno español, oficialmente neutral, compartió copias de los papeles con la inteligencia militar alemana, el Abwehr. Alemania envió refuerzos a Grecia y Cerdeña, y Sicilia no recibió ninguno. Los Aliados desembarcaron en Sicilia el 9 de julio de 1943, y la campaña terminó antes y con menos bajas de lo previsto, aunque influyeron también otros factores. El historiador Michael Howard la consideró quizá el engaño individual más exitoso de la guerra. La idea partía de un memorando de 1939 que proponía trucos para engañar al enemigo, y el historiador Ben Macintyre atribuye buena parte de su estilo a un ayudante del almirantazgo llamado Ian Fleming, el futuro creador de James Bond. La identidad real del cadáver se mantuvo en secreto hasta 1996.",
+   "sources": [
+    {
+     "t": "Wikipedia — Operation Mincemeat",
+     "org": "Wikipedia en inglés",
+     "title": "Operation Mincemeat",
+     "u": "https://en.wikipedia.org/wiki/Operation_Mincemeat",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-garbo-pujol",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Historias de espías",
+   "title": "Un espía español inventó 27 agentes falsos y ayudó a engañar a los nazis el Día D",
+   "desc": "Juan Pujol García, alias «Garbo», recibió condecoraciones de Alemania y del Reino Unido. Luego fingió su muerte y vivió en Venezuela.",
+   "body": "Juan Pujol García nació en Barcelona en 1912. Durante la Segunda Guerra Mundial, movido por su rechazo a los totalitarismos, decidió ayudar a los británicos contra la Alemania nazi. Su estrategia fue audaz: se hizo pasar por un funcionario simpatizante de los nazis para ganarse la confianza de los alemanes, que lo contrataron como espía. Los británicos lo llamaron «Garbo»; los alemanes, «Alaric».\n\nCon la ayuda de su contacto británico, Tomás Harris, Pujol creó una red de 27 agentes completamente inventados, a los que los alemanes llegaron a pagar. Les enviaba información cuidadosamente preparada, con algunos datos verdaderos pero inútiles para ganar credibilidad, y mucha desinformación.",
+   "deep": "Su gran momento llegó con el desembarco de Normandía, en 1944. Como parte de la Operación Fortaleza, sus informes ayudaron a convencer a los mandos alemanes de que Normandía era solo una distracción y de que el ataque principal llegaría por el paso de Calais, de modo que las tropas alemanas siguieron esperando allí después del Día D. Pujol es uno de los pocos personajes condecorados por los dos bandos: recibió la Cruz de Hierro alemana y la Orden del Imperio Británico. Después de la guerra, con ayuda del MI5, fingió su muerte por malaria en Angola en 1949 y se instaló en Venezuela, donde regentó una librería. Allí vivió en el anonimato hasta que el escritor británico Nigel West lo localizó en 1984. Murió en Caracas en 1988.",
+   "sources": [
+    {
+     "t": "Wikipedia — Juan Pujol García",
+     "org": "Wikipedia en inglés",
+     "title": "Juan Pujol García",
+     "u": "https://en.wikipedia.org/wiki/Juan_Pujol_Garc%C3%ADa",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-gsg9-mogadiscio",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "Unidades especiales",
+   "title": "Alemania creó su unidad antiterrorista GSG 9 tras la tragedia de Múnich 1972",
+   "desc": "Cinco años después, en Mogadiscio, liberó a todos los rehenes de un avión secuestrado.",
+   "body": "En septiembre de 1972, durante los Juegos Olímpicos de Múnich, un grupo terrorista palestino tomó como rehenes a miembros del equipo olímpico israelí. El intento de rescate de la policía alemana terminó en una tragedia, con la muerte de todos los rehenes. Alemania no tenía entonces una unidad especializada para estas situaciones. Dos semanas después, el 26 de septiembre de 1972, se creó el GSG 9, dentro de la entonces Guardia Federal de Fronteras, hoy Policía Federal.\n\nSu prueba de fuego llegó en octubre de 1977. Un grupo de secuestradores tomó el vuelo 181 de Lufthansa, que tras recorrer varios aeropuertos aterrizó en Mogadiscio, la capital de Somalia. En la noche del 17 al 18 de octubre, los agentes del GSG 9 asaltaron el avión en la llamada Operación Fuego Mágico.",
+   "deep": "Según los registros, los 87 pasajeros fueron rescatados, junto con cuatro de los cinco tripulantes. Tres secuestradores murieron y una cuarta resultó gravemente herida y fue detenida. La operación convirtió al GSG 9 en una referencia mundial en la lucha antiterrorista. A diferencia de las unidades militares, el GSG 9 es una unidad policial, y desde su creación ha realizado más de 1.500 misiones, con unas 50 o 60 operaciones al año. La tragedia de Múnich impulsó también la creación de otras unidades especiales en Europa, como el GIGN francés.",
+   "sources": [
+    {
+     "t": "Wikipedia — GSG 9",
+     "org": "Wikipedia en inglés",
+     "title": "GSG 9",
+     "u": "https://en.wikipedia.org/wiki/GSG_9",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-sas-embajada-irani",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Unidades especiales",
+   "title": "Millones de británicos vieron en directo por televisión un asalto de las fuerzas especiales",
+   "desc": "En mayo de 1980, el SAS asaltó la embajada iraní en Londres para liberar a los rehenes. La operación duró 17 minutos.",
+   "body": "El 30 de abril de 1980, seis hombres armados tomaron la embajada de Irán en el barrio londinense de South Kensington y retuvieron a 26 rehenes. Durante seis días, la policía negoció con los secuestradores, mientras el edificio permanecía rodeado. El 5 de mayo, tras la muerte de uno de los rehenes, el Gobierno ordenó el asalto.\n\nLo realizó el SAS, el Servicio Aéreo Especial, la unidad de fuerzas especiales del ejército británico, en una operación llamada Nimrod. Entre 30 y 35 soldados entraron por varios puntos del edificio, y el asalto duró 17 minutos. Como era un lunes festivo por la tarde, las cadenas de televisión lo emitieron en directo, y millones de personas lo vieron desde sus casas.",
+   "deep": "En total murieron dos rehenes: uno antes del asalto y otro durante la operación. Cinco de los seis secuestradores murieron, y el único superviviente, Fowzi Nejad, fue condenado a cadena perpetua y obtuvo la libertad condicional en 2008. El asalto cambió la imagen del SAS, una unidad que había pasado casi desapercibida para el público: de repente se hizo famosa, recibió una avalancha de solicitudes de ingreso y muchos gobiernos extranjeros empezaron a pedir su asesoramiento. A diferencia del GSG 9 alemán o del GIGN francés, que son unidades policiales o de gendarmería, el SAS es una unidad militar.",
+   "sources": [
+    {
+     "t": "Wikipedia — Iranian Embassy siege",
+     "org": "Wikipedia en inglés",
+     "title": "Iranian Embassy siege",
+     "u": "https://en.wikipedia.org/wiki/Iranian_Embassy_siege",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-gign-marsella",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "Unidades especiales",
+   "title": "La unidad francesa GIGN ha rescatado a más de 600 rehenes desde 1974",
+   "desc": "Su operación más famosa fue en 1994 en Marsella, donde liberó a las 229 personas de un avión secuestrado.",
+   "body": "El GIGN, Grupo de Intervención de la Gendarmería Nacional, se creó en 1973 y empezó a funcionar en marzo de 1974, tras la tragedia de los Juegos Olímpicos de Múnich de 1972 y otros incidentes en Francia. Su primer jefe fue el entonces teniente Christian Prouteau, que lo dirigió hasta 1982. Como pertenece a la Gendarmería, un cuerpo de carácter militar con funciones policiales, el GIGN forma parte de las Fuerzas Armadas francesas.\n\nSu intervención más conocida tuvo lugar en diciembre de 1994. Un grupo armado argelino secuestró el vuelo 8969 de Air France, que terminó aterrizando en el aeropuerto de Marsella. Los agentes del GIGN asaltaron el avión y rescataron a los 229 pasajeros y tripulantes; los cuatro secuestradores murieron y nueve agentes resultaron heridos.",
+   "deep": "Desde su creación, el GIGN ha rescatado a más de 600 rehenes. Su lema durante años fue «Salvar vidas sin importar la propia», y desde 2014 es «S'engager pour la vie», comprometerse de por vida. El caso del GIGN ilustra una diferencia importante en el mundo de la seguridad: estas unidades de intervención no son servicios de espionaje, sino equipos tácticos para situaciones de altísimo riesgo, como secuestros de aviones, tomas de rehenes o atentados. Muchos países tienen unidades parecidas; las más conocidas en Europa son el GSG 9 alemán y el SAS británico, este último de carácter militar.",
+   "sources": [
+    {
+     "t": "Wikipedia — GIGN",
+     "org": "Wikipedia en inglés",
+     "title": "GIGN",
+     "u": "https://en.wikipedia.org/wiki/GIGN",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-europol",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Cooperación internacional",
+   "title": "Europol ayuda a las policías de Europa, pero no puede detener a nadie",
+   "desc": "La agencia policial de la Unión Europea funciona desde 1999 en La Haya. Es un centro de inteligencia criminal, no una policía europea.",
+   "body": "Europol, la Agencia de la Unión Europea para la Cooperación Policial, tiene su sede en La Haya, en los Países Bajos. Su origen fue una pequeña unidad dedicada a las drogas, organizada en 1993 y operativa desde enero de 1994. El convenio que la creó se firmó en 1995 y entró en vigor en 1998, y Europol empezó a funcionar plenamente el 1 de julio de 1999.\n\nSu función es servir de centro de inteligencia criminal para apoyar a las policías de los países de la Unión Europea frente al crimen organizado grave y el terrorismo: analiza información, cruza datos de distintos países y ayuda a coordinar investigaciones que atraviesan fronteras.",
+   "deep": "Pero, como Interpol, no es una policía con poderes propios. Sus funcionarios no pueden detener a sospechosos, ni hacer investigaciones independientes, ni actuar sin la aprobación de las autoridades nacionales. Las detenciones y los registros los hacen siempre las policías de cada país. Con unos 1.700 empleados en 2024, Europol trabaja con analistas, oficiales de enlace de los Estados miembros y expertos de distintos campos, como la ciberdelincuencia o el blanqueo de dinero. Su existencia responde a un problema muy actual: el crimen organizado no respeta fronteras, mientras que la policía de cada país solo puede actuar dentro de las suyas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Europol",
+     "org": "Wikipedia en inglés",
+     "title": "Europol",
+     "u": "https://en.wikipedia.org/wiki/Europol",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-mossad-eichmann",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Oriente Medio y África",
+   "title": "En 1960, el Mossad capturó en Argentina a uno de los organizadores del Holocausto",
+   "desc": "Adolf Eichmann vivía en Buenos Aires con un nombre falso. Agentes israelíes lo secuestraron y lo llevaron a juicio en Israel.",
+   "body": "El Mossad, cuyo nombre en hebreo significa «el Instituto», es el servicio de inteligencia exterior de Israel. Se creó el 13 de diciembre de 1949 por recomendación del primer ministro David Ben-Gurión, y su director responde directa y únicamente al primer ministro. Se dedica a la recogida de información, a las operaciones encubiertas y a la lucha antiterrorista, y se calcula que tiene unos 7.000 empleados.\n\nSu operación más famosa fue la captura de Adolf Eichmann, uno de los principales organizadores del Holocausto, que tras la guerra había huido a Argentina y vivía con el nombre de Ricardo Klement. Un equipo de cinco agentes lo localizó y, el 11 de mayo de 1960, lo secuestró en las afueras de Buenos Aires.",
+   "deep": "Eichmann fue trasladado en secreto a Israel, juzgado y ejecutado. Su juicio, seguido por la prensa de todo el mundo, ayudó a dar a conocer los detalles del Holocausto a una nueva generación. Pero la operación tuvo también un coste diplomático: Argentina protestó por la violación de su soberanía, y el Consejo de Seguridad de la ONU la condenó. El Mossad ha participado desde entonces en muchas otras operaciones, por ejemplo proporcionando información sobre el aeropuerto de Entebbe, en Uganda, para el rescate de rehenes de 1976. Como la mayoría de los servicios secretos, publica muy poco sobre sí mismo: las cifras de su personal y su presupuesto son secretas y solo se conocen estimaciones.",
+   "sources": [
+    {
+     "t": "Wikipedia — Mossad",
+     "org": "Wikipedia en inglés",
+     "title": "Mossad",
+     "u": "https://en.wikipedia.org/wiki/Mossad",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-inteligencia-egipto",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "Oriente Medio y África",
+   "title": "El servicio de inteligencia de Egipto se creó en 1954 con ayuda de la CIA",
+   "desc": "Gamal Abdel Nasser fundó la Dirección General de Inteligencia, que hoy depende del presidente y tiene un gran peso en la economía del país.",
+   "body": "En 1952, un grupo de militares llamado Movimiento de Oficiales Libres derrocó al rey Faruk de Egipto. Dos años después, en 1954, Gamal Abdel Nasser estableció formalmente la Dirección General de Inteligencia, conocida en el mundo árabe como la «Mujabarat», y puso al frente a Zakaria Mohieddin. Según las fuentes, el servicio se formó con ayuda de la CIA estadounidense.\n\nSu misión es proporcionar inteligencia de seguridad nacional, dentro y fuera del país, y depende directamente del presidente. Forma parte de la comunidad de inteligencia egipcia junto con la inteligencia militar y el Sector de Seguridad Nacional. Además, controla empresas comerciales y tiene una gran presencia en la economía y los medios de comunicación.",
+   "deep": "Entre 1957 y 1967, su director Salah Nasr la reorganizó y creó divisiones dedicadas a la radio, la informática, la falsificación y las operaciones secretas. Uno de sus directores más conocidos fue Omar Suleimán, que la dirigió de 1993 a 2011 y fue el primer jefe cuyo nombre se hizo público; el presidente Hosni Mubarak lo envió en varias misiones a Israel, Estados Unidos y Gaza, y al final de su gobierno lo nombró vicepresidente. Por su posición geográfica y sus relaciones con todas las partes, la inteligencia egipcia ha actuado a menudo como mediadora en Oriente Próximo. Tras el ataque de Hamás del 7 de octubre de 2023, Egipto afirmó haber advertido a Israel antes del ataque, algo que los responsables israelíes negaron.",
+   "sources": [
+    {
+     "t": "Wikipedia — General Intelligence Directorate (Egypt)",
+     "org": "Wikipedia en inglés",
+     "title": "General Intelligence Directorate (Egypt)",
+     "u": "https://en.wikipedia.org/wiki/General_Intelligence_Directorate_(Egypt)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-mss-china",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "Asia y Oceanía",
+   "title": "El servicio secreto de China tiene una cuenta en redes sociales con millones de visitas",
+   "desc": "El Ministerio de Seguridad del Estado se creó en 1983. En los últimos años publica avisos sobre espionaje en WeChat, e incluso un presentador creado con inteligencia artificial.",
+   "body": "El Ministerio de Seguridad del Estado de China, conocido por sus siglas en inglés, MSS, se creó el 1 de julio de 1983 a partir de la fusión de un departamento de investigación con las secciones de contraespionaje del Ministerio de Seguridad Pública. Fue el primer órgano de inteligencia chino situado bajo el Consejo de Estado, el Gobierno, y no directamente bajo el Partido Comunista.\n\nEs el principal servicio civil de inteligencia y seguridad del país. Se ocupa de la inteligencia exterior, el contraespionaje, las operaciones encubiertas y la seguridad política del Partido Comunista. Su sede está en el distrito de Haidian, en Pekín. Una ley de inteligencia nacional aprobada en 2017 le dio amplios poderes dentro y fuera del país.",
+   "deep": "A diferencia de la mayoría de los servicios secretos, en los últimos años el MSS ha adoptado una sorprendente presencia pública: su canal oficial en la aplicación WeChat publica avisos sobre espionaje extranjero que reciben millones de visitas, y en octubre de 2025 presentó un presentador generado por inteligencia artificial, el «Agente 012339». Fuera de China, el MSS ha aparecido en varios casos. En marzo de 2024, Estados Unidos y el Reino Unido sancionaron a una empresa pantalla del MSS por instalar programas maliciosos en infraestructuras críticas y por un ataque informático a la Comisión Electoral británica. En 2023, una investigación periodística informó de que un exsenador belga había recibido pagos del MSS para influir en debates de la Unión Europea. China suele rechazar estas acusaciones.",
+   "sources": [
+    {
+     "t": "Wikipedia — Ministry of State Security (China)",
+     "org": "Wikipedia en inglés",
+     "title": "Ministry of State Security (China)",
+     "u": "https://en.wikipedia.org/wiki/Ministry_of_State_Security_(China)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-raw-india",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "Asia y Oceanía",
+   "title": "India creó su servicio de inteligencia exterior después de perder una guerra",
+   "desc": "La debilidad de la inteligencia india en la guerra con China de 1962 llevó a crear, en 1968, el Ala de Investigación y Análisis.",
+   "body": "El Ala de Investigación y Análisis, conocida por sus siglas en inglés, R&AW o RAW, es el servicio de inteligencia exterior de la India. Se creó el 21 de septiembre de 1968, durante el Gobierno de Indira Gandhi. Hasta entonces, la inteligencia exterior dependía de la Oficina de Inteligencia, el servicio interior.\n\nSu creación se relaciona con varios golpes: la guerra con China de 1962, que dejó al descubierto la debilidad de la inteligencia exterior india; la guerra con Pakistán de 1965, después de la cual los militares pidieron más información, y una rebelión en el estado de Mizoram en 1966. Aun así, ninguna fuente oficial pública explica las razones de su creación. Su primer jefe fue R. N. Kao, que había diseñado el proyecto.",
+   "deep": "Su papel más conocido fue en la guerra de 1971 entre la India y Pakistán, que terminó con la independencia de Bangladés. La RAW ayudó a formar la guerrilla bangladesí Mukti Bahini, a la que proporcionó información, entrenamiento y munición. Según las fuentes, un topo infiltrado en la oficina del presidente paquistaní Yahya Khan avisó a la India de los ataques aéreos paquistaníes una semana antes de que empezara la guerra. Hoy su jefe trabaja bajo el secretario del Gabinete y colabora con el asesor de Seguridad Nacional para aconsejar al primer ministro. Su lema, en sánscrito, puede traducirse como «el dharma protege a quien lo protege».",
+   "sources": [
+    {
+     "t": "Wikipedia — Research and Analysis Wing",
+     "org": "Wikipedia en inglés",
+     "title": "Research and Analysis Wing",
+     "u": "https://en.wikipedia.org/wiki/Research_and_Analysis_Wing",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-isi-pakistan",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "Asia y Oceanía",
+   "title": "La inteligencia de Pakistán colaboró con la CIA para armar a los muyahidines afganos",
+   "desc": "El ISI se creó en 1948. En los años ochenta canalizó la ayuda a los combatientes que luchaban contra los soviéticos en Afganistán.",
+   "body": "El Servicio de Inteligencia Interservicios de Pakistán, el ISI, se creó en 1948, poco después de la independencia del país y de la primera guerra por Cachemira con la India. Su sede está en Islamabad. Algunos expertos lo consideran la mayor agencia de inteligencia del mundo por número total de personal, con estimaciones de unos 10.000 oficiales y empleados.\n\nSu momento de mayor protagonismo internacional llegó en los años ochenta, durante la guerra soviética en Afganistán. El ISI apoyó a los muyahidines afganos que combatían a las tropas soviéticas, en estrecha colaboración con la CIA y con el MI6 británico, en la llamada Operación Ciclón, que financió y entrenó a esos grupos.",
+   "deep": "El ISI es también uno de los servicios de inteligencia más polémicos. Muchos analistas, sobre todo indios y estadounidenses, creen que apoya a grupos armados, y se le han atribuido vínculos con los talibanes y con organizaciones como Jaish-e-Mohammed; otros analistas consideran esas acusaciones sin fundamento. Pakistán niega apoyar a los grupos separatistas armados en Cachemira, o afirma que solo les ofrece apoyo moral. Su historia ilustra cómo las alianzas de la Guerra Fría tuvieron consecuencias duraderas: algunos de los grupos armados apoyados en Afganistán en los años ochenta siguieron activos décadas después. Las tensiones con la India, el gran rival del país, siguen siendo el centro de su actividad.",
+   "sources": [
+    {
+     "t": "Wikipedia — Inter-Services Intelligence",
+     "org": "Wikipedia en inglés",
+     "title": "Inter-Services Intelligence",
+     "u": "https://en.wikipedia.org/wiki/Inter-Services_Intelligence",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-nis-corea",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "Asia y Oceanía",
+   "title": "En 1979, el jefe del espionaje surcoreano mató al presidente del país",
+   "desc": "La KCIA, antecesora del actual Servicio Nacional de Inteligencia, se creó en 1961. Su director Kim Jae-gyu asesinó al presidente Park Chung-hee.",
+   "body": "La Agencia Central de Inteligencia de Corea, la KCIA, se fundó el 13 de junio de 1961, poco después del golpe militar que llevó al poder a Park Chung-hee. La fundó Kim Jong-pil, uno de los artífices de ese golpe, con unos 3.000 miembros iniciales. Durante los años de gobierno autoritario de Park, la agencia se convirtió en un instrumento temido de vigilancia y represión.\n\nEn 1979 ocurrió lo impensable: el propio director de la KCIA, Kim Jae-gyu, asesinó al presidente Park Chung-hee. Tras el magnicidio, la agencia fue purgada. En 1981 pasó a llamarse Agencia de Planificación de la Seguridad Nacional y, en 1999, adoptó su nombre actual: Servicio Nacional de Inteligencia, el NIS.",
+   "deep": "Su principal tarea es vigilar a Corea del Norte: advertir de provocaciones y amenazas, informar la política hacia el norte y apoyar una futura reunificación. No siempre ha acertado: fue muy criticado por no saber de antemano que el líder norcoreano Kim Jong-il había muerto en 2011. Su historia democrática también tiene manchas. Agentes del NIS manipularon la opinión pública en redes sociales para favorecer a Park Geun-hye, hija de Park Chung-hee, en las elecciones presidenciales de 2012; el exdirector Won Sei-hoon fue condenado a prisión y la agencia reconoció su implicación en 2017. Una reforma aprobada en 2020 transfirió a la policía la investigación de actividades vinculadas a Corea del Norte dentro del país, con efecto desde 2024.",
+   "sources": [
+    {
+     "t": "Wikipedia — National Intelligence Service (South Korea)",
+     "org": "Wikipedia en inglés",
+     "title": "National Intelligence Service (South Korea)",
+     "u": "https://en.wikipedia.org/wiki/National_Intelligence_Service_(South_Korea)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-asis-australia",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "Asia y Oceanía",
+   "title": "Un ejercicio de espías australianos acabó con agentes armados irrumpiendo en un hotel real",
+   "desc": "La ASIS, el servicio secreto exterior de Australia, existió en secreto durante 20 años. En 1983, un simulacro en Melbourne salió muy mal.",
+   "body": "El Servicio Australiano de Inteligencia Secreta, la ASIS, se creó el 13 de mayo de 1952 por decisión del primer ministro Robert Menzies. Durante dos décadas, su existencia fue un secreto incluso para buena parte del Gobierno. En 1972 la prensa la reveló, y en 1977 el primer ministro Malcolm Fraser anunció públicamente su existencia y funciones.\n\nEl 30 de noviembre de 1983, la ASIS protagonizó uno de los episodios más bochornosos de la historia del espionaje. Durante un ejercicio de entrenamiento en el hotel Sheraton de Melbourne, varios agentes armados irrumpieron en habitaciones y pasaron a la fuerza junto al personal del hotel, y el gerente fue agredido. Una investigación posterior concluyó que el ejercicio había estado «mal planificado, mal supervisado y mal ejecutado».",
+   "deep": "El director general de la ASIS dimitió en febrero de 1984. El escándalo tuvo consecuencias duraderas: con el tiempo, la Ley de Servicios de Inteligencia de 2001 convirtió a la ASIS en un organismo regulado por ley, fijó sus funciones y sus límites y prohibió el uso de armas, salvo en defensa propia; una reforma de 2004 permitió a sus agentes portar armas solo para protegerse. Hoy la ASIS es el servicio de inteligencia exterior de Australia, se dedica sobre todo a la inteligencia humana y depende del Ministerio de Asuntos Exteriores y Comercio. Australia forma parte, junto a Estados Unidos, el Reino Unido, Canadá y Nueva Zelanda, de la alianza de inteligencia de los Cinco Ojos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Australian Secret Intelligence Service",
+     "org": "Wikipedia en inglés",
+     "title": "Australian Secret Intelligence Service",
+     "u": "https://en.wikipedia.org/wiki/Australian_Secret_Intelligence_Service",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Wikipedia — Five Eyes",
+     "org": "Wikipedia en inglés",
+     "title": "Five Eyes",
+     "u": "https://en.wikipedia.org/wiki/Five_Eyes",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-inteligencia-sudafrica",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "Oriente Medio y África",
+   "title": "Sudáfrica unificó sus servicios de inteligencia en 2009 tras el fin del apartheid",
+   "desc": "La Agencia de Seguridad del Estado nació de la fusión de cinco organismos. Su lejano antecesor, la BOSS del apartheid, cayó por un escándalo de propaganda.",
+   "body": "Durante el apartheid, el régimen sudafricano contó con un temido servicio de inteligencia, la Oficina de Seguridad del Estado, conocida por sus siglas en inglés, BOSS. Su final llegó con el llamado «escándalo de la información», en el que se descubrió que se habían usado fondos secretos para manipular la cobertura de los medios de comunicación.\n\nTras el fin del apartheid y la llegada de la democracia en 1994, Sudáfrica reorganizó sus servicios. En octubre de 2009 se creó la Agencia de Seguridad del Estado, la SSA, con la fusión de cinco organismos, entre ellos la Agencia Nacional de Inteligencia y el Servicio Secreto Sudafricano.",
+   "deep": "La SSA informa al Gobierno sobre amenazas internas y externas a la estabilidad nacional, al orden constitucional y a la seguridad pública, y se centra en el terrorismo, el sabotaje, la subversión, el espionaje y el crimen organizado. Su responsable político es un ministro de la Presidencia. La historia de la inteligencia sudafricana ilustra un problema que comparten muchos países que salen de una dictadura o de un régimen autoritario, como ocurrió en Brasil, en la República Dominicana o en Corea del Sur: cómo transformar un aparato creado para vigilar y reprimir a los opositores en un servicio al servicio de un Estado democrático, sometido a la ley y al control parlamentario. En todos esos casos, los servicios cambiaron de nombre, pero el desafío de controlarlos sigue vigente.",
+   "sources": [
+    {
+     "t": "Wikipedia — State Security Agency (South Africa)",
+     "org": "Wikipedia en inglés",
+     "title": "State Security Agency (South Africa)",
+     "u": "https://en.wikipedia.org/wiki/State_Security_Agency_(South_Africa)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-interpol",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Cooperación internacional",
+   "title": "Interpol tiene 196 países miembros y avisos de siete colores",
+   "desc": "Nació en Viena en 1923 y tiene su sede en Lyon. Su «notificación roja» es la más conocida: pide localizar y detener a una persona buscada.",
+   "body": "Interpol, la Organización Internacional de Policía Criminal, se fundó el 7 de septiembre de 1923 en Viena, en un congreso en el que delegados de 22 países acordaron crear una comisión internacional de policía criminal. Hoy tiene 196 países miembros, su sede está en Lyon, Francia, y cada país miembro tiene una Oficina Central Nacional que la conecta con su policía.\n\nSu herramienta más conocida son las notificaciones, avisos de colores que los países comparten entre sí. La roja pide localizar y detener provisionalmente a una persona buscada para su extradición; la amarilla, encontrar a una persona desaparecida; la azul, obtener información sobre alguien; la negra, identificar cadáveres; la verde, advertir sobre delincuentes; la naranja, alertar de un peligro inminente, y la morada, informar sobre métodos delictivos. Existe además una notificación especial a petición del Consejo de Seguridad de la ONU.",
+   "deep": "Interpol gestiona también enormes bases de datos con huellas dactilares, fotografías, perfiles de ADN y documentos de viaje; solo la de pasaportes y documentos robados o perdidos tiene más de 12 millones de registros. Los países se conectan a través de una red de comunicaciones cifrada llamada I-24/7. Su Constitución, en su artículo 3, le prohíbe intervenir en asuntos de carácter político, militar, religioso o racial. Aun así, organizaciones de derechos humanos han denunciado que algunos gobiernos abusan de las notificaciones rojas para perseguir a opositores, periodistas y activistas. Su secretario general es el brasileño Valdecy Urquiza, y en noviembre de 2025 fue elegido presidente Lucas Philippe.",
+   "sources": [
+    {
+     "t": "Wikipedia — Interpol",
+     "org": "Wikipedia en inglés",
+     "title": "Interpol",
+     "u": "https://en.wikipedia.org/wiki/Interpol",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-interpol-arresta",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Cooperación internacional",
+   "verdict": "falso",
+   "title": "«Los agentes de Interpol persiguen y arrestan a criminales por todo el mundo»",
+   "desc": "Falso. Interpol no tiene agentes con poder de arresto. Las detenciones las hacen siempre las policías de cada país.",
+   "body": "En el cine y la televisión aparecen a menudo «agentes de Interpol» que persiguen criminales de un país a otro, con placa y pistola. En la realidad, esos agentes no existen. Interpol no es un cuerpo de policía: es una organización internacional que facilita la cooperación entre las policías de sus 196 países miembros. No tiene agentes con poderes de arresto ni realiza investigaciones por su cuenta en el territorio de los países.\n\nSu trabajo consiste en conectar a las policías nacionales: gestiona bases de datos con huellas, ADN, fotografías y documentos robados; mantiene una red de comunicaciones cifrada, y difunde avisos internacionales, como la famosa notificación roja, que pide localizar y detener provisionalmente a una persona buscada.",
+   "deep": "Pero incluso con una notificación roja, quien detiene es la policía del país donde se encuentra la persona, y siempre según sus propias leyes. Una notificación roja tampoco es una orden internacional de arresto: cada país decide si actúa o no, y la extradición depende de los tribunales y los gobiernos. Lo mismo ocurre con Europol, la agencia policial de la Unión Europea, que tampoco puede detener a nadie. Además, la Constitución de Interpol le prohíbe intervenir en asuntos de carácter político, militar, religioso o racial, aunque organizaciones de derechos humanos han denunciado que algunos gobiernos intentan usar las notificaciones rojas contra opositores. La próxima vez que veas a un «agente de Interpol» con pistola en una película, ya sabes: es ficción.",
+   "sources": [
+    {
+     "t": "Wikipedia — Interpol",
+     "org": "Wikipedia en inglés",
+     "title": "Interpol",
+     "u": "https://en.wikipedia.org/wiki/Interpol",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Wikipedia — Europol",
+     "org": "Wikipedia en inglés",
+     "title": "Europol",
+     "u": "https://en.wikipedia.org/wiki/Europol",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-cinco-ojos",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "Cooperación internacional",
+   "title": "Cinco países comparten casi todo lo que espían: la alianza de los «Cinco Ojos»",
+   "desc": "Estados Unidos, el Reino Unido, Canadá, Australia y Nueva Zelanda forman la alianza de inteligencia más estrecha del mundo, nacida en la Segunda Guerra Mundial.",
+   "body": "Los «Cinco Ojos» son una alianza de inteligencia formada por Australia, Canadá, Estados Unidos, Nueva Zelanda y el Reino Unido. Se basa en el Acuerdo UKUSA para cooperar en inteligencia de señales, es decir, en la interceptación de comunicaciones. Su origen está en la Segunda Guerra Mundial: en febrero de 1941, descifradores británicos y estadounidenses empezaron a reunirse en Bletchley Park, y después se firmó un acuerdo en 1943.\n\nEl Acuerdo UKUSA se formalizó el 5 de marzo de 1946 entre Estados Unidos y el Reino Unido. Canadá se unió en 1948, y Australia y Nueva Zelanda, en 1956. Los cinco países, todos de habla inglesa, comparten información de inteligencia de forma mucho más estrecha que con cualquier otro aliado.",
+   "deep": "Durante la Guerra Fría desarrollaron un sistema mundial de interceptación de comunicaciones, conocido como ECHELON, pensado originalmente para vigilar a la Unión Soviética y el bloque del Este; el periodista Duncan Campbell lo describió públicamente por primera vez en 1988. En 2013, las filtraciones de Edward Snowden revelaron numerosos programas de vigilancia conjuntos de la alianza. Alrededor de los Cinco Ojos existen círculos más amplios: los «Nueve Ojos» añaden a Dinamarca, Francia, Países Bajos y Noruega, y los «Catorce Ojos» suman además a Bélgica, Alemania, Italia, España y Suecia. Estas redes muestran que, en el mundo de la inteligencia, ningún país trabaja del todo solo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Five Eyes",
+     "org": "Wikipedia en inglés",
+     "title": "Five Eyes",
+     "u": "https://en.wikipedia.org/wiki/Five_Eyes",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-snowden",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Historias de espías",
+   "title": "Edward Snowden reveló en 2013 los programas secretos de vigilancia de la NSA",
+   "desc": "El excontratista entregó miles de documentos a periodistas. Estados Unidos lo acusó de espionaje, y Rusia le dio asilo y, en 2022, la ciudadanía.",
+   "body": "Edward Snowden había trabajado para la CIA y, durante varios años, en tareas relacionadas con la NSA para la empresa Dell. En 2013 llevaba unos dos meses como contratista de la consultora Booz Allen Hamilton cuando decidió entregar miles de documentos clasificados de la NSA a los periodistas Glenn Greenwald, Laura Poitras, Barton Gellman y Ewen MacAskill. El diario británico The Guardian publicó los primeros artículos el 5 de junio de 2013.\n\nLas revelaciones sacudieron al mundo. El primer programa expuesto fue PRISM, que daba a la NSA acceso a datos almacenados en los servidores de grandes empresas tecnológicas. Otros documentos mostraron una orden judicial secreta que obligaba a la empresa telefónica Verizon a entregar a diario los registros de llamadas de millones de estadounidenses.",
+   "deep": "El 21 de junio de 2013, el Departamento de Justicia de Estados Unidos lo acusó de violar la Ley de Espionaje de 1917 y de robo de propiedad del Gobierno, y le revocó el pasaporte. Snowden, que se encontraba en Hong Kong, viajó a Moscú, donde quedó varado y obtuvo asilo en 2013; en 2022, Rusia le concedió la ciudadanía. Su figura divide opiniones: para unos es un denunciante que defendió la privacidad; para otros, alguien que puso en riesgo la seguridad nacional. En 2020, un tribunal federal estadounidense concluyó que uno de los programas de vigilancia masiva que había revelado era ilegal y posiblemente inconstitucional. El caso cambió el debate mundial sobre la privacidad en internet.",
+   "sources": [
+    {
+     "t": "Wikipedia — Edward Snowden",
+     "org": "Wikipedia en inglés",
+     "title": "Edward Snowden",
+     "u": "https://en.wikipedia.org/wiki/Edward_Snowden",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-mata-hari",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Historias de espías",
+   "verdict": "matizado",
+   "title": "«Mata Hari fue la espía más peligrosa de la Primera Guerra Mundial»",
+   "desc": "Muy dudoso. Francia la fusiló en 1917 acusada de espiar para Alemania, pero nunca hubo pruebas sólidas, y muchos historiadores creen que fue un chivo expiatorio.",
+   "body": "Mata Hari es el nombre artístico de Margaretha Geertruida Zelle, una bailarina neerlandesa que se hizo famosa en los escenarios de París a comienzos del siglo XX con sus danzas de inspiración oriental. Durante la Primera Guerra Mundial, las autoridades francesas la acusaron de espiar para Alemania, que supuestamente la había identificado con el nombre en clave H-21. Fue condenada y fusilada cerca de París el 15 de octubre de 1917.\n\nSu leyenda la convirtió en el arquetipo de la espía seductora, protagonista de películas y novelas. Pero la historia real es mucho menos clara. Los servicios de inteligencia franceses y británicos sospechaban de ella, pero ninguno pudo presentar pruebas definitivas, y ella siempre negó ser una espía alemana.",
+   "deep": "Muchos biógrafos sostienen que Francia, que en 1917 sufría fracasos militares y motines en el frente, necesitaba un chivo expiatorio, y que los expedientes usados contra ella contenían falsificaciones. El historiador Wesley Wark afirmó que nunca fue una espía importante y que fue un blanco fácil para cargar con las culpas. En 2017, cien años después de su ejecución, el ejército francés desclasificó los documentos del juicio, que suman 1.275 páginas. El caso de Mata Hari muestra cómo, en tiempos de guerra, el miedo a los espías puede servir para buscar culpables. Que hubiera tenido contactos con los alemanes no la convertía en la gran espía que dibujó la leyenda.",
+   "sources": [
+    {
+     "t": "Wikipedia — Mata Hari",
+     "org": "Wikipedia en inglés",
+     "title": "Mata Hari",
+     "u": "https://en.wikipedia.org/wiki/Mata_Hari",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-james-bond-real",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Historias de espías",
+   "verdict": "matizado",
+   "title": "«James Bond está basado en un espía real»",
+   "desc": "En parte. Se considera que el agente doble serbio Duško Popov fue una de sus principales inspiraciones, aunque Bond es una mezcla de ficción y experiencias de su autor.",
+   "body": "El agente 007 es un personaje de ficción creado por el escritor británico Ian Fleming en la década de 1950. Fleming conocía bien el mundo del espionaje: durante la Segunda Guerra Mundial trabajó para la inteligencia naval británica, aunque nunca fue agente del MI6, el servicio para el que trabaja Bond en las novelas.\n\nEntre las personas reales que se señalan como inspiración, la más citada es Duško Popov, un abogado serbio que durante la guerra fue agente doble: trabajaba para los británicos mientras fingía espiar para la inteligencia militar alemana. El MI5 lo llamaba «Tricycle», triciclo, porque dirigía a un grupo de tres agentes dobles, y los alemanes lo conocían como «Ivan». Era conocido por su vida de lujo y sus romances.",
+   "deep": "En 1941, Popov y Fleming coincidieron en Estoril, Portugal, y compartieron una misión en su casino, una escena que recuerda a la primera novela de Bond, «Casino Royale». Por eso se cree que Popov fue una de sus principales inspiraciones. Popov tiene además una historia sorprendente: en 1941, los alemanes le dieron un cuestionario con preguntas detalladas sobre las defensas estadounidenses de Pearl Harbor, y él lo llevó al FBI, cuyo director, J. Edgar Hoover, desconfiaba de él, aunque cómo gestionó el FBI esa información no está bien documentado. Aun así, Bond no es la biografía de una persona: es un personaje inventado que mezcla rasgos de varios agentes, experiencias del propio Fleming y mucha imaginación. Los espías reales rara vez llevan una vida tan espectacular.",
+   "sources": [
+    {
+     "t": "Wikipedia — Duško Popov",
+     "org": "Wikipedia en inglés",
+     "title": "Duško Popov",
+     "u": "https://en.wikipedia.org/wiki/Du%C5%A1ko_Popov",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Wikipedia — Secret Intelligence Service",
+     "org": "Wikipedia en inglés",
+     "title": "Secret Intelligence Service",
+     "u": "https://en.wikipedia.org/wiki/Secret_Intelligence_Service",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
   }
  ],
  "questions": [
@@ -41575,6 +43195,662 @@ window.SQ_CONTENT = {
    ],
    "a": 0,
    "exp": "Desde 2015, una coalición liderada por Arabia Saudí apoya al Gobierno; es una de las peores crisis humanitarias del mundo."
+  },
+  {
+   "id": "q592",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "a-inteligencia-policia-interpol",
+   "q": "¿Qué tipo de organismo es Interpol?",
+   "o": [
+    "Una organización que facilita la cooperación entre policías de 196 países",
+    "Una policía mundial que detiene criminales",
+    "Una agencia de espionaje",
+    "Un ejército internacional"
+   ],
+   "a": 0,
+   "exp": "No tiene agentes con poder de arresto; las detenciones las hacen las policías nacionales."
+  },
+  {
+   "id": "q593",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "a-inteligencia-policia-interpol",
+   "q": "¿Qué significa «SIGINT» en el mundo de la inteligencia?",
+   "o": [
+    "Información obtenida interceptando comunicaciones",
+    "Información obtenida de espías humanos",
+    "Un tipo de arma",
+    "Una agencia rusa"
+   ],
+   "a": 0,
+   "exp": "La inteligencia de señales es la especialidad de agencias como la NSA o el GCHQ."
+  },
+  {
+   "id": "q594",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "a-cia",
+   "q": "¿En qué año se creó la CIA?",
+   "o": [
+    "En 1947",
+    "En 1776",
+    "En 1989",
+    "En 2001"
+   ],
+   "a": 0,
+   "exp": "Truman firmó la Ley de Seguridad Nacional en 1947; su antecesora fue la OSS de la Segunda Guerra Mundial."
+  },
+  {
+   "id": "q595",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "a-cia",
+   "q": "¿Qué reveló el Comité Church en 1975?",
+   "o": [
+    "Actividades ilegales de la CIA, como el programa MKUltra",
+    "La existencia del FBI",
+    "La ubicación de Área 51",
+    "El plan del Día D"
+   ],
+   "a": 0,
+   "exp": "Fue una comisión del Senado estadounidense que llevó a crear controles parlamentarios sobre la inteligencia."
+  },
+  {
+   "id": "q596",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "a-mi6",
+   "q": "¿Con qué letra firma el jefe del MI6?",
+   "o": [
+    "«C»",
+    "«M»",
+    "«Q»",
+    "«X»"
+   ],
+   "a": 0,
+   "exp": "Viene del primer director, Mansfield Smith-Cumming; en las películas de Bond, el jefe se llama «M»."
+  },
+  {
+   "id": "q597",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "a-mi6",
+   "q": "¿Cuándo reconoció oficialmente el Reino Unido la existencia del MI6?",
+   "o": [
+    "En 1994",
+    "En 1909",
+    "En 1945",
+    "Nunca"
+   ],
+   "a": 0,
+   "exp": "La Ley de Servicios de Inteligencia de 1994 le dio por primera vez base legal."
+  },
+  {
+   "id": "q598",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "a-kgb",
+   "q": "¿Qué organismos rusos heredaron las funciones del KGB?",
+   "o": [
+    "El FSB y el SVR",
+    "La NSA y el FBI",
+    "El Mossad",
+    "La Interpol"
+   ],
+   "a": 0,
+   "exp": "El SVR se ocupa de la inteligencia exterior y el FSB de la seguridad interior."
+  },
+  {
+   "id": "q599",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-fbi",
+   "q": "¿Cuántos años dirigió J. Edgar Hoover el FBI y su antecesora?",
+   "o": [
+    "48 años",
+    "4 años",
+    "10 años",
+    "100 años"
+   ],
+   "a": 0,
+   "exp": "Fue de 1924 a 1972; su gestión fue muy polémica."
+  },
+  {
+   "id": "q600",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-nsa",
+   "q": "¿En qué se especializa la NSA estadounidense?",
+   "o": [
+    "En interceptar y analizar comunicaciones",
+    "En proteger al presidente",
+    "En perseguir el narcotráfico",
+    "En misiones espaciales"
+   ],
+   "a": 0,
+   "exp": "Es la inteligencia de señales; se bromeaba con que sus siglas significaban «No Such Agency»."
+  },
+  {
+   "id": "q601",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-swat-origen",
+   "q": "¿Qué significan las siglas SWAT?",
+   "o": [
+    "Armas y tácticas especiales",
+    "Servicio Mundial de Agentes Técnicos",
+    "Seguridad, Vigilancia y Ataque Total",
+    "Sistema de Alerta de Terrorismo"
+   ],
+   "a": 0,
+   "exp": "Son unidades de policía nacidas en Estados Unidos en los años sesenta, no agencias de espionaje."
+  },
+  {
+   "id": "q602",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-argo-canada",
+   "q": "¿Qué tapadera usó la CIA para sacar a seis diplomáticos de Irán en 1980?",
+   "o": [
+    "Un falso equipo de cine",
+    "Un circo ambulante",
+    "Una orquesta",
+    "Un equipo de fútbol"
+   ],
+   "a": 0,
+   "exp": "Fingieron buscar localizaciones para una película de ciencia ficción llamada «Argo»."
+  },
+  {
+   "id": "q603",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-abin-brasil",
+   "q": "¿Cómo se llama la principal agencia de inteligencia civil de Brasil?",
+   "o": [
+    "ABIN",
+    "CNI",
+    "DAS",
+    "SVR"
+   ],
+   "a": 0,
+   "exp": "Se creó en 1999, después de que en 1990 se disolviera el servicio de información de la dictadura."
+  },
+  {
+   "id": "q604",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-cni-mexico",
+   "q": "¿Qué programa espía compró la inteligencia mexicana durante el Gobierno de Peña Nieto?",
+   "o": [
+    "Pegasus",
+    "Enigma",
+    "Echelon",
+    "Prism"
+   ],
+   "a": 0,
+   "exp": "Según las investigaciones se usó contra periodistas, activistas y opositores; el Gobierno lo confirmó en 2020."
+  },
+  {
+   "id": "q605",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-das-colombia",
+   "q": "¿Qué organismo sustituyó en Colombia al DAS, disuelto en 2011?",
+   "o": [
+    "La Dirección Nacional de Inteligencia",
+    "La Interpol",
+    "El FBI colombiano",
+    "El ejército"
+   ],
+   "a": 0,
+   "exp": "El DAS se disolvió tras escándalos de vigilancia a opositores y acusaciones de vínculos con paramilitares."
+  },
+  {
+   "id": "q606",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-dni-dominicana",
+   "q": "¿En qué año se creó el Departamento Nacional de Investigaciones (DNI) de República Dominicana?",
+   "o": [
+    "En 1964",
+    "En 1844",
+    "En 2001",
+    "En 1930"
+   ],
+   "a": 0,
+   "exp": "Lo creó la Ley 196 durante el Triunvirato; su antecedente fue el SIM de la dictadura de Trujillo."
+  },
+  {
+   "id": "q607",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-mi5",
+   "q": "¿Puede el MI5 británico detener a sospechosos?",
+   "o": [
+    "No, nunca ha tenido poder de arresto",
+    "Sí, en todo el mundo",
+    "Solo en Escocia",
+    "Solo a espías rusos"
+   ],
+   "a": 0,
+   "exp": "Las detenciones las hace la policía; el MI5 se encarga de la seguridad interior y el contraespionaje."
+  },
+  {
+   "id": "q608",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-gchq-bletchley",
+   "q": "¿Dónde descifraron los británicos los códigos Enigma durante la Segunda Guerra Mundial?",
+   "o": [
+    "En Bletchley Park",
+    "En la Torre de Londres",
+    "En Vauxhall Cross",
+    "En Cheltenham"
+   ],
+   "a": 0,
+   "exp": "Lo hizo el actual GCHQ, cuya sede hoy es un edificio circular apodado «la rosquilla»."
+  },
+  {
+   "id": "q609",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-dgse-rainbow",
+   "q": "¿Qué barco hundieron agentes franceses en Nueva Zelanda en 1985?",
+   "o": [
+    "El Rainbow Warrior, de Greenpeace",
+    "El Titanic",
+    "El Bismarck",
+    "El Calypso"
+   ],
+   "a": 0,
+   "exp": "Murió el fotógrafo Fernando Pereira; el escándalo provocó una crisis diplomática."
+  },
+  {
+   "id": "q610",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-bnd-gehlen",
+   "q": "¿De qué organización nació el servicio de inteligencia alemán, el BND?",
+   "o": [
+    "De la Organización Gehlen",
+    "De la Stasi",
+    "Del MI6",
+    "De la Gestapo"
+   ],
+   "a": 0,
+   "exp": "Gehlen había dirigido la inteligencia del ejército alemán en el frente oriental y trabajó después para la CIA."
+  },
+  {
+   "id": "q611",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-gru-skripal",
+   "q": "¿Qué sustancia se usó para envenenar a Serguéi Skripal en 2018?",
+   "o": [
+    "Novichok, un agente nervioso",
+    "Arsénico",
+    "Cianuro",
+    "Polonio"
+   ],
+   "a": 0,
+   "exp": "El Reino Unido atribuyó el ataque a oficiales del GRU, la inteligencia militar rusa; Rusia lo niega."
+  },
+  {
+   "id": "q612",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-cinco-cambridge",
+   "q": "¿Para quién espiaban los Cinco de Cambridge?",
+   "o": [
+    "Para la Unión Soviética",
+    "Para Alemania",
+    "Para Estados Unidos",
+    "Para Francia"
+   ],
+   "a": 0,
+   "exp": "Fueron reclutados en los años treinta; Kim Philby llegó a ser un alto cargo del MI6."
+  },
+  {
+   "id": "q613",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-operacion-mincemeat",
+   "q": "¿Qué invasión quería ocultar la Operación Mincemeat en 1943?",
+   "o": [
+    "La de Sicilia",
+    "La de Normandía",
+    "La de Japón",
+    "La de Noruega"
+   ],
+   "a": 0,
+   "exp": "Los documentos falsos apuntaban a Grecia y Cerdeña; Alemania mandó allí refuerzos."
+  },
+  {
+   "id": "q614",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-garbo-pujol",
+   "q": "¿Qué hizo el espía español «Garbo» para engañar a los alemanes?",
+   "o": [
+    "Inventó una red de 27 agentes falsos",
+    "Robó una máquina Enigma",
+    "Hundió un submarino",
+    "Se infiltró en el gobierno de Hitler"
+   ],
+   "a": 0,
+   "exp": "Sus informes ayudaron a convencer a los alemanes de que Normandía era una distracción."
+  },
+  {
+   "id": "q615",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-gsg9-mogadiscio",
+   "q": "¿Qué hecho impulsó la creación de la unidad alemana GSG 9?",
+   "o": [
+    "La toma de rehenes de los Juegos Olímpicos de Múnich de 1972",
+    "La caída del muro de Berlín",
+    "La Segunda Guerra Mundial",
+    "Un robo a un banco"
+   ],
+   "a": 0,
+   "exp": "En 1977, en Mogadiscio, rescató a los 87 pasajeros de un avión secuestrado."
+  },
+  {
+   "id": "q616",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-sas-embajada-irani",
+   "q": "¿Cuánto duró el asalto del SAS a la embajada iraní de Londres en 1980?",
+   "o": [
+    "17 minutos",
+    "6 días",
+    "3 horas",
+    "Un mes"
+   ],
+   "a": 0,
+   "exp": "Se emitió en directo por televisión; el asedio previo duró seis días."
+  },
+  {
+   "id": "q617",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-gign-marsella",
+   "q": "¿Dónde asaltó el GIGN un avión secuestrado en 1994, rescatando a 229 personas?",
+   "o": [
+    "En Marsella",
+    "En París",
+    "En Londres",
+    "En Mogadiscio"
+   ],
+   "a": 0,
+   "exp": "Era el vuelo 8969 de Air France; los cuatro secuestradores murieron."
+  },
+  {
+   "id": "q618",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-europol",
+   "q": "¿Puede Europol detener a sospechosos por sí misma?",
+   "o": [
+    "No, apoya a las policías nacionales, que son las que detienen",
+    "Sí, en toda Europa",
+    "Solo en La Haya",
+    "Solo a terroristas"
+   ],
+   "a": 0,
+   "exp": "Es un centro de inteligencia criminal de la Unión Europea, con sede en La Haya."
+  },
+  {
+   "id": "q619",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-mossad-eichmann",
+   "q": "¿A qué criminal nazi capturó el Mossad en Argentina en 1960?",
+   "o": [
+    "Adolf Eichmann",
+    "Josef Mengele",
+    "Hermann Göring",
+    "Rudolf Hess"
+   ],
+   "a": 0,
+   "exp": "Vivía en Buenos Aires con el nombre de Ricardo Klement; fue juzgado y ejecutado en Israel."
+  },
+  {
+   "id": "q620",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-inteligencia-egipto",
+   "q": "¿Quién fundó el servicio de inteligencia de Egipto en 1954?",
+   "o": [
+    "Gamal Abdel Nasser",
+    "Hosni Mubarak",
+    "El rey Faruk",
+    "Anwar el Sadat"
+   ],
+   "a": 0,
+   "exp": "Lo puso al frente de Zakaria Mohieddin; hoy depende directamente del presidente."
+  },
+  {
+   "id": "q621",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-mss-china",
+   "q": "¿En qué año se creó el Ministerio de Seguridad del Estado de China?",
+   "o": [
+    "En 1983",
+    "En 1949",
+    "En 2010",
+    "En 1911"
+   ],
+   "a": 0,
+   "exp": "Es el principal servicio civil de inteligencia de China; hoy tiene incluso un canal público en WeChat."
+  },
+  {
+   "id": "q622",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-raw-india",
+   "q": "¿Cómo se llama el servicio de inteligencia exterior de la India?",
+   "o": [
+    "RAW (Ala de Investigación y Análisis)",
+    "ISI",
+    "Mossad",
+    "SVR"
+   ],
+   "a": 0,
+   "exp": "Se creó en 1968 y tuvo un papel clave en la guerra de 1971, que llevó a la independencia de Bangladés."
+  },
+  {
+   "id": "q623",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-isi-pakistan",
+   "q": "¿Con qué agencia colaboró el ISI paquistaní para apoyar a los muyahidines afganos en los años ochenta?",
+   "o": [
+    "Con la CIA",
+    "Con el KGB",
+    "Con el Mossad",
+    "Con Interpol"
+   ],
+   "a": 0,
+   "exp": "Fue la Operación Ciclón, contra las tropas soviéticas en Afganistán."
+  },
+  {
+   "id": "q624",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-nis-corea",
+   "q": "¿Qué hizo en 1979 el director de la agencia de inteligencia surcoreana, Kim Jae-gyu?",
+   "o": [
+    "Asesinó al presidente Park Chung-hee",
+    "Desertó a Corea del Norte",
+    "Fundó la agencia",
+    "Ganó las elecciones"
+   ],
+   "a": 0,
+   "exp": "Tras el magnicidio, la agencia fue purgada y luego rebautizada; hoy se llama NIS."
+  },
+  {
+   "id": "q625",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-asis-australia",
+   "q": "¿Dónde ocurrió el fallido ejercicio de espías australianos de 1983?",
+   "o": [
+    "En un hotel de Melbourne",
+    "En la embajada rusa",
+    "En la Ópera de Sídney",
+    "En un barco"
+   ],
+   "a": 0,
+   "exp": "Agentes armados irrumpieron en el hotel Sheraton; el director del servicio dimitió."
+  },
+  {
+   "id": "q626",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-inteligencia-sudafrica",
+   "q": "¿Cuándo se creó la actual Agencia de Seguridad del Estado de Sudáfrica?",
+   "o": [
+    "En 2009",
+    "En 1948",
+    "En 1994",
+    "En 2020"
+   ],
+   "a": 0,
+   "exp": "Nació de la fusión de cinco organismos; su lejano antecesor del apartheid fue la BOSS."
+  },
+  {
+   "id": "q627",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-interpol",
+   "q": "¿Qué pide una «notificación roja» de Interpol?",
+   "o": [
+    "Localizar y detener provisionalmente a una persona buscada",
+    "Encontrar a una persona desaparecida",
+    "Identificar un cadáver",
+    "Alertar de una tormenta"
+   ],
+   "a": 0,
+   "exp": "La amarilla es para personas desaparecidas y la negra para identificar cadáveres."
+  },
+  {
+   "id": "q628",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-interpol-arresta",
+   "q": "¿Quién detiene a una persona buscada con una notificación roja de Interpol?",
+   "o": [
+    "La policía del país donde se encuentra",
+    "Agentes de Interpol",
+    "La ONU",
+    "El ejército de Francia"
+   ],
+   "a": 0,
+   "exp": "Interpol no tiene agentes con poder de arresto; solo coordina a las policías nacionales."
+  },
+  {
+   "id": "q629",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-cinco-ojos",
+   "q": "¿Qué países forman la alianza de inteligencia de los «Cinco Ojos»?",
+   "o": [
+    "EE. UU., Reino Unido, Canadá, Australia y Nueva Zelanda",
+    "EE. UU., Rusia, China, Francia y Reino Unido",
+    "Alemania, Francia, Italia, España y Portugal",
+    "Brasil, México, Argentina, Chile y Colombia"
+   ],
+   "a": 0,
+   "exp": "Nació del Acuerdo UKUSA de 1946 para compartir inteligencia de señales."
+  },
+  {
+   "id": "q630",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-snowden",
+   "q": "¿Qué agencia estadounidense se vio afectada por las filtraciones de Edward Snowden en 2013?",
+   "o": [
+    "La NSA",
+    "La NASA",
+    "La DEA",
+    "El Servicio Secreto"
+   ],
+   "a": 0,
+   "exp": "Reveló programas de vigilancia como PRISM; obtuvo asilo en Rusia."
+  },
+  {
+   "id": "q631",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-mata-hari",
+   "q": "¿Qué piensan muchos historiadores sobre Mata Hari?",
+   "o": [
+    "Que fue un chivo expiatorio sin pruebas sólidas en su contra",
+    "Que fue la mejor espía de la historia",
+    "Que trabajó para la CIA",
+    "Que nunca existió"
+   ],
+   "a": 0,
+   "exp": "Francia la fusiló en 1917; sus documentos se desclasificaron en 2017."
+  },
+  {
+   "id": "q632",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-james-bond-real",
+   "q": "¿Qué espía real se considera una de las principales inspiraciones de James Bond?",
+   "o": [
+    "Duško Popov",
+    "Kim Philby",
+    "Mata Hari",
+    "Edward Snowden"
+   ],
+   "a": 0,
+   "exp": "Era un agente doble serbio; coincidió con Ian Fleming en el casino de Estoril en 1941."
   }
  ],
  "series": [
@@ -42028,6 +44304,53 @@ window.SQ_CONTENT = {
     "c-guerra-doce-dias",
     "c-india-pakistan-2025",
     "c-yemen-guerra"
+   ]
+  },
+  {
+   "id": "agencias-del-mundo",
+   "title": "Agencias del mundo",
+   "desc": "CIA, MI6, KGB, Mossad, Interpol, SWAT y servicios de inteligencia de todos los continentes.",
+   "intro": "Un recorrido por los servicios secretos, la cooperación policial internacional y las unidades especiales: qué hace cada uno, en qué se diferencian y algunas de sus historias reales mejor documentadas.",
+   "ids": [
+    "a-inteligencia-policia-interpol",
+    "a-cia",
+    "a-mi6",
+    "a-kgb",
+    "c-fbi",
+    "c-nsa",
+    "c-swat-origen",
+    "c-argo-canada",
+    "c-abin-brasil",
+    "c-cni-mexico",
+    "c-das-colombia",
+    "c-dni-dominicana",
+    "c-mi5",
+    "c-gchq-bletchley",
+    "c-dgse-rainbow",
+    "c-bnd-gehlen",
+    "c-gru-skripal",
+    "c-cinco-cambridge",
+    "c-operacion-mincemeat",
+    "c-garbo-pujol",
+    "c-gsg9-mogadiscio",
+    "c-sas-embajada-irani",
+    "c-gign-marsella",
+    "c-europol",
+    "c-mossad-eichmann",
+    "c-inteligencia-egipto",
+    "c-mss-china",
+    "c-raw-india",
+    "c-isi-pakistan",
+    "c-nis-corea",
+    "c-asis-australia",
+    "c-inteligencia-sudafrica",
+    "c-interpol",
+    "m-interpol-arresta",
+    "c-cinco-ojos",
+    "c-snowden",
+    "m-mata-hari",
+    "m-james-bond-real",
+    "c-turing-enigma"
    ]
   }
  ]

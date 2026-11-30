@@ -1,0 +1,102 @@
+@a-inteligencia-policia-interpol
+cat: espionaje
+type: articulo
+sub: Cómo funciona
+level: 1
+claim: hecho
+title: CIA, Interpol, SWAT: no son lo mismo. Guía para no confundirlos
+desc: Las agencias de inteligencia recogen información secreta; la policía investiga y detiene; Interpol coordina, y los SWAT son unidades tácticas de policía.
+intro: En las películas, un agente de la CIA persigue criminales, Interpol hace detenciones y los SWAT investigan conspiraciones. En la vida real, cada organismo hace un trabajo muy distinto. Entender esas diferencias ayuda a leer mejor las noticias, y las películas.
+h: Agencias de inteligencia
+p: Una agencia de inteligencia recoge y analiza información, muchas veces secreta, para que el Gobierno tome decisiones de seguridad. Algunas trabajan hacia el exterior, como la CIA estadounidense o el MI6 británico, y otras dentro del propio país, como el MI5 británico. Muchas no tienen poder para detener a nadie: la CIA, por ejemplo, no tiene funciones policiales, y el MI5 nunca ha tenido poder de arresto.
+h: Las formas de obtener información
+p: Los especialistas distinguen varias fuentes. La inteligencia humana, o HUMINT, procede de personas: agentes, informantes o desertores. La inteligencia de señales, o SIGINT, procede de interceptar comunicaciones, y en ella se especializan agencias como la NSA estadounidense o el GCHQ británico. A ellas se suman la información de imágenes por satélite y la de fuentes abiertas, como prensa, internet y documentos públicos.
+h: La policía
+p: La policía investiga delitos, reúne pruebas para los tribunales y detiene a los sospechosos. Algunos organismos combinan las dos cosas: el FBI estadounidense es a la vez el principal cuerpo policial federal del país y su servicio de inteligencia y seguridad interior.
+h: Interpol y Europol
+p: Interpol no es una policía mundial ni tiene agentes con poder de arresto. Es una organización de 196 países que facilita la cooperación entre policías nacionales mediante bases de datos, comunicaciones y avisos internacionales. Europol hace un papel parecido en la Unión Europea, y tampoco puede detener a nadie.
+h: Los SWAT y las unidades especiales
+p: SWAT significa «armas y tácticas especiales» en inglés. Son unidades de la policía, nacidas en Estados Unidos en los años sesenta, preparadas para situaciones de alto riesgo, como rehenes o personas atrincheradas. Otros países tienen unidades parecidas, como el GSG 9 alemán o el GIGN francés, y también existen unidades militares de fuerzas especiales, como el SAS británico.
+f: La CIA depende desde 2004 del Director de Inteligencia Nacional de Estados Unidos.
+f: Interpol tiene su sede en Lyon, Francia, y Europol en La Haya, Países Bajos.
+conclusion: Informar, investigar, coordinar y actuar son tareas distintas, y cada organismo tiene unas competencias y unos límites legales propios.
+src: https://en.wikipedia.org/wiki/Central_Intelligence_Agency | Wikipedia en inglés | Central Intelligence Agency
+src: https://en.wikipedia.org/wiki/Interpol | Wikipedia en inglés | Interpol
+src: https://en.wikipedia.org/wiki/SWAT | Wikipedia en inglés | SWAT
+src: https://en.wikipedia.org/wiki/MI5 | Wikipedia en inglés | MI5
+q: ¿Qué tipo de organismo es Interpol? | Una organización que facilita la cooperación entre policías de 196 países ; Una policía mundial que detiene criminales ; Una agencia de espionaje ; Un ejército internacional | 0 | No tiene agentes con poder de arresto; las detenciones las hacen las policías nacionales.
+q: ¿Qué significa «SIGINT» en el mundo de la inteligencia? | Información obtenida interceptando comunicaciones ; Información obtenida de espías humanos ; Un tipo de arma ; Una agencia rusa | 0 | La inteligencia de señales es la especialidad de agencias como la NSA o el GCHQ.
+
+@a-cia
+cat: espionaje
+type: articulo
+sub: América
+level: 1
+claim: hecho
+title: La CIA: la agencia de espionaje más famosa del mundo
+desc: Creada en 1947, recoge información en el extranjero y realiza operaciones encubiertas. Su historia incluye éxitos, fracasos y escándalos.
+intro: Pocas siglas son tan conocidas como CIA, la Agencia Central de Inteligencia de Estados Unidos. Nacida al comienzo de la Guerra Fría, se convirtió en un símbolo del espionaje, para bien y para mal.
+h: Su origen
+p: Durante la Segunda Guerra Mundial, Estados Unidos tuvo un servicio de inteligencia llamado Oficina de Servicios Estratégicos, el OSS, que el presidente Harry Truman disolvió en septiembre de 1945. Poco después quedó claro que el país necesitaba una agencia permanente. La Ley de Seguridad Nacional, que Truman firmó en julio de 1947, creó la CIA, que empezó a funcionar oficialmente en septiembre de ese año.
+h: A qué se dedica
+p: La CIA recoge y analiza inteligencia sobre el extranjero y realiza operaciones encubiertas. Coordina la inteligencia humana, la obtenida a través de personas, en toda la comunidad de inteligencia estadounidense. No tiene funciones policiales y su recogida de información dentro de Estados Unidos es limitada. Desde 2004 depende del Director de Inteligencia Nacional. Su sede, el Centro George Bush para la Inteligencia, está en Langley, Virginia. Se estima que tiene unos 21.500 empleados.
+h: Operaciones polémicas
+p: En 1953, la CIA participó en la Operación Ajax, que derrocó al primer ministro iraní Mohammad Mosaddeq, y en 1954, en la operación que derrocó al presidente de Guatemala Jacobo Árbenz. En 1961 patrocinó la invasión de bahía de Cochinos, en Cuba, que fracasó en tres días. En 1975, una comisión del Senado, el Comité Church, reveló actividades ilegales de la agencia, como el programa MKUltra de experimentos con drogas en personas.
+h: Bajo control
+p: Desde aquellas revelaciones, el Congreso estadounidense creó comités para supervisar a las agencias de inteligencia. Aun así, la CIA sigue siendo objeto de debate sobre los límites del secreto en una democracia.
+f: Su presupuesto anual se estimaba en unos 15.000 millones de dólares en 2013, según documentos filtrados.
+f: La CIA no tiene poder para detener a nadie dentro de Estados Unidos.
+conclusion: La CIA ha sido decisiva en muchos momentos de la historia reciente, y su historia muestra tanto el valor de la inteligencia como los riesgos de las operaciones secretas sin control.
+src: https://en.wikipedia.org/wiki/Central_Intelligence_Agency | Wikipedia en inglés | Central Intelligence Agency
+q: ¿En qué año se creó la CIA? | En 1947 ; En 1776 ; En 1989 ; En 2001 | 0 | Truman firmó la Ley de Seguridad Nacional en 1947; su antecesora fue la OSS de la Segunda Guerra Mundial.
+q: ¿Qué reveló el Comité Church en 1975? | Actividades ilegales de la CIA, como el programa MKUltra ; La existencia del FBI ; La ubicación de Área 51 ; El plan del Día D | 0 | Fue una comisión del Senado estadounidense que llevó a crear controles parlamentarios sobre la inteligencia.
+
+@a-mi6
+cat: espionaje
+type: articulo
+sub: Europa
+level: 1
+claim: hecho
+title: El MI6: el servicio secreto que inspiró a James Bond
+desc: Nació en 1909. Su jefe firma con una «C» en tinta verde, y el Gobierno británico no reconoció oficialmente su existencia hasta 1994.
+intro: El Servicio Secreto de Inteligencia británico, conocido como MI6, es una de las agencias de espionaje más antiguas del mundo y la más famosa gracias a la ficción. Su historia real tiene casi tanto misterio como las novelas.
+h: Los orígenes
+p: El MI6 surgió de la Oficina del Servicio Secreto, creada en 1909 por el Almirantazgo y el Ministerio de Guerra británicos. Su primer director fue Mansfield Smith-Cumming, que firmaba los documentos con una «C» en tinta verde. Desde entonces, todos los jefes del servicio usan ese nombre en clave, «C», para preservar su anonimato.
+h: Un servicio que no existía
+p: Durante décadas, el Gobierno británico no reconoció oficialmente su existencia. Eso cambió en 1994, cuando la Ley de Servicios de Inteligencia le dio por primera vez una base legal. En esos mismos años se trasladó a su famosa sede de Vauxhall Cross, a orillas del Támesis, en Londres, que aparece en varias películas de James Bond.
+h: Qué hace y qué no
+p: El MI6 se dedica solo a la inteligencia exterior: la ley limita sus operaciones a personas fuera de las islas británicas. Dentro del país, la seguridad corresponde al MI5, y la interceptación de comunicaciones y la ciberinteligencia, al GCHQ. Las tres agencias colaboran a menudo.
+h: Su mayor traición
+p: El golpe más duro para el MI6 llegó desde dentro: los llamados Cinco de Cambridge, un grupo de espías al servicio de la Unión Soviética, incluían a dos de sus agentes, Kim Philby y Donald Maclean, además de John Cairncross.
+h: Una mujer al frente
+p: En octubre de 2025, Blaise Metreweli se convirtió en la primera mujer en dirigir el MI6, más de un siglo después de su fundación. En las películas de Bond, el jefe se llama «M», no «C».
+f: El agente doble Duško Popov, que trabajó para los británicos en la Segunda Guerra Mundial, se considera una de las inspiraciones de James Bond.
+f: Ian Fleming, el creador de Bond, no trabajó para el MI6, sino para la inteligencia naval británica.
+conclusion: El MI6 pasó de ser un servicio cuya existencia ni se admitía a tener una sede reconocible en todo el mundo, aunque su trabajo sigue siendo, por definición, secreto.
+src: https://en.wikipedia.org/wiki/Secret_Intelligence_Service | Wikipedia en inglés | Secret Intelligence Service
+q: ¿Con qué letra firma el jefe del MI6? | «C» ; «M» ; «Q» ; «X» | 0 | Viene del primer director, Mansfield Smith-Cumming; en las películas de Bond, el jefe se llama «M».
+q: ¿Cuándo reconoció oficialmente el Reino Unido la existencia del MI6? | En 1994 ; En 1909 ; En 1945 ; Nunca | 0 | La Ley de Servicios de Inteligencia de 1994 le dio por primera vez base legal.
+
+@a-kgb
+cat: espionaje
+type: articulo
+sub: Europa
+level: 2
+claim: hecho
+title: El KGB: el servicio que vigilaba la Unión Soviética y espiaba al mundo
+desc: Existió de 1954 a 1991 y combinó espionaje exterior, contraespionaje y policía política. Sus herederos son el FSB y el SVR rusos.
+intro: Durante la Guerra Fría, el KGB fue el gran rival de la CIA. Pero, a diferencia de la agencia estadounidense, no solo espiaba fuera del país: también era la policía secreta que vigilaba a los propios ciudadanos soviéticos.
+h: Antecesores
+p: El KGB, siglas en ruso de Comité para la Seguridad del Estado, se creó el 13 de marzo de 1954, un año después de la muerte de Stalin. Pero tenía una larga lista de antecesores, empezando por la Checa, la policía política fundada tras la revolución de 1917, y siguiendo por otros organismos como el NKVD, responsable de la represión en la época de Stalin.
+h: Un poder enorme
+p: Sus funciones incluían la inteligencia exterior, el contraespionaje, la policía secreta y la seguridad interior, la vigilancia de las fronteras, la protección de los dirigentes soviéticos, la seguridad de las comunicaciones del Gobierno y la persecución de disidentes y movimientos separatistas. Su cuartel general estaba en el edificio de la Lubianka, en Moscú, un nombre que se convirtió en sinónimo de miedo.
+h: Espías en Occidente
+p: El KGB y sus antecesores lograron infiltrar los servicios de inteligencia occidentales. El caso más famoso es el de los Cinco de Cambridge, un grupo de británicos reclutados en los años treinta que llegaron a ocupar puestos clave en el MI6 y el MI5 y pasaron enormes cantidades de información a Moscú.
+h: El final
+p: El KGB se disolvió el 3 de diciembre de 1991, días antes de la desaparición de la propia Unión Soviética. Sus funciones se repartieron entre nuevos organismos rusos: el SVR, el Servicio de Inteligencia Exterior, y el FSB, el Servicio Federal de Seguridad, encargado de la seguridad interior. Rusia mantiene además su inteligencia militar, conocida como GRU.
+f: El presidente ruso Vladímir Putin fue oficial del KGB antes de entrar en la política.
+f: Solo la guardia uniformada que protegía a los dirigentes soviéticos sumaba unos 40.000 efectivos.
+conclusion: El KGB fue una de las organizaciones de seguridad más poderosas del siglo XX, y su legado sigue presente en los servicios de inteligencia rusos actuales.
+src: https://en.wikipedia.org/wiki/KGB | Wikipedia en inglés | KGB
+src: https://en.wikipedia.org/wiki/Cambridge_Five | Wikipedia en inglés | Cambridge Five
+q: ¿Qué organismos rusos heredaron las funciones del KGB? | El FSB y el SVR ; La NSA y el FBI ; El Mossad ; La Interpol | 0 | El SVR se ocupa de la inteligencia exterior y el FSB de la seguridad interior.

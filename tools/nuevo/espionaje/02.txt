@@ -1,0 +1,112 @@
+@c-fbi
+cat: espionaje
+type: curiosidad
+sub: América
+level: 1
+claim: hecho
+title: El FBI es a la vez policía federal y servicio de inteligencia
+desc: Nació en 1908 y J. Edgar Hoover lo dirigió durante 48 años. Hoy tiene unos 38.000 empleados.
+b: El FBI, la Oficina Federal de Investigación de Estados Unidos, se creó el 26 de julio de 1908 con el nombre de Oficina de Investigación, y adoptó su nombre actual en 1935. Tiene un papel doble poco común: es el principal cuerpo policial federal del país y, al mismo tiempo, su servicio de inteligencia y seguridad interior. Forma parte del Departamento de Justicia y de la comunidad de inteligencia estadounidense, y responde tanto al fiscal general como al Director de Inteligencia Nacional.
+b: Su figura más conocida es J. Edgar Hoover, que lo dirigió de 1924 a 1972: 48 años seguidos, primero al frente de la oficina original y después del FBI. Su larga gestión se volvió muy polémica, sobre todo en sus últimos años. Después de su muerte, el Congreso limitó a diez años el mandato de los directores del FBI.
+d: Uno de los episodios más oscuros de su historia es COINTELPRO, un programa de contrainteligencia con el que el FBI vigiló y saboteó a organizaciones políticas disidentes, entre ellas la Conferencia de Liderazgo Cristiano del Sur, el grupo de derechos civiles de Martin Luther King. Hoy el FBI tiene su sede en el edificio J. Edgar Hoover de Washington, cuenta con unos 38.000 empleados y es conocido en todo el mundo por su lista de los «diez fugitivos más buscados». A diferencia de la CIA, que trabaja en el extranjero y no tiene funciones policiales, el FBI investiga delitos federales y puede detener a sospechosos.
+src: https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation | Wikipedia en inglés | Federal Bureau of Investigation
+q: ¿Cuántos años dirigió J. Edgar Hoover el FBI y su antecesora? | 48 años ; 4 años ; 10 años ; 100 años | 0 | Fue de 1924 a 1972; su gestión fue muy polémica.
+
+@c-nsa
+cat: espionaje
+type: curiosidad
+sub: América
+level: 2
+claim: hecho
+title: La NSA era tan secreta que la llamaban «No Such Agency»: «no existe tal agencia»
+desc: Creada en 1952, intercepta comunicaciones y protege las del Gobierno de Estados Unidos. Se la considera el mayor empleador de matemáticos del mundo.
+b: La Agencia de Seguridad Nacional de Estados Unidos, la NSA, se creó el 4 de noviembre de 1952. Su existencia ni siquiera se hizo pública cuando se fundó, y en el mundo de la inteligencia se bromeaba con que sus siglas significaban «No Such Agency», es decir, «no existe tal agencia». Su sede está en Fort Meade, en el estado de Maryland.
+b: Su misión es la inteligencia de señales: interceptar y analizar comunicaciones y señales electrónicas extranjeras. También protege las comunicaciones y los sistemas informáticos del Gobierno estadounidense. Como gran parte de ese trabajo consiste en descifrar códigos, se la ha descrito como el mayor empleador individual de matemáticos del mundo.
+d: Su director tiene otro cargo a la vez: comandante del Mando Cibernético de Estados Unidos. La NSA trabaja estrechamente con sus equivalentes del Reino Unido, Canadá, Australia y Nueva Zelanda en la alianza conocida como «Cinco Ojos». Durante décadas operó lejos de la atención pública, hasta que en 2013 el excontratista Edward Snowden filtró miles de documentos que revelaron muchos de sus programas secretos de vigilancia, entre ellos la recogida masiva de registros telefónicos de millones de estadounidenses. Las revelaciones provocaron un intenso debate mundial sobre el equilibrio entre seguridad y privacidad, y en 2020 un tribunal federal estadounidense concluyó que uno de esos programas había sido ilegal.
+src: https://en.wikipedia.org/wiki/National_Security_Agency | Wikipedia en inglés | National Security Agency
+src: https://en.wikipedia.org/wiki/Edward_Snowden | Wikipedia en inglés | Edward Snowden
+q: ¿En qué se especializa la NSA estadounidense? | En interceptar y analizar comunicaciones ; En proteger al presidente ; En perseguir el narcotráfico ; En misiones espaciales | 0 | Es la inteligencia de señales; se bromeaba con que sus siglas significaban «No Such Agency».
+
+@c-swat-origen
+cat: espionaje
+type: curiosidad
+sub: Unidades especiales
+level: 1
+claim: hecho
+title: Los SWAT nacieron en Los Ángeles en los años sesenta
+desc: Son unidades de policía para situaciones de alto riesgo, no agencias de espionaje. El primer equipo de la policía de Los Ángeles se creó en 1967.
+b: SWAT son las siglas en inglés de «Special Weapons and Tactics», armas y tácticas especiales. El inspector de la policía de Los Ángeles Daryl Gates imaginó primero un nombre más agresivo, «Special Weapons Attack Team», equipo de ataque con armas especiales, pero su superior, el subjefe Edward M. Davis, aprobó el nombre actual. La policía de Filadelfia ya había creado en 1964 una unidad de 100 hombres para responder a atracos a bancos en curso.
+b: El equipo de Los Ángeles se formó en 1967. Sus orígenes se relacionan con los disturbios de Watts de 1965 y con el miedo a tiradores atrincherados, como el que disparó desde una torre de la Universidad de Texas en 1966.
+d: Su primera gran intervención fue el 9 de diciembre de 1969, cuando un intento de ejecutar órdenes de arresto en la sede de los Panteras Negras en Los Ángeles terminó en un enfrentamiento de cuatro horas con más de 5.000 disparos. Los seis detenidos fueron absueltos de los cargos más graves, porque el tribunal consideró que habían actuado en defensa propia. Hoy, miles de cuerpos de policía tienen unidades de este tipo, y la palabra SWAT se usa en muchos países, incluso en China, para referirse a las unidades tácticas policiales. Su expansión también ha generado críticas: algunos especialistas hablan de la militarización de la policía y del peligro de las redadas sin aviso, mientras otros lo ven como una profesionalización necesaria.
+src: https://en.wikipedia.org/wiki/SWAT | Wikipedia en inglés | SWAT
+q: ¿Qué significan las siglas SWAT? | Armas y tácticas especiales ; Servicio Mundial de Agentes Técnicos ; Seguridad, Vigilancia y Ataque Total ; Sistema de Alerta de Terrorismo | 0 | Son unidades de policía nacidas en Estados Unidos en los años sesenta, no agencias de espionaje.
+
+@c-argo-canada
+cat: espionaje
+type: curiosidad
+sub: Operaciones famosas
+level: 1
+claim: hecho
+title: La CIA sacó a seis diplomáticos de Irán fingiendo rodar una película de ciencia ficción
+desc: En 1980, seis estadounidenses escondidos por diplomáticos canadienses salieron de Teherán como si fueran un equipo de cine. La historia inspiró la película «Argo».
+b: El 4 de noviembre de 1979, estudiantes iraníes tomaron la embajada de Estados Unidos en Teherán y retuvieron como rehenes a decenas de personas. Seis diplomáticos estadounidenses lograron escapar y se escondieron durante 79 días en las casas del embajador canadiense, Ken Taylor, y del funcionario canadiense John Sheardown.
+b: Para sacarlos del país, los agentes de la CIA Tony Mendez y Ed Johnson idearon una tapadera insólita: se harían pasar por un equipo de cine que buscaba localizaciones para una película de ciencia ficción ficticia llamada «Argo». Llegaron a crear una productora falsa, «Studio Six Productions». El Gobierno de Canadá entregó a los diplomáticos pasaportes canadienses mediante una orden secreta. El 27 de enero de 1980, los seis salieron de Teherán en un vuelo hacia Zúrich.
+d: Durante años, el mundo conoció la operación como «la maniobra canadiense», porque ambos gobiernos ocultaron el papel de la CIA para proteger a los rehenes que seguían en la embajada. La participación de la agencia no se desclasificó del todo hasta 1997. En 2012, la película «Argo», dirigida por Ben Affleck, contó la historia y ganó el Óscar a la mejor película, pero recibió críticas por exagerar el papel de la CIA y reducir el de los canadienses: omitió a los Sheardown y afirmó, erróneamente, que las embajadas británica y neozelandesa habían rechazado a los diplomáticos. El expresidente Jimmy Carter reconoció que el filme centraba la historia en la CIA.
+src: https://en.wikipedia.org/wiki/Canadian_Caper | Wikipedia en inglés | Canadian Caper
+q: ¿Qué tapadera usó la CIA para sacar a seis diplomáticos de Irán en 1980? | Un falso equipo de cine ; Un circo ambulante ; Una orquesta ; Un equipo de fútbol | 0 | Fingieron buscar localizaciones para una película de ciencia ficción llamada «Argo».
+
+@c-abin-brasil
+cat: espionaje
+type: curiosidad
+sub: América
+level: 2
+claim: hecho
+title: Brasil creó su agencia de inteligencia en 1999, tras disolver la de la dictadura
+desc: La ABIN sustituyó al servicio de información del régimen militar. En 2024 se investigó una «ABIN paralela» que habría espiado a jueces y políticos.
+b: Durante la dictadura militar brasileña, el país tuvo un poderoso Servicio Nacional de Información, el SNI, usado para vigilar a los opositores. En 1990, el presidente Fernando Collor de Mello lo disolvió. Casi una década después, el 7 de diciembre de 1999, una ley firmada por el presidente Fernando Henrique Cardoso creó la Agencia Brasileña de Inteligencia, la ABIN, que hoy es el principal servicio civil de inteligencia del país y encabeza el Sistema Brasileño de Inteligencia.
+b: La ABIN forma parte de la Presidencia de la República: su director responde al Gabinete de Seguridad Institucional, y el Congreso la supervisa a través de una comisión mixta. Según algunas fuentes, parte del personal del antiguo SNI siguió trabajando en el nuevo organismo.
+d: Su historia reciente está marcada por escándalos. En 2023, dos funcionarios fueron detenidos por presuntamente rastrear teléfonos sin autorización judicial. En 2024, una investigación concluyó que la agencia había vigilado a críticos del entonces presidente Jair Bolsonaro, entre ellos tres jueces del Supremo Tribunal Federal y el presidente de la Cámara de Diputados, en un presunto esquema conocido como la «ABIN paralela». En 2025, el Gobierno admitió que durante el mandato de Bolsonaro se espió a funcionarios paraguayos en el marco de las negociaciones sobre la represa de Itaipú, y en junio de ese año la Policía Federal acusó a 36 personas, entre ellas el director de la agencia. El caso muestra uno de los grandes desafíos de cualquier servicio de inteligencia en democracia: evitar que se use contra rivales políticos.
+src: https://en.wikipedia.org/wiki/Brazilian_Intelligence_Agency | Wikipedia en inglés | Brazilian Intelligence Agency
+q: ¿Cómo se llama la principal agencia de inteligencia civil de Brasil? | ABIN ; CNI ; DAS ; SVR | 0 | Se creó en 1999, después de que en 1990 se disolviera el servicio de información de la dictadura.
+
+@c-cni-mexico
+cat: espionaje
+type: curiosidad
+sub: América
+level: 2
+claim: hecho
+title: México sustituyó su agencia de inteligencia en 2018 tras escándalos de espionaje político
+desc: El CISEN fue reemplazado por el Centro Nacional de Inteligencia. Antes, el Gobierno había comprado el programa espía Pegasus.
+b: El Centro de Investigación y Seguridad Nacional, el CISEN, fue durante casi tres décadas la principal agencia de inteligencia de México. Se creó el 13 de febrero de 1989 dentro de la Secretaría de Gobernación, como sucesor de organismos anteriores, entre ellos la Dirección Federal de Seguridad. A finales de 2018, al comienzo de su mandato, el presidente Andrés Manuel López Obrador lo disolvió, después de criticar su opacidad y sus escuchas y vigilancia de adversarios políticos y disidentes.
+b: Su sustituto es el Centro Nacional de Inteligencia, el CNI. Aunque cambió de nombre y pasó a depender de la Secretaría de Seguridad y Protección Ciudadana, muchos especialistas lo consideran sobre todo una renovación de marca: mantuvo las funciones, la estructura interna y la mayor parte del personal del CISEN.
+d: Uno de los mayores escándalos de la inteligencia mexicana tiene que ver con Pegasus, un programa espía israelí capaz de infectar teléfonos móviles. Durante el Gobierno de Enrique Peña Nieto, el CISEN lo adquirió, y según las investigaciones se usó contra periodistas, activistas de derechos humanos y opositores políticos, entre ellos personas cercanas a López Obrador antes de las elecciones de 2018. El entonces secretario de Gobernación negó la compra, pero en mayo de 2020 la Secretaría de Seguridad la confirmó. En 2021, López Obrador anunció que todos los archivos del CISEN se desclasificarían y quedarían disponibles en el Archivo General de la Nación.
+src: https://en.wikipedia.org/wiki/National_Intelligence_Centre_(Mexico) | Wikipedia en inglés | National Intelligence Centre (Mexico)
+q: ¿Qué programa espía compró la inteligencia mexicana durante el Gobierno de Peña Nieto? | Pegasus ; Enigma ; Echelon ; Prism | 0 | Según las investigaciones se usó contra periodistas, activistas y opositores; el Gobierno lo confirmó en 2020.
+
+@c-das-colombia
+cat: espionaje
+type: curiosidad
+sub: América
+level: 2
+claim: hecho
+title: Colombia disolvió su agencia de inteligencia en 2011 tras el «Watergate colombiano»
+desc: El DAS fue acusado de vigilar a opositores políticos y de tener vínculos con paramilitares. Lo sustituyó la Dirección Nacional de Inteligencia.
+b: El Departamento Administrativo de Seguridad, el DAS, se creó el 18 de julio de 1960 por un decreto del presidente Alberto Lleras Camargo. Durante medio siglo fue el principal organismo de inteligencia de Colombia y se encargaba también de funciones como el control migratorio.
+b: Su caída llegó por una cadena de escándalos. En 2007 fue detenido su exdirector Jorge Noguera por presuntos vínculos con grupos paramilitares; el Tribunal Supremo ordenó su liberación en 2008 por defectos de procedimiento, aunque los cargos podían volver a juzgarse. Ese mismo año, en octubre de 2008, dimitió la directora María del Pilar Hurtado tras las denuncias de que el DAS había vigilado al senador Gustavo Petro y a otros opositores de izquierda del presidente Álvaro Uribe. La prensa bautizó el caso como el «Watergate colombiano».
+d: A sus miembros se les acusó también de tratos con paramilitares, guerrilleros y narcotraficantes. El 31 de octubre de 2011, durante el Gobierno de Juan Manuel Santos, el DAS fue disuelto. Sus funciones migratorias y de protección pasaron a otros ministerios, y en su lugar se creó la Dirección Nacional de Inteligencia, la DNI, con el único propósito de recoger inteligencia. El caso del DAS se estudia a menudo como ejemplo de lo que ocurre cuando un servicio de inteligencia escapa al control democrático. Años más tarde, Gustavo Petro, uno de los políticos que había sido vigilado, llegó a la presidencia de Colombia, en 2022.
+src: https://en.wikipedia.org/wiki/Administrative_Department_of_Security | Wikipedia en inglés | Administrative Department of Security
+q: ¿Qué organismo sustituyó en Colombia al DAS, disuelto en 2011? | La Dirección Nacional de Inteligencia ; La Interpol ; El FBI colombiano ; El ejército | 0 | El DAS se disolvió tras escándalos de vigilancia a opositores y acusaciones de vínculos con paramilitares.
+
+@c-dni-dominicana
+cat: espionaje
+type: curiosidad
+sub: América
+level: 1
+claim: hecho
+title: El Departamento Nacional de Investigaciones dominicano nació tras la dictadura de Trujillo
+desc: El DNI se creó en 1964. Su antecedente fue el temido Servicio de Inteligencia Militar del régimen trujillista.
+b: Durante la dictadura de Rafael Leónidas Trujillo existió en la República Dominicana un servicio de inteligencia que se convirtió en símbolo de la represión: el Servicio de Inteligencia Militar, conocido como SIM, creado en la década de 1950. Su función real era perseguir y oprimir a los opositores al régimen.
+b: Tras el asesinato de Trujillo en 1961 y el fin de la dictadura, el país reorganizó su aparato de inteligencia. El 20 de marzo de 1964, el Gobierno del Triunvirato creó, mediante la Ley 196, el Departamento Nacional de Investigaciones, el DNI, que en sus inicios estaba adscrito a la Presidencia de la República. En 1978, la Ley 857 lo colocó bajo las Fuerzas Armadas.
+d: Según su marco legal, el DNI se encarga de investigar a personas, grupos o asociaciones que atenten contra la Constitución, las leyes o las instituciones del Estado, o que intenten establecer un gobierno totalitario. Con el tiempo ha participado también en operaciones contra el narcotráfico, el lavado de activos y el terrorismo. Como ocurre con la mayoría de los servicios de inteligencia del mundo, su funcionamiento se rodea de gran discreción. La historia del SIM y de la represión trujillista, cuyos crímenes se recuerdan cada año, por ejemplo con el aniversario del asesinato de las hermanas Mirabal el 25 de noviembre, explica por qué en la República Dominicana el control democrático de los servicios de inteligencia es un tema especialmente sensible.
+src: https://es.wikipedia.org/wiki/Departamento_Nacional_de_Investigaciones | Wikipedia en español | Departamento Nacional de Investigaciones
+q: ¿En qué año se creó el Departamento Nacional de Investigaciones (DNI) de República Dominicana? | En 1964 ; En 1844 ; En 2001 ; En 1930 | 0 | Lo creó la Ley 196 durante el Triunvirato; su antecedente fue el SIM de la dictadura de Trujillo.

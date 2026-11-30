@@ -1,0 +1,88 @@
+@c-interpol
+cat: espionaje
+type: curiosidad
+sub: Cooperación internacional
+level: 1
+claim: hecho
+title: Interpol tiene 196 países miembros y avisos de siete colores
+desc: Nació en Viena en 1923 y tiene su sede en Lyon. Su «notificación roja» es la más conocida: pide localizar y detener a una persona buscada.
+b: Interpol, la Organización Internacional de Policía Criminal, se fundó el 7 de septiembre de 1923 en Viena, en un congreso en el que delegados de 22 países acordaron crear una comisión internacional de policía criminal. Hoy tiene 196 países miembros, su sede está en Lyon, Francia, y cada país miembro tiene una Oficina Central Nacional que la conecta con su policía.
+b: Su herramienta más conocida son las notificaciones, avisos de colores que los países comparten entre sí. La roja pide localizar y detener provisionalmente a una persona buscada para su extradición; la amarilla, encontrar a una persona desaparecida; la azul, obtener información sobre alguien; la negra, identificar cadáveres; la verde, advertir sobre delincuentes; la naranja, alertar de un peligro inminente, y la morada, informar sobre métodos delictivos. Existe además una notificación especial a petición del Consejo de Seguridad de la ONU.
+d: Interpol gestiona también enormes bases de datos con huellas dactilares, fotografías, perfiles de ADN y documentos de viaje; solo la de pasaportes y documentos robados o perdidos tiene más de 12 millones de registros. Los países se conectan a través de una red de comunicaciones cifrada llamada I-24/7. Su Constitución, en su artículo 3, le prohíbe intervenir en asuntos de carácter político, militar, religioso o racial. Aun así, organizaciones de derechos humanos han denunciado que algunos gobiernos abusan de las notificaciones rojas para perseguir a opositores, periodistas y activistas. Su secretario general es el brasileño Valdecy Urquiza, y en noviembre de 2025 fue elegido presidente Lucas Philippe.
+src: https://en.wikipedia.org/wiki/Interpol | Wikipedia en inglés | Interpol
+q: ¿Qué pide una «notificación roja» de Interpol? | Localizar y detener provisionalmente a una persona buscada ; Encontrar a una persona desaparecida ; Identificar un cadáver ; Alertar de una tormenta | 0 | La amarilla es para personas desaparecidas y la negra para identificar cadáveres.
+
+@m-interpol-arresta
+cat: espionaje
+type: mito
+verdict: falso
+sub: Cooperación internacional
+level: 1
+claim: hecho
+title: «Los agentes de Interpol persiguen y arrestan a criminales por todo el mundo»
+desc: Falso. Interpol no tiene agentes con poder de arresto. Las detenciones las hacen siempre las policías de cada país.
+b: En el cine y la televisión aparecen a menudo «agentes de Interpol» que persiguen criminales de un país a otro, con placa y pistola. En la realidad, esos agentes no existen. Interpol no es un cuerpo de policía: es una organización internacional que facilita la cooperación entre las policías de sus 196 países miembros. No tiene agentes con poderes de arresto ni realiza investigaciones por su cuenta en el territorio de los países.
+b: Su trabajo consiste en conectar a las policías nacionales: gestiona bases de datos con huellas, ADN, fotografías y documentos robados; mantiene una red de comunicaciones cifrada, y difunde avisos internacionales, como la famosa notificación roja, que pide localizar y detener provisionalmente a una persona buscada.
+d: Pero incluso con una notificación roja, quien detiene es la policía del país donde se encuentra la persona, y siempre según sus propias leyes. Una notificación roja tampoco es una orden internacional de arresto: cada país decide si actúa o no, y la extradición depende de los tribunales y los gobiernos. Lo mismo ocurre con Europol, la agencia policial de la Unión Europea, que tampoco puede detener a nadie. Además, la Constitución de Interpol le prohíbe intervenir en asuntos de carácter político, militar, religioso o racial, aunque organizaciones de derechos humanos han denunciado que algunos gobiernos intentan usar las notificaciones rojas contra opositores. La próxima vez que veas a un «agente de Interpol» con pistola en una película, ya sabes: es ficción.
+src: https://en.wikipedia.org/wiki/Interpol | Wikipedia en inglés | Interpol
+src: https://en.wikipedia.org/wiki/Europol | Wikipedia en inglés | Europol
+q: ¿Quién detiene a una persona buscada con una notificación roja de Interpol? | La policía del país donde se encuentra ; Agentes de Interpol ; La ONU ; El ejército de Francia | 0 | Interpol no tiene agentes con poder de arresto; solo coordina a las policías nacionales.
+
+@c-cinco-ojos
+cat: espionaje
+type: curiosidad
+sub: Cooperación internacional
+level: 2
+claim: hecho
+title: Cinco países comparten casi todo lo que espían: la alianza de los «Cinco Ojos»
+desc: Estados Unidos, el Reino Unido, Canadá, Australia y Nueva Zelanda forman la alianza de inteligencia más estrecha del mundo, nacida en la Segunda Guerra Mundial.
+b: Los «Cinco Ojos» son una alianza de inteligencia formada por Australia, Canadá, Estados Unidos, Nueva Zelanda y el Reino Unido. Se basa en el Acuerdo UKUSA para cooperar en inteligencia de señales, es decir, en la interceptación de comunicaciones. Su origen está en la Segunda Guerra Mundial: en febrero de 1941, descifradores británicos y estadounidenses empezaron a reunirse en Bletchley Park, y después se firmó un acuerdo en 1943.
+b: El Acuerdo UKUSA se formalizó el 5 de marzo de 1946 entre Estados Unidos y el Reino Unido. Canadá se unió en 1948, y Australia y Nueva Zelanda, en 1956. Los cinco países, todos de habla inglesa, comparten información de inteligencia de forma mucho más estrecha que con cualquier otro aliado.
+d: Durante la Guerra Fría desarrollaron un sistema mundial de interceptación de comunicaciones, conocido como ECHELON, pensado originalmente para vigilar a la Unión Soviética y el bloque del Este; el periodista Duncan Campbell lo describió públicamente por primera vez en 1988. En 2013, las filtraciones de Edward Snowden revelaron numerosos programas de vigilancia conjuntos de la alianza. Alrededor de los Cinco Ojos existen círculos más amplios: los «Nueve Ojos» añaden a Dinamarca, Francia, Países Bajos y Noruega, y los «Catorce Ojos» suman además a Bélgica, Alemania, Italia, España y Suecia. Estas redes muestran que, en el mundo de la inteligencia, ningún país trabaja del todo solo.
+src: https://en.wikipedia.org/wiki/Five_Eyes | Wikipedia en inglés | Five Eyes
+q: ¿Qué países forman la alianza de inteligencia de los «Cinco Ojos»? | EE. UU., Reino Unido, Canadá, Australia y Nueva Zelanda ; EE. UU., Rusia, China, Francia y Reino Unido ; Alemania, Francia, Italia, España y Portugal ; Brasil, México, Argentina, Chile y Colombia | 0 | Nació del Acuerdo UKUSA de 1946 para compartir inteligencia de señales.
+
+@c-snowden
+cat: espionaje
+type: curiosidad
+sub: Historias de espías
+level: 1
+claim: hecho
+title: Edward Snowden reveló en 2013 los programas secretos de vigilancia de la NSA
+desc: El excontratista entregó miles de documentos a periodistas. Estados Unidos lo acusó de espionaje, y Rusia le dio asilo y, en 2022, la ciudadanía.
+b: Edward Snowden había trabajado para la CIA y, durante varios años, en tareas relacionadas con la NSA para la empresa Dell. En 2013 llevaba unos dos meses como contratista de la consultora Booz Allen Hamilton cuando decidió entregar miles de documentos clasificados de la NSA a los periodistas Glenn Greenwald, Laura Poitras, Barton Gellman y Ewen MacAskill. El diario británico The Guardian publicó los primeros artículos el 5 de junio de 2013.
+b: Las revelaciones sacudieron al mundo. El primer programa expuesto fue PRISM, que daba a la NSA acceso a datos almacenados en los servidores de grandes empresas tecnológicas. Otros documentos mostraron una orden judicial secreta que obligaba a la empresa telefónica Verizon a entregar a diario los registros de llamadas de millones de estadounidenses.
+d: El 21 de junio de 2013, el Departamento de Justicia de Estados Unidos lo acusó de violar la Ley de Espionaje de 1917 y de robo de propiedad del Gobierno, y le revocó el pasaporte. Snowden, que se encontraba en Hong Kong, viajó a Moscú, donde quedó varado y obtuvo asilo en 2013; en 2022, Rusia le concedió la ciudadanía. Su figura divide opiniones: para unos es un denunciante que defendió la privacidad; para otros, alguien que puso en riesgo la seguridad nacional. En 2020, un tribunal federal estadounidense concluyó que uno de los programas de vigilancia masiva que había revelado era ilegal y posiblemente inconstitucional. El caso cambió el debate mundial sobre la privacidad en internet.
+src: https://en.wikipedia.org/wiki/Edward_Snowden | Wikipedia en inglés | Edward Snowden
+q: ¿Qué agencia estadounidense se vio afectada por las filtraciones de Edward Snowden en 2013? | La NSA ; La NASA ; La DEA ; El Servicio Secreto | 0 | Reveló programas de vigilancia como PRISM; obtuvo asilo en Rusia.
+
+@m-mata-hari
+cat: espionaje
+type: mito
+verdict: matizado
+sub: Historias de espías
+level: 1
+claim: hecho
+title: «Mata Hari fue la espía más peligrosa de la Primera Guerra Mundial»
+desc: Muy dudoso. Francia la fusiló en 1917 acusada de espiar para Alemania, pero nunca hubo pruebas sólidas, y muchos historiadores creen que fue un chivo expiatorio.
+b: Mata Hari es el nombre artístico de Margaretha Geertruida Zelle, una bailarina neerlandesa que se hizo famosa en los escenarios de París a comienzos del siglo XX con sus danzas de inspiración oriental. Durante la Primera Guerra Mundial, las autoridades francesas la acusaron de espiar para Alemania, que supuestamente la había identificado con el nombre en clave H-21. Fue condenada y fusilada cerca de París el 15 de octubre de 1917.
+b: Su leyenda la convirtió en el arquetipo de la espía seductora, protagonista de películas y novelas. Pero la historia real es mucho menos clara. Los servicios de inteligencia franceses y británicos sospechaban de ella, pero ninguno pudo presentar pruebas definitivas, y ella siempre negó ser una espía alemana.
+d: Muchos biógrafos sostienen que Francia, que en 1917 sufría fracasos militares y motines en el frente, necesitaba un chivo expiatorio, y que los expedientes usados contra ella contenían falsificaciones. El historiador Wesley Wark afirmó que nunca fue una espía importante y que fue un blanco fácil para cargar con las culpas. En 2017, cien años después de su ejecución, el ejército francés desclasificó los documentos del juicio, que suman 1.275 páginas. El caso de Mata Hari muestra cómo, en tiempos de guerra, el miedo a los espías puede servir para buscar culpables. Que hubiera tenido contactos con los alemanes no la convertía en la gran espía que dibujó la leyenda.
+src: https://en.wikipedia.org/wiki/Mata_Hari | Wikipedia en inglés | Mata Hari
+q: ¿Qué piensan muchos historiadores sobre Mata Hari? | Que fue un chivo expiatorio sin pruebas sólidas en su contra ; Que fue la mejor espía de la historia ; Que trabajó para la CIA ; Que nunca existió | 0 | Francia la fusiló en 1917; sus documentos se desclasificaron en 2017.
+
+@m-james-bond-real
+cat: espionaje
+type: mito
+verdict: matizado
+sub: Historias de espías
+level: 1
+claim: hecho
+title: «James Bond está basado en un espía real»
+desc: En parte. Se considera que el agente doble serbio Duško Popov fue una de sus principales inspiraciones, aunque Bond es una mezcla de ficción y experiencias de su autor.
+b: El agente 007 es un personaje de ficción creado por el escritor británico Ian Fleming en la década de 1950. Fleming conocía bien el mundo del espionaje: durante la Segunda Guerra Mundial trabajó para la inteligencia naval británica, aunque nunca fue agente del MI6, el servicio para el que trabaja Bond en las novelas.
+b: Entre las personas reales que se señalan como inspiración, la más citada es Duško Popov, un abogado serbio que durante la guerra fue agente doble: trabajaba para los británicos mientras fingía espiar para la inteligencia militar alemana. El MI5 lo llamaba «Tricycle», triciclo, porque dirigía a un grupo de tres agentes dobles, y los alemanes lo conocían como «Ivan». Era conocido por su vida de lujo y sus romances.
+d: En 1941, Popov y Fleming coincidieron en Estoril, Portugal, y compartieron una misión en su casino, una escena que recuerda a la primera novela de Bond, «Casino Royale». Por eso se cree que Popov fue una de sus principales inspiraciones. Popov tiene además una historia sorprendente: en 1941, los alemanes le dieron un cuestionario con preguntas detalladas sobre las defensas estadounidenses de Pearl Harbor, y él lo llevó al FBI, cuyo director, J. Edgar Hoover, desconfiaba de él, aunque cómo gestionó el FBI esa información no está bien documentado. Aun así, Bond no es la biografía de una persona: es un personaje inventado que mezcla rasgos de varios agentes, experiencias del propio Fleming y mucha imaginación. Los espías reales rara vez llevan una vida tan espectacular.
+src: https://en.wikipedia.org/wiki/Du%C5%A1ko_Popov | Wikipedia en inglés | Duško Popov
+src: https://en.wikipedia.org/wiki/Secret_Intelligence_Service | Wikipedia en inglés | Secret Intelligence Service
+q: ¿Qué espía real se considera una de las principales inspiraciones de James Bond? | Duško Popov ; Kim Philby ; Mata Hari ; Edward Snowden | 0 | Era un agente doble serbio; coincidió con Ian Fleming en el casino de Estoril en 1941.

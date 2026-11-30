@@ -1,0 +1,111 @@
+@c-operacion-mincemeat
+cat: espionaje
+type: curiosidad
+sub: Operaciones famosas
+level: 1
+claim: hecho
+title: Un cadáver con documentos falsos engañó a Hitler en 1943
+desc: La inteligencia británica vistió a un fallecido como oficial y lo dejó en el mar frente a España con planes de invasión falsos. Funcionó.
+b: En 1943, los Aliados preparaban la invasión de Sicilia, y querían que los alemanes creyeran que el ataque sería en otro lugar. Dos oficiales de la inteligencia británica, Ewen Montagu y Charles Cholmondeley, idearon un plan macabro: vestir el cadáver de un hombre como un oficial ficticio de los Royal Marines, el «comandante William Martin», ponerle encima documentos falsos sobre la invasión y dejarlo flotar en el mar como si hubiera muerto en un accidente aéreo.
+b: El cuerpo era el de Glyndwr Michael, un hombre sin hogar que había muerto tras ingerir veneno para ratas. En abril de 1943, el submarino británico HMS Seraph lo soltó frente a la costa de Huelva, en España, donde lo encontró un pescador. Los documentos daban a entender que los Aliados invadirían Grecia y Cerdeña, y que Sicilia solo sería una maniobra de distracción.
+d: El Gobierno español, oficialmente neutral, compartió copias de los papeles con la inteligencia militar alemana, el Abwehr. Alemania envió refuerzos a Grecia y Cerdeña, y Sicilia no recibió ninguno. Los Aliados desembarcaron en Sicilia el 9 de julio de 1943, y la campaña terminó antes y con menos bajas de lo previsto, aunque influyeron también otros factores. El historiador Michael Howard la consideró quizá el engaño individual más exitoso de la guerra. La idea partía de un memorando de 1939 que proponía trucos para engañar al enemigo, y el historiador Ben Macintyre atribuye buena parte de su estilo a un ayudante del almirantazgo llamado Ian Fleming, el futuro creador de James Bond. La identidad real del cadáver se mantuvo en secreto hasta 1996.
+src: https://en.wikipedia.org/wiki/Operation_Mincemeat | Wikipedia en inglés | Operation Mincemeat
+q: ¿Qué invasión quería ocultar la Operación Mincemeat en 1943? | La de Sicilia ; La de Normandía ; La de Japón ; La de Noruega | 0 | Los documentos falsos apuntaban a Grecia y Cerdeña; Alemania mandó allí refuerzos.
+
+@c-garbo-pujol
+cat: espionaje
+type: curiosidad
+sub: Historias de espías
+level: 1
+claim: hecho
+title: Un espía español inventó 27 agentes falsos y ayudó a engañar a los nazis el Día D
+desc: Juan Pujol García, alias «Garbo», recibió condecoraciones de Alemania y del Reino Unido. Luego fingió su muerte y vivió en Venezuela.
+b: Juan Pujol García nació en Barcelona en 1912. Durante la Segunda Guerra Mundial, movido por su rechazo a los totalitarismos, decidió ayudar a los británicos contra la Alemania nazi. Su estrategia fue audaz: se hizo pasar por un funcionario simpatizante de los nazis para ganarse la confianza de los alemanes, que lo contrataron como espía. Los británicos lo llamaron «Garbo»; los alemanes, «Alaric».
+b: Con la ayuda de su contacto británico, Tomás Harris, Pujol creó una red de 27 agentes completamente inventados, a los que los alemanes llegaron a pagar. Les enviaba información cuidadosamente preparada, con algunos datos verdaderos pero inútiles para ganar credibilidad, y mucha desinformación.
+d: Su gran momento llegó con el desembarco de Normandía, en 1944. Como parte de la Operación Fortaleza, sus informes ayudaron a convencer a los mandos alemanes de que Normandía era solo una distracción y de que el ataque principal llegaría por el paso de Calais, de modo que las tropas alemanas siguieron esperando allí después del Día D. Pujol es uno de los pocos personajes condecorados por los dos bandos: recibió la Cruz de Hierro alemana y la Orden del Imperio Británico. Después de la guerra, con ayuda del MI5, fingió su muerte por malaria en Angola en 1949 y se instaló en Venezuela, donde regentó una librería. Allí vivió en el anonimato hasta que el escritor británico Nigel West lo localizó en 1984. Murió en Caracas en 1988.
+src: https://en.wikipedia.org/wiki/Juan_Pujol_Garc%C3%ADa | Wikipedia en inglés | Juan Pujol García
+q: ¿Qué hizo el espía español «Garbo» para engañar a los alemanes? | Inventó una red de 27 agentes falsos ; Robó una máquina Enigma ; Hundió un submarino ; Se infiltró en el gobierno de Hitler | 0 | Sus informes ayudaron a convencer a los alemanes de que Normandía era una distracción.
+
+@c-gsg9-mogadiscio
+cat: espionaje
+type: curiosidad
+sub: Unidades especiales
+level: 2
+claim: hecho
+title: Alemania creó su unidad antiterrorista GSG 9 tras la tragedia de Múnich 1972
+desc: Cinco años después, en Mogadiscio, liberó a todos los rehenes de un avión secuestrado.
+b: En septiembre de 1972, durante los Juegos Olímpicos de Múnich, un grupo terrorista palestino tomó como rehenes a miembros del equipo olímpico israelí. El intento de rescate de la policía alemana terminó en una tragedia, con la muerte de todos los rehenes. Alemania no tenía entonces una unidad especializada para estas situaciones. Dos semanas después, el 26 de septiembre de 1972, se creó el GSG 9, dentro de la entonces Guardia Federal de Fronteras, hoy Policía Federal.
+b: Su prueba de fuego llegó en octubre de 1977. Un grupo de secuestradores tomó el vuelo 181 de Lufthansa, que tras recorrer varios aeropuertos aterrizó en Mogadiscio, la capital de Somalia. En la noche del 17 al 18 de octubre, los agentes del GSG 9 asaltaron el avión en la llamada Operación Fuego Mágico.
+d: Según los registros, los 87 pasajeros fueron rescatados, junto con cuatro de los cinco tripulantes. Tres secuestradores murieron y una cuarta resultó gravemente herida y fue detenida. La operación convirtió al GSG 9 en una referencia mundial en la lucha antiterrorista. A diferencia de las unidades militares, el GSG 9 es una unidad policial, y desde su creación ha realizado más de 1.500 misiones, con unas 50 o 60 operaciones al año. La tragedia de Múnich impulsó también la creación de otras unidades especiales en Europa, como el GIGN francés.
+src: https://en.wikipedia.org/wiki/GSG_9 | Wikipedia en inglés | GSG 9
+q: ¿Qué hecho impulsó la creación de la unidad alemana GSG 9? | La toma de rehenes de los Juegos Olímpicos de Múnich de 1972 ; La caída del muro de Berlín ; La Segunda Guerra Mundial ; Un robo a un banco | 0 | En 1977, en Mogadiscio, rescató a los 87 pasajeros de un avión secuestrado.
+
+@c-sas-embajada-irani
+cat: espionaje
+type: curiosidad
+sub: Unidades especiales
+level: 1
+claim: hecho
+title: Millones de británicos vieron en directo por televisión un asalto de las fuerzas especiales
+desc: En mayo de 1980, el SAS asaltó la embajada iraní en Londres para liberar a los rehenes. La operación duró 17 minutos.
+b: El 30 de abril de 1980, seis hombres armados tomaron la embajada de Irán en el barrio londinense de South Kensington y retuvieron a 26 rehenes. Durante seis días, la policía negoció con los secuestradores, mientras el edificio permanecía rodeado. El 5 de mayo, tras la muerte de uno de los rehenes, el Gobierno ordenó el asalto.
+b: Lo realizó el SAS, el Servicio Aéreo Especial, la unidad de fuerzas especiales del ejército británico, en una operación llamada Nimrod. Entre 30 y 35 soldados entraron por varios puntos del edificio, y el asalto duró 17 minutos. Como era un lunes festivo por la tarde, las cadenas de televisión lo emitieron en directo, y millones de personas lo vieron desde sus casas.
+d: En total murieron dos rehenes: uno antes del asalto y otro durante la operación. Cinco de los seis secuestradores murieron, y el único superviviente, Fowzi Nejad, fue condenado a cadena perpetua y obtuvo la libertad condicional en 2008. El asalto cambió la imagen del SAS, una unidad que había pasado casi desapercibida para el público: de repente se hizo famosa, recibió una avalancha de solicitudes de ingreso y muchos gobiernos extranjeros empezaron a pedir su asesoramiento. A diferencia del GSG 9 alemán o del GIGN francés, que son unidades policiales o de gendarmería, el SAS es una unidad militar.
+src: https://en.wikipedia.org/wiki/Iranian_Embassy_siege | Wikipedia en inglés | Iranian Embassy siege
+q: ¿Cuánto duró el asalto del SAS a la embajada iraní de Londres en 1980? | 17 minutos ; 6 días ; 3 horas ; Un mes | 0 | Se emitió en directo por televisión; el asedio previo duró seis días.
+
+@c-gign-marsella
+cat: espionaje
+type: curiosidad
+sub: Unidades especiales
+level: 2
+claim: hecho
+title: La unidad francesa GIGN ha rescatado a más de 600 rehenes desde 1974
+desc: Su operación más famosa fue en 1994 en Marsella, donde liberó a las 229 personas de un avión secuestrado.
+b: El GIGN, Grupo de Intervención de la Gendarmería Nacional, se creó en 1973 y empezó a funcionar en marzo de 1974, tras la tragedia de los Juegos Olímpicos de Múnich de 1972 y otros incidentes en Francia. Su primer jefe fue el entonces teniente Christian Prouteau, que lo dirigió hasta 1982. Como pertenece a la Gendarmería, un cuerpo de carácter militar con funciones policiales, el GIGN forma parte de las Fuerzas Armadas francesas.
+b: Su intervención más conocida tuvo lugar en diciembre de 1994. Un grupo armado argelino secuestró el vuelo 8969 de Air France, que terminó aterrizando en el aeropuerto de Marsella. Los agentes del GIGN asaltaron el avión y rescataron a los 229 pasajeros y tripulantes; los cuatro secuestradores murieron y nueve agentes resultaron heridos.
+d: Desde su creación, el GIGN ha rescatado a más de 600 rehenes. Su lema durante años fue «Salvar vidas sin importar la propia», y desde 2014 es «S'engager pour la vie», comprometerse de por vida. El caso del GIGN ilustra una diferencia importante en el mundo de la seguridad: estas unidades de intervención no son servicios de espionaje, sino equipos tácticos para situaciones de altísimo riesgo, como secuestros de aviones, tomas de rehenes o atentados. Muchos países tienen unidades parecidas; las más conocidas en Europa son el GSG 9 alemán y el SAS británico, este último de carácter militar.
+src: https://en.wikipedia.org/wiki/GIGN | Wikipedia en inglés | GIGN
+q: ¿Dónde asaltó el GIGN un avión secuestrado en 1994, rescatando a 229 personas? | En Marsella ; En París ; En Londres ; En Mogadiscio | 0 | Era el vuelo 8969 de Air France; los cuatro secuestradores murieron.
+
+@c-europol
+cat: espionaje
+type: curiosidad
+sub: Cooperación internacional
+level: 1
+claim: hecho
+title: Europol ayuda a las policías de Europa, pero no puede detener a nadie
+desc: La agencia policial de la Unión Europea funciona desde 1999 en La Haya. Es un centro de inteligencia criminal, no una policía europea.
+b: Europol, la Agencia de la Unión Europea para la Cooperación Policial, tiene su sede en La Haya, en los Países Bajos. Su origen fue una pequeña unidad dedicada a las drogas, organizada en 1993 y operativa desde enero de 1994. El convenio que la creó se firmó en 1995 y entró en vigor en 1998, y Europol empezó a funcionar plenamente el 1 de julio de 1999.
+b: Su función es servir de centro de inteligencia criminal para apoyar a las policías de los países de la Unión Europea frente al crimen organizado grave y el terrorismo: analiza información, cruza datos de distintos países y ayuda a coordinar investigaciones que atraviesan fronteras.
+d: Pero, como Interpol, no es una policía con poderes propios. Sus funcionarios no pueden detener a sospechosos, ni hacer investigaciones independientes, ni actuar sin la aprobación de las autoridades nacionales. Las detenciones y los registros los hacen siempre las policías de cada país. Con unos 1.700 empleados en 2024, Europol trabaja con analistas, oficiales de enlace de los Estados miembros y expertos de distintos campos, como la ciberdelincuencia o el blanqueo de dinero. Su existencia responde a un problema muy actual: el crimen organizado no respeta fronteras, mientras que la policía de cada país solo puede actuar dentro de las suyas.
+src: https://en.wikipedia.org/wiki/Europol | Wikipedia en inglés | Europol
+q: ¿Puede Europol detener a sospechosos por sí misma? | No, apoya a las policías nacionales, que son las que detienen ; Sí, en toda Europa ; Solo en La Haya ; Solo a terroristas | 0 | Es un centro de inteligencia criminal de la Unión Europea, con sede en La Haya.
+
+@c-mossad-eichmann
+cat: espionaje
+type: curiosidad
+sub: Oriente Medio y África
+level: 1
+claim: hecho
+title: En 1960, el Mossad capturó en Argentina a uno de los organizadores del Holocausto
+desc: Adolf Eichmann vivía en Buenos Aires con un nombre falso. Agentes israelíes lo secuestraron y lo llevaron a juicio en Israel.
+b: El Mossad, cuyo nombre en hebreo significa «el Instituto», es el servicio de inteligencia exterior de Israel. Se creó el 13 de diciembre de 1949 por recomendación del primer ministro David Ben-Gurión, y su director responde directa y únicamente al primer ministro. Se dedica a la recogida de información, a las operaciones encubiertas y a la lucha antiterrorista, y se calcula que tiene unos 7.000 empleados.
+b: Su operación más famosa fue la captura de Adolf Eichmann, uno de los principales organizadores del Holocausto, que tras la guerra había huido a Argentina y vivía con el nombre de Ricardo Klement. Un equipo de cinco agentes lo localizó y, el 11 de mayo de 1960, lo secuestró en las afueras de Buenos Aires.
+d: Eichmann fue trasladado en secreto a Israel, juzgado y ejecutado. Su juicio, seguido por la prensa de todo el mundo, ayudó a dar a conocer los detalles del Holocausto a una nueva generación. Pero la operación tuvo también un coste diplomático: Argentina protestó por la violación de su soberanía, y el Consejo de Seguridad de la ONU la condenó. El Mossad ha participado desde entonces en muchas otras operaciones, por ejemplo proporcionando información sobre el aeropuerto de Entebbe, en Uganda, para el rescate de rehenes de 1976. Como la mayoría de los servicios secretos, publica muy poco sobre sí mismo: las cifras de su personal y su presupuesto son secretas y solo se conocen estimaciones.
+src: https://en.wikipedia.org/wiki/Mossad | Wikipedia en inglés | Mossad
+q: ¿A qué criminal nazi capturó el Mossad en Argentina en 1960? | Adolf Eichmann ; Josef Mengele ; Hermann Göring ; Rudolf Hess | 0 | Vivía en Buenos Aires con el nombre de Ricardo Klement; fue juzgado y ejecutado en Israel.
+
+@c-inteligencia-egipto
+cat: espionaje
+type: curiosidad
+sub: Oriente Medio y África
+level: 2
+claim: hecho
+title: El servicio de inteligencia de Egipto se creó en 1954 con ayuda de la CIA
+desc: Gamal Abdel Nasser fundó la Dirección General de Inteligencia, que hoy depende del presidente y tiene un gran peso en la economía del país.
+b: En 1952, un grupo de militares llamado Movimiento de Oficiales Libres derrocó al rey Faruk de Egipto. Dos años después, en 1954, Gamal Abdel Nasser estableció formalmente la Dirección General de Inteligencia, conocida en el mundo árabe como la «Mujabarat», y puso al frente a Zakaria Mohieddin. Según las fuentes, el servicio se formó con ayuda de la CIA estadounidense.
+b: Su misión es proporcionar inteligencia de seguridad nacional, dentro y fuera del país, y depende directamente del presidente. Forma parte de la comunidad de inteligencia egipcia junto con la inteligencia militar y el Sector de Seguridad Nacional. Además, controla empresas comerciales y tiene una gran presencia en la economía y los medios de comunicación.
+d: Entre 1957 y 1967, su director Salah Nasr la reorganizó y creó divisiones dedicadas a la radio, la informática, la falsificación y las operaciones secretas. Uno de sus directores más conocidos fue Omar Suleimán, que la dirigió de 1993 a 2011 y fue el primer jefe cuyo nombre se hizo público; el presidente Hosni Mubarak lo envió en varias misiones a Israel, Estados Unidos y Gaza, y al final de su gobierno lo nombró vicepresidente. Por su posición geográfica y sus relaciones con todas las partes, la inteligencia egipcia ha actuado a menudo como mediadora en Oriente Próximo. Tras el ataque de Hamás del 7 de octubre de 2023, Egipto afirmó haber advertido a Israel antes del ataque, algo que los responsables israelíes negaron.
+src: https://en.wikipedia.org/wiki/General_Intelligence_Directorate_(Egypt) | Wikipedia en inglés | General Intelligence Directorate (Egypt)
+q: ¿Quién fundó el servicio de inteligencia de Egipto en 1954? | Gamal Abdel Nasser ; Hosni Mubarak ; El rey Faruk ; Anwar el Sadat | 0 | Lo puso al frente de Zakaria Mohieddin; hoy depende directamente del presidente.

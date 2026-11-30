@@ -1,0 +1,83 @@
+@c-mi5
+cat: espionaje
+type: curiosidad
+sub: Europa
+level: 1
+claim: hecho
+title: El MI5 vigila dentro del Reino Unido, pero nunca ha podido detener a nadie
+desc: Nació en 1909, el mismo año que el MI6. Su existencia no se reconoció por ley hasta 1989.
+b: El MI5, oficialmente Servicio de Seguridad, es la agencia británica de contraespionaje y seguridad interior. Se fundó el 7 de octubre de 1909 como la sección interior de la Oficina del Servicio Secreto, la misma de la que salió el MI6, y Vernon Kell dirigió su sección militar hasta los primeros años de la Segunda Guerra Mundial. Mientras el MI6 trabaja en el extranjero, el MI5 se ocupa de las amenazas dentro del país: el terrorismo y el espionaje extranjero; desde 1996 también apoya a la policía contra el crimen organizado grave.
+b: Algo que sorprende a mucha gente: el MI5 nunca ha tenido poder para detener a nadie. Cuando hace falta una detención, la realiza la policía.
+d: Durante gran parte del siglo XX, el Gobierno británico ni siquiera admitía oficialmente su existencia. La Ley del Servicio de Seguridad de 1989 le dio por primera vez una base legal y fue el primer reconocimiento oficial del servicio. En 1991, el MI5 hizo público por primera vez el nombre de su jefe, y entre 1992 y 1996 lo dirigió Stella Rimington, una de las directoras más conocidas de su historia. Desde 1994 su sede está en Thames House, junto al Támesis, en Londres, y en 2023 tenía unos 5.385 empleados. El MI5 sufrió uno de sus peores golpes cuando se descubrió que uno de sus antiguos miembros, el historiador del arte Anthony Blunt, había espiado para la Unión Soviética como parte de los llamados Cinco de Cambridge.
+src: https://en.wikipedia.org/wiki/MI5 | Wikipedia en inglés | MI5
+q: ¿Puede el MI5 británico detener a sospechosos? | No, nunca ha tenido poder de arresto ; Sí, en todo el mundo ; Solo en Escocia ; Solo a espías rusos | 0 | Las detenciones las hace la policía; el MI5 se encarga de la seguridad interior y el contraespionaje.
+
+@c-gchq-bletchley
+cat: espionaje
+type: curiosidad
+sub: Europa
+level: 1
+claim: hecho
+title: La agencia que descifró Enigma hoy trabaja en un edificio con forma de rosquilla
+desc: El GCHQ británico nació en 1919 y, en la Segunda Guerra Mundial, descifró los códigos nazis en Bletchley Park. Hoy publica acertijos para reclutar talento.
+b: El Cuartel General de Comunicaciones del Gobierno británico, el GCHQ, se fundó el 1 de noviembre de 1919 con el nombre de Escuela Gubernamental de Códigos y Cifrado. Durante la Segunda Guerra Mundial trabajó sobre todo en Bletchley Park, una finca al norte de Londres, donde sus especialistas, entre ellos el matemático Alan Turing, lograron descifrar los códigos alemanes Enigma y Lorenz. En 1946 adoptó su nombre actual.
+b: Desde 1951 tiene su sede en la ciudad de Cheltenham y, desde finales de 2003, en un enorme edificio circular apodado «The Doughnut», la rosquilla. Tiene alrededor de 7.200 empleados y se dedica a la inteligencia de señales y a la ciberseguridad.
+d: Durante décadas fue prácticamente desconocido para el público. En 1976, los periodistas Duncan Campbell y Mark Hosenball revelaron su existencia, y el interés de los medios creció en 1983 con el juicio de Geoffrey Prime, un empleado que había espiado para el KGB. Hoy busca justo lo contrario de la invisibilidad: desde 1999 publica acertijos en internet en parte para reclutar talento. Su desafío de 2015 recibió más de 600.000 intentos, y su libro de acertijos de 2016 vendió más de 300.000 ejemplares. Es socio cercano de la NSA estadounidense dentro de la alianza de los Cinco Ojos, y su historia en Bletchley Park se considera uno de los grandes éxitos de la inteligencia de la Segunda Guerra Mundial.
+src: https://en.wikipedia.org/wiki/GCHQ | Wikipedia en inglés | GCHQ
+q: ¿Dónde descifraron los británicos los códigos Enigma durante la Segunda Guerra Mundial? | En Bletchley Park ; En la Torre de Londres ; En Vauxhall Cross ; En Cheltenham | 0 | Lo hizo el actual GCHQ, cuya sede hoy es un edificio circular apodado «la rosquilla».
+
+@c-dgse-rainbow
+cat: espionaje
+type: curiosidad
+sub: Europa
+level: 2
+claim: hecho
+title: En 1985, espías franceses hundieron un barco de Greenpeace en Nueva Zelanda
+desc: Agentes de la DGSE volaron el Rainbow Warrior en el puerto de Auckland. Murió un fotógrafo. La agencia francesa tiene su sede en un edificio apodado «la Piscina».
+b: La Dirección General de Seguridad Exterior, la DGSE, es el servicio de inteligencia exterior de Francia y depende del Ministerio de las Fuerzas Armadas. Sus raíces se remontan a 1943, en plena Segunda Guerra Mundial; en 1945 pasó a llamarse SDECE, y el 2 de abril de 1982 adoptó su nombre actual. Su sede está en el bulevar Mortier, en París, y se la conoce como «La Piscine», la piscina, por estar junto a unas piscinas públicas.
+b: Su operación más conocida fue un escándalo. El 10 de julio de 1985, agentes de la DGSE hundieron el Rainbow Warrior, un barco de la organización ecologista Greenpeace, en el puerto de Auckland, en Nueva Zelanda. El barco iba a protestar contra las pruebas nucleares francesas en el Pacífico.
+d: Los agentes colocaron explosivos en el casco. El fotógrafo Fernando Pereira, de origen portugués, murió ahogado después de volver al barco a buscar su equipo. La policía neozelandesa detuvo a dos agentes franceses, y el caso provocó una crisis diplomática y política: al principio Francia negó su participación, pero acabó admitiéndola, y el escándalo costó el puesto al ministro de Defensa. El hundimiento de un barco en el puerto de un país amigo y la muerte de un civil convirtieron el caso en uno de los ejemplos más citados de operación secreta que sale mal. Hoy la DGSE construye una nueva sede en el Fuerte Nuevo de Vincennes, en las afueras de París.
+src: https://en.wikipedia.org/wiki/Directorate-General_for_External_Security | Wikipedia en inglés | Directorate-General for External Security
+q: ¿Qué barco hundieron agentes franceses en Nueva Zelanda en 1985? | El Rainbow Warrior, de Greenpeace ; El Titanic ; El Bismarck ; El Calypso | 0 | Murió el fotógrafo Fernando Pereira; el escándalo provocó una crisis diplomática.
+
+@c-bnd-gehlen
+cat: espionaje
+type: curiosidad
+sub: Europa
+level: 2
+claim: hecho
+title: El servicio secreto alemán nació de una red de espías de Hitler financiada por la CIA
+desc: El BND se creó en 1956 a partir de la Organización Gehlen, dirigida por un antiguo general de inteligencia del ejército nazi.
+b: Tras la derrota de Alemania en 1945, Reinhard Gehlen, un general de la Wehrmacht que había dirigido la inteligencia del ejército alemán sobre el frente oriental, ofreció a los estadounidenses su red y sus conocimientos sobre la Unión Soviética. Así nació la Organización Gehlen, que trabajó casi exclusivamente para la CIA, que le proporcionaba financiación, equipos y vehículos.
+b: El 1 de abril de 1956, la organización se transfirió al Gobierno de Alemania Occidental, con todo su personal, y se convirtió en el Servicio Federal de Inteligencia, el BND, siglas en alemán de Bundesnachrichtendienst. Gehlen fue su primer presidente.
+d: Durante más de medio siglo, el BND tuvo su sede en Pullach, cerca de Múnich. En febrero de 2019 se inauguró oficialmente su nueva sede en el centro de Berlín, un enorme complejo cerca del antiguo trazado del muro, pensado para unos 4.000 empleados; en total, el servicio cuenta con unos 6.500. Su relación con Estados Unidos siguió siendo estrecha: durante décadas, la estación de escucha de Bad Aibling, en Baviera, se operó junto con la NSA, y una comisión de investigación del Parlamento alemán examinó a fondo esa colaboración y la vigilancia del BND. El origen del servicio, con antiguos miembros del aparato del Tercer Reich en sus filas, es uno de los capítulos más incómodos de la historia de la posguerra alemana.
+src: https://en.wikipedia.org/wiki/Federal_Intelligence_Service | Wikipedia en inglés | Federal Intelligence Service
+q: ¿De qué organización nació el servicio de inteligencia alemán, el BND? | De la Organización Gehlen ; De la Stasi ; Del MI6 ; De la Gestapo | 0 | Gehlen había dirigido la inteligencia del ejército alemán en el frente oriental y trabajó después para la CIA.
+
+@c-gru-skripal
+cat: espionaje
+type: curiosidad
+sub: Europa
+level: 2
+claim: hecho
+title: El Reino Unido acusó a la inteligencia militar rusa de envenenar a un exespía con un agente nervioso
+desc: En 2018, Serguéi Skripal y su hija fueron envenenados con Novichok en Salisbury. El Gobierno británico atribuyó el ataque a oficiales del GRU.
+b: El GRU es el servicio de inteligencia militar de Rusia, dependiente del Estado Mayor. Sus raíces se remontan a noviembre de 1918, y se dedica a recoger información en el extranjero y a realizar operaciones encubiertas, con sus propias fuerzas especiales. Aunque desde 2010 su nombre oficial es otro, casi todo el mundo lo sigue llamando GRU.
+b: En marzo de 2018, Serguéi Skripal, un excoronel del GRU que había colaborado con la inteligencia británica, y su hija Yulia fueron envenenados en la ciudad inglesa de Salisbury con Novichok, un agente nervioso de origen soviético. Ambos sobrevivieron. La fiscalía británica acusó a dos hombres que habían entrado en el país con los nombres de Alexander Petrov y Ruslan Boshirov. Investigaciones posteriores los identificaron como los oficiales del GRU Alexander Mishkin y Anatoliy Chepiga.
+d: La primera ministra británica Theresa May afirmó que los sospechosos eran oficiales del GRU y que el ataque había sido aprobado «casi con toda seguridad» en un alto nivel del Estado ruso. Rusia negó su implicación. El caso sacó a la luz la existencia de la Unidad 29155 del GRU, presuntamente dedicada a operaciones encubiertas en Europa y relacionada también con un envenenamiento en Bulgaria en 2015 y con explosiones en un depósito de municiones checo en 2014. Otra unidad del GRU, la 26165, conocida como Fancy Bear, es un grupo de ciberespionaje: en 2018, Estados Unidos acusó formalmente a doce oficiales del GRU de conspirar para interferir en las elecciones presidenciales estadounidenses de 2016. Rusia rechaza estas acusaciones.
+src: https://en.wikipedia.org/wiki/GRU_(Russian_Federation) | Wikipedia en inglés | GRU (Russian Federation)
+q: ¿Qué sustancia se usó para envenenar a Serguéi Skripal en 2018? | Novichok, un agente nervioso ; Arsénico ; Cianuro ; Polonio | 0 | El Reino Unido atribuyó el ataque a oficiales del GRU, la inteligencia militar rusa; Rusia lo niega.
+
+@c-cinco-cambridge
+cat: espionaje
+type: curiosidad
+sub: Historias de espías
+level: 2
+claim: hecho
+title: Cinco estudiantes de Cambridge se convirtieron en los mayores traidores de la inteligencia británica
+desc: Reclutados por la inteligencia soviética en los años treinta, llegaron a puestos clave en el MI6 y el MI5. Uno era el conservador de los cuadros de la reina.
+b: En los años treinta, la inteligencia soviética reclutó a cinco jóvenes británicos que estudiaban en la Universidad de Cambridge: Kim Philby, Donald Maclean, Guy Burgess, Anthony Blunt y John Cairncross. Se atribuye a Blunt, profesor del Trinity College, el reclutamiento de varios de los demás. Con los años, varios de ellos alcanzaron puestos de gran responsabilidad en la diplomacia y en los servicios secretos británicos.
+b: Pasaron a Moscú enormes cantidades de información secreta, sobre todo entre 1941 y 1945. Solo Kim Philby, que llegó a ser un alto cargo del MI6, entregó más de 900 documentos británicos a la inteligencia soviética.
+d: Su caída fue lenta. En 1951, Burgess avisó a Maclean de que sospechaban de él, y ambos huyeron a la Unión Soviética, aunque su deserción no se confirmó hasta 1956. Philby tuvo que dejar el MI6, pero no huyó hasta 1963, cuando escapó desde Beirut en un carguero soviético. Blunt, que había trabajado en el MI5 y llegó a ser conservador de las colecciones de pintura del rey y después de la reina de Inglaterra, confesó en 1964 a cambio de inmunidad; el país no lo supo hasta noviembre de 1979, cuando la primera ministra Margaret Thatcher lo reveló en el Parlamento. Cairncross fue el último en ser identificado, y su papel no se confirmó hasta 1989 y 1994. El caso dañó la reputación de la élite británica y provocó desconfianza en Estados Unidos hacia la seguridad de su aliado.
+src: https://en.wikipedia.org/wiki/Cambridge_Five | Wikipedia en inglés | Cambridge Five
+q: ¿Para quién espiaban los Cinco de Cambridge? | Para la Unión Soviética ; Para Alemania ; Para Estados Unidos ; Para Francia | 0 | Fueron reclutados en los años treinta; Kim Philby llegó a ser un alto cargo del MI6.
