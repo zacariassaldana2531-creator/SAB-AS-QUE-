@@ -1,0 +1,139 @@
+@c-mp3-toms-diner
+cat: tecnologia
+type: curiosidad
+sub: Software
+level: 1
+claim: hecho
+title: El formato MP3 se perfeccionó escuchando una y otra vez la misma canción de Suzanne Vega
+desc: Su creador usó «Tom's Diner» para probar la compresión y apodó a la cantante «la madre del MP3». Un MP3 ocupa alrededor de una undécima parte de un CD.
+b: El MP3 es un formato de audio comprimido desarrollado en Alemania por la Sociedad Fraunhofer, en gran parte bajo la dirección del ingeniero Karlheinz Brandenburg. Su objetivo era reducir muchísimo el tamaño de los archivos de música sin que el oído notara demasiado la diferencia, eliminando los sonidos que apenas percibimos.
+b: Para afinar el sistema, Brandenburg escuchaba una y otra vez la canción «Tom's Diner», de Suzanne Vega, una grabación casi a capela, con la voz muy expuesta, en la que cualquier defecto de la compresión se notaba enseguida. Por eso la llamó «la madre del MP3».
+d: El formato se aprobó en 1991 y se publicó como norma internacional en 1993. Puede reducir el tamaño de un archivo de audio entre un 75 y un 95 % respecto a un CD; con la calidad más habitual, ocupa aproximadamente una undécima parte. Eso permitió guardar cientos de canciones en un reproductor o enviarlas por internet en una época de conexiones lentas. En 1999 nació Napster, un servicio para compartir archivos MP3 entre usuarios que popularizó el formato y desató grandes demandas por derechos de autor. Las patentes del MP3 en Estados Unidos expiraron entre 2007 y 2017, de modo que hoy el formato está prácticamente libre de patentes. El MP3 cambió para siempre la forma en que escuchamos música.
+src: https://en.wikipedia.org/wiki/MP3 | Wikipedia en inglés | MP3
+q: ¿Qué canción se usó para perfeccionar el formato MP3? | «Tom's Diner», de Suzanne Vega ; «Thriller», de Michael Jackson ; «Yesterday», de los Beatles ; «Despacito» | 0 | Su creador apodó a Suzanne Vega «la madre del MP3».
+
+@c-game-boy
+cat: tecnologia
+type: curiosidad
+sub: Videojuegos
+level: 1
+claim: hecho
+title: La Game Boy triunfó usando tecnología antigua y barata a propósito
+desc: Nintendo la lanzó en 1989. Su diseñador prefería componentes probados y económicos. Con la Game Boy Color vendió unos 118 millones de unidades.
+b: Nintendo lanzó la Game Boy en Japón el 21 de abril de 1989, y en Norteamérica el 31 de julio de ese año. La diseñó el equipo de Gunpei Yokoi, que tenía una filosofía muy particular: en lugar de usar la tecnología más avanzada, prefería componentes ya maduros y baratos, para que el aparato fuera económico, resistente y duradero.
+b: Por eso su pantalla era monocromática, con un tono verdoso, mientras que algunas consolas rivales ya tenían pantalla en color. A cambio, la Game Boy funcionaba hasta 30 horas con cuatro pilas AA, algo muy valioso en una consola portátil.
+d: En Norteamérica y Europa se vendió junto con el juego Tetris, una combinación que atrajo a muchas personas que no eran jugadores habituales, incluidos adultos. La apuesta funcionó: entre la Game Boy y su sucesora, la Game Boy Color, se vendieron unos 118,69 millones de unidades, y cuando dejó de fabricarse, en 2003, era la consola más vendida de la historia. La versión posterior, la Game Boy Pocket, cambió la pantalla verdosa por una en blanco y negro. La historia de la Game Boy muestra que, en tecnología, lo más avanzado no siempre gana: a veces triunfa lo más práctico, barato y fácil de usar.
+src: https://en.wikipedia.org/wiki/Game_Boy | Wikipedia en inglés | Game Boy
+q: ¿Con qué juego se vendía la Game Boy en Norteamérica y Europa? | Tetris ; Super Mario Bros. ; Pokémon ; Pac-Man | 0 | Su diseñador prefería tecnología madura y barata; las pilas duraban hasta 30 horas.
+
+@c-pong
+cat: tecnologia
+type: curiosidad
+sub: Videojuegos
+level: 1
+claim: hecho
+title: La primera máquina de Pong dejó de funcionar porque se llenó de monedas
+desc: Atari lanzó Pong en 1972. El juego nació como un ejercicio de práctica para un ingeniero novato.
+b: Pong, el sencillo juego de tenis en el que dos palas golpean una pelota en la pantalla, fue el primer juego de la empresa Atari, lanzado en noviembre de 1972. Lo curioso es su origen: el fundador de Atari, Nolan Bushnell, encargó el proyecto al ingeniero Allan Alcorn como un ejercicio de principiante, para que aprendiera a diseñar videojuegos.
+b: El resultado fue tan bueno que decidieron probarlo en un bar, la taberna Andy Capp's, en California. Poco después, el dueño llamó porque la máquina había dejado de funcionar. El motivo: la caja de monedas estaba tan llena de monedas de 25 centavos que se había atascado. Era la mejor prueba de que el juego era un éxito.
+d: Pong tuvo también problemas legales. La empresa Magnavox demandó a Atari, alegando que se había inspirado en un juego de tenis de mesa de su consola Odyssey. En 1976, Atari llegó a un acuerdo y pasó a pagar una licencia. Mientras tanto, el juego llegó a los hogares: en 1975, Atari lanzó una versión doméstica, Home Pong, vendida en exclusiva en la cadena de tiendas Sears, de la que se vendieron unas 150.000 unidades esa temporada navideña. Pong fue uno de los juegos que pusieron en marcha la industria de los videojuegos. Todo empezó con un ejercicio de práctica.
+src: https://en.wikipedia.org/wiki/Pong | Wikipedia en inglés | Pong
+q: ¿Por qué dejó de funcionar la primera máquina de Pong instalada en un bar? | Porque su caja de monedas se llenó ; Porque se mojó ; Porque la robaron ; Por un apagón | 0 | El juego nació como un ejercicio para un ingeniero principiante.
+
+@c-atari-et-enterrado
+cat: tecnologia
+type: curiosidad
+sub: Videojuegos
+level: 1
+claim: hecho
+title: La leyenda de los videojuegos enterrados en el desierto resultó ser verdad
+desc: En 1983, Atari enterró cientos de miles de cartuchos en Nuevo México, entre ellos el del juego de E.T. En 2014 los desenterraron.
+b: En septiembre de 1983, la empresa Atari enterró en un vertedero de Alamogordo, en Nuevo México, una gran cantidad de cartuchos, consolas y computadoras que no había podido vender. Pronto surgió una leyenda: que allí había millones de cartuchos del juego de E.T., el extraterrestre, considerado uno de los peores videojuegos de la historia. Durante décadas, muchos pensaron que era un mito urbano.
+b: El juego de E.T. se hizo con prisas: el programador Howard Scott Warshaw tuvo solo cinco semanas para desarrollarlo completo, y el resultado recibió muy malas críticas. Atari había fabricado muchos más cartuchos de los que pudo vender.
+d: En abril de 2014, una excavación en el vertedero confirmó que la leyenda era cierta: aparecieron cartuchos de E.T. y de otros juegos de Atari. Se recuperaron unos 1.300, aunque los responsables de la empresa habían reconocido que allí se enterraron unos 700.000; un antiguo directivo, James Heller, habló de 728.000. Es decir, no eran millones, pero sí cientos de miles. El entierro se convirtió en un símbolo de la crisis de los videojuegos de 1983, cuando el mercado se hundió por el exceso de juegos de mala calidad, y de las malas decisiones empresariales de Atari. A veces, las leyendas urbanas tienen más de verdad de lo que parece.
+src: https://en.wikipedia.org/wiki/Atari_video_game_burial | Wikipedia en inglés | Atari video game burial
+q: ¿Qué se encontró en 2014 al excavar un vertedero de Nuevo México? | Cartuchos de videojuegos de Atari, incluido E.T. ; Un ovni ; Restos de dinosaurio ; Oro | 0 | La leyenda resultó cierta, aunque eran cientos de miles y no millones.
+
+@c-minecraft
+cat: tecnologia
+type: curiosidad
+sub: Videojuegos
+level: 1
+claim: hecho
+title: Minecraft, el videojuego más vendido de la historia, lo creó una sola persona
+desc: Markus «Notch» Persson lo publicó en 2009. Microsoft compró la empresa en 2014 por 2.500 millones de dólares y ya supera los 400 millones de copias.
+b: Minecraft lo creó el programador sueco Markus Persson, conocido como «Notch». Publicó una primera versión alfa del juego el 17 de mayo de 2009, y la versión completa para computadora salió el 18 de noviembre de 2011. El juego permite construir y explorar mundos hechos de bloques, con libertad casi total.
+b: Su éxito fue enorme. En 2014, Microsoft compró la empresa creadora, Mojang, junto con los derechos de Minecraft, por 2.500 millones de dólares. Hoy es el videojuego más vendido de todos los tiempos: en mayo de 2026 había superado los 400 millones de copias vendidas.
+d: Minecraft también llegó a las aulas. El 1 de noviembre de 2016 se lanzó Minecraft: Education Edition, una versión diseñada para colegios. Y en 2025 se estrenó «Una película de Minecraft», que al salir se convirtió en la segunda película basada en un videojuego con mayor recaudación hasta ese momento. Su atractivo está en la creatividad: no hay una única forma de jugar, y cada persona puede construir lo que imagine, desde una casa sencilla hasta ciudades enteras. Que un juego nacido del trabajo de un solo programador se haya convertido en el más vendido del mundo es una de las historias más sorprendentes de la industria.
+src: https://en.wikipedia.org/wiki/Minecraft | Wikipedia en inglés | Minecraft
+q: ¿Cuál es el videojuego más vendido de todos los tiempos? | Minecraft ; Tetris ; Super Mario Bros. ; Pokémon | 0 | Superó los 400 millones de copias; lo creó Markus «Notch» Persson.
+
+@c-pokemon-go
+cat: tecnologia
+type: curiosidad
+sub: Videojuegos
+level: 1
+claim: hecho
+title: Pokémon Go nació de una broma del Día de los Inocentes de Google Maps
+desc: Lanzado en julio de 2016, alcanzó 500 millones de descargas en unos meses e hizo caminar más a sus jugadores.
+b: Pokémon Go se lanzó el 6 de julio de 2016, primero en Australia, Nueva Zelanda y Estados Unidos. Lo desarrolló la empresa Niantic, y su gran novedad era combinar el GPS del teléfono con la realidad aumentada: los jugadores tenían que salir a la calle y caminar por lugares reales para encontrar y atrapar Pokémon que aparecían en la pantalla.
+b: Su origen fue una broma. El 1 de abril de 2014, Día de los Inocentes en el mundo anglosajón, Google Maps publicó el «Pokémon Challenge», un juego en el que había que encontrar Pokémon en el mapa. La idea tuvo tan buena acogida que inspiró el desarrollo del juego real.
+d: El éxito fue inmediato: según la consultora Newzoo, alcanzó 500 millones de descargas en septiembre de 2016. Ganó más de 600 millones de dólares en 90 días, el juego para móviles que más rápido llegó a esa cifra. Tuvo efectos curiosos en la salud: estudios encontraron que sus usuarios daban de media unos 194 pasos más al día. Pero también hubo problemas: se registraron accidentes de personas distraídas por el juego, entre ellos un choque mortal en Japón en agosto de 2016 causado por un conductor que jugaba. Pokémon Go demostró el potencial de la realidad aumentada y, por unos meses, llenó parques y plazas de todo el mundo.
+src: https://en.wikipedia.org/wiki/Pok%C3%A9mon_Go | Wikipedia en inglés | Pokémon Go
+q: ¿De qué surgió la idea de Pokémon Go? | De una broma del Día de los Inocentes de Google Maps ; De una película ; De un concurso escolar ; De un libro | 0 | Se lanzó en julio de 2016 y combinaba GPS y realidad aumentada.
+
+@c-cables-submarinos
+cat: tecnologia
+type: curiosidad
+sub: Internet
+level: 1
+claim: hecho
+title: Casi todo internet entre continentes viaja por cables en el fondo del mar, no por satélites
+desc: Los cables submarinos transportan alrededor del 99 % del tráfico de datos intercontinental. Los tiburones han llegado a morderlos.
+b: Cuando envías un mensaje a otro continente o ves un video alojado lejos, es muy probable que los datos viajen por el fondo del océano. Los cables submarinos de comunicaciones transportan alrededor del 99 % del tráfico de datos entre continentes, mientras que los satélites se encargan de menos del 5 %.
+b: Estos cables son sorprendentemente finos: los modernos tienen unos 25 milímetros de diámetro, aunque los tramos de aguas profundas pesan alrededor de 1,4 toneladas por kilómetro. En su interior, fibras ópticas transportan la información en forma de pulsos de luz.
+d: La historia de estos cables es antigua: el primer cable telegráfico transatlántico, de 1858, funcionó solo alrededor de un mes antes de fallar. Hoy los cables sufren daños de vez en cuando. La causa accidental más frecuente son los barcos pesqueros, seguidos de las anclas de los buques. Y hay causas más curiosas: los tiburones y los peces sierra han llegado a dañar cables con sus mordiscos, por lo que algunos tramos se protegen con capas adicionales. Internet, que solemos imaginar «en la nube», depende en realidad de una red física tendida bajo el mar.
+src: https://en.wikipedia.org/wiki/Submarine_communications_cable | Wikipedia en inglés | Submarine communications cable
+q: ¿Por dónde viaja la mayor parte del tráfico de internet entre continentes? | Por cables en el fondo del mar ; Por satélites ; Por ondas de radio ; Por globos | 0 | Los cables submarinos llevan alrededor del 99 % de los datos intercontinentales.
+
+@c-napster
+cat: tecnologia
+type: curiosidad
+sub: Internet
+level: 1
+claim: hecho
+title: Napster cambió la música en dos años y la banda Metallica ayudó a cerrarlo
+desc: Lanzado en 1999, permitía compartir canciones en MP3 entre usuarios. Metallica lo demandó en 2000 y en 2001 un tribunal obligó a apagarlo.
+b: En junio de 1999, Shawn Fanning y Sean Parker lanzaron Napster, un servicio que permitía a los usuarios compartir archivos de música en formato MP3 directamente entre sus computadoras, en lo que se llama una red «de igual a igual». Era muy fácil de usar: bastaba con buscar una canción y descargarla de la computadora de otro usuario.
+b: Su crecimiento fue vertiginoso. En febrero de 2001 llegó a tener 26,4 millones de usuarios verificados, y algunas estimaciones no oficiales hablaban de hasta 80 millones de usuarios registrados. Pero la mayoría de la música que circulaba estaba protegida por derechos de autor, y los artistas y discográficas no recibían nada.
+d: En abril de 2000, la banda de heavy metal Metallica demandó a Napster e identificó a 335.000 personas que, según la banda, compartían sus canciones. A esa demanda se sumaron otras de la industria discográfica. En julio de 2001, una orden judicial obligó a Napster a apagar su red. Pero el cambio ya era imparable: Napster inspiró otros sistemas para compartir archivos, como Gnutella y BitTorrent, y abrió el debate sobre cómo distribuir la música en la era digital. La marca Napster ha sido relanzada varias veces desde entonces.
+src: https://en.wikipedia.org/wiki/Napster | Wikipedia en inglés | Napster
+q: ¿Qué banda demandó a Napster en el año 2000? | Metallica ; Los Beatles ; Queen ; ABBA | 0 | En 2001, una orden judicial obligó a apagar la red de Napster.
+
+@c-falcon9-aterrizaje
+cat: tecnologia
+type: curiosidad
+sub: Exploración espacial
+level: 1
+claim: hecho
+title: En 2015, un cohete que había ido al espacio aterrizó de pie por primera vez
+desc: La primera etapa de un Falcon 9 de SpaceX volvió y se posó en Cabo Cañaveral. Era un paso clave para reutilizar cohetes.
+b: Durante décadas, los cohetes se usaban una sola vez: después de lanzar su carga, sus etapas caían al mar o se quemaban. Era como tirar un avión a la basura después de cada vuelo. Por eso los viajes al espacio eran tan caros.
+b: El 21 de diciembre de 2015, hora local, un cohete Falcon 9 de la empresa SpaceX despegó con 11 satélites de comunicaciones de la compañía Orbcomm, que se desplegaron con éxito. Después ocurrió algo nunca visto: la primera etapa del cohete, que había impulsado la carga hacia la órbita, regresó y aterrizó en vertical en una plataforma cercana al lugar de lanzamiento, en Cabo Cañaveral, Florida.
+d: Fue la primera vez que la primera etapa de un cohete orbital volvía y aterrizaba de pie. Antes, ese mismo año 2015, habían fracasado dos intentos de aterrizaje en el mar. El objetivo era reutilizar los cohetes para reducir de forma significativa el coste de los lanzamientos, igual que se reutilizan los aviones. Aquel aterrizaje se consideró un hito hacia los cohetes reutilizables. Desde entonces, el aterrizaje de las primeras etapas se ha vuelto habitual en los lanzamientos de esa empresa.
+src: https://en.wikipedia.org/wiki/Falcon_9_Flight_20 | Wikipedia en inglés | Falcon 9 Flight 20
+q: ¿Qué logró por primera vez un cohete Falcon 9 en diciembre de 2015? | Que su primera etapa volviera y aterrizara de pie ; Llegar a Marte ; Llevar turistas a la Luna ; Lanzar 1.000 satélites | 0 | El objetivo era reutilizar los cohetes para abaratar los lanzamientos.
+
+@c-concorde
+cat: tecnologia
+type: curiosidad
+sub: Transporte
+level: 1
+claim: hecho
+title: El Concorde cruzaba el Atlántico en menos de tres horas y media, y se alargaba con el calor del vuelo
+desc: Volaba al doble de la velocidad del sonido. Solo se construyeron 20 y dejó de volar en 2003, tras un accidente en el año 2000.
+b: El Concorde fue un avión supersónico de pasajeros desarrollado por Francia y el Reino Unido. Hizo su primer vuelo el 2 de marzo de 1969, desde Toulouse, y empezó a dar servicio comercial el 21 de enero de 1976 con Air France y British Airways. Alcanzaba una velocidad máxima de Mach 2,04, es decir, más del doble de la velocidad del sonido, y cruzaba el Atlántico en un promedio de algo menos de tres horas y media.
+b: Volar tan rápido tenía efectos curiosos. Por el rozamiento con el aire, la estructura se calentaba tanto que el fuselaje se dilataba hasta unos 30 centímetros durante el vuelo. Además, al superar la velocidad del sonido producía estampidos sónicos, que causaban quejas y restricciones al sobrevolar tierra; por eso volaba sobre todo rutas sobre el océano.
+d: Solo se construyeron 20 aviones, de los cuales 14 eran de producción para el servicio comercial. El 25 de julio de 2000, el vuelo 4590 de Air France se estrelló tras despegar de París y murieron 113 personas, 109 a bordo y 4 en tierra. Fue el único accidente mortal del Concorde. Air France terminó sus vuelos comerciales el 30 de mayo de 2003, y British Airways retiró su flota el 24 de octubre de ese año.
+src: https://en.wikipedia.org/wiki/Concorde | Wikipedia en inglés | Concorde
+q: ¿A qué velocidad máxima volaba el avión Concorde? | A más del doble de la velocidad del sonido ; A la velocidad de la luz ; Como un avión normal ; A 100 km/h | 0 | Cruzaba el Atlántico en menos de tres horas y media.

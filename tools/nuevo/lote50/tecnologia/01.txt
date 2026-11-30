@@ -1,0 +1,140 @@
+@c-guerra-corrientes
+cat: tecnologia
+type: curiosidad
+sub: Inventos
+level: 2
+claim: hecho
+title: Edison intentó desprestigiar la corriente alterna electrocutando animales
+desc: En la «guerra de las corrientes», Edison defendía la corriente continua y Westinghouse, la alterna, con patentes de Tesla. Ganó la alterna.
+b: En la década de 1880 hubo una dura competencia por decidir cómo llegaría la electricidad a los hogares. Thomas Edison defendía la corriente continua, de bajo voltaje. George Westinghouse apostaba por la corriente alterna, que con transformadores podía elevarse a altos voltajes y transportarse a grandes distancias. En 1888, Westinghouse obtuvo la licencia de las patentes del motor de inducción de Nikola Tesla.
+b: La empresa de Edison lanzó una campaña para presentar la corriente alterna como peligrosa. En 1888, el ingeniero Harold Brown, usando el laboratorio de Edison, electrocutó perros y terneros con corriente alterna para demostrar que era más mortífera. En 1889 se publicaron cartas robadas que revelaron la colaboración entre Brown y el entorno de Edison.
+d: La disputa llegó hasta las ejecuciones. El estado de Nueva York adoptó la silla eléctrica, y el 6 de agosto de 1890 fue ejecutado en ella William Kemmler, en un procedimiento fallido que requirió una segunda descarga; la silla funcionaba con generadores de corriente alterna de Westinghouse. Aun así, la corriente alterna terminó imponiéndose por su eficiencia para transportar energía a distancia. En 1892, la empresa de Edison se fusionó con Thomson-Houston para formar General Electric, lo que puso fin a la guerra. Hoy casi toda la electricidad que llega a las casas es alterna.
+src: https://en.wikipedia.org/wiki/War_of_the_currents | Wikipedia en inglés | War of the currents
+q: ¿Qué tipo de corriente defendía Thomas Edison en la «guerra de las corrientes»? | La corriente continua ; La corriente alterna ; La energía solar ; El vapor | 0 | Ganó la corriente alterna, que defendían Westinghouse y Tesla.
+
+@m-edison-bombilla
+cat: tecnologia
+type: mito
+verdict: matizado
+sub: Inventos
+level: 1
+claim: hecho
+title: «Edison inventó la bombilla»
+desc: No exactamente. Muchos inventores trabajaron antes en lámparas incandescentes. Edison consiguió una práctica y duradera, con un filamento de bambú.
+b: Es una de las afirmaciones más repetidas de la historia de la tecnología, pero simplifica mucho. Antes de Edison, numerosos experimentadores ya trabajaban en lámparas incandescentes, que producen luz al calentar un filamento con electricidad. Los historiadores Robert Friedel y Paul Israel enumeran a varios de ellos. En el Reino Unido, la bombilla de Joseph Swan ya se usaba a diario en Londres en 1881.
+b: Lo que logró el equipo de Edison fue hacerla práctica y duradera. Su primera prueba con éxito, en octubre de 1879, duró 13,5 horas. Después descubrieron que un filamento de bambú japonés carbonizado podía durar más de 1.200 horas, lo que permitió vender bombillas para el uso diario.
+d: La rivalidad con Swan terminó con un acuerdo: en el Reino Unido, sus empresas se fusionaron en la Edison and Swan United Electric Company, conocida como Ediswan. La bombilla incandescente tenía un gran defecto: menos del 5 % de su energía se convierte en luz visible, y el resto se pierde como calor. Por eso muchos países, entre ellos los de la Unión Europea, Estados Unidos, Canadá y Australia, la han retirado progresivamente con normas de eficiencia. Así que Edison no inventó la bombilla, pero sí la convirtió en un producto de uso masivo.
+src: https://en.wikipedia.org/wiki/Incandescent_light_bulb | Wikipedia en inglés | Incandescent light bulb
+q: ¿Qué filamento permitió a la bombilla de Edison durar más de 1.200 horas? | Bambú japonés carbonizado ; Oro ; Seda ; Cobre | 0 | Antes de Edison, muchos inventores ya habían trabajado en bombillas, como Joseph Swan.
+
+@c-telefono-mismo-dia
+cat: tecnologia
+type: curiosidad
+sub: Telefonía
+level: 1
+claim: hecho
+title: Bell y otro inventor presentaron el teléfono en la oficina de patentes el mismo día
+desc: El 14 de febrero de 1876, Alexander Graham Bell y Elisha Gray registraron documentos rivales. Estados Unidos reconoció en 2002 el aporte del italiano Antonio Meucci.
+b: El 14 de febrero de 1876, dos inventores presentaron en la Oficina de Patentes de Estados Unidos documentos sobre un aparato para transmitir la voz: Alexander Graham Bell y Elisha Gray. Fue Bell quien obtuvo la patente, concedida el 7 de marzo de 1876. Tres días después, el 10 de marzo, logró su primera transmisión de voz con éxito, con unas palabras dirigidas a su ayudante: «Señor Watson, venga aquí, quiero verle».
+b: Pero la historia del teléfono tiene más protagonistas. Varias fuentes atribuyen al italiano Antonio Meucci un aparato parecido, el «teletrófono», hacia 1849. En 1871 presentó un aviso de patente en Estados Unidos, aunque no describía algunas características clave del teléfono.
+d: En junio de 2002, la Cámara de Representantes de Estados Unidos aprobó la Resolución 269, que reconoce las contribuciones de Meucci a la invención del teléfono. En Alemania, además, se considera inventor del teléfono a Philipp Reis, que desarrolló un aparato desde 1857, aunque su transmisor era difícil de usar. Como ocurre con muchos inventos, el teléfono no fue obra de un genio aislado: varias personas trabajaban en la misma idea a la vez, y quien obtuvo la patente se llevó la fama. La disputa por la autoría del teléfono sigue siendo un ejemplo clásico de lo complicada que puede ser la historia de los inventos.
+src: https://en.wikipedia.org/wiki/Invention_of_the_telephone | Wikipedia en inglés | Invention of the telephone
+q: ¿Qué inventor presentó documentos sobre el teléfono el mismo día que Bell en 1876? | Elisha Gray ; Thomas Edison ; Nikola Tesla ; Guglielmo Marconi | 0 | En 2002, EE. UU. reconoció también las contribuciones de Antonio Meucci.
+
+@c-marconi-silencio
+cat: tecnologia
+type: curiosidad
+sub: Inventos
+level: 1
+claim: hecho
+title: Cuando murió Marconi, las radios del mundo guardaron dos minutos de silencio
+desc: Marconi empezó a experimentar con 20 años y compartió el Nobel en 1909. Tenía pasaje en el Titanic, pero viajó en otro barco.
+b: El italiano Guglielmo Marconi comenzó sus experimentos con la radio a los 20 años, en la villa de su familia en Pontecchio. Su objetivo era la telegrafía sin hilos: enviar mensajes a distancia mediante ondas de radio. El 12 de diciembre de 1901 aseguró haber recibido en Signal Hill, en Terranova, la letra «S» en código Morse enviada desde Poldhu, en Inglaterra, al otro lado del Atlántico, aunque análisis técnicos posteriores han puesto en duda esa recepción.
+b: En 1909 compartió el Premio Nobel de Física con el alemán Ferdinand Braun por sus trabajos en la telegrafía sin hilos.
+d: Esa tecnología tuvo un papel en la tragedia del Titanic, en 1912: los telegrafistas, empleados de la compañía Marconi, enviaron los mensajes de socorro que permitieron rescatar a los supervivientes. Curiosamente, a Marconi le habían ofrecido un pasaje en el Titanic, pero había viajado antes en el Lusitania. Su legado no estuvo libre de disputas: en 1943, el Tribunal Supremo de Estados Unidos invalidó algunas reivindicaciones amplias de una de sus patentes, porque otro inventor, John Stone Stone, se le había adelantado. Cuando Marconi murió, en 1937, las emisoras de radio de todo el mundo guardaron dos minutos de silencio durante su funeral.
+src: https://en.wikipedia.org/wiki/Guglielmo_Marconi | Wikipedia en inglés | Guglielmo Marconi
+q: ¿Qué hicieron las radios del mundo cuando murió Marconi en 1937? | Guardaron dos minutos de silencio ; Emitieron su voz ; Se apagaron un día ; Pusieron música italiana | 0 | Compartió el Nobel de Física en 1909 por la telegrafía sin hilos.
+
+@c-baird-television
+cat: tecnologia
+type: curiosidad
+sub: Inventos
+level: 1
+claim: hecho
+title: La primera imagen de televisión fue la cabeza de un muñeco de ventrílocuo
+desc: John Logie Baird transmitió en 1925 la imagen del muñeco «Stooky Bill». Su televisión era mecánica, con discos giratorios.
+b: El escocés John Logie Baird fue uno de los pioneros de la televisión. Sus primeros aparatos eran mecánicos: usaban discos giratorios con agujeros, llamados discos de Nipkow, para descomponer la imagen en líneas. El 2 de octubre de 1925 logró transmitir la primera imagen en escala de grises: la cabeza de un muñeco de ventrílocuo al que apodaba «Stooky Bill».
+b: El 26 de enero de 1926, en su laboratorio de Frith Street, en Londres, hizo la primera demostración pública de verdaderas imágenes de televisión ante miembros de la Royal Institution y un periodista del diario The Times. Antes, en marzo de 1925, había mostrado siluetas en movimiento en los grandes almacenes Selfridges.
+d: Baird siguió acumulando logros. En 1928, su empresa hizo la primera transmisión de televisión transatlántica, de Londres a Nueva York, y el 3 de julio de ese año presentó la primera transmisión en color del mundo, con discos con filtros de colores. Pero el futuro no era mecánico. En 1937, la BBC dejó de usar el sistema de Baird y adoptó el sistema electrónico de la compañía EMI-Marconi. Aun así, Baird fue quien demostró por primera vez que se podían transmitir imágenes en movimiento a distancia.
+src: https://en.wikipedia.org/wiki/John_Logie_Baird | Wikipedia en inglés | John Logie Baird
+q: ¿Qué mostraba la primera imagen de televisión transmitida por John Logie Baird en 1925? | La cabeza de un muñeco de ventrílocuo ; El rostro del rey ; Un partido de fútbol ; Una bandera | 0 | Lo apodaba «Stooky Bill»; su televisión era mecánica.
+
+@c-kilby-chip
+cat: tecnologia
+type: curiosidad
+sub: Electrónica
+level: 2
+claim: hecho
+title: El primer circuito integrado nació en el verano en que su inventor no tenía derecho a vacaciones
+desc: Jack Kilby, de Texas Instruments, lo presentó el 12 de septiembre de 1958. Ganó el Nobel en el año 2000.
+b: En la década de 1950, los aparatos electrónicos se hacían cada vez más complejos, con miles de componentes que había que conectar uno a uno. Los ingenieros llamaban a ese problema «la tiranía de los números». Jack Kilby, un ingeniero recién contratado por Texas Instruments, pensó en una solución durante el verano de 1958, cuando todavía no tenía derecho a vacaciones.
+b: Su idea era fabricar todos los componentes de un circuito en una sola pieza de material semiconductor. El 12 de septiembre de 1958 presentó a la dirección su prototipo: una pieza de germanio conectada a un osciloscopio, que mostró una onda continua en la pantalla, prueba de que el circuito funcionaba. Había nacido el circuito integrado, el antecesor de los chips actuales.
+d: Unos meses después, Robert Noyce, de otra empresa, creó de forma independiente un circuito parecido, y hoy ambos se consideran coinventores del circuito integrado. En el año 2000, Kilby compartió el Premio Nobel de Física por este invento. También fue uno de los inventores de la calculadora electrónica de bolsillo, junto a Jerry Merryman y James Van Tassel. Casi cualquier aparato electrónico moderno depende de aquella idea.
+src: https://en.wikipedia.org/wiki/Jack_Kilby | Wikipedia en inglés | Jack Kilby
+q: ¿Qué inventó Jack Kilby en 1958? | El circuito integrado ; El transistor ; La bombilla ; El teléfono móvil | 0 | Robert Noyce creó otro de forma independiente; Kilby ganó el Nobel en 2000.
+
+@c-babbage-maquina
+cat: tecnologia
+type: curiosidad
+sub: Historia de la informática
+level: 2
+claim: hecho
+title: La calculadora mecánica de Babbage no se construyó hasta 1991, y funcionó
+desc: Charles Babbage diseñó su máquina diferencial en 1822, pero nunca la terminó. El Museo de Ciencias de Londres la construyó siglo y medio después.
+b: El 14 de junio de 1822, el matemático británico Charles Babbage presentó su máquina diferencial, un enorme aparato mecánico para calcular tablas matemáticas sin errores humanos. El Gobierno británico le dio 1.700 libras en 1823, pero los costes se dispararon. En 1842, tras haberle entregado más de 17.000 libras, abandonó el proyecto.
+b: Babbage nunca llegó a terminar una máquina completa. La primera versión quedó inacabada y se exhibió así en la Exposición Internacional de 1862. Durante más de un siglo quedó la duda: ¿habría funcionado su diseño con la tecnología de su época?
+d: Entre 1985 y 1991, el Museo de Ciencias de Londres decidió comprobarlo y construyó la parte de cálculo de su Máquina Diferencial n.º 2 siguiendo sus planos. Funcionó. Al convertir los dibujos se encontraron algunos errores menores en el diseño, que hubo que corregir. La máquina tiene unas 8.000 piezas y pesa alrededor de cinco toneladas, y se fabricó con la precisión que se podía alcanzar en el siglo XIX. En 2002 se terminó también la impresora que Babbage había diseñado para ella. Babbage diseñó además una máquina analítica más ambiciosa, programable, considerada antecesora de la computadora, para la que Ada Lovelace escribió lo que se considera el primer programa.
+src: https://en.wikipedia.org/wiki/Difference_engine | Wikipedia en inglés | Difference engine
+q: ¿Cuándo se construyó por fin una máquina diferencial de Babbage que funcionara? | Entre 1985 y 1991, en un museo de Londres ; En 1822 ; En 1862 ; Nunca | 0 | Pesa unas cinco toneladas y tiene unas 8.000 piezas.
+
+@c-google-googol
+cat: tecnologia
+type: curiosidad
+sub: Internet
+level: 1
+claim: hecho
+title: Google se llama así por un error al escribir «googol», un 1 seguido de 100 ceros
+desc: Empezó en 1996 como un proyecto universitario llamado BackRub. Recibió su primer cheque cuando la empresa todavía no existía.
+b: En 1996, Larry Page y Sergey Brin, dos estudiantes de doctorado de la Universidad de Stanford, en California, iniciaron un proyecto de investigación sobre cómo ordenar las páginas web. Lo llamaron BackRub. Su idea era valorar la importancia de una página según los enlaces que recibía de otras, como si cada enlace fuera un voto de confianza.
+b: Para el nombre definitivo eligieron una variación de «googol», el término matemático para un 1 seguido de 100 ceros, que reflejaba la enorme cantidad de información que querían organizar. Pero lo escribieron mal, y así quedó: Google. El dominio google.com se registró el 15 de septiembre de 1997.
+d: En agosto de 1998, Andy Bechtolsheim, cofundador de Sun Microsystems, les dio un cheque de 100.000 dólares a nombre de «Google Inc.», una empresa que todavía no existía legalmente. Tuvieron que crearla para poder cobrarlo. Era la primera inversión en una empresa que, con los años, se convertiría en el buscador más usado del mundo. La compañía se constituyó formalmente el 4 de septiembre de 1998, en el garaje de Susan Wojcicki, en Menlo Park, California. Aquel proyecto universitario se convirtió en una de las empresas más grandes del mundo.
+src: https://en.wikipedia.org/wiki/History_of_Google | Wikipedia en inglés | History of Google
+q: ¿De qué palabra viene el nombre de Google? | De «googol», un 1 seguido de 100 ceros ; De un personaje de cómic ; De un pueblo de California ; Del apellido de sus fundadores | 0 | El nombre surgió de un error al escribirla.
+
+@c-wikipedia-espanola
+cat: tecnologia
+type: curiosidad
+sub: Internet
+level: 1
+claim: hecho
+title: Wikipedia no tiene anuncios, en parte porque los editores de la versión en español se fueron en protesta
+desc: Nació el 15 de enero de 2001 como proyecto auxiliar de otra enciclopedia. En 2002, la mayoría de los editores en español se marcharon por miedo a la publicidad.
+b: Wikipedia se lanzó el 15 de enero de 2001, impulsada por Jimmy Wales y Larry Sanger. Al principio era solo un proyecto auxiliar de Nupedia, una enciclopedia escrita por expertos con un lento proceso de revisión: Wikipedia servía para redactar borradores de forma colaborativa, que cualquiera podía editar. El nombre lo propuso Sanger, combinando «wiki», que en hawaiano significa «rápido», con «enciclopedia».
+b: En 2002, la empresa que financiaba el proyecto recortó fondos y Sanger se marchó. Ante la posibilidad de que se introdujera publicidad, la mayoría de los participantes de la Wikipedia en español abandonó el proyecto y fundó una enciclopedia alternativa, la Enciclopedia Libre.
+d: La protesta tuvo consecuencias. Jimmy Wales confirmó que Wikipedia nunca tendría publicidad comercial. Con el tiempo, el proyecto creció de forma extraordinaria: en noviembre de 2022 tenía 329 ediciones en distintos idiomas, y la versión en inglés supera los 7,2 millones de artículos. Wikipedia demuestra que una obra de referencia puede construirse con la colaboración voluntaria de millones de personas. Aun así, conviene usarla con criterio: es un buen punto de partida, pero lo importante son las fuentes que cita, que permiten comprobar la información.
+src: https://en.wikipedia.org/wiki/History_of_Wikipedia | Wikipedia en inglés | History of Wikipedia
+q: ¿Qué hicieron en 2002 muchos editores de la Wikipedia en español? | La abandonaron por miedo a la publicidad y crearon otra enciclopedia ; La tradujeron al latín ; La cerraron ; La vendieron | 0 | Wales confirmó después que Wikipedia nunca tendría publicidad comercial.
+
+@c-primer-iphone
+cat: tecnologia
+type: curiosidad
+sub: Telefonía
+level: 1
+claim: hecho
+title: El primer iPhone no tenía tienda de aplicaciones, ni 3G, ni copiar y pegar
+desc: Steve Jobs lo presentó el 9 de enero de 2007. El jefe de Microsoft se rio de su precio.
+b: El 9 de enero de 2007, Steve Jobs presentó el iPhone como tres aparatos en uno: un iPod de pantalla ancha con controles táctiles, un teléfono móvil revolucionario y un comunicador de internet. Salió a la venta en Estados Unidos el 29 de junio de 2007, a 499 dólares el modelo de 4 GB y 599 el de 8 GB, en ambos casos con un contrato de dos años.
+b: Visto hoy, aquel primer iPhone tenía carencias sorprendentes. No tenía tienda de aplicaciones: la App Store llegó en 2008, con el iPhone 3G, así que no se podían instalar programas de otras empresas. Tampoco tenía conexión 3G, sino una red de datos más lenta, y no permitía copiar y pegar texto, una función que se añadió después con actualizaciones.
+d: No todos vieron su potencial. Steve Ballmer, entonces director ejecutivo de Microsoft, lo criticó por su precio y dijo que era el teléfono más caro del mundo. Pocos meses después del lanzamiento, en septiembre de 2007, el precio del modelo de 8 GB bajó a 399 dólares. Se vendieron más de 6,1 millones de unidades antes de que se dejara de fabricar, el 11 de julio de 2008.
+src: https://en.wikipedia.org/wiki/IPhone_(1st_generation) | Wikipedia en inglés | iPhone (1st generation)
+q: ¿Qué NO tenía el primer iPhone de 2007? | Tienda de aplicaciones ; Pantalla táctil ; Cámara ; Conexión a internet | 0 | La App Store llegó en 2008; tampoco tenía 3G ni copiar y pegar.

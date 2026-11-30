@@ -1,0 +1,139 @@
+@c-chatgpt
+cat: tecnologia
+type: curiosidad
+sub: Inteligencia artificial
+level: 1
+claim: hecho
+title: ChatGPT llegó a 100 millones de usuarios en solo dos meses
+desc: OpenAI lo lanzó el 30 de noviembre de 2022. Fue la aplicación de internet de más rápido crecimiento hasta entonces, aunque puede dar respuestas falsas con total seguridad.
+b: El 30 de noviembre de 2022, la empresa estadounidense OpenAI lanzó ChatGPT, un asistente conversacional de inteligencia artificial basado en grandes modelos de lenguaje. Las siglas GPT significan, en inglés, «transformador generativo preentrenado», que es el tipo de modelo en el que se basa: un sistema entrenado con enormes cantidades de texto para generar respuestas.
+b: Su crecimiento fue explosivo. Dos meses después de su lanzamiento ya tenía 100 millones de usuarios activos al mes, lo que lo convirtió en la aplicación de internet de más rápido crecimiento de la historia hasta ese momento, un récord que más tarde superó Threads, la red social de Meta. En febrero de 2026 alcanzó los 900 millones de usuarios activos semanales.
+d: ChatGPT y otros asistentes similares tienen un problema importante que conviene conocer: a veces dan respuestas que suenan convincentes pero son incorrectas o inventadas, y las presentan como si fueran hechos. A ese fenómeno se le llama «alucinación». Por eso es importante comprobar la información importante en fuentes fiables, sobre todo en temas de salud, dinero, derecho o estudios. La llegada de ChatGPT abrió un gran debate sobre los usos de la inteligencia artificial en la educación, el trabajo y la creación, y sobre sus riesgos. Para muchas personas fue el primer contacto directo con una inteligencia artificial capaz de mantener una conversación.
+src: https://en.wikipedia.org/wiki/ChatGPT | Wikipedia en inglés | ChatGPT
+q: ¿Qué es una «alucinación» en un asistente de inteligencia artificial como ChatGPT? | Una respuesta convincente pero falsa o inventada ; Un error de conexión ; Un dibujo generado ; Un virus | 0 | Por eso conviene comprobar la información importante en fuentes fiables.
+
+@c-deep-blue
+cat: tecnologia
+type: curiosidad
+sub: Inteligencia artificial
+level: 1
+claim: hecho
+title: En 1997, una computadora venció al campeón mundial de ajedrez y él acusó de trampa a sus creadores
+desc: Deep Blue, de IBM, perdió en 1996 contra Garri Kaspárov, pero le ganó la revancha en 1997. IBM la desmontó y se negó a otra partida.
+b: Deep Blue fue una supercomputadora diseñada por IBM para jugar al ajedrez. Podía evaluar 200 millones de posiciones por segundo. En 1996 se enfrentó al campeón del mundo, el ruso Garri Kaspárov, en un encuentro a seis partidas. Deep Blue ganó la primera, pero Kaspárov se impuso en el conjunto por 4 a 2.
+b: En mayo de 1997 se celebró la revancha, con una versión mejorada de la máquina. Esta vez Deep Blue ganó por 3,5 a 2,5. Era la primera vez que una computadora vencía a un campeón mundial de ajedrez en un encuentro con las condiciones habituales de un torneo.
+d: Kaspárov no lo aceptó con tranquilidad. Sugirió que en la segunda partida habían intervenido jugadores humanos para ayudar a la máquina. IBM lo negó y explicó que solo hubo intervención humana entre partidas, para ajustar el programa. Kaspárov pidió una nueva revancha, pero IBM se negó y desmontó Deep Blue tras su victoria. El enfrentamiento se convirtió en un símbolo del avance de la inteligencia artificial. Desde entonces, los programas de ajedrez no han dejado de mejorar, y hoy superan con facilidad a los mejores jugadores humanos.
+src: https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer) | Wikipedia en inglés | Deep Blue (chess computer)
+q: ¿A qué campeón de ajedrez venció la computadora Deep Blue en 1997? | Garri Kaspárov ; Bobby Fischer ; Magnus Carlsen ; Anatoli Kárpov | 0 | Kaspárov había ganado el primer encuentro, en 1996.
+
+@c-efecto-2000
+cat: tecnologia
+type: curiosidad
+sub: Software
+level: 1
+claim: hecho
+title: El «efecto 2000» costó cientos de miles de millones, y todavía se discute si el peligro era tan grande
+desc: Muchos programas guardaban el año con dos cifras y podían confundir 2000 con 1900. Hay otro problema parecido previsto para 2038.
+b: Durante décadas, para ahorrar memoria, muchos programas informáticos guardaban el año con solo dos cifras: 85 en lugar de 1985. Al acercarse el año 2000 surgió el temor: cuando el calendario pasara de 99 a 00, algunos sistemas podrían interpretar que era 1900 y fallar en cálculos de fechas, en bancos, transportes u hospitales. Se le llamó el «efecto 2000» o problema Y2K.
+b: Gobiernos y empresas de todo el mundo dedicaron años a revisar y corregir su software. Las estimaciones del coste total iban de 400.000 a 600.000 millones de dólares; el gasto real probablemente superó los 300.000 millones, que equivaldrían a unos 561.000 millones con la inflación.
+d: El 1 de enero de 2000 hubo muy pocos fallos importantes; la mayoría de los problemas fueron menores, aunque algunos afectaron a transportes, bancos y hospitales. Desde entonces se debate qué pasó. Quienes defienden el gasto afirman que las correcciones evitaron el desastre. Los críticos señalan que países y pequeñas empresas que apenas hicieron nada tuvieron resultados parecidos, y sostienen que la amenaza se exageró. Y hay otro problema similar en el horizonte: el del año 2038. Algunos sistemas guardan la hora en un formato que se desbordará el 19 de enero de 2038, y podrían mostrar la fecha como si fuera 1901 si no se corrigen antes.
+src: https://en.wikipedia.org/wiki/Year_2000_problem | Wikipedia en inglés | Year 2000 problem
+q: ¿Qué causaba el problema del «efecto 2000»? | Que muchos programas guardaban el año con solo dos cifras ; Un virus informático ; Una tormenta solar ; Un fallo de electricidad | 0 | Existe un problema similar previsto para el año 2038.
+
+@c-usb
+cat: tecnologia
+type: curiosidad
+sub: Electrónica
+level: 1
+claim: hecho
+title: El USB nació en 1996 para acabar con el caos de cables y puertos distintos
+desc: Lo desarrollaron siete grandes empresas. El conector USB-C, de 2014, se puede enchufar en cualquier posición y la Unión Europea lo hizo obligatorio.
+b: Antes del USB, conectar un aparato a una computadora era un lío: había puertos distintos para la impresora, el ratón, el teclado o los mandos de juego, cada uno con su propio cable. En 1995, siete grandes empresas tecnológicas, entre ellas Compaq, IBM, Intel, Microsoft y NEC, empezaron a desarrollar un estándar común. En el equipo de Intel trabajó el ingeniero Ajay Bhatt.
+b: En enero de 1996 se presentó la primera versión, el USB 1.0. Su nombre significa en inglés «bus serie universal», y su objetivo era precisamente ese: una conexión universal que sustituyera a muchos puertos antiguos, como el serie, el paralelo o el de juegos.
+d: Con los años, el USB se volvió omnipresente: memorias, teléfonos, cargadores, cámaras y casi cualquier aparato electrónico lo usan. Pero tenía una molestia famosa: el conector tradicional solo entraba en una posición, y mucha gente tenía que darle la vuelta varias veces para enchufarlo. El conector USB-C, cuya primera especificación es de agosto de 2014, resolvió el problema porque es reversible: entra en cualquier posición. Además, la Unión Europea lo hizo obligatorio para los aparatos que se venden en su territorio, con el objetivo de reducir la cantidad de cargadores distintos y los residuos electrónicos.
+src: https://en.wikipedia.org/wiki/USB | Wikipedia en inglés | USB
+q: ¿Qué tiene de especial el conector USB-C? | Se puede enchufar en cualquier posición ; Es inalámbrico ; Solo sirve para Apple ; Es de oro | 0 | El USB nació en 1996 para unificar muchos puertos distintos.
+
+@c-laser-1960
+cat: tecnologia
+type: curiosidad
+sub: Ciencia aplicada
+level: 1
+claim: hecho
+title: El láser se describió al principio como «una solución en busca de un problema»
+desc: Theodore Maiman construyó el primer láser el 16 de mayo de 1960 con un cristal de rubí. Hoy está en lectores de códigos, cirugías e internet.
+b: El 16 de mayo de 1960, el físico estadounidense Theodore Maiman puso en funcionamiento el primer láser, en los Laboratorios de Investigación Hughes, en Malibú, California. Usaba un cristal de rubí sintético iluminado por una lámpara de destellos, y producía una luz roja muy concentrada.
+b: La palabra «láser» es una sigla en inglés que significa, aproximadamente, amplificación de luz por emisión estimulada de radiación. El término lo anotó el físico Gordon Gould en su cuaderno en 1957 y lo publicó en 1959. A diferencia de la luz de una bombilla, que se dispersa en todas direcciones y mezcla colores, la de un láser es muy concentrada y de un solo color.
+d: Al principio, nadie sabía muy bien para qué podía servir. Por eso se le describió como «una solución en busca de un problema». Con el tiempo encontró usos en casi todas partes. Hoy hay láseres en los lectores de códigos de barras de los supermercados, en las operaciones de cirugía y en las comunicaciones por fibra óptica, que llevan internet de un continente a otro mediante pulsos de luz. Pocas invenciones muestran tan bien que la investigación básica puede acabar teniendo aplicaciones que nadie imaginaba al principio.
+src: https://en.wikipedia.org/wiki/Laser | Wikipedia en inglés | Laser
+q: ¿Con qué material funcionaba el primer láser, de 1960? | Con un cristal de rubí ; Con un diamante ; Con agua ; Con oro | 0 | Al principio se le llamó «una solución en busca de un problema».
+
+@c-fibra-optica-kao
+cat: tecnologia
+type: curiosidad
+sub: Internet
+level: 2
+claim: hecho
+title: El «padrino de la banda ancha» propuso en 1966 enviar información con luz por fibras de vidrio
+desc: Charles Kao calculó que el vidrio muy puro podía transmitir luz a gran distancia. Recibió el Nobel en 2009, cuando ya padecía alzhéimer.
+b: Charles Kao nació el 4 de noviembre de 1933 en Shanghái, China. En 1966, junto con George Hockham, publicó un trabajo que proponía algo que entonces parecía imposible: usar finísimas fibras de vidrio para transmitir información mediante luz. El problema era que el vidrio de la época absorbía demasiada luz, y la señal se perdía en pocos metros.
+b: Kao y Hockham concluyeron que el problema no era el vidrio en sí, sino sus impurezas. Si se eliminaban, la pérdida de luz podía bajar por debajo de 20 decibelios por kilómetro, lo suficiente para comunicaciones a larga distancia. Años después, los fabricantes lograron vidrios tan puros como él había previsto.
+d: Hoy la fibra óptica es la base de internet: cables de fibra recorren los continentes y el fondo de los océanos, y llevan enormes cantidades de datos en forma de pulsos de luz. Por su trabajo, Kao es conocido como el «padrino de la banda ancha». En 2009 recibió el Premio Nobel de Física por sus investigaciones sobre la transmisión de luz por fibras para la comunicación óptica. Cuando le concedieron el premio, vivía desde 2004 con la enfermedad de Alzheimer, que le causaba dificultades para hablar. Cada vez que ves un video por internet, es muy probable que los datos hayan viajado como luz por una fibra de vidrio.
+src: https://en.wikipedia.org/wiki/Charles_K._Kao | Wikipedia en inglés | Charles K. Kao
+q: ¿Qué propuso Charles Kao en 1966? | Transmitir información con luz por fibras de vidrio ; Inventar el teléfono móvil ; Crear la World Wide Web ; Fabricar chips de silicio | 0 | Se le conoce como el «padrino de la banda ancha» y ganó el Nobel en 2009.
+
+@c-impresion-3d
+cat: tecnologia
+type: curiosidad
+sub: Inventos
+level: 1
+claim: hecho
+title: La impresión 3D se le ocurrió a un ingeniero que endurecía barnices con luz ultravioleta
+desc: Chuck Hull tuvo la idea en 1983 y la patentó en 1986 con el nombre de estereolitografía. También ayudó a crear el formato de archivo más usado.
+b: En 1983, el ingeniero estadounidense Chuck Hull trabajaba usando luz ultravioleta para endurecer recubrimientos de mesas. Se le ocurrió una idea: si la luz podía endurecer una capa fina de un líquido especial, se podían ir endureciendo capas una encima de otra hasta formar un objeto sólido en tres dimensiones.
+b: Así nació la estereolitografía, un término que él mismo inventó, y que patentó en Estados Unidos en 1986. Ese mismo año fundó la empresa 3D Systems, en California, para comercializar la técnica, pensada al principio para fabricar prototipos de forma rápida.
+d: Hull también ayudó a desarrollar el formato de archivo STL, que todavía hoy es uno de los más usados para enviar modelos a las impresoras 3D. En 2014 fue incluido en el Salón de la Fama de los Inventores de Estados Unidos. Desde entonces, la impresión 3D, también llamada fabricación aditiva porque construye los objetos añadiendo capas, se ha extendido a muchos campos: se usa para fabricar piezas industriales, prótesis, maquetas de arquitectura y hasta juguetes. También existen impresoras 3D domésticas para aficionados. Todo empezó con un ingeniero que se preguntó qué pasaría si apilaba capas de luz endurecida.
+src: https://en.wikipedia.org/wiki/Chuck_Hull | Wikipedia en inglés | Chuck Hull
+q: ¿Cómo se llama la técnica de impresión 3D que inventó Chuck Hull? | Estereolitografía ; Fotografía ; Litografía de piedra ; Serigrafía | 0 | La patentó en 1986 y fundó la empresa 3D Systems.
+
+@c-palabra-robot
+cat: tecnologia
+type: curiosidad
+sub: Robótica
+level: 1
+claim: hecho
+title: La palabra «robot» viene de una obra de teatro checa de 1920 y significa trabajo forzado
+desc: La creó el hermano del escritor Karel Čapek. Los robots de la obra no eran máquinas de metal, sino seres artificiales parecidos a personas.
+b: La palabra «robot» no la inventó un ingeniero, sino un escritor. Apareció en «R.U.R.», una obra de teatro de ciencia ficción del checo Karel Čapek, publicada en Praga en 1920 y estrenada el 2 de enero de 1921. La obra introdujo el término en el inglés y en la ciencia ficción en general.
+b: En checo, «robota» significa el trabajo forzado que realizaban los siervos, y procede de «rab», esclavo. El propio Karel Čapek reconoció que el verdadero inventor de la palabra fue su hermano, el pintor y escritor Josef Čapek.
+d: Curiosamente, los robots de la obra no eran máquinas de metal, como los imaginamos hoy. Eran seres biológicos artificiales fabricados en una fábrica, tan parecidos a las personas que podían confundirse con ellas. La trama trata de una rebelión de los robots que acaba con la humanidad, y al final solo quedan dos robots para continuar. Hoy existen robots reales en fábricas y hospitales, pero su nombre recuerda su origen literario. Así, desde su nacimiento, la palabra «robot» quedó unida a una pregunta que todavía se discute: qué pasaría si las máquinas creadas para trabajar por nosotros se volvieran contra sus creadores.
+src: https://en.wikipedia.org/wiki/R.U.R. | Wikipedia en inglés | R.U.R.
+q: ¿Qué significa en checo la palabra de la que viene «robot»? | Trabajo forzado ; Máquina ; Metal ; Inteligencia | 0 | Apareció en la obra «R.U.R.» de Karel Čapek, en 1920.
+
+@c-teclado-qwerty
+cat: tecnologia
+type: curiosidad
+sub: Inventos
+level: 1
+claim: hecho
+title: La famosa explicación del teclado QWERTY quizá sea un mito
+desc: Se dice que se diseñó para que no se atascaran las máquinas de escribir, pero esa teoría no está demostrada. Las alternativas tampoco han probado ser mucho mejores.
+b: El teclado QWERTY, llamado así por las seis primeras letras de su fila superior, procede de las máquinas de escribir del siglo XIX. En 1873, los derechos de fabricación de la máquina de escribir de Sholes y Glidden se vendieron a la empresa E. Remington and Sons, cuyos mecánicos terminaron de definir la disposición de las teclas.
+b: La explicación más popular dice que las letras se colocaron así para separar las combinaciones más frecuentes y evitar que las varillas de la máquina se atascaran. Pero esa teoría podría ser inventada o incluso incorrecta: algunas máquinas rivales de la época evitaban por completo esos atascos. Tampoco está demostrada otra historia famosa, según la cual los vendedores podían escribir el nombre de la marca, «TYPEWRITER», usando solo la fila superior.
+d: Se han propuesto alternativas supuestamente más eficientes, como los teclados Dvorak y Colemak. Sin embargo, los estudios sobre su ventaja no son concluyentes, y algunos sugieren que, para una persona que escribe con soltura, la disposición de las teclas importa poco. Existen además variantes europeas adaptadas a cada idioma, como el AZERTY francés o el QWERTZ alemán. Que sigamos usando en teléfonos y computadoras una disposición nacida para máquinas de escribir de hace siglo y medio muestra lo difícil que es cambiar una costumbre cuando todo el mundo ya la ha aprendido.
+src: https://en.wikipedia.org/wiki/QWERTY | Wikipedia en inglés | QWERTY
+q: ¿De dónde viene la disposición de teclas QWERTY? | De las máquinas de escribir del siglo XIX ; De las primeras computadoras ; De los teléfonos móviles ; Del código Morse | 0 | La teoría de que evitaba atascos no está demostrada.
+
+@c-segway
+cat: tecnologia
+type: curiosidad
+sub: Transporte
+level: 1
+claim: hecho
+title: El Segway iba a cambiar las ciudades, pero en toda su vida solo vendió unas 140.000 unidades
+desc: Antes de su presentación en 2001 se habló de él como de algo tan importante como la computadora personal. Dejó de fabricarse en 2020.
+b: El Segway es un vehículo personal de dos ruedas que se mantiene en equilibrio por sí mismo: el usuario va de pie y lo dirige inclinando el cuerpo. Lo creó el inventor estadounidense Dean Kamen. Antes de presentarlo, el secretismo y una propuesta de libro sobre el proyecto despertaron enormes expectativas: según se contó, Steve Jobs llegó a decir que era tan importante como la computadora personal.
+b: El Segway se presentó el 3 de diciembre de 2001 en el parque Bryant de Nueva York, y las primeras unidades se entregaron a comienzos de 2002. Se esperaba que transformara la forma de moverse por las ciudades. Pero la realidad fue muy distinta.
+d: A lo largo de toda su vida se vendieron solo unas 140.000 unidades, y en sus últimos años el modelo original apenas representaba el 1,5 % de los beneficios de la empresa. Su precio de lanzamiento, unos 5.000 dólares, y la dificultad de aprender a mantener el equilibrio fueron algunas de las razones que la compañía señaló cuando anunció, en junio de 2020, que dejaba de fabricarlo. Su historia tuvo además un episodio trágico: en 2010, el dueño de la empresa, Jimi Heselden, murió al caer por un acantilado al río Wharfe mientras conducía un Segway todoterreno. El Segway se convirtió en un ejemplo clásico de un invento sobrevalorado antes de su lanzamiento.
+src: https://en.wikipedia.org/wiki/Segway | Wikipedia en inglés | Segway
+q: ¿Cuántas unidades vendió el Segway en toda su vida, aproximadamente? | Unas 140.000 ; Mil millones ; 50 millones ; 10 | 0 | Iba a revolucionar las ciudades, pero dejó de fabricarse en 2020.

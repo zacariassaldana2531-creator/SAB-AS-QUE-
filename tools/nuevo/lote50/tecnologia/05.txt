@@ -1,0 +1,139 @@
+@c-virus-iloveyou
+cat: tecnologia
+type: curiosidad
+sub: Ciberseguridad
+level: 1
+claim: hecho
+title: Un correo que decía «Te quiero» infectó alrededor del 10 % de las computadoras conectadas a internet
+desc: El gusano ILOVEYOU se propagó en mayo de 2000 desde Filipinas. Su autor no fue condenado porque su país no tenía leyes contra la piratería informática.
+b: En mayo de 2000, millones de personas recibieron un correo electrónico con el asunto «ILOVEYOU», «te quiero» en inglés, y un archivo adjunto que parecía una inofensiva carta de amor en texto. En realidad era un programa malicioso. Al abrirlo, el gusano se enviaba a todos los contactos de la libreta de direcciones de la víctima, que creían recibir una declaración de amor de alguien conocido.
+b: Su propagación fue fulminante. En diez días infectó decenas de millones de computadoras con Windows, aproximadamente el 10 % de las máquinas conectadas a internet de la época. Se calcula que causó daños por unos 10.000 millones de dólares a gobiernos, empresas y particulares de todo el mundo.
+d: El gusano lo creó Onel de Guzmán, un joven de Filipinas. Pero no pudo ser condenado: en aquel momento, Filipinas no tenía leyes contra la piratería informática, y los cargos se retiraron. El caso tuvo una consecuencia legal inmediata: en junio de 2000, el país aprobó una ley de comercio electrónico que castigaba los delitos informáticos. ILOVEYOU demostró la eficacia de la llamada ingeniería social: el éxito del virus no se debió a una técnica sofisticada, sino a que aprovechaba la curiosidad y las emociones de la gente. Por eso los expertos recomiendan desconfiar de los archivos adjuntos inesperados, aunque parezcan venir de alguien conocido.
+src: https://en.wikipedia.org/wiki/ILOVEYOU | Wikipedia en inglés | ILOVEYOU
+q: ¿Qué decía el asunto del famoso virus informático del año 2000? | «ILOVEYOU» (te quiero) ; «Has ganado un premio» ; «Factura pendiente» ; «Hola» | 0 | Infectó a decenas de millones de computadoras en diez días.
+
+@c-wannacry
+cat: tecnologia
+type: curiosidad
+sub: Ciberseguridad
+level: 2
+claim: hecho
+title: En 2017, un ataque informático paralizó hospitales usando una herramienta robada a la NSA
+desc: El programa WannaCry secuestró más de 230.000 computadoras en 150 países en un día. Un joven investigador lo frenó al registrar un dominio de internet.
+b: El 12 de mayo de 2017 empezó a propagarse por el mundo WannaCry, un programa de secuestro de datos o «ransomware». Cifraba los archivos de las computadoras con Windows y exigía un rescate de unos 300 dólares en bitcoin para devolverlos, que subía a 600 si la víctima tardaba en pagar. En un solo día infectó más de 230.000 computadoras en más de 150 países.
+b: Uno de los más afectados fue el sistema de salud público del Reino Unido, el NHS: algunos hospitales tuvieron que rechazar urgencias no críticas. El ataque aprovechó EternalBlue, una herramienta de espionaje desarrollada por la NSA estadounidense que un grupo llamado The Shadow Brokers había filtrado un mes antes.
+d: Lo más frustrante es que muchas víctimas podían haberse protegido: Microsoft había publicado en marzo de 2017 una actualización que corregía el fallo, pero muchos sistemas no la habían instalado. La propagación se frenó gracias al investigador británico Marcus Hutchins, que descubrió en el código un «interruptor de apagado»: el programa comprobaba si existía un determinado dominio de internet, y al registrarlo él mismo, frenó la expansión. Estados Unidos y el Reino Unido atribuyeron después el ataque a Corea del Norte, que negó su participación. WannaCry dejó una lección clara: mantener los sistemas actualizados es una de las mejores defensas.
+src: https://en.wikipedia.org/wiki/WannaCry_ransomware_attack | Wikipedia en inglés | WannaCry ransomware attack
+q: ¿Qué hizo Marcus Hutchins durante el ataque de WannaCry en 2017? | Registró un dominio que frenó su propagación ; Pagó el rescate ; Creó el virus ; Apagó internet | 0 | El ataque usaba una herramienta de la NSA filtrada un mes antes.
+
+@c-stuxnet
+cat: tecnologia
+type: curiosidad
+sub: Ciberseguridad
+level: 2
+claim: hecho
+title: Un programa informático saboteó las centrifugadoras nucleares de Irán
+desc: Stuxnet se descubrió en 2010. Atacaba equipos industriales y se atribuye ampliamente a Estados Unidos e Israel, aunque ninguno lo ha reconocido.
+b: En junio de 2010, la empresa bielorrusa VirusBlokAda descubrió un programa malicioso muy sofisticado al que se llamó Stuxnet. No buscaba robar datos ni dinero: estaba diseñado para atacar los controladores industriales de la marca Siemens y el software que manejaba las centrifugadoras de la planta nuclear iraní de Natanz, donde se enriquecía uranio. Su desarrollo pudo comenzar hacia 2005.
+b: Stuxnet se propagó primero mediante memorias USB infectadas, lo que le permitió entrar en redes aisladas de internet, y luego se extendió por redes Windows. Usaba cuatro fallos de seguridad desconocidos hasta entonces e incluía una técnica para ocultarse en los controladores industriales, la primera documentada de ese tipo.
+d: Según los informes, destruyó casi una quinta parte de las centrifugadoras de Irán, aunque un análisis del Instituto para la Ciencia y la Seguridad Internacional situó las pérdidas más cerca del 10 %. Se ha publicado ampliamente que fue una operación conjunta de Estados Unidos e Israel, llamada «Juegos Olímpicos», pero ninguno de los dos Gobiernos lo ha reconocido oficialmente. Stuxnet fue el primer programa malicioso descubierto capaz de espiar y sabotear sistemas industriales, y demostró que un ataque informático puede causar daños en el mundo físico.
+src: https://en.wikipedia.org/wiki/Stuxnet | Wikipedia en inglés | Stuxnet
+q: ¿Qué atacaba el programa Stuxnet, descubierto en 2010? | Las centrifugadoras nucleares de Irán ; Los bancos de Europa ; Las redes sociales ; Los satélites GPS | 0 | Se atribuye ampliamente a EE. UU. e Israel, aunque ninguno lo ha reconocido.
+
+@c-alphago-lee-sedol
+cat: tecnologia
+type: curiosidad
+sub: Inteligencia artificial
+level: 1
+claim: hecho
+title: Tras perder contra una inteligencia artificial, un campeón de go se retiró diciendo que no podía ser derrotada
+desc: En 2016, AlphaGo venció 4 a 1 al surcoreano Lee Sedol. Lee ganó una partida con una jugada que llamaron «divina».
+b: El go es un antiguo juego de estrategia de origen asiático que se juega con piedras blancas y negras sobre un tablero. Para las computadoras era mucho más difícil que el ajedrez, porque depende más de la intuición y el juicio que del cálculo. Durante años se pensó que una máquina tardaría mucho en vencer a los mejores jugadores.
+b: En marzo de 2016, en Seúl, el programa AlphaGo, de la empresa DeepMind, se enfrentó al campeón surcoreano Lee Sedol en cinco partidas. Ganó por 4 a 1. En la segunda partida, su movimiento 37 sorprendió a los expertos: era una jugada original que pocos profesionales se habrían atrevido a hacer.
+d: Lee Sedol logró una victoria memorable en la cuarta partida gracias a su movimiento 78, que el jugador chino Gu Li calificó de «jugada divina» porque no la había previsto. Fue la única partida que la máquina perdió. En 2019, Lee Sedol se retiró del go profesional y explicó que la inteligencia artificial era «una entidad que no puede ser derrotada». El encuentro, como el de Deep Blue en el ajedrez veinte años antes, se convirtió en un símbolo del avance de la inteligencia artificial.
+src: https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol | Wikipedia en inglés | AlphaGo versus Lee Sedol
+q: ¿Qué hizo Lee Sedol en 2019, tras perder contra AlphaGo? | Se retiró del go profesional ; Ganó la revancha ; Creó otra inteligencia artificial ; Se pasó al ajedrez | 0 | Dijo que la inteligencia artificial era «una entidad que no puede ser derrotada».
+
+@c-starlink
+cat: tecnologia
+type: curiosidad
+sub: Internet
+level: 1
+claim: hecho
+title: Tres de cada cuatro satélites activos que pueden maniobrar en órbita son de Starlink
+desc: SpaceX empezó a lanzarlos en 2019. En junio de 2026 había unos 10.400 en órbita y más de 12 millones de usuarios.
+b: Starlink es la red de internet por satélite de la empresa SpaceX. A diferencia de los satélites de comunicaciones tradicionales los de Starlink orbitan bajo, cerca de la Tierra, lo que reduce el retraso de la señal. Como cada uno cubre una zona pequeña, hacen falta miles para dar servicio en todo el planeta.
+b: SpaceX empezó a lanzarlos en 2019: el primer lote operativo, de 60 satélites, despegó el 24 de mayo de ese año. En junio de 2026, la red tenía unos 10.413 satélites en órbita baja, casi todos operativos. Starlink representa alrededor del 75 % de todos los satélites activos con capacidad de maniobra que hay alrededor de la Tierra.
+d: El servicio llega a unos 160 países y territorios, y en junio de 2026 tenía más de 12 millones de suscriptores. Pero también ha generado preocupaciones. Los astrónomos critican que estas enormes constelaciones de satélites aumentan la contaminación lumínica del cielo, porque los satélites reflejan la luz del Sol y dejan rastros en las fotografías de los telescopios. Además, contribuyen a la congestión de las órbitas, lo que aumenta el riesgo de choques. Starlink muestra cómo una sola empresa privada ha llegado a tener un peso enorme en el espacio cercano a la Tierra.
+src: https://en.wikipedia.org/wiki/Starlink | Wikipedia en inglés | Starlink
+q: ¿Qué porcentaje aproximado de los satélites activos con capacidad de maniobra son de Starlink? | Alrededor del 75 % ; El 5 % ; El 100 % ; El 20 % | 0 | En junio de 2026 la red tenía unos 10.400 satélites.
+
+@c-disquete
+cat: tecnologia
+type: curiosidad
+sub: Historia de la informática
+level: 1
+claim: hecho
+title: El icono de «guardar» es un disquete, y Estados Unidos usó disquetes en sus sistemas nucleares hasta 2019
+desc: IBM vendió los primeros en 1971. Japón dejó de usarlos en la administración pública en 2024.
+b: IBM desarrolló los primeros disquetes a finales de los años sesenta y empezó a venderlos en 1971, en un tamaño de 8 pulgadas. Después llegaron los de 5¼ y, sobre todo, los de 3½ pulgadas. El modelo más popular, el de 3½ pulgadas de alta densidad, apareció en 1986 y almacenaba 1,44 megabytes.
+b: Durante años fueron la forma más habitual de guardar y llevar archivos de una computadora a otra. Aunque hoy están prácticamente obsoletos, siguen presentes de una forma curiosa: en muchos programas, el botón para guardar un archivo todavía muestra el dibujo de un disquete.
+d: Los disquetes duraron mucho más de lo que se cree en algunos lugares sorprendentes. En Estados Unidos, unas computadoras IBM que usaban disquetes de 8 pulgadas ayudaron a coordinar operaciones de las fuerzas nucleares hasta que se completó su actualización en 2019. En Japón, el Gobierno no dejó de usarlos en sus trámites hasta 2024. La empresa japonesa Sony, uno de sus grandes fabricantes, dejó de venderlos en su país en marzo de 2011. Que una tecnología tan antigua siguiera funcionando en sistemas tan importantes muestra que, a veces, lo viejo pero fiable se mantiene mucho tiempo porque cambiarlo es costoso y arriesgado.
+src: https://en.wikipedia.org/wiki/Floppy_disk | Wikipedia en inglés | Floppy disk
+q: ¿Cuánto almacenaba el disquete más popular, el de 3½ pulgadas de alta densidad? | 1,44 megabytes ; 1 gigabyte ; 100 megabytes ; 10 kilobytes | 0 | El icono de «guardar» de muchos programas sigue siendo un disquete.
+
+@c-tamagotchi
+cat: tecnologia
+type: curiosidad
+sub: Videojuegos
+level: 1
+claim: hecho
+title: El Tamagotchi era una mascota virtual que muchos colegios prohibieron
+desc: Bandai lo lanzó en Japón en 1996. Su nombre mezcla «huevo» y «reloj» en japonés, y se han vendido unos 98 millones.
+b: El Tamagotchi es una pequeña mascota virtual en un aparato con forma de huevo, con una pantalla y unos botones. Había que darle de comer, limpiarlo, jugar con él y cuidarlo cuando enfermaba; si se le descuidaba, podía morir. La empresa japonesa Bandai lo lanzó en Japón el 23 de noviembre de 1996, y llegó a Estados Unidos el 1 de mayo de 1997.
+b: Lo crearon Aki Maita, de Bandai, y Akihiro Yokoi, de la empresa WiZ. Su nombre combina dos palabras japonesas: «tamago», huevo, y «uotchi», que procede de la palabra inglesa para reloj.
+d: Fue un fenómeno mundial a finales de los noventa. Como las mascotas exigían atención en cualquier momento, también en horario de clase, los profesores se quejaron de las interrupciones y muchos colegios prohibieron el juguete. Hasta 2025 se habían vendido unos 98,1 millones de unidades en todo el mundo. El Tamagotchi dio nombre incluso a un concepto: el «efecto Tamagotchi», que describe el apego emocional que las personas pueden sentir hacia máquinas, robots o programas. Aquel pequeño huevo electrónico mostró que la gente puede encariñarse con un ser que solo existe en una pantalla.
+src: https://en.wikipedia.org/wiki/Tamagotchi | Wikipedia en inglés | Tamagotchi
+q: ¿Qué significa el nombre «Tamagotchi»? | Una mezcla de «huevo» y «reloj» ; Pequeño perro ; Juego divertido ; Amigo eterno | 0 | Lo lanzó Bandai en Japón en 1996; muchos colegios lo prohibieron.
+
+@c-nokia-3310
+cat: tecnologia
+type: curiosidad
+sub: Telefonía
+level: 1
+claim: hecho
+title: El Nokia 3310, el teléfono «indestructible», vendió unos 126 millones de unidades
+desc: Lanzado en 2000, se hizo famoso por su resistencia, sus carcasas intercambiables y el juego de la serpiente. En 2017 volvió a fabricarse.
+b: Nokia anunció el modelo 3310 el 1 de septiembre de 2000 y lo puso a la venta a finales de ese año, como sucesor del 3210. Fue uno de los teléfonos móviles más exitosos de la historia: se vendieron alrededor de 126 millones de unidades en todo el mundo.
+b: Tenía varias cosas que lo hicieron popular. Sus carcasas se podían cambiar con facilidad, y diversas empresas fabricaron miles de diseños distintos para personalizarlo. Además, traía cuatro juegos incorporados, entre ellos Snake II, la famosa serpiente que crecía a medida que comía.
+d: Con los años, el 3310 se convirtió en un fenómeno de internet. Por su fama de resistente, en las redes se le llama en broma «indestructible» o «el ladrillo de Nokia», y abundan los memes que lo comparan con los frágiles teléfonos inteligentes. En 2017, la empresa HMD Global lanzó una nueva versión inspirada en el diseño original, por 49 euros, con pantalla en color de 2,4 pulgadas, cámara de 2 megapíxeles y ranura para tarjetas de memoria. Su regreso mostró la nostalgia que despiertan algunos aparatos que marcaron una época, incluso entre quienes ya tienen un teléfono inteligente.
+src: https://en.wikipedia.org/wiki/Nokia_3310 | Wikipedia en inglés | Nokia 3310
+q: ¿Qué famoso juego traía el Nokia 3310? | Snake II, la serpiente ; Tetris ; Pac-Man ; Candy Crush | 0 | Se vendieron unos 126 millones de unidades.
+
+@c-primer-banner
+cat: tecnologia
+type: curiosidad
+sub: Internet
+level: 1
+claim: hecho
+title: Uno de los primeros anuncios de internet preguntaba si habías hecho clic aquí, y casi la mitad lo hizo
+desc: El banner de AT&T apareció en 1994 en HotWired. Según The Atlantic, alrededor del 44 % de quienes lo vieron hizo clic.
+b: El 27 de octubre de 1994 apareció en la web HotWired uno de los primeros anuncios de pago de internet, un banner de la empresa estadounidense AT&T. Su mensaje decía: «¿Alguna vez has hecho clic con el ratón justo aquí? Lo harás». Era una invitación directa a probar algo nuevo para casi todo el mundo: hacer clic en un anuncio.
+b: Funcionó de forma espectacular. Según la revista The Atlantic, alrededor del 44 % de las personas que lo vieron hicieron clic en él.
+d: Aun así, no está claro que fuera el primero: las fuentes no se ponen de acuerdo. Otra web, GNN, ya había vendido un anuncio en el que se podía hacer clic en 1993, y el portal Pathfinder de Time Warner incluyó banners tres días antes del lanzamiento de HotWired. Lo que sí es seguro es que, desde entonces, la publicidad se convirtió en una de las principales fuentes de ingresos de internet. Con el tiempo, los usuarios se acostumbraron tanto a los anuncios que aprendieron a ignorarlos, un fenómeno llamado «ceguera a los banners». Por eso los formatos publicitarios cambian constantemente para intentar llamar la atención.
+src: https://en.wikipedia.org/wiki/Web_banner | Wikipedia en inglés | Web banner
+q: ¿Qué porcentaje aproximado de quienes vieron el famoso banner de AT&T de 1994 hizo clic? | Alrededor del 44 % ; El 1 % ; El 100 % ; El 0,1 % | 0 | El anuncio preguntaba si alguna vez habías hecho clic justo ahí.
+
+@c-wayback-machine
+cat: tecnologia
+type: curiosidad
+sub: Internet
+level: 1
+claim: hecho
+title: Una biblioteca digital ha guardado más de un billón de páginas web para que no desaparezcan
+desc: La Wayback Machine, del Internet Archive, abrió al público en 2001. Su nombre viene de una máquina del tiempo de unos dibujos animados.
+b: Internet parece permanente, pero las páginas web cambian o desaparecen constantemente. Para conservarlas, el Internet Archive, una biblioteca digital sin ánimo de lucro, empezó a guardar copias de la web. Entre 1996 y 2001 almacenaba sus datos en cintas digitales, y el 25 de octubre de 2001, Brewster Kahle y Bruce Gilliat abrieron al público la Wayback Machine, la herramienta que permite consultar cómo eran las páginas en el pasado.
+b: Su nombre es un guiño a la cultura popular: hace referencia a una máquina del tiempo de ficción que aparecía en los dibujos animados estadounidenses de «Rocky y Bullwinkle». La idea es la misma: viajar al pasado de internet.
+d: La cantidad de información guardada es asombrosa. En octubre de 2025 había archivado más de un billón de páginas web, es decir, más de un millón de millones. Sirve para comprobar qué decía una página en una fecha concreta, aunque después la hayan cambiado o borrado. No ha estado libre de problemas: en septiembre de 2024 sufrió una filtración de datos que expuso 31 millones de registros, y el 9 de octubre de ese año un ataque informático la dejó fuera de servicio; volvió a funcionar en modo de solo lectura hasta el 4 de noviembre. La Wayback Machine es, en la práctica, la memoria de internet.
+src: https://en.wikipedia.org/wiki/Wayback_Machine | Wikipedia en inglés | Wayback Machine
+q: ¿Para qué sirve la Wayback Machine? | Para ver cómo eran las páginas web en el pasado ; Para viajar en el tiempo ; Para descargar juegos ; Para traducir textos | 0 | En octubre de 2025 había archivado más de un billón de páginas web.

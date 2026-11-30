@@ -1,4 +1,4 @@
-/* Lumbrario — Base de contenido v6 (714 contenidos, 796 preguntas).
+/* Lumbrario — Base de contenido v6 (764 contenidos, 846 preguntas).
  * Cada contenido tiene fuentes verificadas automáticamente contra el texto de la fuente.
  * Tipos: "articulo" | "curiosidad" | "mito". Estado: "publicado" | "borrador". Nivel: 1-3.
  * Este archivo lo puede regenerar el panel admin (admin.html → Publicar → Descargar content.js).
@@ -39771,6 +39771,1857 @@ window.SQ_CONTENT = {
      "note": "Publicación, con datos verificados contra las fuentes"
     }
    ]
+  },
+  {
+   "id": "c-guerra-corrientes",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "tecnologia",
+   "sub": "Inventos",
+   "title": "Edison intentó desprestigiar la corriente alterna electrocutando animales",
+   "desc": "En la «guerra de las corrientes», Edison defendía la corriente continua y Westinghouse, la alterna, con patentes de Tesla. Ganó la alterna.",
+   "body": "En la década de 1880 hubo una dura competencia por decidir cómo llegaría la electricidad a los hogares. Thomas Edison defendía la corriente continua, de bajo voltaje. George Westinghouse apostaba por la corriente alterna, que con transformadores podía elevarse a altos voltajes y transportarse a grandes distancias. En 1888, Westinghouse obtuvo la licencia de las patentes del motor de inducción de Nikola Tesla.\n\nLa empresa de Edison lanzó una campaña para presentar la corriente alterna como peligrosa. En 1888, el ingeniero Harold Brown, usando el laboratorio de Edison, electrocutó perros y terneros con corriente alterna para demostrar que era más mortífera. En 1889 se publicaron cartas robadas que revelaron la colaboración entre Brown y el entorno de Edison.",
+   "deep": "La disputa llegó hasta las ejecuciones. El estado de Nueva York adoptó la silla eléctrica, y el 6 de agosto de 1890 fue ejecutado en ella William Kemmler, en un procedimiento fallido que requirió una segunda descarga; la silla funcionaba con generadores de corriente alterna de Westinghouse. Aun así, la corriente alterna terminó imponiéndose por su eficiencia para transportar energía a distancia. En 1892, la empresa de Edison se fusionó con Thomson-Houston para formar General Electric, lo que puso fin a la guerra. Hoy casi toda la electricidad que llega a las casas es alterna.",
+   "sources": [
+    {
+     "t": "Wikipedia — War of the currents",
+     "org": "Wikipedia en inglés",
+     "title": "War of the currents",
+     "u": "https://en.wikipedia.org/wiki/War_of_the_currents",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-edison-bombilla",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Inventos",
+   "verdict": "matizado",
+   "title": "«Edison inventó la bombilla»",
+   "desc": "No exactamente. Muchos inventores trabajaron antes en lámparas incandescentes. Edison consiguió una práctica y duradera, con un filamento de bambú.",
+   "body": "Es una de las afirmaciones más repetidas de la historia de la tecnología, pero simplifica mucho. Antes de Edison, numerosos experimentadores ya trabajaban en lámparas incandescentes, que producen luz al calentar un filamento con electricidad. Los historiadores Robert Friedel y Paul Israel enumeran a varios de ellos. En el Reino Unido, la bombilla de Joseph Swan ya se usaba a diario en Londres en 1881.\n\nLo que logró el equipo de Edison fue hacerla práctica y duradera. Su primera prueba con éxito, en octubre de 1879, duró 13,5 horas. Después descubrieron que un filamento de bambú japonés carbonizado podía durar más de 1.200 horas, lo que permitió vender bombillas para el uso diario.",
+   "deep": "La rivalidad con Swan terminó con un acuerdo: en el Reino Unido, sus empresas se fusionaron en la Edison and Swan United Electric Company, conocida como Ediswan. La bombilla incandescente tenía un gran defecto: menos del 5 % de su energía se convierte en luz visible, y el resto se pierde como calor. Por eso muchos países, entre ellos los de la Unión Europea, Estados Unidos, Canadá y Australia, la han retirado progresivamente con normas de eficiencia. Así que Edison no inventó la bombilla, pero sí la convirtió en un producto de uso masivo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Incandescent light bulb",
+     "org": "Wikipedia en inglés",
+     "title": "Incandescent light bulb",
+     "u": "https://en.wikipedia.org/wiki/Incandescent_light_bulb",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-telefono-mismo-dia",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Telefonía",
+   "title": "Bell y otro inventor presentaron el teléfono en la oficina de patentes el mismo día",
+   "desc": "El 14 de febrero de 1876, Alexander Graham Bell y Elisha Gray registraron documentos rivales. Estados Unidos reconoció en 2002 el aporte del italiano Antonio Meucci.",
+   "body": "El 14 de febrero de 1876, dos inventores presentaron en la Oficina de Patentes de Estados Unidos documentos sobre un aparato para transmitir la voz: Alexander Graham Bell y Elisha Gray. Fue Bell quien obtuvo la patente, concedida el 7 de marzo de 1876. Tres días después, el 10 de marzo, logró su primera transmisión de voz con éxito, con unas palabras dirigidas a su ayudante: «Señor Watson, venga aquí, quiero verle».\n\nPero la historia del teléfono tiene más protagonistas. Varias fuentes atribuyen al italiano Antonio Meucci un aparato parecido, el «teletrófono», hacia 1849. En 1871 presentó un aviso de patente en Estados Unidos, aunque no describía algunas características clave del teléfono.",
+   "deep": "En junio de 2002, la Cámara de Representantes de Estados Unidos aprobó la Resolución 269, que reconoce las contribuciones de Meucci a la invención del teléfono. En Alemania, además, se considera inventor del teléfono a Philipp Reis, que desarrolló un aparato desde 1857, aunque su transmisor era difícil de usar. Como ocurre con muchos inventos, el teléfono no fue obra de un genio aislado: varias personas trabajaban en la misma idea a la vez, y quien obtuvo la patente se llevó la fama. La disputa por la autoría del teléfono sigue siendo un ejemplo clásico de lo complicada que puede ser la historia de los inventos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Invention of the telephone",
+     "org": "Wikipedia en inglés",
+     "title": "Invention of the telephone",
+     "u": "https://en.wikipedia.org/wiki/Invention_of_the_telephone",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-marconi-silencio",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Inventos",
+   "title": "Cuando murió Marconi, las radios del mundo guardaron dos minutos de silencio",
+   "desc": "Marconi empezó a experimentar con 20 años y compartió el Nobel en 1909. Tenía pasaje en el Titanic, pero viajó en otro barco.",
+   "body": "El italiano Guglielmo Marconi comenzó sus experimentos con la radio a los 20 años, en la villa de su familia en Pontecchio. Su objetivo era la telegrafía sin hilos: enviar mensajes a distancia mediante ondas de radio. El 12 de diciembre de 1901 aseguró haber recibido en Signal Hill, en Terranova, la letra «S» en código Morse enviada desde Poldhu, en Inglaterra, al otro lado del Atlántico, aunque análisis técnicos posteriores han puesto en duda esa recepción.\n\nEn 1909 compartió el Premio Nobel de Física con el alemán Ferdinand Braun por sus trabajos en la telegrafía sin hilos.",
+   "deep": "Esa tecnología tuvo un papel en la tragedia del Titanic, en 1912: los telegrafistas, empleados de la compañía Marconi, enviaron los mensajes de socorro que permitieron rescatar a los supervivientes. Curiosamente, a Marconi le habían ofrecido un pasaje en el Titanic, pero había viajado antes en el Lusitania. Su legado no estuvo libre de disputas: en 1943, el Tribunal Supremo de Estados Unidos invalidó algunas reivindicaciones amplias de una de sus patentes, porque otro inventor, John Stone Stone, se le había adelantado. Cuando Marconi murió, en 1937, las emisoras de radio de todo el mundo guardaron dos minutos de silencio durante su funeral.",
+   "sources": [
+    {
+     "t": "Wikipedia — Guglielmo Marconi",
+     "org": "Wikipedia en inglés",
+     "title": "Guglielmo Marconi",
+     "u": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-baird-television",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Inventos",
+   "title": "La primera imagen de televisión fue la cabeza de un muñeco de ventrílocuo",
+   "desc": "John Logie Baird transmitió en 1925 la imagen del muñeco «Stooky Bill». Su televisión era mecánica, con discos giratorios.",
+   "body": "El escocés John Logie Baird fue uno de los pioneros de la televisión. Sus primeros aparatos eran mecánicos: usaban discos giratorios con agujeros, llamados discos de Nipkow, para descomponer la imagen en líneas. El 2 de octubre de 1925 logró transmitir la primera imagen en escala de grises: la cabeza de un muñeco de ventrílocuo al que apodaba «Stooky Bill».\n\nEl 26 de enero de 1926, en su laboratorio de Frith Street, en Londres, hizo la primera demostración pública de verdaderas imágenes de televisión ante miembros de la Royal Institution y un periodista del diario The Times. Antes, en marzo de 1925, había mostrado siluetas en movimiento en los grandes almacenes Selfridges.",
+   "deep": "Baird siguió acumulando logros. En 1928, su empresa hizo la primera transmisión de televisión transatlántica, de Londres a Nueva York, y el 3 de julio de ese año presentó la primera transmisión en color del mundo, con discos con filtros de colores. Pero el futuro no era mecánico. En 1937, la BBC dejó de usar el sistema de Baird y adoptó el sistema electrónico de la compañía EMI-Marconi. Aun así, Baird fue quien demostró por primera vez que se podían transmitir imágenes en movimiento a distancia.",
+   "sources": [
+    {
+     "t": "Wikipedia — John Logie Baird",
+     "org": "Wikipedia en inglés",
+     "title": "John Logie Baird",
+     "u": "https://en.wikipedia.org/wiki/John_Logie_Baird",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-kilby-chip",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "tecnologia",
+   "sub": "Electrónica",
+   "title": "El primer circuito integrado nació en el verano en que su inventor no tenía derecho a vacaciones",
+   "desc": "Jack Kilby, de Texas Instruments, lo presentó el 12 de septiembre de 1958. Ganó el Nobel en el año 2000.",
+   "body": "En la década de 1950, los aparatos electrónicos se hacían cada vez más complejos, con miles de componentes que había que conectar uno a uno. Los ingenieros llamaban a ese problema «la tiranía de los números». Jack Kilby, un ingeniero recién contratado por Texas Instruments, pensó en una solución durante el verano de 1958, cuando todavía no tenía derecho a vacaciones.\n\nSu idea era fabricar todos los componentes de un circuito en una sola pieza de material semiconductor. El 12 de septiembre de 1958 presentó a la dirección su prototipo: una pieza de germanio conectada a un osciloscopio, que mostró una onda continua en la pantalla, prueba de que el circuito funcionaba. Había nacido el circuito integrado, el antecesor de los chips actuales.",
+   "deep": "Unos meses después, Robert Noyce, de otra empresa, creó de forma independiente un circuito parecido, y hoy ambos se consideran coinventores del circuito integrado. En el año 2000, Kilby compartió el Premio Nobel de Física por este invento. También fue uno de los inventores de la calculadora electrónica de bolsillo, junto a Jerry Merryman y James Van Tassel. Casi cualquier aparato electrónico moderno depende de aquella idea.",
+   "sources": [
+    {
+     "t": "Wikipedia — Jack Kilby",
+     "org": "Wikipedia en inglés",
+     "title": "Jack Kilby",
+     "u": "https://en.wikipedia.org/wiki/Jack_Kilby",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-babbage-maquina",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "tecnologia",
+   "sub": "Historia de la informática",
+   "title": "La calculadora mecánica de Babbage no se construyó hasta 1991, y funcionó",
+   "desc": "Charles Babbage diseñó su máquina diferencial en 1822, pero nunca la terminó. El Museo de Ciencias de Londres la construyó siglo y medio después.",
+   "body": "El 14 de junio de 1822, el matemático británico Charles Babbage presentó su máquina diferencial, un enorme aparato mecánico para calcular tablas matemáticas sin errores humanos. El Gobierno británico le dio 1.700 libras en 1823, pero los costes se dispararon. En 1842, tras haberle entregado más de 17.000 libras, abandonó el proyecto.\n\nBabbage nunca llegó a terminar una máquina completa. La primera versión quedó inacabada y se exhibió así en la Exposición Internacional de 1862. Durante más de un siglo quedó la duda: ¿habría funcionado su diseño con la tecnología de su época?",
+   "deep": "Entre 1985 y 1991, el Museo de Ciencias de Londres decidió comprobarlo y construyó la parte de cálculo de su Máquina Diferencial n.º 2 siguiendo sus planos. Funcionó. Al convertir los dibujos se encontraron algunos errores menores en el diseño, que hubo que corregir. La máquina tiene unas 8.000 piezas y pesa alrededor de cinco toneladas, y se fabricó con la precisión que se podía alcanzar en el siglo XIX. En 2002 se terminó también la impresora que Babbage había diseñado para ella. Babbage diseñó además una máquina analítica más ambiciosa, programable, considerada antecesora de la computadora, para la que Ada Lovelace escribió lo que se considera el primer programa.",
+   "sources": [
+    {
+     "t": "Wikipedia — Difference engine",
+     "org": "Wikipedia en inglés",
+     "title": "Difference engine",
+     "u": "https://en.wikipedia.org/wiki/Difference_engine",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-google-googol",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Internet",
+   "title": "Google se llama así por un error al escribir «googol», un 1 seguido de 100 ceros",
+   "desc": "Empezó en 1996 como un proyecto universitario llamado BackRub. Recibió su primer cheque cuando la empresa todavía no existía.",
+   "body": "En 1996, Larry Page y Sergey Brin, dos estudiantes de doctorado de la Universidad de Stanford, en California, iniciaron un proyecto de investigación sobre cómo ordenar las páginas web. Lo llamaron BackRub. Su idea era valorar la importancia de una página según los enlaces que recibía de otras, como si cada enlace fuera un voto de confianza.\n\nPara el nombre definitivo eligieron una variación de «googol», el término matemático para un 1 seguido de 100 ceros, que reflejaba la enorme cantidad de información que querían organizar. Pero lo escribieron mal, y así quedó: Google. El dominio google.com se registró el 15 de septiembre de 1997.",
+   "deep": "En agosto de 1998, Andy Bechtolsheim, cofundador de Sun Microsystems, les dio un cheque de 100.000 dólares a nombre de «Google Inc.», una empresa que todavía no existía legalmente. Tuvieron que crearla para poder cobrarlo. Era la primera inversión en una empresa que, con los años, se convertiría en el buscador más usado del mundo. La compañía se constituyó formalmente el 4 de septiembre de 1998, en el garaje de Susan Wojcicki, en Menlo Park, California. Aquel proyecto universitario se convirtió en una de las empresas más grandes del mundo.",
+   "sources": [
+    {
+     "t": "Wikipedia — History of Google",
+     "org": "Wikipedia en inglés",
+     "title": "History of Google",
+     "u": "https://en.wikipedia.org/wiki/History_of_Google",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-wikipedia-espanola",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Internet",
+   "title": "Wikipedia no tiene anuncios, en parte porque los editores de la versión en español se fueron en protesta",
+   "desc": "Nació el 15 de enero de 2001 como proyecto auxiliar de otra enciclopedia. En 2002, la mayoría de los editores en español se marcharon por miedo a la publicidad.",
+   "body": "Wikipedia se lanzó el 15 de enero de 2001, impulsada por Jimmy Wales y Larry Sanger. Al principio era solo un proyecto auxiliar de Nupedia, una enciclopedia escrita por expertos con un lento proceso de revisión: Wikipedia servía para redactar borradores de forma colaborativa, que cualquiera podía editar. El nombre lo propuso Sanger, combinando «wiki», que en hawaiano significa «rápido», con «enciclopedia».\n\nEn 2002, la empresa que financiaba el proyecto recortó fondos y Sanger se marchó. Ante la posibilidad de que se introdujera publicidad, la mayoría de los participantes de la Wikipedia en español abandonó el proyecto y fundó una enciclopedia alternativa, la Enciclopedia Libre.",
+   "deep": "La protesta tuvo consecuencias. Jimmy Wales confirmó que Wikipedia nunca tendría publicidad comercial. Con el tiempo, el proyecto creció de forma extraordinaria: en noviembre de 2022 tenía 329 ediciones en distintos idiomas, y la versión en inglés supera los 7,2 millones de artículos. Wikipedia demuestra que una obra de referencia puede construirse con la colaboración voluntaria de millones de personas. Aun así, conviene usarla con criterio: es un buen punto de partida, pero lo importante son las fuentes que cita, que permiten comprobar la información.",
+   "sources": [
+    {
+     "t": "Wikipedia — History of Wikipedia",
+     "org": "Wikipedia en inglés",
+     "title": "History of Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/History_of_Wikipedia",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-primer-iphone",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Telefonía",
+   "title": "El primer iPhone no tenía tienda de aplicaciones, ni 3G, ni copiar y pegar",
+   "desc": "Steve Jobs lo presentó el 9 de enero de 2007. El jefe de Microsoft se rio de su precio.",
+   "body": "El 9 de enero de 2007, Steve Jobs presentó el iPhone como tres aparatos en uno: un iPod de pantalla ancha con controles táctiles, un teléfono móvil revolucionario y un comunicador de internet. Salió a la venta en Estados Unidos el 29 de junio de 2007, a 499 dólares el modelo de 4 GB y 599 el de 8 GB, en ambos casos con un contrato de dos años.\n\nVisto hoy, aquel primer iPhone tenía carencias sorprendentes. No tenía tienda de aplicaciones: la App Store llegó en 2008, con el iPhone 3G, así que no se podían instalar programas de otras empresas. Tampoco tenía conexión 3G, sino una red de datos más lenta, y no permitía copiar y pegar texto, una función que se añadió después con actualizaciones.",
+   "deep": "No todos vieron su potencial. Steve Ballmer, entonces director ejecutivo de Microsoft, lo criticó por su precio y dijo que era el teléfono más caro del mundo. Pocos meses después del lanzamiento, en septiembre de 2007, el precio del modelo de 8 GB bajó a 399 dólares. Se vendieron más de 6,1 millones de unidades antes de que se dejara de fabricar, el 11 de julio de 2008.",
+   "sources": [
+    {
+     "t": "Wikipedia — iPhone (1st generation)",
+     "org": "Wikipedia en inglés",
+     "title": "iPhone (1st generation)",
+     "u": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-chatgpt",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Inteligencia artificial",
+   "title": "ChatGPT llegó a 100 millones de usuarios en solo dos meses",
+   "desc": "OpenAI lo lanzó el 30 de noviembre de 2022. Fue la aplicación de internet de más rápido crecimiento hasta entonces, aunque puede dar respuestas falsas con total seguridad.",
+   "body": "El 30 de noviembre de 2022, la empresa estadounidense OpenAI lanzó ChatGPT, un asistente conversacional de inteligencia artificial basado en grandes modelos de lenguaje. Las siglas GPT significan, en inglés, «transformador generativo preentrenado», que es el tipo de modelo en el que se basa: un sistema entrenado con enormes cantidades de texto para generar respuestas.\n\nSu crecimiento fue explosivo. Dos meses después de su lanzamiento ya tenía 100 millones de usuarios activos al mes, lo que lo convirtió en la aplicación de internet de más rápido crecimiento de la historia hasta ese momento, un récord que más tarde superó Threads, la red social de Meta. En febrero de 2026 alcanzó los 900 millones de usuarios activos semanales.",
+   "deep": "ChatGPT y otros asistentes similares tienen un problema importante que conviene conocer: a veces dan respuestas que suenan convincentes pero son incorrectas o inventadas, y las presentan como si fueran hechos. A ese fenómeno se le llama «alucinación». Por eso es importante comprobar la información importante en fuentes fiables, sobre todo en temas de salud, dinero, derecho o estudios. La llegada de ChatGPT abrió un gran debate sobre los usos de la inteligencia artificial en la educación, el trabajo y la creación, y sobre sus riesgos. Para muchas personas fue el primer contacto directo con una inteligencia artificial capaz de mantener una conversación.",
+   "sources": [
+    {
+     "t": "Wikipedia — ChatGPT",
+     "org": "Wikipedia en inglés",
+     "title": "ChatGPT",
+     "u": "https://en.wikipedia.org/wiki/ChatGPT",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-deep-blue",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Inteligencia artificial",
+   "title": "En 1997, una computadora venció al campeón mundial de ajedrez y él acusó de trampa a sus creadores",
+   "desc": "Deep Blue, de IBM, perdió en 1996 contra Garri Kaspárov, pero le ganó la revancha en 1997. IBM la desmontó y se negó a otra partida.",
+   "body": "Deep Blue fue una supercomputadora diseñada por IBM para jugar al ajedrez. Podía evaluar 200 millones de posiciones por segundo. En 1996 se enfrentó al campeón del mundo, el ruso Garri Kaspárov, en un encuentro a seis partidas. Deep Blue ganó la primera, pero Kaspárov se impuso en el conjunto por 4 a 2.\n\nEn mayo de 1997 se celebró la revancha, con una versión mejorada de la máquina. Esta vez Deep Blue ganó por 3,5 a 2,5. Era la primera vez que una computadora vencía a un campeón mundial de ajedrez en un encuentro con las condiciones habituales de un torneo.",
+   "deep": "Kaspárov no lo aceptó con tranquilidad. Sugirió que en la segunda partida habían intervenido jugadores humanos para ayudar a la máquina. IBM lo negó y explicó que solo hubo intervención humana entre partidas, para ajustar el programa. Kaspárov pidió una nueva revancha, pero IBM se negó y desmontó Deep Blue tras su victoria. El enfrentamiento se convirtió en un símbolo del avance de la inteligencia artificial. Desde entonces, los programas de ajedrez no han dejado de mejorar, y hoy superan con facilidad a los mejores jugadores humanos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Deep Blue (chess computer)",
+     "org": "Wikipedia en inglés",
+     "title": "Deep Blue (chess computer)",
+     "u": "https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-efecto-2000",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Software",
+   "title": "El «efecto 2000» costó cientos de miles de millones, y todavía se discute si el peligro era tan grande",
+   "desc": "Muchos programas guardaban el año con dos cifras y podían confundir 2000 con 1900. Hay otro problema parecido previsto para 2038.",
+   "body": "Durante décadas, para ahorrar memoria, muchos programas informáticos guardaban el año con solo dos cifras: 85 en lugar de 1985. Al acercarse el año 2000 surgió el temor: cuando el calendario pasara de 99 a 00, algunos sistemas podrían interpretar que era 1900 y fallar en cálculos de fechas, en bancos, transportes u hospitales. Se le llamó el «efecto 2000» o problema Y2K.\n\nGobiernos y empresas de todo el mundo dedicaron años a revisar y corregir su software. Las estimaciones del coste total iban de 400.000 a 600.000 millones de dólares; el gasto real probablemente superó los 300.000 millones, que equivaldrían a unos 561.000 millones con la inflación.",
+   "deep": "El 1 de enero de 2000 hubo muy pocos fallos importantes; la mayoría de los problemas fueron menores, aunque algunos afectaron a transportes, bancos y hospitales. Desde entonces se debate qué pasó. Quienes defienden el gasto afirman que las correcciones evitaron el desastre. Los críticos señalan que países y pequeñas empresas que apenas hicieron nada tuvieron resultados parecidos, y sostienen que la amenaza se exageró. Y hay otro problema similar en el horizonte: el del año 2038. Algunos sistemas guardan la hora en un formato que se desbordará el 19 de enero de 2038, y podrían mostrar la fecha como si fuera 1901 si no se corrigen antes.",
+   "sources": [
+    {
+     "t": "Wikipedia — Year 2000 problem",
+     "org": "Wikipedia en inglés",
+     "title": "Year 2000 problem",
+     "u": "https://en.wikipedia.org/wiki/Year_2000_problem",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-usb",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Electrónica",
+   "title": "El USB nació en 1996 para acabar con el caos de cables y puertos distintos",
+   "desc": "Lo desarrollaron siete grandes empresas. El conector USB-C, de 2014, se puede enchufar en cualquier posición y la Unión Europea lo hizo obligatorio.",
+   "body": "Antes del USB, conectar un aparato a una computadora era un lío: había puertos distintos para la impresora, el ratón, el teclado o los mandos de juego, cada uno con su propio cable. En 1995, siete grandes empresas tecnológicas, entre ellas Compaq, IBM, Intel, Microsoft y NEC, empezaron a desarrollar un estándar común. En el equipo de Intel trabajó el ingeniero Ajay Bhatt.\n\nEn enero de 1996 se presentó la primera versión, el USB 1.0. Su nombre significa en inglés «bus serie universal», y su objetivo era precisamente ese: una conexión universal que sustituyera a muchos puertos antiguos, como el serie, el paralelo o el de juegos.",
+   "deep": "Con los años, el USB se volvió omnipresente: memorias, teléfonos, cargadores, cámaras y casi cualquier aparato electrónico lo usan. Pero tenía una molestia famosa: el conector tradicional solo entraba en una posición, y mucha gente tenía que darle la vuelta varias veces para enchufarlo. El conector USB-C, cuya primera especificación es de agosto de 2014, resolvió el problema porque es reversible: entra en cualquier posición. Además, la Unión Europea lo hizo obligatorio para los aparatos que se venden en su territorio, con el objetivo de reducir la cantidad de cargadores distintos y los residuos electrónicos.",
+   "sources": [
+    {
+     "t": "Wikipedia — USB",
+     "org": "Wikipedia en inglés",
+     "title": "USB",
+     "u": "https://en.wikipedia.org/wiki/USB",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-laser-1960",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Ciencia aplicada",
+   "title": "El láser se describió al principio como «una solución en busca de un problema»",
+   "desc": "Theodore Maiman construyó el primer láser el 16 de mayo de 1960 con un cristal de rubí. Hoy está en lectores de códigos, cirugías e internet.",
+   "body": "El 16 de mayo de 1960, el físico estadounidense Theodore Maiman puso en funcionamiento el primer láser, en los Laboratorios de Investigación Hughes, en Malibú, California. Usaba un cristal de rubí sintético iluminado por una lámpara de destellos, y producía una luz roja muy concentrada.\n\nLa palabra «láser» es una sigla en inglés que significa, aproximadamente, amplificación de luz por emisión estimulada de radiación. El término lo anotó el físico Gordon Gould en su cuaderno en 1957 y lo publicó en 1959. A diferencia de la luz de una bombilla, que se dispersa en todas direcciones y mezcla colores, la de un láser es muy concentrada y de un solo color.",
+   "deep": "Al principio, nadie sabía muy bien para qué podía servir. Por eso se le describió como «una solución en busca de un problema». Con el tiempo encontró usos en casi todas partes. Hoy hay láseres en los lectores de códigos de barras de los supermercados, en las operaciones de cirugía y en las comunicaciones por fibra óptica, que llevan internet de un continente a otro mediante pulsos de luz. Pocas invenciones muestran tan bien que la investigación básica puede acabar teniendo aplicaciones que nadie imaginaba al principio.",
+   "sources": [
+    {
+     "t": "Wikipedia — Laser",
+     "org": "Wikipedia en inglés",
+     "title": "Laser",
+     "u": "https://en.wikipedia.org/wiki/Laser",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-fibra-optica-kao",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "tecnologia",
+   "sub": "Internet",
+   "title": "El «padrino de la banda ancha» propuso en 1966 enviar información con luz por fibras de vidrio",
+   "desc": "Charles Kao calculó que el vidrio muy puro podía transmitir luz a gran distancia. Recibió el Nobel en 2009, cuando ya padecía alzhéimer.",
+   "body": "Charles Kao nació el 4 de noviembre de 1933 en Shanghái, China. En 1966, junto con George Hockham, publicó un trabajo que proponía algo que entonces parecía imposible: usar finísimas fibras de vidrio para transmitir información mediante luz. El problema era que el vidrio de la época absorbía demasiada luz, y la señal se perdía en pocos metros.\n\nKao y Hockham concluyeron que el problema no era el vidrio en sí, sino sus impurezas. Si se eliminaban, la pérdida de luz podía bajar por debajo de 20 decibelios por kilómetro, lo suficiente para comunicaciones a larga distancia. Años después, los fabricantes lograron vidrios tan puros como él había previsto.",
+   "deep": "Hoy la fibra óptica es la base de internet: cables de fibra recorren los continentes y el fondo de los océanos, y llevan enormes cantidades de datos en forma de pulsos de luz. Por su trabajo, Kao es conocido como el «padrino de la banda ancha». En 2009 recibió el Premio Nobel de Física por sus investigaciones sobre la transmisión de luz por fibras para la comunicación óptica. Cuando le concedieron el premio, vivía desde 2004 con la enfermedad de Alzheimer, que le causaba dificultades para hablar. Cada vez que ves un video por internet, es muy probable que los datos hayan viajado como luz por una fibra de vidrio.",
+   "sources": [
+    {
+     "t": "Wikipedia — Charles K. Kao",
+     "org": "Wikipedia en inglés",
+     "title": "Charles K. Kao",
+     "u": "https://en.wikipedia.org/wiki/Charles_K._Kao",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-impresion-3d",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Inventos",
+   "title": "La impresión 3D se le ocurrió a un ingeniero que endurecía barnices con luz ultravioleta",
+   "desc": "Chuck Hull tuvo la idea en 1983 y la patentó en 1986 con el nombre de estereolitografía. También ayudó a crear el formato de archivo más usado.",
+   "body": "En 1983, el ingeniero estadounidense Chuck Hull trabajaba usando luz ultravioleta para endurecer recubrimientos de mesas. Se le ocurrió una idea: si la luz podía endurecer una capa fina de un líquido especial, se podían ir endureciendo capas una encima de otra hasta formar un objeto sólido en tres dimensiones.\n\nAsí nació la estereolitografía, un término que él mismo inventó, y que patentó en Estados Unidos en 1986. Ese mismo año fundó la empresa 3D Systems, en California, para comercializar la técnica, pensada al principio para fabricar prototipos de forma rápida.",
+   "deep": "Hull también ayudó a desarrollar el formato de archivo STL, que todavía hoy es uno de los más usados para enviar modelos a las impresoras 3D. En 2014 fue incluido en el Salón de la Fama de los Inventores de Estados Unidos. Desde entonces, la impresión 3D, también llamada fabricación aditiva porque construye los objetos añadiendo capas, se ha extendido a muchos campos: se usa para fabricar piezas industriales, prótesis, maquetas de arquitectura y hasta juguetes. También existen impresoras 3D domésticas para aficionados. Todo empezó con un ingeniero que se preguntó qué pasaría si apilaba capas de luz endurecida.",
+   "sources": [
+    {
+     "t": "Wikipedia — Chuck Hull",
+     "org": "Wikipedia en inglés",
+     "title": "Chuck Hull",
+     "u": "https://en.wikipedia.org/wiki/Chuck_Hull",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-palabra-robot",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Robótica",
+   "title": "La palabra «robot» viene de una obra de teatro checa de 1920 y significa trabajo forzado",
+   "desc": "La creó el hermano del escritor Karel Čapek. Los robots de la obra no eran máquinas de metal, sino seres artificiales parecidos a personas.",
+   "body": "La palabra «robot» no la inventó un ingeniero, sino un escritor. Apareció en «R.U.R.», una obra de teatro de ciencia ficción del checo Karel Čapek, publicada en Praga en 1920 y estrenada el 2 de enero de 1921. La obra introdujo el término en el inglés y en la ciencia ficción en general.\n\nEn checo, «robota» significa el trabajo forzado que realizaban los siervos, y procede de «rab», esclavo. El propio Karel Čapek reconoció que el verdadero inventor de la palabra fue su hermano, el pintor y escritor Josef Čapek.",
+   "deep": "Curiosamente, los robots de la obra no eran máquinas de metal, como los imaginamos hoy. Eran seres biológicos artificiales fabricados en una fábrica, tan parecidos a las personas que podían confundirse con ellas. La trama trata de una rebelión de los robots que acaba con la humanidad, y al final solo quedan dos robots para continuar. Hoy existen robots reales en fábricas y hospitales, pero su nombre recuerda su origen literario. Así, desde su nacimiento, la palabra «robot» quedó unida a una pregunta que todavía se discute: qué pasaría si las máquinas creadas para trabajar por nosotros se volvieran contra sus creadores.",
+   "sources": [
+    {
+     "t": "Wikipedia — R.U.R.",
+     "org": "Wikipedia en inglés",
+     "title": "R.U.R.",
+     "u": "https://en.wikipedia.org/wiki/R.U.R.",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-teclado-qwerty",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Inventos",
+   "title": "La famosa explicación del teclado QWERTY quizá sea un mito",
+   "desc": "Se dice que se diseñó para que no se atascaran las máquinas de escribir, pero esa teoría no está demostrada. Las alternativas tampoco han probado ser mucho mejores.",
+   "body": "El teclado QWERTY, llamado así por las seis primeras letras de su fila superior, procede de las máquinas de escribir del siglo XIX. En 1873, los derechos de fabricación de la máquina de escribir de Sholes y Glidden se vendieron a la empresa E. Remington and Sons, cuyos mecánicos terminaron de definir la disposición de las teclas.\n\nLa explicación más popular dice que las letras se colocaron así para separar las combinaciones más frecuentes y evitar que las varillas de la máquina se atascaran. Pero esa teoría podría ser inventada o incluso incorrecta: algunas máquinas rivales de la época evitaban por completo esos atascos. Tampoco está demostrada otra historia famosa, según la cual los vendedores podían escribir el nombre de la marca, «TYPEWRITER», usando solo la fila superior.",
+   "deep": "Se han propuesto alternativas supuestamente más eficientes, como los teclados Dvorak y Colemak. Sin embargo, los estudios sobre su ventaja no son concluyentes, y algunos sugieren que, para una persona que escribe con soltura, la disposición de las teclas importa poco. Existen además variantes europeas adaptadas a cada idioma, como el AZERTY francés o el QWERTZ alemán. Que sigamos usando en teléfonos y computadoras una disposición nacida para máquinas de escribir de hace siglo y medio muestra lo difícil que es cambiar una costumbre cuando todo el mundo ya la ha aprendido.",
+   "sources": [
+    {
+     "t": "Wikipedia — QWERTY",
+     "org": "Wikipedia en inglés",
+     "title": "QWERTY",
+     "u": "https://en.wikipedia.org/wiki/QWERTY",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-segway",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Transporte",
+   "title": "El Segway iba a cambiar las ciudades, pero en toda su vida solo vendió unas 140.000 unidades",
+   "desc": "Antes de su presentación en 2001 se habló de él como de algo tan importante como la computadora personal. Dejó de fabricarse en 2020.",
+   "body": "El Segway es un vehículo personal de dos ruedas que se mantiene en equilibrio por sí mismo: el usuario va de pie y lo dirige inclinando el cuerpo. Lo creó el inventor estadounidense Dean Kamen. Antes de presentarlo, el secretismo y una propuesta de libro sobre el proyecto despertaron enormes expectativas: según se contó, Steve Jobs llegó a decir que era tan importante como la computadora personal.\n\nEl Segway se presentó el 3 de diciembre de 2001 en el parque Bryant de Nueva York, y las primeras unidades se entregaron a comienzos de 2002. Se esperaba que transformara la forma de moverse por las ciudades. Pero la realidad fue muy distinta.",
+   "deep": "A lo largo de toda su vida se vendieron solo unas 140.000 unidades, y en sus últimos años el modelo original apenas representaba el 1,5 % de los beneficios de la empresa. Su precio de lanzamiento, unos 5.000 dólares, y la dificultad de aprender a mantener el equilibrio fueron algunas de las razones que la compañía señaló cuando anunció, en junio de 2020, que dejaba de fabricarlo. Su historia tuvo además un episodio trágico: en 2010, el dueño de la empresa, Jimi Heselden, murió al caer por un acantilado al río Wharfe mientras conducía un Segway todoterreno. El Segway se convirtió en un ejemplo clásico de un invento sobrevalorado antes de su lanzamiento.",
+   "sources": [
+    {
+     "t": "Wikipedia — Segway",
+     "org": "Wikipedia en inglés",
+     "title": "Segway",
+     "u": "https://en.wikipedia.org/wiki/Segway",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-mp3-toms-diner",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Software",
+   "title": "El formato MP3 se perfeccionó escuchando una y otra vez la misma canción de Suzanne Vega",
+   "desc": "Su creador usó «Tom's Diner» para probar la compresión y apodó a la cantante «la madre del MP3». Un MP3 ocupa alrededor de una undécima parte de un CD.",
+   "body": "El MP3 es un formato de audio comprimido desarrollado en Alemania por la Sociedad Fraunhofer, en gran parte bajo la dirección del ingeniero Karlheinz Brandenburg. Su objetivo era reducir muchísimo el tamaño de los archivos de música sin que el oído notara demasiado la diferencia, eliminando los sonidos que apenas percibimos.\n\nPara afinar el sistema, Brandenburg escuchaba una y otra vez la canción «Tom's Diner», de Suzanne Vega, una grabación casi a capela, con la voz muy expuesta, en la que cualquier defecto de la compresión se notaba enseguida. Por eso la llamó «la madre del MP3».",
+   "deep": "El formato se aprobó en 1991 y se publicó como norma internacional en 1993. Puede reducir el tamaño de un archivo de audio entre un 75 y un 95 % respecto a un CD; con la calidad más habitual, ocupa aproximadamente una undécima parte. Eso permitió guardar cientos de canciones en un reproductor o enviarlas por internet en una época de conexiones lentas. En 1999 nació Napster, un servicio para compartir archivos MP3 entre usuarios que popularizó el formato y desató grandes demandas por derechos de autor. Las patentes del MP3 en Estados Unidos expiraron entre 2007 y 2017, de modo que hoy el formato está prácticamente libre de patentes. El MP3 cambió para siempre la forma en que escuchamos música.",
+   "sources": [
+    {
+     "t": "Wikipedia — MP3",
+     "org": "Wikipedia en inglés",
+     "title": "MP3",
+     "u": "https://en.wikipedia.org/wiki/MP3",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-game-boy",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Videojuegos",
+   "title": "La Game Boy triunfó usando tecnología antigua y barata a propósito",
+   "desc": "Nintendo la lanzó en 1989. Su diseñador prefería componentes probados y económicos. Con la Game Boy Color vendió unos 118 millones de unidades.",
+   "body": "Nintendo lanzó la Game Boy en Japón el 21 de abril de 1989, y en Norteamérica el 31 de julio de ese año. La diseñó el equipo de Gunpei Yokoi, que tenía una filosofía muy particular: en lugar de usar la tecnología más avanzada, prefería componentes ya maduros y baratos, para que el aparato fuera económico, resistente y duradero.\n\nPor eso su pantalla era monocromática, con un tono verdoso, mientras que algunas consolas rivales ya tenían pantalla en color. A cambio, la Game Boy funcionaba hasta 30 horas con cuatro pilas AA, algo muy valioso en una consola portátil.",
+   "deep": "En Norteamérica y Europa se vendió junto con el juego Tetris, una combinación que atrajo a muchas personas que no eran jugadores habituales, incluidos adultos. La apuesta funcionó: entre la Game Boy y su sucesora, la Game Boy Color, se vendieron unos 118,69 millones de unidades, y cuando dejó de fabricarse, en 2003, era la consola más vendida de la historia. La versión posterior, la Game Boy Pocket, cambió la pantalla verdosa por una en blanco y negro. La historia de la Game Boy muestra que, en tecnología, lo más avanzado no siempre gana: a veces triunfa lo más práctico, barato y fácil de usar.",
+   "sources": [
+    {
+     "t": "Wikipedia — Game Boy",
+     "org": "Wikipedia en inglés",
+     "title": "Game Boy",
+     "u": "https://en.wikipedia.org/wiki/Game_Boy",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-pong",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Videojuegos",
+   "title": "La primera máquina de Pong dejó de funcionar porque se llenó de monedas",
+   "desc": "Atari lanzó Pong en 1972. El juego nació como un ejercicio de práctica para un ingeniero novato.",
+   "body": "Pong, el sencillo juego de tenis en el que dos palas golpean una pelota en la pantalla, fue el primer juego de la empresa Atari, lanzado en noviembre de 1972. Lo curioso es su origen: el fundador de Atari, Nolan Bushnell, encargó el proyecto al ingeniero Allan Alcorn como un ejercicio de principiante, para que aprendiera a diseñar videojuegos.\n\nEl resultado fue tan bueno que decidieron probarlo en un bar, la taberna Andy Capp's, en California. Poco después, el dueño llamó porque la máquina había dejado de funcionar. El motivo: la caja de monedas estaba tan llena de monedas de 25 centavos que se había atascado. Era la mejor prueba de que el juego era un éxito.",
+   "deep": "Pong tuvo también problemas legales. La empresa Magnavox demandó a Atari, alegando que se había inspirado en un juego de tenis de mesa de su consola Odyssey. En 1976, Atari llegó a un acuerdo y pasó a pagar una licencia. Mientras tanto, el juego llegó a los hogares: en 1975, Atari lanzó una versión doméstica, Home Pong, vendida en exclusiva en la cadena de tiendas Sears, de la que se vendieron unas 150.000 unidades esa temporada navideña. Pong fue uno de los juegos que pusieron en marcha la industria de los videojuegos. Todo empezó con un ejercicio de práctica.",
+   "sources": [
+    {
+     "t": "Wikipedia — Pong",
+     "org": "Wikipedia en inglés",
+     "title": "Pong",
+     "u": "https://en.wikipedia.org/wiki/Pong",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-atari-et-enterrado",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Videojuegos",
+   "title": "La leyenda de los videojuegos enterrados en el desierto resultó ser verdad",
+   "desc": "En 1983, Atari enterró cientos de miles de cartuchos en Nuevo México, entre ellos el del juego de E.T. En 2014 los desenterraron.",
+   "body": "En septiembre de 1983, la empresa Atari enterró en un vertedero de Alamogordo, en Nuevo México, una gran cantidad de cartuchos, consolas y computadoras que no había podido vender. Pronto surgió una leyenda: que allí había millones de cartuchos del juego de E.T., el extraterrestre, considerado uno de los peores videojuegos de la historia. Durante décadas, muchos pensaron que era un mito urbano.\n\nEl juego de E.T. se hizo con prisas: el programador Howard Scott Warshaw tuvo solo cinco semanas para desarrollarlo completo, y el resultado recibió muy malas críticas. Atari había fabricado muchos más cartuchos de los que pudo vender.",
+   "deep": "En abril de 2014, una excavación en el vertedero confirmó que la leyenda era cierta: aparecieron cartuchos de E.T. y de otros juegos de Atari. Se recuperaron unos 1.300, aunque los responsables de la empresa habían reconocido que allí se enterraron unos 700.000; un antiguo directivo, James Heller, habló de 728.000. Es decir, no eran millones, pero sí cientos de miles. El entierro se convirtió en un símbolo de la crisis de los videojuegos de 1983, cuando el mercado se hundió por el exceso de juegos de mala calidad, y de las malas decisiones empresariales de Atari. A veces, las leyendas urbanas tienen más de verdad de lo que parece.",
+   "sources": [
+    {
+     "t": "Wikipedia — Atari video game burial",
+     "org": "Wikipedia en inglés",
+     "title": "Atari video game burial",
+     "u": "https://en.wikipedia.org/wiki/Atari_video_game_burial",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-minecraft",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Videojuegos",
+   "title": "Minecraft, el videojuego más vendido de la historia, lo creó una sola persona",
+   "desc": "Markus «Notch» Persson lo publicó en 2009. Microsoft compró la empresa en 2014 por 2.500 millones de dólares y ya supera los 400 millones de copias.",
+   "body": "Minecraft lo creó el programador sueco Markus Persson, conocido como «Notch». Publicó una primera versión alfa del juego el 17 de mayo de 2009, y la versión completa para computadora salió el 18 de noviembre de 2011. El juego permite construir y explorar mundos hechos de bloques, con libertad casi total.\n\nSu éxito fue enorme. En 2014, Microsoft compró la empresa creadora, Mojang, junto con los derechos de Minecraft, por 2.500 millones de dólares. Hoy es el videojuego más vendido de todos los tiempos: en mayo de 2026 había superado los 400 millones de copias vendidas.",
+   "deep": "Minecraft también llegó a las aulas. El 1 de noviembre de 2016 se lanzó Minecraft: Education Edition, una versión diseñada para colegios. Y en 2025 se estrenó «Una película de Minecraft», que al salir se convirtió en la segunda película basada en un videojuego con mayor recaudación hasta ese momento. Su atractivo está en la creatividad: no hay una única forma de jugar, y cada persona puede construir lo que imagine, desde una casa sencilla hasta ciudades enteras. Que un juego nacido del trabajo de un solo programador se haya convertido en el más vendido del mundo es una de las historias más sorprendentes de la industria.",
+   "sources": [
+    {
+     "t": "Wikipedia — Minecraft",
+     "org": "Wikipedia en inglés",
+     "title": "Minecraft",
+     "u": "https://en.wikipedia.org/wiki/Minecraft",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-pokemon-go",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Videojuegos",
+   "title": "Pokémon Go nació de una broma del Día de los Inocentes de Google Maps",
+   "desc": "Lanzado en julio de 2016, alcanzó 500 millones de descargas en unos meses e hizo caminar más a sus jugadores.",
+   "body": "Pokémon Go se lanzó el 6 de julio de 2016, primero en Australia, Nueva Zelanda y Estados Unidos. Lo desarrolló la empresa Niantic, y su gran novedad era combinar el GPS del teléfono con la realidad aumentada: los jugadores tenían que salir a la calle y caminar por lugares reales para encontrar y atrapar Pokémon que aparecían en la pantalla.\n\nSu origen fue una broma. El 1 de abril de 2014, Día de los Inocentes en el mundo anglosajón, Google Maps publicó el «Pokémon Challenge», un juego en el que había que encontrar Pokémon en el mapa. La idea tuvo tan buena acogida que inspiró el desarrollo del juego real.",
+   "deep": "El éxito fue inmediato: según la consultora Newzoo, alcanzó 500 millones de descargas en septiembre de 2016. Ganó más de 600 millones de dólares en 90 días, el juego para móviles que más rápido llegó a esa cifra. Tuvo efectos curiosos en la salud: estudios encontraron que sus usuarios daban de media unos 194 pasos más al día. Pero también hubo problemas: se registraron accidentes de personas distraídas por el juego, entre ellos un choque mortal en Japón en agosto de 2016 causado por un conductor que jugaba. Pokémon Go demostró el potencial de la realidad aumentada y, por unos meses, llenó parques y plazas de todo el mundo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Pokémon Go",
+     "org": "Wikipedia en inglés",
+     "title": "Pokémon Go",
+     "u": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Go",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-cables-submarinos",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Internet",
+   "title": "Casi todo internet entre continentes viaja por cables en el fondo del mar, no por satélites",
+   "desc": "Los cables submarinos transportan alrededor del 99 % del tráfico de datos intercontinental. Los tiburones han llegado a morderlos.",
+   "body": "Cuando envías un mensaje a otro continente o ves un video alojado lejos, es muy probable que los datos viajen por el fondo del océano. Los cables submarinos de comunicaciones transportan alrededor del 99 % del tráfico de datos entre continentes, mientras que los satélites se encargan de menos del 5 %.\n\nEstos cables son sorprendentemente finos: los modernos tienen unos 25 milímetros de diámetro, aunque los tramos de aguas profundas pesan alrededor de 1,4 toneladas por kilómetro. En su interior, fibras ópticas transportan la información en forma de pulsos de luz.",
+   "deep": "La historia de estos cables es antigua: el primer cable telegráfico transatlántico, de 1858, funcionó solo alrededor de un mes antes de fallar. Hoy los cables sufren daños de vez en cuando. La causa accidental más frecuente son los barcos pesqueros, seguidos de las anclas de los buques. Y hay causas más curiosas: los tiburones y los peces sierra han llegado a dañar cables con sus mordiscos, por lo que algunos tramos se protegen con capas adicionales. Internet, que solemos imaginar «en la nube», depende en realidad de una red física tendida bajo el mar.",
+   "sources": [
+    {
+     "t": "Wikipedia — Submarine communications cable",
+     "org": "Wikipedia en inglés",
+     "title": "Submarine communications cable",
+     "u": "https://en.wikipedia.org/wiki/Submarine_communications_cable",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-napster",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Internet",
+   "title": "Napster cambió la música en dos años y la banda Metallica ayudó a cerrarlo",
+   "desc": "Lanzado en 1999, permitía compartir canciones en MP3 entre usuarios. Metallica lo demandó en 2000 y en 2001 un tribunal obligó a apagarlo.",
+   "body": "En junio de 1999, Shawn Fanning y Sean Parker lanzaron Napster, un servicio que permitía a los usuarios compartir archivos de música en formato MP3 directamente entre sus computadoras, en lo que se llama una red «de igual a igual». Era muy fácil de usar: bastaba con buscar una canción y descargarla de la computadora de otro usuario.\n\nSu crecimiento fue vertiginoso. En febrero de 2001 llegó a tener 26,4 millones de usuarios verificados, y algunas estimaciones no oficiales hablaban de hasta 80 millones de usuarios registrados. Pero la mayoría de la música que circulaba estaba protegida por derechos de autor, y los artistas y discográficas no recibían nada.",
+   "deep": "En abril de 2000, la banda de heavy metal Metallica demandó a Napster e identificó a 335.000 personas que, según la banda, compartían sus canciones. A esa demanda se sumaron otras de la industria discográfica. En julio de 2001, una orden judicial obligó a Napster a apagar su red. Pero el cambio ya era imparable: Napster inspiró otros sistemas para compartir archivos, como Gnutella y BitTorrent, y abrió el debate sobre cómo distribuir la música en la era digital. La marca Napster ha sido relanzada varias veces desde entonces.",
+   "sources": [
+    {
+     "t": "Wikipedia — Napster",
+     "org": "Wikipedia en inglés",
+     "title": "Napster",
+     "u": "https://en.wikipedia.org/wiki/Napster",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-falcon9-aterrizaje",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Exploración espacial",
+   "title": "En 2015, un cohete que había ido al espacio aterrizó de pie por primera vez",
+   "desc": "La primera etapa de un Falcon 9 de SpaceX volvió y se posó en Cabo Cañaveral. Era un paso clave para reutilizar cohetes.",
+   "body": "Durante décadas, los cohetes se usaban una sola vez: después de lanzar su carga, sus etapas caían al mar o se quemaban. Era como tirar un avión a la basura después de cada vuelo. Por eso los viajes al espacio eran tan caros.\n\nEl 21 de diciembre de 2015, hora local, un cohete Falcon 9 de la empresa SpaceX despegó con 11 satélites de comunicaciones de la compañía Orbcomm, que se desplegaron con éxito. Después ocurrió algo nunca visto: la primera etapa del cohete, que había impulsado la carga hacia la órbita, regresó y aterrizó en vertical en una plataforma cercana al lugar de lanzamiento, en Cabo Cañaveral, Florida.",
+   "deep": "Fue la primera vez que la primera etapa de un cohete orbital volvía y aterrizaba de pie. Antes, ese mismo año 2015, habían fracasado dos intentos de aterrizaje en el mar. El objetivo era reutilizar los cohetes para reducir de forma significativa el coste de los lanzamientos, igual que se reutilizan los aviones. Aquel aterrizaje se consideró un hito hacia los cohetes reutilizables. Desde entonces, el aterrizaje de las primeras etapas se ha vuelto habitual en los lanzamientos de esa empresa.",
+   "sources": [
+    {
+     "t": "Wikipedia — Falcon 9 Flight 20",
+     "org": "Wikipedia en inglés",
+     "title": "Falcon 9 Flight 20",
+     "u": "https://en.wikipedia.org/wiki/Falcon_9_Flight_20",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-concorde",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Transporte",
+   "title": "El Concorde cruzaba el Atlántico en menos de tres horas y media, y se alargaba con el calor del vuelo",
+   "desc": "Volaba al doble de la velocidad del sonido. Solo se construyeron 20 y dejó de volar en 2003, tras un accidente en el año 2000.",
+   "body": "El Concorde fue un avión supersónico de pasajeros desarrollado por Francia y el Reino Unido. Hizo su primer vuelo el 2 de marzo de 1969, desde Toulouse, y empezó a dar servicio comercial el 21 de enero de 1976 con Air France y British Airways. Alcanzaba una velocidad máxima de Mach 2,04, es decir, más del doble de la velocidad del sonido, y cruzaba el Atlántico en un promedio de algo menos de tres horas y media.\n\nVolar tan rápido tenía efectos curiosos. Por el rozamiento con el aire, la estructura se calentaba tanto que el fuselaje se dilataba hasta unos 30 centímetros durante el vuelo. Además, al superar la velocidad del sonido producía estampidos sónicos, que causaban quejas y restricciones al sobrevolar tierra; por eso volaba sobre todo rutas sobre el océano.",
+   "deep": "Solo se construyeron 20 aviones, de los cuales 14 eran de producción para el servicio comercial. El 25 de julio de 2000, el vuelo 4590 de Air France se estrelló tras despegar de París y murieron 113 personas, 109 a bordo y 4 en tierra. Fue el único accidente mortal del Concorde. Air France terminó sus vuelos comerciales el 30 de mayo de 2003, y British Airways retiró su flota el 24 de octubre de ese año.",
+   "sources": [
+    {
+     "t": "Wikipedia — Concorde",
+     "org": "Wikipedia en inglés",
+     "title": "Concorde",
+     "u": "https://en.wikipedia.org/wiki/Concorde",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-primera-camara-digital",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Inventos",
+   "title": "La primera cámara digital pesaba 3,6 kilos y tardaba 23 segundos en guardar una foto de 0,01 megapíxeles",
+   "desc": "Steven Sasson la construyó en 1975 en Kodak, la gran empresa de la película fotográfica. Grababa las imágenes en una cinta de casete.",
+   "body": "En 1975, el ingeniero estadounidense Steven Sasson construyó en los laboratorios de Kodak una cámara portátil que funcionaba con baterías y que no usaba película: registraba las imágenes de forma digital. Fue una de las primeras cámaras digitales de la historia.\n\nComparada con las de hoy, era rudimentaria. Su sensor tenía solo 100 por 100 píxeles, es decir, 0,01 megapíxeles; cualquier teléfono actual tiene miles de veces más. Cada imagen se guardaba en una cinta de casete, y el proceso tardaba unos 23 segundos por foto. Además, la cámara pesaba unos 3,6 kilos.",
+   "deep": "Lo irónico de esta historia es dónde se inventó: en Kodak, la empresa que dominaba el negocio de la película fotográfica, precisamente el producto que la fotografía digital terminaría reemplazando. Sasson siguió trabajando en Kodak hasta su jubilación, en 2009. Ese mismo año, el 17 de noviembre, el presidente Barack Obama le entregó en la Casa Blanca la Medalla Nacional de Tecnología e Innovación, el máximo honor que el Gobierno de Estados Unidos concede a científicos, ingenieros e inventores. Su prototipo, tosco y lento, fue el antepasado de las cámaras que hoy llevamos en el bolsillo dentro de cualquier teléfono.",
+   "sources": [
+    {
+     "t": "Wikipedia — Steven Sasson",
+     "org": "Wikipedia en inglés",
+     "title": "Steven Sasson",
+     "u": "https://en.wikipedia.org/wiki/Steven_Sasson",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-primera-fotografia",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Inventos",
+   "title": "La fotografía más antigua que se conserva pudo necesitar varios días de exposición",
+   "desc": "Nicéphore Niépce la tomó hacia 1826 o 1827 desde una ventana de su casa en Francia. Se hizo con betún sobre una placa de peltre.",
+   "body": "La fotografía tomada con cámara más antigua que se conserva se llama «Vista desde la ventana en Le Gras». La hizo el inventor francés Nicéphore Niépce en 1827, aunque alguna fuente la sitúa hacia 1826. Muestra los tejados y edificios que se veían desde una ventana de su finca.\n\nNiépce no usaba película. Cubrió una placa de peltre con betún de Judea, una sustancia que se endurece con la luz. Las partes que recibían más luz se endurecían, y después lavaba las que habían quedado blandas, de modo que en la placa quedaba fijada la imagen.",
+   "deep": "El proceso era lentísimo. Tradicionalmente se calculó que la exposición duró unas ocho horas, pero un investigador moderno que reprodujo el método de Niépce concluyó que probablemente necesitó varios días. Por eso la imagen es tenue y algo confusa. La placa estuvo perdida durante décadas, hasta que los historiadores Helmut y Alison Gernsheim la redescubrieron en 1952 y le devolvieron su importancia. Hoy se exhibe normalmente en el vestíbulo principal del Centro Harry Ransom, en Austin, Texas. Desde aquella imagen borrosa que tardó días en formarse hasta las fotos instantáneas de un teléfono han pasado menos de dos siglos.",
+   "sources": [
+    {
+     "t": "Wikipedia — View from the Window at Le Gras",
+     "org": "Wikipedia en inglés",
+     "title": "View from the Window at Le Gras",
+     "u": "https://en.wikipedia.org/wiki/View_from_the_Window_at_Le_Gras",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-lumiere-cine",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Inventos",
+   "title": "Los inventores del cine dijeron que era «un invento sin futuro»",
+   "desc": "Los hermanos Lumière hicieron la primera proyección pública de pago el 28 de diciembre de 1895 en París, con diez películas de menos de un minuto.",
+   "body": "El 28 de diciembre de 1895, en el Salón Indio del Gran Café de París, los hermanos Auguste y Louis Lumière organizaron una proyección pública de películas por la que el público pagó entrada. Tradicionalmente se considera el nacimiento del cine. El programa incluía diez películas cortas, de entre 40 y 50 segundos cada una.\n\nUsaron su cinematógrafo, un aparato que patentaron el 13 de febrero de 1895 y que hacía tres cosas a la vez: grababa, revelaba y proyectaba imágenes en movimiento. Entre sus primeras películas estaba la famosa «Llegada de un tren a la estación de La Ciotat».",
+   "deep": "Sorprendentemente, los propios hermanos no creían demasiado en su invento: se les atribuye la frase de que el cine era «un invento sin ningún futuro». Su interés estaba también en la fotografía, y más tarde desarrollaron el autocromo, su primer procedimiento práctico de fotografía en color, patentado en 1903 y puesto a la venta en 1907. El tiempo les quitó la razón: el cine se convirtió en uno de los grandes entretenimientos del siglo XX. Aquellas películas de menos de un minuto, sin sonido y en blanco y negro, fueron el comienzo de un arte nuevo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Auguste and Louis Lumière",
+     "org": "Wikipedia en inglés",
+     "title": "Auguste and Louis Lumière",
+     "u": "https://en.wikipedia.org/wiki/Auguste_and_Louis_Lumi%C3%A8re",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-fonografo-primera-grabacion",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Inventos",
+   "title": "La grabación de sonido más antigua se hizo en 1860, pero no se pudo escuchar hasta 2008",
+   "desc": "Édouard-Léon Scott de Martinville registró las ondas del sonido sin poder reproducirlas. Edison fue el primero en grabar y reproducir, en 1877.",
+   "body": "En 1857, el francés Édouard-Léon Scott de Martinville patentó el fonautógrafo, un aparato que dibujaba las ondas del sonido sobre un cristal ennegrecido con hollín. No estaba pensado para reproducir el sonido, sino para verlo: era como un dibujo de la voz.\n\nEl 9 de abril de 1860 registró con él la canción popular francesa «Au clair de la lune». Durante casi siglo y medio, ese registro fue solo un trazo en un papel. Pero en 2008, unos investigadores lograron convertir ese dibujo en sonido con técnicas modernas, y por primera vez pudo escucharse la grabación de sonido más antigua conocida.",
+   "deep": "El primero en grabar sonido y reproducirlo fue Thomas Edison. En 1877 inventó el fonógrafo, que grababa el sonido sobre una lámina de estaño enrollada en un cilindro con surcos. Su grabación de «Mary Had a Little Lamb», una canción infantil, no se conserva, pero se considera el primer verso grabado. Después llegaron los discos: el inventor Emile Berliner empezó en 1892 a fabricar comercialmente discos y gramófonos, el formato que se impondría durante décadas. Así, el sonido pasó de ser algo que desaparecía en cuanto se producía a algo que se podía guardar para siempre.",
+   "sources": [
+    {
+     "t": "Wikipedia — Phonograph",
+     "org": "Wikipedia en inglés",
+     "title": "Phonograph",
+     "u": "https://en.wikipedia.org/wiki/Phonograph",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ascensor-seguro",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Inventos",
+   "title": "Lo que hizo posible subir en ascensor sin miedo fue un freno que se activa si se rompe la cuerda",
+   "desc": "Elisha Otis inventó el ascensor de seguridad hacia 1852 y lo presentó en Nueva York en 1854. El primero para pasajeros se instaló en 1857.",
+   "body": "Los elevadores para subir cargas existían desde hacía mucho tiempo, pero tenían un gran peligro: si se rompía la cuerda, la plataforma caía. Hacia 1852 o 1853, el estadounidense Elisha Otis inventó un ascensor de seguridad que se detenía automáticamente si el cable de elevación se partía.\n\nEn 1854 presentó su invento ante el público en el Palacio de Cristal de Nueva York, una gran exposición. La demostración funcionó, y desde entonces creció la demanda de ascensores seguros. Al año siguiente de su invento fundó su propia empresa, la Otis Elevator Company.",
+   "deep": "El 23 de marzo de 1857 instaló el primer ascensor de seguridad para pasajeros en los almacenes E. V. Haughwout, en Nueva York. Era la primera vez que la gente podía subir en ascensor con la confianza de que no se desplomaría si fallaba el cable. Ese pequeño invento tuvo una gran importancia para las ciudades: subir muchos pisos a pie era agotador, y sin ascensores seguros los edificios muy altos habrían sido poco prácticos. La empresa que fundó Otis sigue existiendo y lleva su nombre, y sus ascensores pueden verse hoy en edificios de todo el mundo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Elisha Otis",
+     "org": "Wikipedia en inglés",
+     "title": "Elisha Otis",
+     "u": "https://en.wikipedia.org/wiki/Elisha_Otis",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-primer-semaforo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Inventos",
+   "title": "El primer semáforo del mundo, en Londres, explotó al mes de instalarse",
+   "desc": "Se colocó en diciembre de 1868 junto al Parlamento británico y lo manejaba un policía. El semáforo eléctrico llegó en Estados Unidos en 1912.",
+   "body": "En diciembre de 1868 se instaló en la plaza del Parlamento de Londres el primer semáforo del mundo, para que los policías no tuvieran que dirigir el tráfico a mano todo el tiempo. Lo inventó John Peake Knight. Tenía brazos de señalización que un policía subía o bajaba, y de noche mostraba luces rojas o verdes que el agente cambiaba con una palanca.\n\nPero el invento duró poco. El 2 de enero de 1869, el semáforo de Londres explotó y fue retirado. La idea tuvo que esperar varias décadas a que llegara la electricidad a las calles de las ciudades.",
+   "deep": "En 1912, Lester Wire, un policía de Salt Lake City, en Utah, desarrolló el primer semáforo eléctrico. En agosto de 1914, una empresa instaló un semáforo eléctrico en un cruce de Cleveland, Ohio. Y en 1920, William Potts, de Detroit, creó el primer semáforo de cuatro direcciones y tres colores, al añadir la luz ámbar de precaución entre el rojo y el verde. Pero detrás de las luces que regulan el tráfico hay una historia que empezó con brazos mecánicos, un policía con una palanca y una explosión.",
+   "sources": [
+    {
+     "t": "Wikipedia — Traffic light",
+     "org": "Wikipedia en inglés",
+     "title": "Traffic light",
+     "u": "https://en.wikipedia.org/wiki/Traffic_light",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-primer-cajero",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Inventos",
+   "title": "El primer cajero automático funcionaba con cheques marcados con un material radiactivo",
+   "desc": "Se instaló el 27 de junio de 1967 en un banco de Londres. Las tarjetas y los códigos llegaron después.",
+   "body": "El 27 de junio de 1967, el banco Barclays inauguró en Enfield, al norte de Londres, la que se considera la primera máquina de dispensar dinero del mundo. La desarrolló un equipo dirigido por John Shepherd-Barron, de la empresa De La Rue, especializada en imprimir billetes. Para la publicidad del lanzamiento, la inauguró el actor británico Reg Varney.\n\nAquel cajero no usaba tarjetas de plástico como los actuales. Funcionaba con cheques de papel especiales, marcados con carbono-14, una sustancia ligeramente radiactiva, para que la máquina pudiera leerlos y verificar que eran auténticos.",
+   "deep": "Un modelo posterior empezó a combinar esos cheques con un número secreto de cuatro dígitos, el antecesor del código PIN que usamos hoy. En 2015 había alrededor de 3,5 millones de cajeros automáticos en el mundo, según una asociación del sector. Sin embargo, su uso está disminuyendo en muchos países a medida que se extienden los pagos sin efectivo con tarjeta o con el teléfono. Durante medio siglo, el cajero automático cambió la relación de la gente con su dinero, al permitir sacar efectivo a cualquier hora sin pasar por la ventanilla de un banco.",
+   "sources": [
+    {
+     "t": "Wikipedia — Automated teller machine",
+     "org": "Wikipedia en inglés",
+     "title": "Automated teller machine",
+     "u": "https://en.wikipedia.org/wiki/Automated_teller_machine",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-primera-tarjeta-credito",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Inventos",
+   "title": "La primera tarjeta para pagar en muchos sitios era de cartón y se usaba en 27 restaurantes",
+   "desc": "Diners Club nació en 1950. Su famosa historia de origen, un empresario que olvidó la cartera, podría ser inventada.",
+   "body": "El 8 de febrero de 1950, Frank McNamara y el abogado Ralph Schneider fundaron Diners Club, que creó la primera tarjeta de pago que servía en varios comercios distintos. Hasta entonces, algunas tiendas daban crédito a sus propios clientes, pero no existía una tarjeta que se pudiera usar en muchos negocios.\n\nSegún la historia oficial, McNamara olvidó la cartera durante una cena de negocios en un restaurante de Nueva York y su esposa tuvo que pagar la cuenta. Esa vergüenza le habría inspirado la idea. La empresa llama a aquella comida «la primera cena».",
+   "deep": "Sin embargo, la anécdota tiene detalles dudosos: las versiones no coinciden sobre si fue un almuerzo o una cena, ni sobre cómo se pagó la cuenta. Y otro de los cofundadores, Matty Simmons, llegó a decir que la historia era inventada. Lo que sí está documentado es que en febrero de 1950 McNamara volvió al mismo restaurante y pagó con una tarjeta de cartón y su firma. Al principio, la tarjeta se aceptaba en 27 restaurantes y la usaban unas 200 personas, amigos y conocidos de los fundadores. De aquella modesta tarjeta de cartón descienden las tarjetas de crédito y débito que hoy usan miles de millones de personas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Diners Club International",
+     "org": "Wikipedia en inglés",
+     "title": "Diners Club International",
+     "u": "https://en.wikipedia.org/wiki/Diners_Club_International",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-codigo-morse",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Telefonía",
+   "title": "En el código Morse, la letra más común es la más corta: la «e» es un solo punto",
+   "desc": "Para diseñarlo se contaron las letras en los tipos de imprenta de un periódico. Todavía lo usan radioaficionados y pilotos.",
+   "body": "El código Morse permitió enviar mensajes por telégrafo mediante combinaciones de señales cortas y largas, los puntos y las rayas. Lleva el nombre de Samuel Morse, un pintor estadounidense que desarrolló el telégrafo eléctrico con la colaboración del físico Joseph Henry y del ingeniero Alfred Vail.\n\nEn 1840, Vail amplió el código para incluir letras y signos. Para decidir qué combinación dar a cada letra, calculó cuáles eran las más frecuentes contando los tipos de imprenta de un periódico local. Así, a las letras más usadas les dio los códigos más cortos, para ahorrar tiempo. Por eso la «e», la más frecuente en inglés, es un solo punto.",
+   "deep": "Hay un detalle curioso sobre la señal de socorro más famosa, el SOS. Aunque se suele pensar que son tres letras, en Morse se transmite como un único signo, sin pausas entre las partes: tres puntos, tres rayas y tres puntos seguidos. Morse envió en 1844 el mensaje «¡Qué ha hecho Dios!», y en 1999, la última transmisión comercial en Morse de Estados Unidos terminó con esa misma frase. Aunque ya no se usa en las comunicaciones comerciales, el código sigue vivo: lo usan los radioaficionados, y en la aviación las radiobalizas de navegación se identifican con letras en Morse que los pilotos reconocen.",
+   "sources": [
+    {
+     "t": "Wikipedia — Morse code",
+     "org": "Wikipedia en inglés",
+     "title": "Morse code",
+     "u": "https://en.wikipedia.org/wiki/Morse_code",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-walkman",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Electrónica",
+   "title": "El Walkman nació porque un fundador de Sony quería escuchar música en sus viajes de negocios",
+   "desc": "Sony lo lanzó el 1 de julio de 1979. Se vendieron unos 220 millones de Walkman de casete antes de que se dejaran de fabricar en 2010.",
+   "body": "Masaru Ibuka, uno de los fundadores de la empresa japonesa Sony, solía escuchar música en sus viajes de negocios con una grabadora de casetes grande y pesada. Pidió a Norio Ohga, otro directivo de la empresa, que diseñara un aparato estéreo más ligero, que solo reprodujera música y se pudiera llevar mientras se caminaba.\n\nEl resultado fue el Walkman, que Sony lanzó en Japón el 1 de julio de 1979. Akio Morita, el otro cofundador de Sony, dirigió el lanzamiento y lo orientó a los jóvenes.",
+   "deep": "El Walkman cambió la forma de escuchar música: por primera vez, mucha gente pudo llevar su música favorita a todas partes, con auriculares, mientras caminaba, viajaba o hacía deporte. Fue un éxito mundial durante décadas. Sony vendió unos 220 millones de Walkman de casete antes de dejar de fabricarlos en 2010, el año en que se retiraron los modelos de casete en Japón. Después llegaron los reproductores de CD portátiles, los de MP3 y, finalmente, los teléfonos inteligentes con aplicaciones de música. Pero la idea de llevar la música en el bolsillo y escucharla de forma personal nació con aquel pequeño aparato de casetes.",
+   "sources": [
+    {
+     "t": "Wikipedia — Walkman",
+     "org": "Wikipedia en inglés",
+     "title": "Walkman",
+     "u": "https://en.wikipedia.org/wiki/Walkman",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-virus-iloveyou",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Ciberseguridad",
+   "title": "Un correo que decía «Te quiero» infectó alrededor del 10 % de las computadoras conectadas a internet",
+   "desc": "El gusano ILOVEYOU se propagó en mayo de 2000 desde Filipinas. Su autor no fue condenado porque su país no tenía leyes contra la piratería informática.",
+   "body": "En mayo de 2000, millones de personas recibieron un correo electrónico con el asunto «ILOVEYOU», «te quiero» en inglés, y un archivo adjunto que parecía una inofensiva carta de amor en texto. En realidad era un programa malicioso. Al abrirlo, el gusano se enviaba a todos los contactos de la libreta de direcciones de la víctima, que creían recibir una declaración de amor de alguien conocido.\n\nSu propagación fue fulminante. En diez días infectó decenas de millones de computadoras con Windows, aproximadamente el 10 % de las máquinas conectadas a internet de la época. Se calcula que causó daños por unos 10.000 millones de dólares a gobiernos, empresas y particulares de todo el mundo.",
+   "deep": "El gusano lo creó Onel de Guzmán, un joven de Filipinas. Pero no pudo ser condenado: en aquel momento, Filipinas no tenía leyes contra la piratería informática, y los cargos se retiraron. El caso tuvo una consecuencia legal inmediata: en junio de 2000, el país aprobó una ley de comercio electrónico que castigaba los delitos informáticos. ILOVEYOU demostró la eficacia de la llamada ingeniería social: el éxito del virus no se debió a una técnica sofisticada, sino a que aprovechaba la curiosidad y las emociones de la gente. Por eso los expertos recomiendan desconfiar de los archivos adjuntos inesperados, aunque parezcan venir de alguien conocido.",
+   "sources": [
+    {
+     "t": "Wikipedia — ILOVEYOU",
+     "org": "Wikipedia en inglés",
+     "title": "ILOVEYOU",
+     "u": "https://en.wikipedia.org/wiki/ILOVEYOU",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-wannacry",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "tecnologia",
+   "sub": "Ciberseguridad",
+   "title": "En 2017, un ataque informático paralizó hospitales usando una herramienta robada a la NSA",
+   "desc": "El programa WannaCry secuestró más de 230.000 computadoras en 150 países en un día. Un joven investigador lo frenó al registrar un dominio de internet.",
+   "body": "El 12 de mayo de 2017 empezó a propagarse por el mundo WannaCry, un programa de secuestro de datos o «ransomware». Cifraba los archivos de las computadoras con Windows y exigía un rescate de unos 300 dólares en bitcoin para devolverlos, que subía a 600 si la víctima tardaba en pagar. En un solo día infectó más de 230.000 computadoras en más de 150 países.\n\nUno de los más afectados fue el sistema de salud público del Reino Unido, el NHS: algunos hospitales tuvieron que rechazar urgencias no críticas. El ataque aprovechó EternalBlue, una herramienta de espionaje desarrollada por la NSA estadounidense que un grupo llamado The Shadow Brokers había filtrado un mes antes.",
+   "deep": "Lo más frustrante es que muchas víctimas podían haberse protegido: Microsoft había publicado en marzo de 2017 una actualización que corregía el fallo, pero muchos sistemas no la habían instalado. La propagación se frenó gracias al investigador británico Marcus Hutchins, que descubrió en el código un «interruptor de apagado»: el programa comprobaba si existía un determinado dominio de internet, y al registrarlo él mismo, frenó la expansión. Estados Unidos y el Reino Unido atribuyeron después el ataque a Corea del Norte, que negó su participación. WannaCry dejó una lección clara: mantener los sistemas actualizados es una de las mejores defensas.",
+   "sources": [
+    {
+     "t": "Wikipedia — WannaCry ransomware attack",
+     "org": "Wikipedia en inglés",
+     "title": "WannaCry ransomware attack",
+     "u": "https://en.wikipedia.org/wiki/WannaCry_ransomware_attack",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-stuxnet",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "tecnologia",
+   "sub": "Ciberseguridad",
+   "title": "Un programa informático saboteó las centrifugadoras nucleares de Irán",
+   "desc": "Stuxnet se descubrió en 2010. Atacaba equipos industriales y se atribuye ampliamente a Estados Unidos e Israel, aunque ninguno lo ha reconocido.",
+   "body": "En junio de 2010, la empresa bielorrusa VirusBlokAda descubrió un programa malicioso muy sofisticado al que se llamó Stuxnet. No buscaba robar datos ni dinero: estaba diseñado para atacar los controladores industriales de la marca Siemens y el software que manejaba las centrifugadoras de la planta nuclear iraní de Natanz, donde se enriquecía uranio. Su desarrollo pudo comenzar hacia 2005.\n\nStuxnet se propagó primero mediante memorias USB infectadas, lo que le permitió entrar en redes aisladas de internet, y luego se extendió por redes Windows. Usaba cuatro fallos de seguridad desconocidos hasta entonces e incluía una técnica para ocultarse en los controladores industriales, la primera documentada de ese tipo.",
+   "deep": "Según los informes, destruyó casi una quinta parte de las centrifugadoras de Irán, aunque un análisis del Instituto para la Ciencia y la Seguridad Internacional situó las pérdidas más cerca del 10 %. Se ha publicado ampliamente que fue una operación conjunta de Estados Unidos e Israel, llamada «Juegos Olímpicos», pero ninguno de los dos Gobiernos lo ha reconocido oficialmente. Stuxnet fue el primer programa malicioso descubierto capaz de espiar y sabotear sistemas industriales, y demostró que un ataque informático puede causar daños en el mundo físico.",
+   "sources": [
+    {
+     "t": "Wikipedia — Stuxnet",
+     "org": "Wikipedia en inglés",
+     "title": "Stuxnet",
+     "u": "https://en.wikipedia.org/wiki/Stuxnet",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-alphago-lee-sedol",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Inteligencia artificial",
+   "title": "Tras perder contra una inteligencia artificial, un campeón de go se retiró diciendo que no podía ser derrotada",
+   "desc": "En 2016, AlphaGo venció 4 a 1 al surcoreano Lee Sedol. Lee ganó una partida con una jugada que llamaron «divina».",
+   "body": "El go es un antiguo juego de estrategia de origen asiático que se juega con piedras blancas y negras sobre un tablero. Para las computadoras era mucho más difícil que el ajedrez, porque depende más de la intuición y el juicio que del cálculo. Durante años se pensó que una máquina tardaría mucho en vencer a los mejores jugadores.\n\nEn marzo de 2016, en Seúl, el programa AlphaGo, de la empresa DeepMind, se enfrentó al campeón surcoreano Lee Sedol en cinco partidas. Ganó por 4 a 1. En la segunda partida, su movimiento 37 sorprendió a los expertos: era una jugada original que pocos profesionales se habrían atrevido a hacer.",
+   "deep": "Lee Sedol logró una victoria memorable en la cuarta partida gracias a su movimiento 78, que el jugador chino Gu Li calificó de «jugada divina» porque no la había previsto. Fue la única partida que la máquina perdió. En 2019, Lee Sedol se retiró del go profesional y explicó que la inteligencia artificial era «una entidad que no puede ser derrotada». El encuentro, como el de Deep Blue en el ajedrez veinte años antes, se convirtió en un símbolo del avance de la inteligencia artificial.",
+   "sources": [
+    {
+     "t": "Wikipedia — AlphaGo versus Lee Sedol",
+     "org": "Wikipedia en inglés",
+     "title": "AlphaGo versus Lee Sedol",
+     "u": "https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-starlink",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Internet",
+   "title": "Tres de cada cuatro satélites activos que pueden maniobrar en órbita son de Starlink",
+   "desc": "SpaceX empezó a lanzarlos en 2019. En junio de 2026 había unos 10.400 en órbita y más de 12 millones de usuarios.",
+   "body": "Starlink es la red de internet por satélite de la empresa SpaceX. A diferencia de los satélites de comunicaciones tradicionales los de Starlink orbitan bajo, cerca de la Tierra, lo que reduce el retraso de la señal. Como cada uno cubre una zona pequeña, hacen falta miles para dar servicio en todo el planeta.\n\nSpaceX empezó a lanzarlos en 2019: el primer lote operativo, de 60 satélites, despegó el 24 de mayo de ese año. En junio de 2026, la red tenía unos 10.413 satélites en órbita baja, casi todos operativos. Starlink representa alrededor del 75 % de todos los satélites activos con capacidad de maniobra que hay alrededor de la Tierra.",
+   "deep": "El servicio llega a unos 160 países y territorios, y en junio de 2026 tenía más de 12 millones de suscriptores. Pero también ha generado preocupaciones. Los astrónomos critican que estas enormes constelaciones de satélites aumentan la contaminación lumínica del cielo, porque los satélites reflejan la luz del Sol y dejan rastros en las fotografías de los telescopios. Además, contribuyen a la congestión de las órbitas, lo que aumenta el riesgo de choques. Starlink muestra cómo una sola empresa privada ha llegado a tener un peso enorme en el espacio cercano a la Tierra.",
+   "sources": [
+    {
+     "t": "Wikipedia — Starlink",
+     "org": "Wikipedia en inglés",
+     "title": "Starlink",
+     "u": "https://en.wikipedia.org/wiki/Starlink",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-disquete",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Historia de la informática",
+   "title": "El icono de «guardar» es un disquete, y Estados Unidos usó disquetes en sus sistemas nucleares hasta 2019",
+   "desc": "IBM vendió los primeros en 1971. Japón dejó de usarlos en la administración pública en 2024.",
+   "body": "IBM desarrolló los primeros disquetes a finales de los años sesenta y empezó a venderlos en 1971, en un tamaño de 8 pulgadas. Después llegaron los de 5¼ y, sobre todo, los de 3½ pulgadas. El modelo más popular, el de 3½ pulgadas de alta densidad, apareció en 1986 y almacenaba 1,44 megabytes.\n\nDurante años fueron la forma más habitual de guardar y llevar archivos de una computadora a otra. Aunque hoy están prácticamente obsoletos, siguen presentes de una forma curiosa: en muchos programas, el botón para guardar un archivo todavía muestra el dibujo de un disquete.",
+   "deep": "Los disquetes duraron mucho más de lo que se cree en algunos lugares sorprendentes. En Estados Unidos, unas computadoras IBM que usaban disquetes de 8 pulgadas ayudaron a coordinar operaciones de las fuerzas nucleares hasta que se completó su actualización en 2019. En Japón, el Gobierno no dejó de usarlos en sus trámites hasta 2024. La empresa japonesa Sony, uno de sus grandes fabricantes, dejó de venderlos en su país en marzo de 2011. Que una tecnología tan antigua siguiera funcionando en sistemas tan importantes muestra que, a veces, lo viejo pero fiable se mantiene mucho tiempo porque cambiarlo es costoso y arriesgado.",
+   "sources": [
+    {
+     "t": "Wikipedia — Floppy disk",
+     "org": "Wikipedia en inglés",
+     "title": "Floppy disk",
+     "u": "https://en.wikipedia.org/wiki/Floppy_disk",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-tamagotchi",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Videojuegos",
+   "title": "El Tamagotchi era una mascota virtual que muchos colegios prohibieron",
+   "desc": "Bandai lo lanzó en Japón en 1996. Su nombre mezcla «huevo» y «reloj» en japonés, y se han vendido unos 98 millones.",
+   "body": "El Tamagotchi es una pequeña mascota virtual en un aparato con forma de huevo, con una pantalla y unos botones. Había que darle de comer, limpiarlo, jugar con él y cuidarlo cuando enfermaba; si se le descuidaba, podía morir. La empresa japonesa Bandai lo lanzó en Japón el 23 de noviembre de 1996, y llegó a Estados Unidos el 1 de mayo de 1997.\n\nLo crearon Aki Maita, de Bandai, y Akihiro Yokoi, de la empresa WiZ. Su nombre combina dos palabras japonesas: «tamago», huevo, y «uotchi», que procede de la palabra inglesa para reloj.",
+   "deep": "Fue un fenómeno mundial a finales de los noventa. Como las mascotas exigían atención en cualquier momento, también en horario de clase, los profesores se quejaron de las interrupciones y muchos colegios prohibieron el juguete. Hasta 2025 se habían vendido unos 98,1 millones de unidades en todo el mundo. El Tamagotchi dio nombre incluso a un concepto: el «efecto Tamagotchi», que describe el apego emocional que las personas pueden sentir hacia máquinas, robots o programas. Aquel pequeño huevo electrónico mostró que la gente puede encariñarse con un ser que solo existe en una pantalla.",
+   "sources": [
+    {
+     "t": "Wikipedia — Tamagotchi",
+     "org": "Wikipedia en inglés",
+     "title": "Tamagotchi",
+     "u": "https://en.wikipedia.org/wiki/Tamagotchi",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-nokia-3310",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Telefonía",
+   "title": "El Nokia 3310, el teléfono «indestructible», vendió unos 126 millones de unidades",
+   "desc": "Lanzado en 2000, se hizo famoso por su resistencia, sus carcasas intercambiables y el juego de la serpiente. En 2017 volvió a fabricarse.",
+   "body": "Nokia anunció el modelo 3310 el 1 de septiembre de 2000 y lo puso a la venta a finales de ese año, como sucesor del 3210. Fue uno de los teléfonos móviles más exitosos de la historia: se vendieron alrededor de 126 millones de unidades en todo el mundo.\n\nTenía varias cosas que lo hicieron popular. Sus carcasas se podían cambiar con facilidad, y diversas empresas fabricaron miles de diseños distintos para personalizarlo. Además, traía cuatro juegos incorporados, entre ellos Snake II, la famosa serpiente que crecía a medida que comía.",
+   "deep": "Con los años, el 3310 se convirtió en un fenómeno de internet. Por su fama de resistente, en las redes se le llama en broma «indestructible» o «el ladrillo de Nokia», y abundan los memes que lo comparan con los frágiles teléfonos inteligentes. En 2017, la empresa HMD Global lanzó una nueva versión inspirada en el diseño original, por 49 euros, con pantalla en color de 2,4 pulgadas, cámara de 2 megapíxeles y ranura para tarjetas de memoria. Su regreso mostró la nostalgia que despiertan algunos aparatos que marcaron una época, incluso entre quienes ya tienen un teléfono inteligente.",
+   "sources": [
+    {
+     "t": "Wikipedia — Nokia 3310",
+     "org": "Wikipedia en inglés",
+     "title": "Nokia 3310",
+     "u": "https://en.wikipedia.org/wiki/Nokia_3310",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-primer-banner",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Internet",
+   "title": "Uno de los primeros anuncios de internet preguntaba si habías hecho clic aquí, y casi la mitad lo hizo",
+   "desc": "El banner de AT&T apareció en 1994 en HotWired. Según The Atlantic, alrededor del 44 % de quienes lo vieron hizo clic.",
+   "body": "El 27 de octubre de 1994 apareció en la web HotWired uno de los primeros anuncios de pago de internet, un banner de la empresa estadounidense AT&T. Su mensaje decía: «¿Alguna vez has hecho clic con el ratón justo aquí? Lo harás». Era una invitación directa a probar algo nuevo para casi todo el mundo: hacer clic en un anuncio.\n\nFuncionó de forma espectacular. Según la revista The Atlantic, alrededor del 44 % de las personas que lo vieron hicieron clic en él.",
+   "deep": "Aun así, no está claro que fuera el primero: las fuentes no se ponen de acuerdo. Otra web, GNN, ya había vendido un anuncio en el que se podía hacer clic en 1993, y el portal Pathfinder de Time Warner incluyó banners tres días antes del lanzamiento de HotWired. Lo que sí es seguro es que, desde entonces, la publicidad se convirtió en una de las principales fuentes de ingresos de internet. Con el tiempo, los usuarios se acostumbraron tanto a los anuncios que aprendieron a ignorarlos, un fenómeno llamado «ceguera a los banners». Por eso los formatos publicitarios cambian constantemente para intentar llamar la atención.",
+   "sources": [
+    {
+     "t": "Wikipedia — Web banner",
+     "org": "Wikipedia en inglés",
+     "title": "Web banner",
+     "u": "https://en.wikipedia.org/wiki/Web_banner",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-wayback-machine",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Internet",
+   "title": "Una biblioteca digital ha guardado más de un billón de páginas web para que no desaparezcan",
+   "desc": "La Wayback Machine, del Internet Archive, abrió al público en 2001. Su nombre viene de una máquina del tiempo de unos dibujos animados.",
+   "body": "Internet parece permanente, pero las páginas web cambian o desaparecen constantemente. Para conservarlas, el Internet Archive, una biblioteca digital sin ánimo de lucro, empezó a guardar copias de la web. Entre 1996 y 2001 almacenaba sus datos en cintas digitales, y el 25 de octubre de 2001, Brewster Kahle y Bruce Gilliat abrieron al público la Wayback Machine, la herramienta que permite consultar cómo eran las páginas en el pasado.\n\nSu nombre es un guiño a la cultura popular: hace referencia a una máquina del tiempo de ficción que aparecía en los dibujos animados estadounidenses de «Rocky y Bullwinkle». La idea es la misma: viajar al pasado de internet.",
+   "deep": "La cantidad de información guardada es asombrosa. En octubre de 2025 había archivado más de un billón de páginas web, es decir, más de un millón de millones. Sirve para comprobar qué decía una página en una fecha concreta, aunque después la hayan cambiado o borrado. No ha estado libre de problemas: en septiembre de 2024 sufrió una filtración de datos que expuso 31 millones de registros, y el 9 de octubre de ese año un ataque informático la dejó fuera de servicio; volvió a funcionar en modo de solo lectura hasta el 4 de noviembre. La Wayback Machine es, en la práctica, la memoria de internet.",
+   "sources": [
+    {
+     "t": "Wikipedia — Wayback Machine",
+     "org": "Wikipedia en inglés",
+     "title": "Wayback Machine",
+     "u": "https://en.wikipedia.org/wiki/Wayback_Machine",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
   }
  ],
  "questions": [
@@ -52566,6 +54417,806 @@ window.SQ_CONTENT = {
    ],
    "a": 0,
    "exp": "Se lo sugirió a su abuelo, que lo transmitió a los astrónomos."
+  },
+  {
+   "id": "q798",
+   "cat": "tecnologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-guerra-corrientes",
+   "q": "¿Qué tipo de corriente defendía Thomas Edison en la «guerra de las corrientes»?",
+   "o": [
+    "La corriente continua",
+    "La corriente alterna",
+    "La energía solar",
+    "El vapor"
+   ],
+   "a": 0,
+   "exp": "Ganó la corriente alterna, que defendían Westinghouse y Tesla."
+  },
+  {
+   "id": "q799",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-edison-bombilla",
+   "q": "¿Qué filamento permitió a la bombilla de Edison durar más de 1.200 horas?",
+   "o": [
+    "Bambú japonés carbonizado",
+    "Oro",
+    "Seda",
+    "Cobre"
+   ],
+   "a": 0,
+   "exp": "Antes de Edison, muchos inventores ya habían trabajado en bombillas, como Joseph Swan."
+  },
+  {
+   "id": "q800",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-telefono-mismo-dia",
+   "q": "¿Qué inventor presentó documentos sobre el teléfono el mismo día que Bell en 1876?",
+   "o": [
+    "Elisha Gray",
+    "Thomas Edison",
+    "Nikola Tesla",
+    "Guglielmo Marconi"
+   ],
+   "a": 0,
+   "exp": "En 2002, EE. UU. reconoció también las contribuciones de Antonio Meucci."
+  },
+  {
+   "id": "q801",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-marconi-silencio",
+   "q": "¿Qué hicieron las radios del mundo cuando murió Marconi en 1937?",
+   "o": [
+    "Guardaron dos minutos de silencio",
+    "Emitieron su voz",
+    "Se apagaron un día",
+    "Pusieron música italiana"
+   ],
+   "a": 0,
+   "exp": "Compartió el Nobel de Física en 1909 por la telegrafía sin hilos."
+  },
+  {
+   "id": "q802",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-baird-television",
+   "q": "¿Qué mostraba la primera imagen de televisión transmitida por John Logie Baird en 1925?",
+   "o": [
+    "La cabeza de un muñeco de ventrílocuo",
+    "El rostro del rey",
+    "Un partido de fútbol",
+    "Una bandera"
+   ],
+   "a": 0,
+   "exp": "Lo apodaba «Stooky Bill»; su televisión era mecánica."
+  },
+  {
+   "id": "q803",
+   "cat": "tecnologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-kilby-chip",
+   "q": "¿Qué inventó Jack Kilby en 1958?",
+   "o": [
+    "El circuito integrado",
+    "El transistor",
+    "La bombilla",
+    "El teléfono móvil"
+   ],
+   "a": 0,
+   "exp": "Robert Noyce creó otro de forma independiente; Kilby ganó el Nobel en 2000."
+  },
+  {
+   "id": "q804",
+   "cat": "tecnologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-babbage-maquina",
+   "q": "¿Cuándo se construyó por fin una máquina diferencial de Babbage que funcionara?",
+   "o": [
+    "Entre 1985 y 1991, en un museo de Londres",
+    "En 1822",
+    "En 1862",
+    "Nunca"
+   ],
+   "a": 0,
+   "exp": "Pesa unas cinco toneladas y tiene unas 8.000 piezas."
+  },
+  {
+   "id": "q805",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-google-googol",
+   "q": "¿De qué palabra viene el nombre de Google?",
+   "o": [
+    "De «googol», un 1 seguido de 100 ceros",
+    "De un personaje de cómic",
+    "De un pueblo de California",
+    "Del apellido de sus fundadores"
+   ],
+   "a": 0,
+   "exp": "El nombre surgió de un error al escribirla."
+  },
+  {
+   "id": "q806",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-wikipedia-espanola",
+   "q": "¿Qué hicieron en 2002 muchos editores de la Wikipedia en español?",
+   "o": [
+    "La abandonaron por miedo a la publicidad y crearon otra enciclopedia",
+    "La tradujeron al latín",
+    "La cerraron",
+    "La vendieron"
+   ],
+   "a": 0,
+   "exp": "Wales confirmó después que Wikipedia nunca tendría publicidad comercial."
+  },
+  {
+   "id": "q807",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-primer-iphone",
+   "q": "¿Qué NO tenía el primer iPhone de 2007?",
+   "o": [
+    "Tienda de aplicaciones",
+    "Pantalla táctil",
+    "Cámara",
+    "Conexión a internet"
+   ],
+   "a": 0,
+   "exp": "La App Store llegó en 2008; tampoco tenía 3G ni copiar y pegar."
+  },
+  {
+   "id": "q808",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-chatgpt",
+   "q": "¿Qué es una «alucinación» en un asistente de inteligencia artificial como ChatGPT?",
+   "o": [
+    "Una respuesta convincente pero falsa o inventada",
+    "Un error de conexión",
+    "Un dibujo generado",
+    "Un virus"
+   ],
+   "a": 0,
+   "exp": "Por eso conviene comprobar la información importante en fuentes fiables."
+  },
+  {
+   "id": "q809",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-deep-blue",
+   "q": "¿A qué campeón de ajedrez venció la computadora Deep Blue en 1997?",
+   "o": [
+    "Garri Kaspárov",
+    "Bobby Fischer",
+    "Magnus Carlsen",
+    "Anatoli Kárpov"
+   ],
+   "a": 0,
+   "exp": "Kaspárov había ganado el primer encuentro, en 1996."
+  },
+  {
+   "id": "q810",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-efecto-2000",
+   "q": "¿Qué causaba el problema del «efecto 2000»?",
+   "o": [
+    "Que muchos programas guardaban el año con solo dos cifras",
+    "Un virus informático",
+    "Una tormenta solar",
+    "Un fallo de electricidad"
+   ],
+   "a": 0,
+   "exp": "Existe un problema similar previsto para el año 2038."
+  },
+  {
+   "id": "q811",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-usb",
+   "q": "¿Qué tiene de especial el conector USB-C?",
+   "o": [
+    "Se puede enchufar en cualquier posición",
+    "Es inalámbrico",
+    "Solo sirve para Apple",
+    "Es de oro"
+   ],
+   "a": 0,
+   "exp": "El USB nació en 1996 para unificar muchos puertos distintos."
+  },
+  {
+   "id": "q812",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-laser-1960",
+   "q": "¿Con qué material funcionaba el primer láser, de 1960?",
+   "o": [
+    "Con un cristal de rubí",
+    "Con un diamante",
+    "Con agua",
+    "Con oro"
+   ],
+   "a": 0,
+   "exp": "Al principio se le llamó «una solución en busca de un problema»."
+  },
+  {
+   "id": "q813",
+   "cat": "tecnologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-fibra-optica-kao",
+   "q": "¿Qué propuso Charles Kao en 1966?",
+   "o": [
+    "Transmitir información con luz por fibras de vidrio",
+    "Inventar el teléfono móvil",
+    "Crear la World Wide Web",
+    "Fabricar chips de silicio"
+   ],
+   "a": 0,
+   "exp": "Se le conoce como el «padrino de la banda ancha» y ganó el Nobel en 2009."
+  },
+  {
+   "id": "q814",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-impresion-3d",
+   "q": "¿Cómo se llama la técnica de impresión 3D que inventó Chuck Hull?",
+   "o": [
+    "Estereolitografía",
+    "Fotografía",
+    "Litografía de piedra",
+    "Serigrafía"
+   ],
+   "a": 0,
+   "exp": "La patentó en 1986 y fundó la empresa 3D Systems."
+  },
+  {
+   "id": "q815",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-palabra-robot",
+   "q": "¿Qué significa en checo la palabra de la que viene «robot»?",
+   "o": [
+    "Trabajo forzado",
+    "Máquina",
+    "Metal",
+    "Inteligencia"
+   ],
+   "a": 0,
+   "exp": "Apareció en la obra «R.U.R.» de Karel Čapek, en 1920."
+  },
+  {
+   "id": "q816",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-teclado-qwerty",
+   "q": "¿De dónde viene la disposición de teclas QWERTY?",
+   "o": [
+    "De las máquinas de escribir del siglo XIX",
+    "De las primeras computadoras",
+    "De los teléfonos móviles",
+    "Del código Morse"
+   ],
+   "a": 0,
+   "exp": "La teoría de que evitaba atascos no está demostrada."
+  },
+  {
+   "id": "q817",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-segway",
+   "q": "¿Cuántas unidades vendió el Segway en toda su vida, aproximadamente?",
+   "o": [
+    "Unas 140.000",
+    "Mil millones",
+    "50 millones",
+    "10"
+   ],
+   "a": 0,
+   "exp": "Iba a revolucionar las ciudades, pero dejó de fabricarse en 2020."
+  },
+  {
+   "id": "q818",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-mp3-toms-diner",
+   "q": "¿Qué canción se usó para perfeccionar el formato MP3?",
+   "o": [
+    "«Tom's Diner», de Suzanne Vega",
+    "«Thriller», de Michael Jackson",
+    "«Yesterday», de los Beatles",
+    "«Despacito»"
+   ],
+   "a": 0,
+   "exp": "Su creador apodó a Suzanne Vega «la madre del MP3»."
+  },
+  {
+   "id": "q819",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-game-boy",
+   "q": "¿Con qué juego se vendía la Game Boy en Norteamérica y Europa?",
+   "o": [
+    "Tetris",
+    "Super Mario Bros.",
+    "Pokémon",
+    "Pac-Man"
+   ],
+   "a": 0,
+   "exp": "Su diseñador prefería tecnología madura y barata; las pilas duraban hasta 30 horas."
+  },
+  {
+   "id": "q820",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-pong",
+   "q": "¿Por qué dejó de funcionar la primera máquina de Pong instalada en un bar?",
+   "o": [
+    "Porque su caja de monedas se llenó",
+    "Porque se mojó",
+    "Porque la robaron",
+    "Por un apagón"
+   ],
+   "a": 0,
+   "exp": "El juego nació como un ejercicio para un ingeniero principiante."
+  },
+  {
+   "id": "q821",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-atari-et-enterrado",
+   "q": "¿Qué se encontró en 2014 al excavar un vertedero de Nuevo México?",
+   "o": [
+    "Cartuchos de videojuegos de Atari, incluido E.T.",
+    "Un ovni",
+    "Restos de dinosaurio",
+    "Oro"
+   ],
+   "a": 0,
+   "exp": "La leyenda resultó cierta, aunque eran cientos de miles y no millones."
+  },
+  {
+   "id": "q822",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-minecraft",
+   "q": "¿Cuál es el videojuego más vendido de todos los tiempos?",
+   "o": [
+    "Minecraft",
+    "Tetris",
+    "Super Mario Bros.",
+    "Pokémon"
+   ],
+   "a": 0,
+   "exp": "Superó los 400 millones de copias; lo creó Markus «Notch» Persson."
+  },
+  {
+   "id": "q823",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-pokemon-go",
+   "q": "¿De qué surgió la idea de Pokémon Go?",
+   "o": [
+    "De una broma del Día de los Inocentes de Google Maps",
+    "De una película",
+    "De un concurso escolar",
+    "De un libro"
+   ],
+   "a": 0,
+   "exp": "Se lanzó en julio de 2016 y combinaba GPS y realidad aumentada."
+  },
+  {
+   "id": "q824",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-cables-submarinos",
+   "q": "¿Por dónde viaja la mayor parte del tráfico de internet entre continentes?",
+   "o": [
+    "Por cables en el fondo del mar",
+    "Por satélites",
+    "Por ondas de radio",
+    "Por globos"
+   ],
+   "a": 0,
+   "exp": "Los cables submarinos llevan alrededor del 99 % de los datos intercontinentales."
+  },
+  {
+   "id": "q825",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-napster",
+   "q": "¿Qué banda demandó a Napster en el año 2000?",
+   "o": [
+    "Metallica",
+    "Los Beatles",
+    "Queen",
+    "ABBA"
+   ],
+   "a": 0,
+   "exp": "En 2001, una orden judicial obligó a apagar la red de Napster."
+  },
+  {
+   "id": "q826",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-falcon9-aterrizaje",
+   "q": "¿Qué logró por primera vez un cohete Falcon 9 en diciembre de 2015?",
+   "o": [
+    "Que su primera etapa volviera y aterrizara de pie",
+    "Llegar a Marte",
+    "Llevar turistas a la Luna",
+    "Lanzar 1.000 satélites"
+   ],
+   "a": 0,
+   "exp": "El objetivo era reutilizar los cohetes para abaratar los lanzamientos."
+  },
+  {
+   "id": "q827",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-concorde",
+   "q": "¿A qué velocidad máxima volaba el avión Concorde?",
+   "o": [
+    "A más del doble de la velocidad del sonido",
+    "A la velocidad de la luz",
+    "Como un avión normal",
+    "A 100 km/h"
+   ],
+   "a": 0,
+   "exp": "Cruzaba el Atlántico en menos de tres horas y media."
+  },
+  {
+   "id": "q828",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-primera-camara-digital",
+   "q": "¿En qué guardaba las fotos la primera cámara digital de Kodak, de 1975?",
+   "o": [
+    "En una cinta de casete",
+    "En una tarjeta de memoria",
+    "En un disquete",
+    "En la nube"
+   ],
+   "a": 0,
+   "exp": "Tenía solo 0,01 megapíxeles y tardaba 23 segundos por foto."
+  },
+  {
+   "id": "q829",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-primera-fotografia",
+   "q": "¿Cuánto pudo tardar la exposición de la fotografía más antigua que se conserva?",
+   "o": [
+    "Varios días",
+    "Un segundo",
+    "Un minuto",
+    "Un año"
+   ],
+   "a": 0,
+   "exp": "La tomó Nicéphore Niépce hacia 1826-1827 con betún sobre una placa de peltre."
+  },
+  {
+   "id": "q830",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-lumiere-cine",
+   "q": "¿Qué opinaban los hermanos Lumière sobre el cine, según se les atribuye?",
+   "o": [
+    "Que era «un invento sin ningún futuro»",
+    "Que cambiaría el mundo",
+    "Que solo serviría para la guerra",
+    "Que sería gratis"
+   ],
+   "a": 0,
+   "exp": "Su primera proyección pública de pago fue el 28 de diciembre de 1895 en París."
+  },
+  {
+   "id": "q831",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-fonografo-primera-grabacion",
+   "q": "¿Cuándo se pudo escuchar por primera vez la grabación de sonido más antigua, de 1860?",
+   "o": [
+    "En 2008",
+    "En 1860",
+    "En 1900",
+    "Nunca"
+   ],
+   "a": 0,
+   "exp": "Era un dibujo de las ondas de sonido de «Au clair de la lune»."
+  },
+  {
+   "id": "q832",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-ascensor-seguro",
+   "q": "¿Qué hacía el ascensor de seguridad inventado por Elisha Otis?",
+   "o": [
+    "Se detenía solo si se rompía el cable",
+    "Subía más rápido",
+    "Funcionaba sin electricidad",
+    "Hablaba"
+   ],
+   "a": 0,
+   "exp": "El primero para pasajeros se instaló en Nueva York en 1857."
+  },
+  {
+   "id": "q833",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-primer-semaforo",
+   "q": "¿Qué le pasó al primer semáforo del mundo, instalado en Londres en 1868?",
+   "o": [
+    "Explotó al mes de instalarse",
+    "Lo robaron",
+    "Funcionó 100 años",
+    "Nunca se encendió"
+   ],
+   "a": 0,
+   "exp": "El primer semáforo eléctrico lo creó un policía de Salt Lake City en 1912."
+  },
+  {
+   "id": "q834",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-primer-cajero",
+   "q": "¿Con qué funcionaba el primer cajero automático, de 1967?",
+   "o": [
+    "Con cheques marcados con carbono-14",
+    "Con tarjetas de crédito",
+    "Con huellas dactilares",
+    "Con monedas"
+   ],
+   "a": 0,
+   "exp": "Se instaló en un banco de Londres; el PIN llegó en un modelo posterior."
+  },
+  {
+   "id": "q835",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-primera-tarjeta-credito",
+   "q": "¿De qué material era la primera tarjeta de Diners Club, de 1950?",
+   "o": [
+    "De cartón",
+    "De plástico",
+    "De metal",
+    "De madera"
+   ],
+   "a": 0,
+   "exp": "Al principio se aceptaba en 27 restaurantes."
+  },
+  {
+   "id": "q836",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-codigo-morse",
+   "q": "¿Cómo se representa la letra «e» en código Morse?",
+   "o": [
+    "Con un solo punto",
+    "Con tres rayas",
+    "Con un punto y una raya",
+    "Con cinco puntos"
+   ],
+   "a": 0,
+   "exp": "Las letras más frecuentes recibieron los códigos más cortos."
+  },
+  {
+   "id": "q837",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-walkman",
+   "q": "¿Qué empresa lanzó el Walkman en 1979?",
+   "o": [
+    "Sony",
+    "Apple",
+    "Nintendo",
+    "Philips"
+   ],
+   "a": 0,
+   "exp": "Se vendieron unos 220 millones de Walkman de casete."
+  },
+  {
+   "id": "q838",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-virus-iloveyou",
+   "q": "¿Qué decía el asunto del famoso virus informático del año 2000?",
+   "o": [
+    "«ILOVEYOU» (te quiero)",
+    "«Has ganado un premio»",
+    "«Factura pendiente»",
+    "«Hola»"
+   ],
+   "a": 0,
+   "exp": "Infectó a decenas de millones de computadoras en diez días."
+  },
+  {
+   "id": "q839",
+   "cat": "tecnologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-wannacry",
+   "q": "¿Qué hizo Marcus Hutchins durante el ataque de WannaCry en 2017?",
+   "o": [
+    "Registró un dominio que frenó su propagación",
+    "Pagó el rescate",
+    "Creó el virus",
+    "Apagó internet"
+   ],
+   "a": 0,
+   "exp": "El ataque usaba una herramienta de la NSA filtrada un mes antes."
+  },
+  {
+   "id": "q840",
+   "cat": "tecnologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-stuxnet",
+   "q": "¿Qué atacaba el programa Stuxnet, descubierto en 2010?",
+   "o": [
+    "Las centrifugadoras nucleares de Irán",
+    "Los bancos de Europa",
+    "Las redes sociales",
+    "Los satélites GPS"
+   ],
+   "a": 0,
+   "exp": "Se atribuye ampliamente a EE. UU. e Israel, aunque ninguno lo ha reconocido."
+  },
+  {
+   "id": "q841",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-alphago-lee-sedol",
+   "q": "¿Qué hizo Lee Sedol en 2019, tras perder contra AlphaGo?",
+   "o": [
+    "Se retiró del go profesional",
+    "Ganó la revancha",
+    "Creó otra inteligencia artificial",
+    "Se pasó al ajedrez"
+   ],
+   "a": 0,
+   "exp": "Dijo que la inteligencia artificial era «una entidad que no puede ser derrotada»."
+  },
+  {
+   "id": "q842",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-starlink",
+   "q": "¿Qué porcentaje aproximado de los satélites activos con capacidad de maniobra son de Starlink?",
+   "o": [
+    "Alrededor del 75 %",
+    "El 5 %",
+    "El 100 %",
+    "El 20 %"
+   ],
+   "a": 0,
+   "exp": "En junio de 2026 la red tenía unos 10.400 satélites."
+  },
+  {
+   "id": "q843",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-disquete",
+   "q": "¿Cuánto almacenaba el disquete más popular, el de 3½ pulgadas de alta densidad?",
+   "o": [
+    "1,44 megabytes",
+    "1 gigabyte",
+    "100 megabytes",
+    "10 kilobytes"
+   ],
+   "a": 0,
+   "exp": "El icono de «guardar» de muchos programas sigue siendo un disquete."
+  },
+  {
+   "id": "q844",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-tamagotchi",
+   "q": "¿Qué significa el nombre «Tamagotchi»?",
+   "o": [
+    "Una mezcla de «huevo» y «reloj»",
+    "Pequeño perro",
+    "Juego divertido",
+    "Amigo eterno"
+   ],
+   "a": 0,
+   "exp": "Lo lanzó Bandai en Japón en 1996; muchos colegios lo prohibieron."
+  },
+  {
+   "id": "q845",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-nokia-3310",
+   "q": "¿Qué famoso juego traía el Nokia 3310?",
+   "o": [
+    "Snake II, la serpiente",
+    "Tetris",
+    "Pac-Man",
+    "Candy Crush"
+   ],
+   "a": 0,
+   "exp": "Se vendieron unos 126 millones de unidades."
+  },
+  {
+   "id": "q846",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-primer-banner",
+   "q": "¿Qué porcentaje aproximado de quienes vieron el famoso banner de AT&T de 1994 hizo clic?",
+   "o": [
+    "Alrededor del 44 %",
+    "El 1 %",
+    "El 100 %",
+    "El 0,1 %"
+   ],
+   "a": 0,
+   "exp": "El anuncio preguntaba si alguna vez habías hecho clic justo ahí."
+  },
+  {
+   "id": "q847",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-wayback-machine",
+   "q": "¿Para qué sirve la Wayback Machine?",
+   "o": [
+    "Para ver cómo eran las páginas web en el pasado",
+    "Para viajar en el tiempo",
+    "Para descargar juegos",
+    "Para traducir textos"
+   ],
+   "a": 0,
+   "exp": "En octubre de 2025 había archivado más de un billón de páginas web."
   }
  ],
  "series": [

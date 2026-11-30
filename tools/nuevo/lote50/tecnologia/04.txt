@@ -1,0 +1,139 @@
+@c-primera-camara-digital
+cat: tecnologia
+type: curiosidad
+sub: Inventos
+level: 1
+claim: hecho
+title: La primera cámara digital pesaba 3,6 kilos y tardaba 23 segundos en guardar una foto de 0,01 megapíxeles
+desc: Steven Sasson la construyó en 1975 en Kodak, la gran empresa de la película fotográfica. Grababa las imágenes en una cinta de casete.
+b: En 1975, el ingeniero estadounidense Steven Sasson construyó en los laboratorios de Kodak una cámara portátil que funcionaba con baterías y que no usaba película: registraba las imágenes de forma digital. Fue una de las primeras cámaras digitales de la historia.
+b: Comparada con las de hoy, era rudimentaria. Su sensor tenía solo 100 por 100 píxeles, es decir, 0,01 megapíxeles; cualquier teléfono actual tiene miles de veces más. Cada imagen se guardaba en una cinta de casete, y el proceso tardaba unos 23 segundos por foto. Además, la cámara pesaba unos 3,6 kilos.
+d: Lo irónico de esta historia es dónde se inventó: en Kodak, la empresa que dominaba el negocio de la película fotográfica, precisamente el producto que la fotografía digital terminaría reemplazando. Sasson siguió trabajando en Kodak hasta su jubilación, en 2009. Ese mismo año, el 17 de noviembre, el presidente Barack Obama le entregó en la Casa Blanca la Medalla Nacional de Tecnología e Innovación, el máximo honor que el Gobierno de Estados Unidos concede a científicos, ingenieros e inventores. Su prototipo, tosco y lento, fue el antepasado de las cámaras que hoy llevamos en el bolsillo dentro de cualquier teléfono.
+src: https://en.wikipedia.org/wiki/Steven_Sasson | Wikipedia en inglés | Steven Sasson
+q: ¿En qué guardaba las fotos la primera cámara digital de Kodak, de 1975? | En una cinta de casete ; En una tarjeta de memoria ; En un disquete ; En la nube | 0 | Tenía solo 0,01 megapíxeles y tardaba 23 segundos por foto.
+
+@c-primera-fotografia
+cat: tecnologia
+type: curiosidad
+sub: Inventos
+level: 1
+claim: hecho
+title: La fotografía más antigua que se conserva pudo necesitar varios días de exposición
+desc: Nicéphore Niépce la tomó hacia 1826 o 1827 desde una ventana de su casa en Francia. Se hizo con betún sobre una placa de peltre.
+b: La fotografía tomada con cámara más antigua que se conserva se llama «Vista desde la ventana en Le Gras». La hizo el inventor francés Nicéphore Niépce en 1827, aunque alguna fuente la sitúa hacia 1826. Muestra los tejados y edificios que se veían desde una ventana de su finca.
+b: Niépce no usaba película. Cubrió una placa de peltre con betún de Judea, una sustancia que se endurece con la luz. Las partes que recibían más luz se endurecían, y después lavaba las que habían quedado blandas, de modo que en la placa quedaba fijada la imagen.
+d: El proceso era lentísimo. Tradicionalmente se calculó que la exposición duró unas ocho horas, pero un investigador moderno que reprodujo el método de Niépce concluyó que probablemente necesitó varios días. Por eso la imagen es tenue y algo confusa. La placa estuvo perdida durante décadas, hasta que los historiadores Helmut y Alison Gernsheim la redescubrieron en 1952 y le devolvieron su importancia. Hoy se exhibe normalmente en el vestíbulo principal del Centro Harry Ransom, en Austin, Texas. Desde aquella imagen borrosa que tardó días en formarse hasta las fotos instantáneas de un teléfono han pasado menos de dos siglos.
+src: https://en.wikipedia.org/wiki/View_from_the_Window_at_Le_Gras | Wikipedia en inglés | View from the Window at Le Gras
+q: ¿Cuánto pudo tardar la exposición de la fotografía más antigua que se conserva? | Varios días ; Un segundo ; Un minuto ; Un año | 0 | La tomó Nicéphore Niépce hacia 1826-1827 con betún sobre una placa de peltre.
+
+@c-lumiere-cine
+cat: tecnologia
+type: curiosidad
+sub: Inventos
+level: 1
+claim: hecho
+title: Los inventores del cine dijeron que era «un invento sin futuro»
+desc: Los hermanos Lumière hicieron la primera proyección pública de pago el 28 de diciembre de 1895 en París, con diez películas de menos de un minuto.
+b: El 28 de diciembre de 1895, en el Salón Indio del Gran Café de París, los hermanos Auguste y Louis Lumière organizaron una proyección pública de películas por la que el público pagó entrada. Tradicionalmente se considera el nacimiento del cine. El programa incluía diez películas cortas, de entre 40 y 50 segundos cada una.
+b: Usaron su cinematógrafo, un aparato que patentaron el 13 de febrero de 1895 y que hacía tres cosas a la vez: grababa, revelaba y proyectaba imágenes en movimiento. Entre sus primeras películas estaba la famosa «Llegada de un tren a la estación de La Ciotat».
+d: Sorprendentemente, los propios hermanos no creían demasiado en su invento: se les atribuye la frase de que el cine era «un invento sin ningún futuro». Su interés estaba también en la fotografía, y más tarde desarrollaron el autocromo, su primer procedimiento práctico de fotografía en color, patentado en 1903 y puesto a la venta en 1907. El tiempo les quitó la razón: el cine se convirtió en uno de los grandes entretenimientos del siglo XX. Aquellas películas de menos de un minuto, sin sonido y en blanco y negro, fueron el comienzo de un arte nuevo.
+src: https://en.wikipedia.org/wiki/Auguste_and_Louis_Lumi%C3%A8re | Wikipedia en inglés | Auguste and Louis Lumière
+q: ¿Qué opinaban los hermanos Lumière sobre el cine, según se les atribuye? | Que era «un invento sin ningún futuro» ; Que cambiaría el mundo ; Que solo serviría para la guerra ; Que sería gratis | 0 | Su primera proyección pública de pago fue el 28 de diciembre de 1895 en París.
+
+@c-fonografo-primera-grabacion
+cat: tecnologia
+type: curiosidad
+sub: Inventos
+level: 1
+claim: hecho
+title: La grabación de sonido más antigua se hizo en 1860, pero no se pudo escuchar hasta 2008
+desc: Édouard-Léon Scott de Martinville registró las ondas del sonido sin poder reproducirlas. Edison fue el primero en grabar y reproducir, en 1877.
+b: En 1857, el francés Édouard-Léon Scott de Martinville patentó el fonautógrafo, un aparato que dibujaba las ondas del sonido sobre un cristal ennegrecido con hollín. No estaba pensado para reproducir el sonido, sino para verlo: era como un dibujo de la voz.
+b: El 9 de abril de 1860 registró con él la canción popular francesa «Au clair de la lune». Durante casi siglo y medio, ese registro fue solo un trazo en un papel. Pero en 2008, unos investigadores lograron convertir ese dibujo en sonido con técnicas modernas, y por primera vez pudo escucharse la grabación de sonido más antigua conocida.
+d: El primero en grabar sonido y reproducirlo fue Thomas Edison. En 1877 inventó el fonógrafo, que grababa el sonido sobre una lámina de estaño enrollada en un cilindro con surcos. Su grabación de «Mary Had a Little Lamb», una canción infantil, no se conserva, pero se considera el primer verso grabado. Después llegaron los discos: el inventor Emile Berliner empezó en 1892 a fabricar comercialmente discos y gramófonos, el formato que se impondría durante décadas. Así, el sonido pasó de ser algo que desaparecía en cuanto se producía a algo que se podía guardar para siempre.
+src: https://en.wikipedia.org/wiki/Phonograph | Wikipedia en inglés | Phonograph
+q: ¿Cuándo se pudo escuchar por primera vez la grabación de sonido más antigua, de 1860? | En 2008 ; En 1860 ; En 1900 ; Nunca | 0 | Era un dibujo de las ondas de sonido de «Au clair de la lune».
+
+@c-ascensor-seguro
+cat: tecnologia
+type: curiosidad
+sub: Inventos
+level: 1
+claim: hecho
+title: Lo que hizo posible subir en ascensor sin miedo fue un freno que se activa si se rompe la cuerda
+desc: Elisha Otis inventó el ascensor de seguridad hacia 1852 y lo presentó en Nueva York en 1854. El primero para pasajeros se instaló en 1857.
+b: Los elevadores para subir cargas existían desde hacía mucho tiempo, pero tenían un gran peligro: si se rompía la cuerda, la plataforma caía. Hacia 1852 o 1853, el estadounidense Elisha Otis inventó un ascensor de seguridad que se detenía automáticamente si el cable de elevación se partía.
+b: En 1854 presentó su invento ante el público en el Palacio de Cristal de Nueva York, una gran exposición. La demostración funcionó, y desde entonces creció la demanda de ascensores seguros. Al año siguiente de su invento fundó su propia empresa, la Otis Elevator Company.
+d: El 23 de marzo de 1857 instaló el primer ascensor de seguridad para pasajeros en los almacenes E. V. Haughwout, en Nueva York. Era la primera vez que la gente podía subir en ascensor con la confianza de que no se desplomaría si fallaba el cable. Ese pequeño invento tuvo una gran importancia para las ciudades: subir muchos pisos a pie era agotador, y sin ascensores seguros los edificios muy altos habrían sido poco prácticos. La empresa que fundó Otis sigue existiendo y lleva su nombre, y sus ascensores pueden verse hoy en edificios de todo el mundo.
+src: https://en.wikipedia.org/wiki/Elisha_Otis | Wikipedia en inglés | Elisha Otis
+q: ¿Qué hacía el ascensor de seguridad inventado por Elisha Otis? | Se detenía solo si se rompía el cable ; Subía más rápido ; Funcionaba sin electricidad ; Hablaba | 0 | El primero para pasajeros se instaló en Nueva York en 1857.
+
+@c-primer-semaforo
+cat: tecnologia
+type: curiosidad
+sub: Inventos
+level: 1
+claim: hecho
+title: El primer semáforo del mundo, en Londres, explotó al mes de instalarse
+desc: Se colocó en diciembre de 1868 junto al Parlamento británico y lo manejaba un policía. El semáforo eléctrico llegó en Estados Unidos en 1912.
+b: En diciembre de 1868 se instaló en la plaza del Parlamento de Londres el primer semáforo del mundo, para que los policías no tuvieran que dirigir el tráfico a mano todo el tiempo. Lo inventó John Peake Knight. Tenía brazos de señalización que un policía subía o bajaba, y de noche mostraba luces rojas o verdes que el agente cambiaba con una palanca.
+b: Pero el invento duró poco. El 2 de enero de 1869, el semáforo de Londres explotó y fue retirado. La idea tuvo que esperar varias décadas a que llegara la electricidad a las calles de las ciudades.
+d: En 1912, Lester Wire, un policía de Salt Lake City, en Utah, desarrolló el primer semáforo eléctrico. En agosto de 1914, una empresa instaló un semáforo eléctrico en un cruce de Cleveland, Ohio. Y en 1920, William Potts, de Detroit, creó el primer semáforo de cuatro direcciones y tres colores, al añadir la luz ámbar de precaución entre el rojo y el verde. Pero detrás de las luces que regulan el tráfico hay una historia que empezó con brazos mecánicos, un policía con una palanca y una explosión.
+src: https://en.wikipedia.org/wiki/Traffic_light | Wikipedia en inglés | Traffic light
+q: ¿Qué le pasó al primer semáforo del mundo, instalado en Londres en 1868? | Explotó al mes de instalarse ; Lo robaron ; Funcionó 100 años ; Nunca se encendió | 0 | El primer semáforo eléctrico lo creó un policía de Salt Lake City en 1912.
+
+@c-primer-cajero
+cat: tecnologia
+type: curiosidad
+sub: Inventos
+level: 1
+claim: hecho
+title: El primer cajero automático funcionaba con cheques marcados con un material radiactivo
+desc: Se instaló el 27 de junio de 1967 en un banco de Londres. Las tarjetas y los códigos llegaron después.
+b: El 27 de junio de 1967, el banco Barclays inauguró en Enfield, al norte de Londres, la que se considera la primera máquina de dispensar dinero del mundo. La desarrolló un equipo dirigido por John Shepherd-Barron, de la empresa De La Rue, especializada en imprimir billetes. Para la publicidad del lanzamiento, la inauguró el actor británico Reg Varney.
+b: Aquel cajero no usaba tarjetas de plástico como los actuales. Funcionaba con cheques de papel especiales, marcados con carbono-14, una sustancia ligeramente radiactiva, para que la máquina pudiera leerlos y verificar que eran auténticos.
+d: Un modelo posterior empezó a combinar esos cheques con un número secreto de cuatro dígitos, el antecesor del código PIN que usamos hoy. En 2015 había alrededor de 3,5 millones de cajeros automáticos en el mundo, según una asociación del sector. Sin embargo, su uso está disminuyendo en muchos países a medida que se extienden los pagos sin efectivo con tarjeta o con el teléfono. Durante medio siglo, el cajero automático cambió la relación de la gente con su dinero, al permitir sacar efectivo a cualquier hora sin pasar por la ventanilla de un banco.
+src: https://en.wikipedia.org/wiki/Automated_teller_machine | Wikipedia en inglés | Automated teller machine
+q: ¿Con qué funcionaba el primer cajero automático, de 1967? | Con cheques marcados con carbono-14 ; Con tarjetas de crédito ; Con huellas dactilares ; Con monedas | 0 | Se instaló en un banco de Londres; el PIN llegó en un modelo posterior.
+
+@c-primera-tarjeta-credito
+cat: tecnologia
+type: curiosidad
+sub: Inventos
+level: 1
+claim: hecho
+title: La primera tarjeta para pagar en muchos sitios era de cartón y se usaba en 27 restaurantes
+desc: Diners Club nació en 1950. Su famosa historia de origen, un empresario que olvidó la cartera, podría ser inventada.
+b: El 8 de febrero de 1950, Frank McNamara y el abogado Ralph Schneider fundaron Diners Club, que creó la primera tarjeta de pago que servía en varios comercios distintos. Hasta entonces, algunas tiendas daban crédito a sus propios clientes, pero no existía una tarjeta que se pudiera usar en muchos negocios.
+b: Según la historia oficial, McNamara olvidó la cartera durante una cena de negocios en un restaurante de Nueva York y su esposa tuvo que pagar la cuenta. Esa vergüenza le habría inspirado la idea. La empresa llama a aquella comida «la primera cena».
+d: Sin embargo, la anécdota tiene detalles dudosos: las versiones no coinciden sobre si fue un almuerzo o una cena, ni sobre cómo se pagó la cuenta. Y otro de los cofundadores, Matty Simmons, llegó a decir que la historia era inventada. Lo que sí está documentado es que en febrero de 1950 McNamara volvió al mismo restaurante y pagó con una tarjeta de cartón y su firma. Al principio, la tarjeta se aceptaba en 27 restaurantes y la usaban unas 200 personas, amigos y conocidos de los fundadores. De aquella modesta tarjeta de cartón descienden las tarjetas de crédito y débito que hoy usan miles de millones de personas.
+src: https://en.wikipedia.org/wiki/Diners_Club_International | Wikipedia en inglés | Diners Club International
+q: ¿De qué material era la primera tarjeta de Diners Club, de 1950? | De cartón ; De plástico ; De metal ; De madera | 0 | Al principio se aceptaba en 27 restaurantes.
+
+@c-codigo-morse
+cat: tecnologia
+type: curiosidad
+sub: Telefonía
+level: 1
+claim: hecho
+title: En el código Morse, la letra más común es la más corta: la «e» es un solo punto
+desc: Para diseñarlo se contaron las letras en los tipos de imprenta de un periódico. Todavía lo usan radioaficionados y pilotos.
+b: El código Morse permitió enviar mensajes por telégrafo mediante combinaciones de señales cortas y largas, los puntos y las rayas. Lleva el nombre de Samuel Morse, un pintor estadounidense que desarrolló el telégrafo eléctrico con la colaboración del físico Joseph Henry y del ingeniero Alfred Vail.
+b: En 1840, Vail amplió el código para incluir letras y signos. Para decidir qué combinación dar a cada letra, calculó cuáles eran las más frecuentes contando los tipos de imprenta de un periódico local. Así, a las letras más usadas les dio los códigos más cortos, para ahorrar tiempo. Por eso la «e», la más frecuente en inglés, es un solo punto.
+d: Hay un detalle curioso sobre la señal de socorro más famosa, el SOS. Aunque se suele pensar que son tres letras, en Morse se transmite como un único signo, sin pausas entre las partes: tres puntos, tres rayas y tres puntos seguidos. Morse envió en 1844 el mensaje «¡Qué ha hecho Dios!», y en 1999, la última transmisión comercial en Morse de Estados Unidos terminó con esa misma frase. Aunque ya no se usa en las comunicaciones comerciales, el código sigue vivo: lo usan los radioaficionados, y en la aviación las radiobalizas de navegación se identifican con letras en Morse que los pilotos reconocen.
+src: https://en.wikipedia.org/wiki/Morse_code | Wikipedia en inglés | Morse code
+q: ¿Cómo se representa la letra «e» en código Morse? | Con un solo punto ; Con tres rayas ; Con un punto y una raya ; Con cinco puntos | 0 | Las letras más frecuentes recibieron los códigos más cortos.
+
+@c-walkman
+cat: tecnologia
+type: curiosidad
+sub: Electrónica
+level: 1
+claim: hecho
+title: El Walkman nació porque un fundador de Sony quería escuchar música en sus viajes de negocios
+desc: Sony lo lanzó el 1 de julio de 1979. Se vendieron unos 220 millones de Walkman de casete antes de que se dejaran de fabricar en 2010.
+b: Masaru Ibuka, uno de los fundadores de la empresa japonesa Sony, solía escuchar música en sus viajes de negocios con una grabadora de casetes grande y pesada. Pidió a Norio Ohga, otro directivo de la empresa, que diseñara un aparato estéreo más ligero, que solo reprodujera música y se pudiera llevar mientras se caminaba.
+b: El resultado fue el Walkman, que Sony lanzó en Japón el 1 de julio de 1979. Akio Morita, el otro cofundador de Sony, dirigió el lanzamiento y lo orientó a los jóvenes.
+d: El Walkman cambió la forma de escuchar música: por primera vez, mucha gente pudo llevar su música favorita a todas partes, con auriculares, mientras caminaba, viajaba o hacía deporte. Fue un éxito mundial durante décadas. Sony vendió unos 220 millones de Walkman de casete antes de dejar de fabricarlos en 2010, el año en que se retiraron los modelos de casete en Japón. Después llegaron los reproductores de CD portátiles, los de MP3 y, finalmente, los teléfonos inteligentes con aplicaciones de música. Pero la idea de llevar la música en el bolsillo y escucharla de forma personal nació con aquel pequeño aparato de casetes.
+src: https://en.wikipedia.org/wiki/Walkman | Wikipedia en inglés | Walkman
+q: ¿Qué empresa lanzó el Walkman en 1979? | Sony ; Apple ; Nintendo ; Philips | 0 | Se vendieron unos 220 millones de Walkman de casete.
