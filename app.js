@@ -304,7 +304,23 @@ const LAUNCH = Date.UTC(2026, 10, 25);
 const edition = () => { const d = new Date(); return { n: Math.max(1, Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - LAUNCH) / 864e5) + 1), date: d.toLocaleDateString('es-DO', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }) }; };
 const apa = i => { const d = new Date((i.date || '2026-11-25') + 'T12:00:00'); return `Redacción Lumbrario (${d.getFullYear()}, ${d.getDate()} de ${MONTHS[d.getMonth()]}). ${i.title}. Lumbrario ${publicUrl(i)}`; };
 const readText = i => [i.title, i.subtitle || i.desc, i.intro, ...(i.sections || []).flatMap(s => [s.h, ...(s.p || []), s.example && 'Ejemplo. ' + s.example]), ...(i.timeline || []).map(e => `${typeof e.y === 'number' && e.y < 0 ? -e.y + ' antes de Cristo' : e.y}: ${e.t}`), i.facts && i.facts.length ? 'Datos complementarios. ' + i.facts.join(' ') : '', i.conclusion, ...String(i.body || '').split(/\n\s*\n/), i.deep && 'A fondo. ' + i.deep, i.lead, i.name_origin, i.history, i.where && 'Dónde está. ' + i.where, i.what !== i.desc && i.what, ...(i.functions || []), ...(Array.isArray(i.curious) ? i.curious : [i.curious]), i.uses && 'Para qué sirve. ' + i.uses.join('. '), i.disc, i.origin].filter(Boolean).join('. ').replace(/\.\./g, '.');
-const toolBtns = (id, extra = '') => `<div class="art-actions">${favBtn(id)}<button class="btn sm" data-act="share" data-id="${id}">${ICON.share}<span>Compartir</span></button><button class="btn sm" data-act="card" data-id="${id}">${ICON.image}<span>Imagen</span></button><button class="btn sm" data-act="listen" data-id="${id}">${ICON.sound}<span>Escuchar</span></button><button class="btn sm" data-act="cite" data-id="${id}">${ICON.quote}<span>Citar</span></button>${extra}</div>`;
+const toolBtns = (id, extra = '') => `<div class="art-actions">${favBtn(id)}<button class="btn sm" data-act="share" data-id="${id}">${ICON.share}<span>Compartir</span></button><button class="btn sm" data-act="card" data-id="${id}">${ICON.image}<span>Imagen</span></button><button class="btn sm" data-act="listen" data-id="${id}">${ICON.sound}<span>Escuchar</span></button><button class="btn sm" data-act="cite" data-id="${id}">${ICON.quote}<span>Citar</span></button><button class="btn sm" data-act="reading" aria-label="Ajustes de lectura"><b class="aa">Aa</b><span>Lectura</span></button>${extra}</div>`;
+/* Ajustes de lectura: letra, tamaño y fondo (se guardan en este navegador) */
+const Reading = {
+  def: { font: 'sans', size: 2, theme: 'dark' },
+  get() { return { ...this.def, ...(Storage.get('sq_read', {}) || {}) }; },
+  apply() { const r = this.get(), h = document.documentElement; h.classList.remove('rd-serif', 'rd-sepia', 'rd-light', 'rd-s0', 'rd-s1', 'rd-s3', 'rd-s4'); if (r.font === 'serif') h.classList.add('rd-serif'); if (r.theme !== 'dark') h.classList.add('rd-' + r.theme); if (r.size !== 2) h.classList.add('rd-s' + r.size); },
+  set(k, v) { const r = this.get(); r[k] = v; Storage.set('sq_read', r); this.apply(); },
+  panel() {
+    const r = this.get(), opt = (k, v, label) => `<button class="btn sm" data-act="rd" data-k="${k}" data-v="${v}" aria-pressed="${String(r[k]) === String(v)}">${label}</button>`;
+    return `<h2 class="claim" id="sheet-title">Ajustes de lectura</h2><p class="faint">Elige cómo quieres ver el texto. Se guarda para todos los artículos.</p>
+<div class="rd-group"><span>Letra</span><div>${opt('font', 'sans', 'Moderna')}${opt('font', 'serif', '<span style="font-family:var(--serif)">Clásica</span>')}</div></div>
+<div class="rd-group"><span>Tamaño</span><div>${[0, 1, 2, 3, 4].map(n => opt('size', n, `<span style="font-size:${13 + n * 2}px">A</span>`)).join('')}</div></div>
+<div class="rd-group"><span>Fondo del texto</span><div>${opt('theme', 'dark', 'Oscuro')}${opt('theme', 'sepia', 'Sepia')}${opt('theme', 'light', 'Claro')}</div></div>
+<p class="rd-sample">Así se verá el texto de los artículos: con letras claras, buen tamaño y espacio entre líneas para leer cómodo.</p>`;
+  }
+};
+Reading.apply();
 const getAny = id => String(id).startsWith('pais-') ? Countries.get(id) : String(id).startsWith('anat-') ? Anatomy.get(id) : /^(elem|quim)-/.test(String(id)) ? Chem.get(id) : String(id).startsWith('gob-') ? Gov.get(id) : ContentRepo.get(id);
 
 function toast(msg, ms = 2200) {
@@ -1702,6 +1718,8 @@ document.addEventListener('click', e => {
       if (current.name === 'saved') render();
       break;
     }
+    case 'reading': Sheet.custom(Reading.panel()); break;
+    case 'rd': { const k = el.dataset.k, v = k === 'size' ? Number(el.dataset.v) : el.dataset.v; Reading.set(k, v); $$(`[data-act="rd"][data-k="${k}"]`).forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === String(v)))); break; }
     case 'listen': { const i = getAny(id); if (!i) break; if (Speech.id === i.id) Speech.stop(); else Speech.start(i); break; }
     case 'card': { const i = getAny(id); if (i) shareCard(i.type === 'pais' ? { ...i, title: i.name, desc: `Capital: ${i.capital}` } : i); break; }
     case 'cite': {
