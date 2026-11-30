@@ -1,0 +1,139 @@
+@c-piedra-rosetta
+cat: historia
+type: curiosidad
+sub: Antiguo Egipto
+level: 1
+claim: hecho
+title: Una piedra con el mismo texto en tres escrituras permitió leer los jeroglíficos
+desc: La piedra de Rosetta se halló en 1799. Gracias a ella, Champollion descifró en 1822 la escritura del antiguo Egipto.
+b: En julio de 1799, durante la campaña de Napoleón en Egipto, el oficial francés Pierre-François Bouchard encontró una losa de piedra oscura cerca de la ciudad de Rashid, que los europeos llamaban Rosetta, en el delta del Nilo. Tenía grabado un mismo texto en tres escrituras: jeroglíficos egipcios, demótico, que era la escritura cotidiana de Egipto, y griego antiguo.
+b: El texto era un decreto del año 196 a. C. en honor del faraón Ptolomeo V. Como los estudiosos podían leer el griego, la piedra ofrecía una especie de diccionario para descifrar los jeroglíficos, que nadie sabía leer desde hacía más de mil años.
+d: El británico Thomas Young identificó algunos signos fonéticos y los relacionó con el texto demótico. Pero fue el francés Jean-François Champollion quien, en 1822, anunció que había descifrado la escritura jeroglífica, a partir de los nombres griegos y extranjeros del texto. Así se abrió la puerta a toda la historia escrita del antiguo Egipto. La piedra, sin embargo, no está en Egipto: los británicos se la llevaron en 1801 tras la capitulación francesa de Alejandría, y desde 1802 se exhibe en el Museo Británico de Londres, donde es la pieza más visitada. Egipto ha pedido su devolución; en 2005 el museo le regaló una réplica de tamaño real.
+src: https://en.wikipedia.org/wiki/Rosetta_Stone | Wikipedia en inglés | Rosetta Stone
+q: ¿Por qué fue clave la piedra de Rosetta? | Tenía el mismo texto en jeroglíficos, demótico y griego ; Era el mapa de una pirámide ; Contenía un tesoro ; Era la tumba de un faraón | 0 | Gracias a ella, Champollion descifró los jeroglíficos en 1822.
+
+@c-machu-picchu
+cat: historia
+type: curiosidad
+sub: América antigua
+level: 1
+claim: hecho
+title: Cuando Hiram Bingham «descubrió» Machu Picchu, ya había una familia cultivando allí
+desc: La ciudadela inca se construyó hacia 1450. En 1911 Bingham la dio a conocer al mundo, pero no fue el primero en llegar.
+b: Machu Picchu es una ciudadela inca construida hacia 1450 a 2.430 metros de altura, en la cordillera de los Andes, a unos 80 kilómetros de Cusco, en Perú. Se cree que fue una residencia del emperador Pachacútec, aunque no hay documentos de la época que lo confirmen. Probablemente se abandonó a mediados del siglo XVI, con el derrumbe del poder inca y las epidemias.
+b: Durante mucho tiempo se dijo que el explorador estadounidense Hiram Bingham la descubrió en 1911. Pero la historia es más compleja. Registros españoles de finales del siglo XVI ya mencionan el lugar. En 1902, el peruano Agustín Lizárraga lo había visitado. Y cuando Bingham llegó, una pareja quechua estaba cultivando las terrazas.
+d: Lo que sí hizo Bingham fue dar a conocer Machu Picchu al resto del mundo, gracias a sus fotografías y publicaciones. Desde entonces se convirtió en un símbolo de Perú y de toda América. La UNESCO la declaró Patrimonio de la Humanidad en 1983, y en 2007 fue elegida una de las nuevas siete maravillas del mundo en una votación popular. Su enorme popularidad tiene un costo: para proteger el lugar, se limita el número de visitantes diarios. El límite, de 2.500 personas desde 2011, se amplió a 4.500 en 2024, con hasta 5.600 en temporada alta. La palabra «descubrir» dice mucho sobre desde dónde se cuenta la historia.
+src: https://en.wikipedia.org/wiki/Machu_Picchu | Wikipedia en inglés | Machu Picchu
+q: ¿Quién vivía en Machu Picchu cuando llegó Hiram Bingham en 1911? | Una pareja quechua que cultivaba las terrazas ; Nadie, estaba oculta ; Un grupo de monjes ; Soldados españoles | 0 | Bingham la dio a conocer al mundo, pero no fue el primero en llegar.
+
+@c-tenochtitlan
+cat: historia
+type: curiosidad
+sub: América antigua
+level: 1
+claim: hecho
+title: La capital azteca era una ciudad construida sobre un lago
+desc: Tenochtitlan se fundó en 1325 en una isla del lago de Texcoco. Pudo superar los 200.000 habitantes. Sobre sus ruinas está la Ciudad de México.
+b: Tenochtitlan, la capital de los mexicas o aztecas, se fundó hacia 1325 en un pequeño islote del lago de Texcoco, en el valle de México. A partir de ese pequeño trozo de tierra, sus habitantes construyeron una de las mayores ciudades del mundo de su época: según la mayoría de las estimaciones, superaba los 200.000 habitantes, y algunas fuentes hablan de hasta 400.000.
+b: Para ganar terreno al lago y cultivar, usaron las chinampas, parcelas agrícolas elevadas sobre el agua, a menudo mal llamadas «jardines flotantes». Grandes calzadas unían la ciudad con tierra firme por el norte, el sur y el oeste, y tenían puentes que dejaban pasar las canoas y que podían retirarse para defenderse.
+d: En agosto de 1521, las fuerzas españolas de Hernán Cortés y sus aliados tlaxcaltecas tomaron la ciudad tras un largo asedio, lo que puso fin a la capital del imperio azteca. Los españoles construyeron la Ciudad de México sobre sus ruinas, y con el tiempo el lago se fue desecando. Pero la antigua ciudad no desapareció del todo: en 1978, unos trabajadores de la compañía eléctrica encontraron una enorme piedra con la imagen de la diosa Coyolxauhqui, lo que llevó a excavar el Templo Mayor, el gran santuario de Tenochtitlan. Hoy sus restos pueden visitarse en pleno centro de la Ciudad de México, junto a la catedral.
+src: https://en.wikipedia.org/wiki/Tenochtitlan | Wikipedia en inglés | Tenochtitlan
+q: ¿Sobre qué se construyó Tenochtitlan, la capital azteca? | Sobre una isla en un lago ; En la cima de una montaña ; En un desierto ; Junto al océano Pacífico | 0 | Se fundó hacia 1325 en el lago de Texcoco; hoy la Ciudad de México está encima.
+
+@c-marco-polo
+cat: historia
+type: curiosidad
+sub: Edad Media
+level: 1
+claim: hecho
+title: El famoso libro de viajes de Marco Polo se escribió en una cárcel
+desc: Marco Polo pasó unos 24 años fuera de Venecia. Al volver, cayó prisionero y dictó sus aventuras a un compañero de celda.
+b: En 1271, el joven veneciano Marco Polo partió con su padre, Niccolò, y su tío, Maffeo, en un viaje a través de Asia. Llegó a la corte de Kublai Kan, el emperador mongol de China, y pasó unos 17 años a su servicio como enviado, recorriendo amplias regiones del imperio. Regresó a Venecia en 1295, tras unos 24 años de ausencia, con una considerable fortuna.
+b: Poco después participó en una campaña naval de Venecia contra Génova y fue capturado. Estuvo preso hasta 1299. En la cárcel conoció a Rustichello de Pisa, un escritor, y le dictó el relato de sus viajes. Así nació el libro conocido como «Los viajes de Marco Polo» o «El libro de las maravillas».
+d: El libro tuvo una enorme influencia en la imagen que Europa tenía de Asia. Cristóbal Colón tenía un ejemplar con anotaciones escritas a mano, y la obra inspiró sus viajes. Aun así, desde hace tiempo hay escépticos que dudan de que Marco Polo llegara realmente a China, porque su relato no menciona cosas tan llamativas como la Gran Muralla o el té. La mayoría de los estudiosos modernos, sin embargo, defienden que su relato es creíble en lo esencial. Sea como sea, un libro dictado en prisión terminó influyendo en la época de los grandes viajes de exploración.
+src: https://en.wikipedia.org/wiki/Marco_Polo | Wikipedia en inglés | Marco Polo
+q: ¿Dónde dictó Marco Polo el relato de sus viajes? | En una cárcel ; En la corte de Kublai Kan ; En un barco ; En un monasterio | 0 | Se lo dictó a Rustichello de Pisa, su compañero de prisión en Génova.
+
+@c-primera-vuelta-mundo
+cat: historia
+type: curiosidad
+sub: Exploraciones
+level: 1
+claim: hecho
+title: Magallanes no completó la primera vuelta al mundo: la terminó Elcano con 18 hombres
+desc: La expedición salió de España en 1519 con cinco barcos y unos 270 hombres. Solo volvió una nave, en 1522.
+b: El 20 de septiembre de 1519, una expedición al servicio de la Corona española partió de Sanlúcar de Barrameda con cinco barcos y unos 270 hombres, bajo el mando del navegante portugués Fernando de Magallanes. Su objetivo era llegar a las islas de las especias navegando hacia el oeste. Fue la primera travesía europea del océano Pacífico.
+b: Magallanes nunca terminó el viaje: murió en abril de 1521 en una batalla en la isla de Mactán, en Filipinas. El marino español Juan Sebastián Elcano tomó el mando y dirigió el regreso. El 6 de septiembre de 1522, la nave Victoria llegó a Sanlúcar de Barrameda con solo 18 hombres, y completó así la primera vuelta al mundo.
+d: El viaje dejó una curiosidad que asombró a los marinos. Al llegar a las islas de Cabo Verde, en el camino de vuelta, descubrieron que su diario de a bordo iba un día por detrás de la fecha local, a pesar de haberlo llevado con cuidado. No era un error: al dar la vuelta al mundo navegando hacia el oeste, habían «perdido» un día, el mismo efecto que hoy explica la línea internacional de cambio de fecha. La principal fuente sobre la expedición es el diario del italiano Antonio Pigafetta, uno de los supervivientes. La hazaña demostró en la práctica el tamaño del planeta y que todos los océanos estaban conectados.
+src: https://en.wikipedia.org/wiki/Magellan_expedition | Wikipedia en inglés | Magellan expedition
+q: ¿Quién completó la primera vuelta al mundo tras la muerte de Magallanes? | Juan Sebastián Elcano ; Cristóbal Colón ; Vasco da Gama ; Américo Vespucio | 0 | La nave Victoria volvió a España en 1522 con 18 hombres.
+
+@c-juana-de-arco
+cat: historia
+type: curiosidad
+sub: Edad Media
+level: 1
+claim: hecho
+title: Una campesina de 17 años cambió el curso de la guerra de los Cien Años
+desc: Juana de Arco ayudó a liberar Orleans en 1429. Fue quemada en 1431, a los 19 años, y declarada inocente 25 años después.
+b: Juana de Arco nació hacia 1412 en Domrémy, en el noreste de Francia, en una familia campesina con algunas propiedades. Aseguraba que las voces de san Miguel, santa Margarita y santa Catalina le pedían ayudar a liberar a Francia del dominio inglés, en plena guerra de los Cien Años.
+b: En 1429, con unos 17 años, se unió a las tropas que acudían a socorrer la ciudad de Orleans, sitiada por los ingleses. Nueve días después de su llegada, los ingleses levantaron el asedio. Ese mismo año insistió en que el delfín Carlos fuera coronado en la catedral de Reims, lo que ocurrió en julio de 1429.
+d: En mayo de 1430, Juana fue capturada por los borgoñones, aliados de los ingleses, que pagaron su rescate y se hicieron cargo de ella. Fue juzgada por herejía, con acusaciones que incluían vestir ropa de hombre, y quemada en la hoguera en Ruan el 30 de mayo de 1431, con unos 19 años. En 1456, un nuevo juicio anuló la condena y declaró injusto el proceso original. La Iglesia católica la canonizó en 1920, y hoy es una de las santas patronas de Francia. Su figura se convirtió en un símbolo nacional y ha inspirado innumerables obras de teatro, novelas y películas.
+src: https://en.wikipedia.org/wiki/Joan_of_Arc | Wikipedia en inglés | Joan of Arc
+q: ¿Qué ciudad francesa ayudó a liberar Juana de Arco en 1429? | Orleans ; París ; Marsella ; Lyon | 0 | Tenía unos 17 años; fue quemada en 1431 y rehabilitada en 1456.
+
+@c-guerreros-terracota
+cat: historia
+type: curiosidad
+sub: Antigüedad
+level: 1
+claim: hecho
+title: Unos campesinos que cavaban un pozo encontraron un ejército de 8.000 soldados de barro
+desc: Los guerreros de terracota protegían la tumba del primer emperador de China. Cada rostro parece distinto, y la tumba del emperador sigue sin abrirse.
+b: El 29 de marzo de 1974, unos campesinos que cavaban un pozo cerca de la ciudad china de Xi'an encontraron fragmentos de figuras de barro. Era el comienzo de uno de los mayores hallazgos arqueológicos del siglo XX: el ejército de terracota de Qin Shi Huang, el primer emperador de China, enterrado con él hacia el 210 a. C. para protegerlo en el más allá.
+b: Según estimaciones de 2007, en tres fosas hay más de 8.000 soldados, 130 carros con 520 caballos y 150 caballos de caballería. Los rostros parecen distintos en cada figura: los investigadores identificaron unas diez formas básicas de cara que luego se personalizaban. Originalmente estaban pintados con colores vivos, pero la pintura se desprende rápidamente al contacto con el aire seco.
+d: La mayoría de las figuras llevaban armas reales, y se han recuperado más de 40.000 armas de bronce. La UNESCO declaró el mausoleo Patrimonio de la Humanidad en 1987. Pero lo más intrigante sigue bajo tierra: la tumba del emperador nunca se ha abierto, en parte por el temor a dañarla. El historiador chino Sima Qian escribió que en su interior había ríos de mercurio, y los análisis del suelo han encontrado mercurio, lo que parece respaldar su relato. Por ahora, los arqueólogos prefieren esperar a tener técnicas que permitan explorarla sin destruir lo que contiene.
+src: https://en.wikipedia.org/wiki/Terracotta_Army | Wikipedia en inglés | Terracotta Army
+q: ¿Cómo se descubrió el ejército de terracota en 1974? | Unos campesinos cavaban un pozo ; Lo buscaba un equipo de arqueólogos ; Un terremoto lo dejó al descubierto ; Apareció en un mapa antiguo | 0 | Son más de 8.000 soldados que protegían la tumba del primer emperador de China.
+
+@c-incendio-londres
+cat: historia
+type: curiosidad
+sub: Edad Moderna
+level: 1
+claim: hecho
+title: Un incendio que empezó en una panadería destruyó casi toda Londres en 1666
+desc: El fuego destruyó más de 13.000 casas y la catedral de San Pablo. Las muertes registradas fueron muy pocas, pero los historiadores dudan de esa cifra.
+b: Poco después de la medianoche del domingo 2 de septiembre de 1666, se declaró un incendio en la panadería de Thomas Farriner, en Pudding Lane, en Londres. La ciudad tenía calles estrechas y casas de madera, y el fuego se extendió durante cuatro días, hasta el 5 de septiembre.
+b: Al principio, el alcalde, Thomas Bloodworth, no le dio importancia y retrasó la demolición de casas para crear cortafuegos; según se cuenta, dijo con desprecio que «una mujer podría apagarlo» y se marchó. El incendio destruyó entre 13.200 y 13.500 casas, 86 iglesias parroquiales y la antigua catedral de San Pablo.
+d: Oficialmente se registraron muy pocas muertes, tradicionalmente seis. Pero el historiador Neil Hanson sostiene que la cifra real probablemente fue de varios cientos o más, porque no se contaban las muertes de los pobres. El arquitecto Christopher Wren propuso un nuevo diseño de la ciudad, que nunca se aplicó: Londres se reconstruyó sobre su antiguo trazado medieval, pero con ladrillo y piedra. Wren y Robert Hooke diseñaron el Monumento al Gran Incendio, construido cerca de Pudding Lane entre 1671 y 1676. Se dice a menudo que el incendio acabó con la peste en Londres, pero se considera un mito.
+src: https://en.wikipedia.org/wiki/Great_Fire_of_London | Wikipedia en inglés | Great Fire of London
+q: ¿Dónde empezó el Gran Incendio de Londres de 1666? | En una panadería ; En el palacio real ; En un barco ; En una iglesia | 0 | Fue en la panadería de Thomas Farriner, en Pudding Lane.
+
+@c-petra
+cat: historia
+type: curiosidad
+sub: Antigüedad
+level: 1
+claim: hecho
+title: Petra, la ciudad tallada en la roca, sobrevivió en el desierto gracias a su control del agua
+desc: Fue la capital de los nabateos, en la actual Jordania. Un viajero suizo la dio a conocer en Europa en 1812, disfrazado de árabe.
+b: Petra, en la actual Jordania, fue la capital del reino nabateo y un gran centro comercial en las rutas del incienso. Sus habitantes la llamaban Raqmu. Está tallada en acantilados de arenisca de tonos rosados, por lo que se la conoce como la «ciudad rosa». Su monumento más famoso es el Tesoro, Al-Khazneh, que aparece al final de un estrecho desfiladero llamado el Siq y que posiblemente fue el mausoleo del rey Aretas IV.
+b: Lo más admirable de Petra no se ve a simple vista: en un entorno desértico, los nabateos construyeron presas, cisternas y canales para controlar las inundaciones repentinas y almacenar agua para las sequías. Ese dominio del agua permitió que floreciera una ciudad en medio del desierto.
+d: En el año 106, Roma se anexionó el territorio y lo convirtió en la provincia de Arabia Pétrea. Con los siglos, Petra perdió importancia y quedó olvidada para los europeos. En 1812, el viajero suizo Johann Ludwig Burckhardt llegó hasta ella disfrazado de habitante local y hablando solo en árabe, y la dio a conocer en Europa. La UNESCO la declaró Patrimonio de la Humanidad en 1985, y en 2007 fue elegida una de las nuevas siete maravillas del mundo en una votación popular. Su imagen se hizo mundialmente famosa al aparecer en la película «Indiana Jones y la última cruzada».
+src: https://en.wikipedia.org/wiki/Petra | Wikipedia en inglés | Petra
+q: ¿Qué pueblo construyó la ciudad de Petra? | Los nabateos ; Los romanos ; Los egipcios ; Los persas | 0 | Está tallada en arenisca rosada, en la actual Jordania.
+
+@c-gran-hambruna-irlanda
+cat: historia
+type: curiosidad
+sub: Edad contemporánea
+level: 2
+claim: hecho
+title: Una plaga de la papa llevó a Irlanda a perder hasta una cuarta parte de su población
+desc: Entre 1845 y 1852 murió alrededor de un millón de personas y emigró otro millón. Mientras tanto, se exportaban alimentos a Inglaterra.
+b: Entre 1845 y 1852, Irlanda sufrió la Gran Hambruna. Una plaga causada por el organismo Phytophthora infestans destruyó las cosechas de papa, el alimento básico de gran parte de la población rural. Pero no fue solo una catástrofe natural: los historiadores señalan que los fallos de la política del Gobierno británico agravaron la crisis.
+b: Murieron alrededor de un millón de personas, aunque la cifra exacta es incierta porque los registros eran incompletos. Más de un millón emigró, sobre todo a Estados Unidos, Canadá y Gran Bretaña; entre 1845 y 1855 salieron de Irlanda al menos 2,1 millones de personas. Entre 1841 y 1871, la población de la isla cayó entre un 20 y un 25 %.
+d: Uno de los aspectos más dolorosos es que, durante la hambruna, se siguieron enviando desde Irlanda a Inglaterra grandes cantidades de alimentos, algo que todavía genera resentimiento. En medio de la tragedia hubo también gestos de solidaridad: en 1847, el pueblo choctaw de Estados Unidos reunió 170 dólares para ayudar a los irlandeses. La Gran Hambruna marcó la identidad irlandesa y provocó una disminución de la población que se prolongó durante un siglo. También explica por qué hoy hay tantos descendientes de irlandeses en Estados Unidos.
+src: https://en.wikipedia.org/wiki/Great_Famine_(Ireland) | Wikipedia en inglés | Great Famine (Ireland)
+q: ¿Qué cultivo destruyó la plaga que causó la Gran Hambruna irlandesa? | La papa ; El trigo ; El arroz ; El maíz | 0 | Entre 1845 y 1852 murió alrededor de un millón de personas.

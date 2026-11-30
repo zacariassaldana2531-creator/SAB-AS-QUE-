@@ -1,4 +1,4 @@
-/* Lumbrario — Base de contenido v6 (600 contenidos, 682 preguntas).
+/* Lumbrario — Base de contenido v6 (614 contenidos, 696 preguntas).
  * Cada contenido tiene fuentes verificadas automáticamente contra el texto de la fuente.
  * Tipos: "articulo" | "curiosidad" | "mito". Estado: "publicado" | "borrador". Nivel: 1-3.
  * Este archivo lo puede regenerar el panel admin (admin.html → Publicar → Descargar content.js).
@@ -32175,7 +32175,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-29",
    "level": 1,
    "cat": "espionaje",
-   "sub": "América",
+   "sub": "Estados Unidos",
    "title": "La CIA: la agencia de espionaje más famosa del mundo",
    "desc": "Creada en 1947, recoge información en el extranjero y realiza operaciones encubiertas. Su historia incluye éxitos, fracasos y escándalos.",
    "intro": "Pocas siglas son tan conocidas como CIA, la Agencia Central de Inteligencia de Estados Unidos. Nacida al comienzo de la Guerra Fría, se convirtió en un símbolo del espionaje, para bien y para mal.",
@@ -32391,7 +32391,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-29",
    "level": 1,
    "cat": "espionaje",
-   "sub": "América",
+   "sub": "Estados Unidos",
    "title": "El FBI es a la vez policía federal y servicio de inteligencia",
    "desc": "Nació en 1908 y J. Edgar Hoover lo dirigió durante 48 años. Hoy tiene unos 38.000 empleados.",
    "body": "El FBI, la Oficina Federal de Investigación de Estados Unidos, se creó el 26 de julio de 1908 con el nombre de Oficina de Investigación, y adoptó su nombre actual en 1935. Tiene un papel doble poco común: es el principal cuerpo policial federal del país y, al mismo tiempo, su servicio de inteligencia y seguridad interior. Forma parte del Departamento de Justicia y de la comunidad de inteligencia estadounidense, y responde tanto al fiscal general como al Director de Inteligencia Nacional.\n\nSu figura más conocida es J. Edgar Hoover, que lo dirigió de 1924 a 1972: 48 años seguidos, primero al frente de la oficina original y después del FBI. Su larga gestión se volvió muy polémica, sobre todo en sus últimos años. Después de su muerte, el Congreso limitó a diez años el mandato de los directores del FBI.",
@@ -32428,7 +32428,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-29",
    "level": 2,
    "cat": "espionaje",
-   "sub": "América",
+   "sub": "Estados Unidos",
    "title": "La NSA era tan secreta que la llamaban «No Such Agency»: «no existe tal agencia»",
    "desc": "Creada en 1952, intercepta comunicaciones y protege las del Gobierno de Estados Unidos. Se la considera el mayor empleador de matemáticos del mundo.",
    "body": "La Agencia de Seguridad Nacional de Estados Unidos, la NSA, se creó el 4 de noviembre de 1952. Su existencia ni siquiera se hizo pública cuando se fundó, y en el mundo de la inteligencia se bromeaba con que sus siglas significaban «No Such Agency», es decir, «no existe tal agencia». Su sede está en Fort Meade, en el estado de Maryland.\n\nSu misión es la inteligencia de señales: interceptar y analizar comunicaciones y señales electrónicas extranjeras. También protege las comunicaciones y los sistemas informáticos del Gobierno estadounidense. Como gran parte de ese trabajo consiste en descifrar códigos, se la ha descrito como el mayor empleador individual de matemáticos del mundo.",
@@ -32548,7 +32548,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-29",
    "level": 2,
    "cat": "espionaje",
-   "sub": "América",
+   "sub": "América Latina y el Caribe",
    "title": "Brasil creó su agencia de inteligencia en 1999, tras disolver la de la dictadura",
    "desc": "La ABIN sustituyó al servicio de información del régimen militar. En 2024 se investigó una «ABIN paralela» que habría espiado a jueces y políticos.",
    "body": "Durante la dictadura militar brasileña, el país tuvo un poderoso Servicio Nacional de Información, el SNI, usado para vigilar a los opositores. En 1990, el presidente Fernando Collor de Mello lo disolvió. Casi una década después, el 7 de diciembre de 1999, una ley firmada por el presidente Fernando Henrique Cardoso creó la Agencia Brasileña de Inteligencia, la ABIN, que hoy es el principal servicio civil de inteligencia del país y encabeza el Sistema Brasileño de Inteligencia.\n\nLa ABIN forma parte de la Presidencia de la República: su director responde al Gabinete de Seguridad Institucional, y el Congreso la supervisa a través de una comisión mixta. Según algunas fuentes, parte del personal del antiguo SNI siguió trabajando en el nuevo organismo.",
@@ -32585,7 +32585,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-29",
    "level": 2,
    "cat": "espionaje",
-   "sub": "América",
+   "sub": "América Latina y el Caribe",
    "title": "México sustituyó su agencia de inteligencia en 2018 tras escándalos de espionaje político",
    "desc": "El CISEN fue reemplazado por el Centro Nacional de Inteligencia. Antes, el Gobierno había comprado el programa espía Pegasus.",
    "body": "El Centro de Investigación y Seguridad Nacional, el CISEN, fue durante casi tres décadas la principal agencia de inteligencia de México. Se creó el 13 de febrero de 1989 dentro de la Secretaría de Gobernación, como sucesor de organismos anteriores, entre ellos la Dirección Federal de Seguridad. A finales de 2018, al comienzo de su mandato, el presidente Andrés Manuel López Obrador lo disolvió, después de criticar su opacidad y sus escuchas y vigilancia de adversarios políticos y disidentes.\n\nSu sustituto es el Centro Nacional de Inteligencia, el CNI. Aunque cambió de nombre y pasó a depender de la Secretaría de Seguridad y Protección Ciudadana, muchos especialistas lo consideran sobre todo una renovación de marca: mantuvo las funciones, la estructura interna y la mayor parte del personal del CISEN.",
@@ -32622,7 +32622,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-29",
    "level": 2,
    "cat": "espionaje",
-   "sub": "América",
+   "sub": "América Latina y el Caribe",
    "title": "Colombia disolvió su agencia de inteligencia en 2011 tras el «Watergate colombiano»",
    "desc": "El DAS fue acusado de vigilar a opositores políticos y de tener vínculos con paramilitares. Lo sustituyó la Dirección Nacional de Inteligencia.",
    "body": "El Departamento Administrativo de Seguridad, el DAS, se creó el 18 de julio de 1960 por un decreto del presidente Alberto Lleras Camargo. Durante medio siglo fue el principal organismo de inteligencia de Colombia y se encargaba también de funciones como el control migratorio.\n\nSu caída llegó por una cadena de escándalos. En 2007 fue detenido su exdirector Jorge Noguera por presuntos vínculos con grupos paramilitares; el Tribunal Supremo ordenó su liberación en 2008 por defectos de procedimiento, aunque los cargos podían volver a juzgarse. Ese mismo año, en octubre de 2008, dimitió la directora María del Pilar Hurtado tras las denuncias de que el DAS había vigilado al senador Gustavo Petro y a otros opositores de izquierda del presidente Álvaro Uribe. La prensa bautizó el caso como el «Watergate colombiano».",
@@ -32659,7 +32659,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-29",
    "level": 1,
    "cat": "espionaje",
-   "sub": "América",
+   "sub": "América Latina y el Caribe",
    "title": "El Departamento Nacional de Investigaciones dominicano nació tras la dictadura de Trujillo",
    "desc": "El DNI se creó en 1964. Su antecedente fue el temido Servicio de Inteligencia Militar del régimen trujillista.",
    "body": "Durante la dictadura de Rafael Leónidas Trujillo existió en la República Dominicana un servicio de inteligencia que se convirtió en símbolo de la represión: el Servicio de Inteligencia Militar, conocido como SIM, creado en la década de 1950. Su función real era perseguir y oprimir a los opositores al régimen.\n\nTras el asesinato de Trujillo en 1961 y el fin de la dictadura, el país reorganizó su aparato de inteligencia. El 20 de marzo de 1964, el Gobierno del Triunvirato creó, mediante la Ley 196, el Departamento Nacional de Investigaciones, el DNI, que en sus inicios estaba adscrito a la Presidencia de la República. En 1978, la Ley 857 lo colocó bajo las Fuerzas Armadas.",
@@ -35515,6 +35515,541 @@ window.SQ_CONTENT = {
      "org": "Wikipedia en inglés",
      "title": "Alfred Nobel",
      "u": "https://en.wikipedia.org/wiki/Alfred_Nobel",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-servicio-secreto-eeuu",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Estados Unidos",
+   "title": "El Servicio Secreto que protege al presidente de EE. UU. nació para perseguir billetes falsos",
+   "desc": "Se creó el 5 de julio de 1865 contra la falsificación de moneda. Solo después del asesinato del presidente McKinley, en 1901, empezó a proteger a los presidentes.",
+   "body": "Hoy el Servicio Secreto de Estados Unidos es famoso por sus agentes de traje oscuro y gafas de sol que rodean al presidente. Pero su origen fue muy distinto. Se creó el 5 de julio de 1865, como una división del Departamento del Tesoro, para combatir la falsificación de moneda, un problema enorme tras la guerra civil. Según un archivo de la Casa Blanca, Abraham Lincoln aprobó su creación el mismo día en que recibió el disparo que lo mató.\n\nLa protección presidencial llegó después de otro magnicidio. En 1901 fue asesinado el presidente William McKinley; el Congreso pidió de manera informal al Servicio Secreto que protegiera a los presidentes, y un año después asumió esa tarea a tiempo completo.",
+   "deep": "Durante casi 140 años dependió del Departamento del Tesoro, hasta que el 1 de marzo de 2003 pasó al nuevo Departamento de Seguridad Nacional. Tiene más de 8.300 empleados y, en 2025, un presupuesto anual de unos 3.200 millones de dólares. Su peor momento reciente fue el 13 de julio de 2024: en un mitin de Donald Trump en Butler, Pensilvania, un hombre disparó desde una posición elevada, hirió a Trump en una oreja y mató a un asistente, Corey Comperatore, antes de ser abatido por un francotirador del servicio. La directora, Kimberly Cheatle, lo calificó como el fallo operativo más grave del servicio en décadas y dimitió el 23 de julio. El Servicio Secreto sigue investigando también delitos financieros, como en sus orígenes.",
+   "sources": [
+    {
+     "t": "Wikipedia — United States Secret Service",
+     "org": "Wikipedia en inglés",
+     "title": "United States Secret Service",
+     "u": "https://en.wikipedia.org/wiki/United_States_Secret_Service",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-dea",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Estados Unidos",
+   "title": "La agencia antidrogas de EE. UU. tiene oficinas en 68 países",
+   "desc": "La DEA se creó en 1973 bajo el presidente Nixon. Depende del Departamento de Justicia y tiene casi 10.000 empleados.",
+   "body": "La Administración para el Control de Drogas, conocida como DEA por sus siglas en inglés, es la agencia federal de Estados Unidos encargada de combatir el tráfico y la distribución de drogas. Se creó el 1 de julio de 1973 a partir de un plan de reorganización del Gobierno firmado por el presidente Richard Nixon, que unificó a varios organismos que hasta entonces se repartían esa tarea.\n\nLa DEA depende del Departamento de Justicia. En 2023 tenía casi 10.000 empleados. A diferencia del FBI, que investiga muchos tipos de delitos, la DEA se concentra en las drogas: investiga a las redes de narcotráfico, decomisa cargamentos y persigue el dinero de esas organizaciones.",
+   "deep": "Su característica más llamativa es su presencia internacional. Además de 241 oficinas dentro de Estados Unidos, organizadas en 23 divisiones, tiene 91 oficinas en 68 países. Esos agentes trabajan junto a las policías locales, porque, como ocurre con Interpol, no tienen poder para detener a nadie en otro país por su cuenta: deben colaborar con las autoridades nacionales. Por eso la DEA tiene una presencia importante en América Latina y el Caribe, rutas clave del tráfico de drogas hacia Estados Unidos. Su papel en la persecución de grandes narcotraficantes la hizo famosa también en la cultura popular, por ejemplo en la serie «Narcos», sobre la caza de Pablo Escobar.",
+   "sources": [
+    {
+     "t": "Wikipedia — Drug Enforcement Administration",
+     "org": "Wikipedia en inglés",
+     "title": "Drug Enforcement Administration",
+     "u": "https://en.wikipedia.org/wiki/Drug_Enforcement_Administration",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-us-marshals",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Estados Unidos",
+   "title": "La agencia policial federal más antigua de EE. UU. la creó George Washington en 1789",
+   "desc": "Los US Marshals persiguen fugitivos, protegen a los jueces, trasladan presos en su propia aerolínea y dirigen el programa de protección de testigos.",
+   "body": "El Servicio de Alguaciles de Estados Unidos, los US Marshals, es la agencia federal de aplicación de la ley más antigua del país. Se creó con la Ley Judicial que el presidente George Washington firmó el 24 de septiembre de 1789, y seis días después Washington nombró a los primeros 13 alguaciles.\n\nSus tareas son muy variadas. Localizan y detienen a los fugitivos buscados por la justicia federal, protegen los tribunales y a los jueces federales, trasladan a los presos, gestionan los bienes confiscados a organizaciones criminales y dirigen el Programa de Protección de Testigos, que da una nueva identidad a personas que declaran contra criminales peligrosos.",
+   "deep": "Para trasladar presos tienen hasta su propia aerolínea, el Sistema de Transporte Aéreo de Prisioneros de la Justicia, en el que los alguaciles custodian cada vuelo. Su historia está unida a momentos clave de Estados Unidos. En el Viejo Oeste, el famoso pistolero Wyatt Earp fue nombrado alguacil federal adjunto. Y durante la lucha por los derechos civiles, los US Marshals escoltaron a Ruby Bridges, una niña afroamericana de seis años, a la salida de la escuela, en plena lucha por acabar con la segregación racial en las aulas.",
+   "sources": [
+    {
+     "t": "Wikipedia — United States Marshals Service",
+     "org": "Wikipedia en inglés",
+     "title": "United States Marshals Service",
+     "u": "https://en.wikipedia.org/wiki/United_States_Marshals_Service",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-oss",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "Estados Unidos",
+   "title": "La famosa cocinera Julia Child trabajó para el servicio de espionaje que precedió a la CIA",
+   "desc": "La Oficina de Servicios Estratégicos, la OSS, se creó en 1942 para la Segunda Guerra Mundial y se disolvió en 1945. De ella nacieron la CIA y las fuerzas especiales.",
+   "body": "Antes de la Segunda Guerra Mundial, Estados Unidos no tenía un servicio de inteligencia exterior centralizado. El 13 de junio de 1942, una orden militar presidencial creó la Oficina de Servicios Estratégicos, la OSS. La dirigió William «Wild Bill» Donovan, a quien se le encargó crear un servicio inspirado en los británicos.\n\nLa OSS se dedicó al espionaje, el sabotaje, la propaganda y el apoyo a los grupos de resistencia contra los nazis y sus aliados. Llegó a emplear a unas 13.000 personas, y según algunas cifras, a casi 24.000 en su momento de mayor actividad. Más de 4.000 eran mujeres.",
+   "deep": "Entre sus miembros hubo nombres sorprendentes. Uno de ellos fue Julia Child, que años más tarde se haría famosa como cocinera y presentadora de televisión, y que trabajó para la OSS en Washington, en Ceilán, la actual Sri Lanka, y en China. Otra fue Marion Frieswyk, la primera mujer cartógrafa de inteligencia. Terminada la guerra, el presidente Harry Truman firmó el 20 de septiembre de 1945 la orden que disolvía la agencia. Pero su legado continuó: de la OSS derivaron la CIA, creada en 1947, la oficina de inteligencia del Departamento de Estado y las Fuerzas Especiales del Ejército de Estados Unidos. Muchas de las técnicas del espionaje estadounidense moderno nacieron en aquellos años.",
+   "sources": [
+    {
+     "t": "Wikipedia — Office of Strategic Services",
+     "org": "Wikipedia en inglés",
+     "title": "Office of Strategic Services",
+     "u": "https://en.wikipedia.org/wiki/Office_of_Strategic_Services",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-nro-satelites",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "Estados Unidos",
+   "title": "Una agencia de satélites espía de EE. UU. fue secreta durante 32 años",
+   "desc": "La Oficina Nacional de Reconocimiento se creó en 1960 y su existencia no se reconoció hasta 1992. Sus primeros satélites lanzaban la película en cápsulas que se atrapaban en el aire.",
+   "body": "La Oficina Nacional de Reconocimiento, la NRO, es la agencia de Estados Unidos que diseña, construye, lanza y opera los satélites espía del país. Se formó el 25 de agosto de 1960 y en 1961 asumió los programas de reconocimiento desde el espacio. Durante más de tres décadas, su existencia fue un secreto oficial: el Gobierno no la reconoció hasta el 18 de septiembre de 1992.\n\nSu primer gran programa fue Corona, que funcionó entre 1960 y 1972 y fue el primer programa de satélites de reconocimiento fotográfico del país. En aquella época no existía la fotografía digital, así que los satélites tomaban fotos en película. ¿Cómo hacían llegar la película a la Tierra? La soltaban en cápsulas que caían en paracaídas y que aviones militares atrapaban en pleno vuelo.",
+   "deep": "La NRO depende del Departamento de Defensa y forma parte de la comunidad de inteligencia de Estados Unidos. Su presupuesto es oficialmente secreto; una estimación sin fuente oficial lo situaba en unos 15.000 millones de dólares en 2010, y gran parte de su trabajo lo realizan empresas contratistas. Su lema en latín es «Supra et Ultra», «Por encima y más allá». Las imágenes que obtienen sus satélites las analizan otras agencias, como la Agencia Nacional de Inteligencia Geoespacial. Muchas fotografías del programa Corona ya se han desclasificado y hoy sirven a historiadores y científicos para estudiar cómo era el planeta hace décadas.",
+   "sources": [
+    {
+     "t": "Wikipedia — National Reconnaissance Office",
+     "org": "Wikipedia en inglés",
+     "title": "National Reconnaissance Office",
+     "u": "https://en.wikipedia.org/wiki/National_Reconnaissance_Office",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-dia-ana-montes",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "Estados Unidos",
+   "title": "Una analista estrella de la inteligencia militar de EE. UU. espiaba para Cuba",
+   "desc": "Ana Montes trabajaba en la Agencia de Inteligencia de Defensa, la DIA. Fue detenida en 2001 y condenada a 25 años.",
+   "body": "La Agencia de Inteligencia de Defensa, conocida como DIA, es el servicio de inteligencia militar de Estados Unidos. Se creó el 1 de octubre de 1961, por decisión del secretario de Defensa Robert McNamara, para integrar la información de inteligencia de las fuerzas armadas. Su trabajo es informar a los responsables políticos y militares sobre las intenciones y capacidades militares de otros países.\n\nTiene más de 16.500 empleados y su sede está en una base conjunta en Washington, con actividades importantes en el Pentágono. Además, dirige el sistema de agregados de defensa: militares destinados en más de cien embajadas de Estados Unidos, que representan al Departamento de Defensa ante los ejércitos de otros países.",
+   "deep": "Su caso más sonoro fue el de una de sus propias analistas. Ana Montes era una analista de alto nivel de la DIA especializada en Cuba. En 2001 fue detenida, acusada de espiar durante años para el servicio de inteligencia cubano. Fue condenada a 25 años de prisión. El caso fue un golpe para la inteligencia estadounidense, porque mostró que una persona de confianza, con acceso a información delicada, podía trabajar para otro país durante mucho tiempo sin ser descubierta. Es uno de los ejemplos más citados de la importancia del contraespionaje, la tarea de detectar a los espías dentro de las propias instituciones.",
+   "sources": [
+    {
+     "t": "Wikipedia — Defense Intelligence Agency",
+     "org": "Wikipedia en inglés",
+     "title": "Defense Intelligence Agency",
+     "u": "https://en.wikipedia.org/wiki/Defense_Intelligence_Agency",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-comunidad-inteligencia-eeuu",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Estados Unidos",
+   "title": "Estados Unidos no tiene una agencia de inteligencia, sino 18",
+   "desc": "Tras el 11-S se creó el cargo de director de Inteligencia Nacional para coordinarlas. Cada mañana prepara un informe secreto para el presidente.",
+   "body": "Cuando se habla del espionaje estadounidense, casi todo el mundo piensa en la CIA. Pero Estados Unidos tiene una comunidad de inteligencia formada por 18 organismos, entre ellos la CIA, la NSA, la DIA, el FBI y servicios de cada rama de las fuerzas armadas. Durante décadas, esas agencias trabajaban con poca coordinación entre sí.\n\nLos atentados del 11 de septiembre de 2001 mostraron los fallos de ese sistema. Siguiendo las recomendaciones de la Comisión del 11-S, una ley de 2004 creó la Oficina del Director de Inteligencia Nacional, encargada de dirigir y coordinar a toda la comunidad de inteligencia. El primer director, John Negroponte, juró el cargo el 21 de abril de 2005.",
+   "deep": "El director de Inteligencia Nacional es el principal asesor del presidente en materia de inteligencia, tiene rango de miembro del gabinete y lo nombra el presidente con la aprobación del Senado. Una de sus tareas más conocidas es elaborar el Informe Diario del Presidente, un resumen secreto de inteligencia que el presidente recibe cada mañana con las amenazas y novedades más importantes del mundo. La existencia de tantas agencias tiene una explicación: cada una se especializa en algo distinto, como las personas, las comunicaciones, los satélites o los ejércitos. El reto, desde entonces, es que compartan lo que saben.",
+   "sources": [
+    {
+     "t": "Wikipedia — Office of the Director of National Intelligence",
+     "org": "Wikipedia en inglés",
+     "title": "Office of the Director of National Intelligence",
+     "u": "https://en.wikipedia.org/wiki/Office_of_the_Director_of_National_Intelligence",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-seguridad-nacional-dhs",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Estados Unidos",
+   "title": "Después del 11-S, Estados Unidos juntó 22 agencias en un solo ministerio",
+   "desc": "El Departamento de Seguridad Nacional se creó en 2002. Incluye a la TSA de los aeropuertos, a la Guardia Costera, a la agencia de inmigración y al Servicio Secreto.",
+   "body": "Los atentados del 11 de septiembre de 2001 llevaron a una de las mayores reorganizaciones del Gobierno de Estados Unidos. El 25 de noviembre de 2002, la Ley de Seguridad Nacional creó el Departamento de Seguridad Nacional, conocido por sus siglas en inglés, DHS. Empezó a funcionar el 24 de enero de 2003, y el 1 de marzo de ese año se le transfirieron la mayoría de los organismos.\n\nEl nuevo departamento fusionó 22 agencias federales en un solo ministerio. Tiene entre 240.000 y 260.000 empleados, según la fuente, y es el tercer departamento más grande del Gobierno, después de Defensa y de Asuntos de Veteranos.",
+   "deep": "Bajo su paraguas hay organismos muy conocidos: la Administración de Seguridad en el Transporte, la TSA, que revisa a los pasajeros en los aeropuertos; la Oficina de Aduanas y Protección Fronteriza, que controla las fronteras; el Servicio de Inmigración y Control de Aduanas, el ICE; la Guardia Costera, en tiempos de paz; la Agencia Federal para el Manejo de Emergencias, FEMA, que responde a huracanes y desastres; el Servicio Secreto, y la Agencia de Ciberseguridad y Seguridad de las Infraestructuras, CISA. Es decir, gran parte de lo que un viajero ve al entrar en Estados Unidos, desde el control del aeropuerto hasta el de inmigración, depende de este departamento.",
+   "sources": [
+    {
+     "t": "Wikipedia — United States Department of Homeland Security",
+     "org": "Wikipedia en inglés",
+     "title": "United States Department of Homeland Security",
+     "u": "https://en.wikipedia.org/wiki/United_States_Department_of_Homeland_Security",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-atf-eliot-ness",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "Estados Unidos",
+   "title": "La agencia de armas de EE. UU. desciende de los recaudadores de impuestos y de los «Intocables»",
+   "desc": "La ATF nació de una oficina fiscal de 1886. Eliot Ness, el agente que persiguió a Al Capone, trabajó en su antecesora.",
+   "body": "La Oficina de Alcohol, Tabaco, Armas de Fuego y Explosivos, la ATF, es la agencia federal de Estados Unidos que regula y vigila las armas de fuego y los explosivos. Su nombre, que mezcla alcohol y tabaco con armas, revela su origen: nació como parte del sistema de cobro de impuestos. Su historia se remonta a 1886, cuando se creó un laboratorio dentro de la oficina de impuestos del Departamento del Tesoro.\n\nDurante la Ley Seca, sus antecesores persiguieron el contrabando de alcohol. Tras el fin de la prohibición en 1933, Eliot Ness y varios miembros de los famosos «Intocables», el equipo que había combatido a la mafia de Al Capone en Chicago, se incorporaron a la unidad de impuestos sobre el alcohol.",
+   "deep": "En 1972 se convirtió en una oficina independiente dentro del Tesoro, y su trabajo se centró cada vez más en las armas y los explosivos. En 2003 pasó al Departamento de Justicia. Uno de sus servicios más importantes es el rastreo de armas: a través de su centro nacional, puede seguir el recorrido de un arma desde el fabricante o importador hasta su primer comprador en una tienda. Su episodio más polémico fue en 1993, en Waco, Texas: una redada contra el complejo de la secta de los davidianos terminó en un tiroteo con diez muertos y un asedio de 51 días, y la agencia recibió fuertes críticas por cómo se manejó. Tiene unos 5.300 empleados.",
+   "sources": [
+    {
+     "t": "Wikipedia — Bureau of Alcohol, Tobacco, Firearms and Explosives",
+     "org": "Wikipedia en inglés",
+     "title": "Bureau of Alcohol, Tobacco, Firearms and Explosives",
+     "u": "https://en.wikipedia.org/wiki/Bureau_of_Alcohol,_Tobacco,_Firearms_and_Explosives",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-delta-force",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Unidades especiales",
+   "title": "La Fuerza Delta, la unidad que capturó a Maduro, se creó copiando al SAS británico",
+   "desc": "Fundada en 1977 por Charlie Beckwith, la unidad más secreta del Ejército de EE. UU. capturó a Nicolás Maduro en Caracas el 3 de enero de 2026.",
+   "body": "La Fuerza Delta, oficialmente el Primer Destacamento Operacional de Fuerzas Especiales Delta, es una unidad de élite del Ejército de Estados Unidos dedicada a la lucha antiterrorista, el rescate de rehenes y la captura de objetivos de alto valor. Se fundó el 19 de noviembre de 1977, tras varios atentados terroristas muy sonados. Su creador, el coronel Charlie Beckwith, había servido con el SAS británico, y diseñó la unidad a imagen del Regimiento 22 del SAS.\n\nSu historia empezó con un fracaso: en 1980, la Operación Garra de Águila, para rescatar a los rehenes estadounidenses en Irán, se abortó por fallos de los helicópteros. En 1993 participó en la batalla de Mogadiscio, en Somalia, y en 2019, junto a los Rangers, asaltó el escondite del líder del Estado Islámico, Abu Bakr al-Baghdadi, que murió al detonar un cinturón explosivo.",
+   "deep": "Su operación más reciente y conocida fue la madrugada del 3 de enero de 2026: durante ataques de Estados Unidos en Venezuela, operadores de la Fuerza Delta capturaron en Caracas al presidente Nicolás Maduro y a su esposa, Cilia Flores, que fueron trasladados a Estados Unidos para ser juzgados. La operación fue celebrada por unos y condenada por otros en todo el mundo. El Gobierno estadounidense controla de forma muy estricta la información sobre la unidad y rara vez la menciona. Su proceso de selección dura cuatro semanas, termina con una marcha de unos 64 kilómetros y muy pocos candidatos lo superan.",
+   "sources": [
+    {
+     "t": "Wikipedia — Delta Force",
+     "org": "Wikipedia en inglés",
+     "title": "Delta Force",
+     "u": "https://en.wikipedia.org/wiki/Delta_Force",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "USNI News — Maduro, Wife Captured by American Forces",
+     "org": "USNI News",
+     "title": "Maduro, Wife Captured by American Forces",
+     "u": "https://news.usni.org/2026/01/03/maduro-wife-captured-by-american-forces-u-s-to-oversee-venezuela-ahead-of-new-government-trump-says",
+     "kind": "institucional",
+     "accessed": "2026-11-29"
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "institucional",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-navy-seals",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Unidades especiales",
+   "title": "Los Navy SEAL se llaman así por los tres medios en que operan: mar, aire y tierra",
+   "desc": "Creados oficialmente en 1962, entre el 75 y el 80 % de los aspirantes no termina su entrenamiento. Su unidad más famosa abatió a Osama bin Laden.",
+   "body": "Los SEAL son las fuerzas de operaciones especiales de la Armada de Estados Unidos. Su nombre es un acrónimo en inglés de «Sea, Air and Land», mar, aire y tierra, porque están preparados para operar en el mar, la selva, la ciudad, el Ártico, la montaña y el desierto. Se crearon oficialmente el 1 de enero de 1962. Aunque se suele atribuir su creación al presidente John F. Kennedy, el proceso ya estaba en marcha desde la guerra de Corea.\n\nSus raíces están en los hombres rana de la Segunda Guerra Mundial, como los equipos de demolición submarina. Para ser SEAL hay que superar un entrenamiento durísimo, que incluye la «Semana del Infierno». Entre el 75 y el 80 % de los aspirantes no lo termina.",
+   "deep": "Su unidad más conocida es el Grupo de Desarrollo de Guerra Naval Especial, conocido antes como SEAL Team Six. El 12 de abril de 2009, tres de sus francotiradores rescataron al capitán Richard Phillips, del carguero Maersk Alabama, abatiendo a los piratas somalíes que lo tenían como rehén. Y el 2 de mayo de 2011, en una operación dirigida por la CIA llamada Lanza de Neptuno, esa misma unidad mató a Osama bin Laden en su escondite de Abbottabad, en Pakistán. En la localización del escondite colaboró también la Agencia Nacional de Inteligencia Geoespacial. Los SEAL son un ejemplo de cómo la inteligencia y las unidades especiales trabajan juntas.",
+   "sources": [
+    {
+     "t": "Wikipedia — United States Navy SEALs",
+     "org": "Wikipedia en inglés",
+     "title": "United States Navy SEALs",
+     "u": "https://en.wikipedia.org/wiki/United_States_Navy_SEALs",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Wikipedia — National Geospatial-Intelligence Agency",
+     "org": "Wikipedia en inglés",
+     "title": "National Geospatial-Intelligence Agency",
+     "u": "https://en.wikipedia.org/wiki/National_Geospatial-Intelligence_Agency",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ncis",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "espionaje",
+   "sub": "Estados Unidos",
+   "title": "El NCIS de la serie de televisión existe y la mitad de su personal son civiles",
+   "desc": "El Servicio de Investigación Criminal Naval investiga delitos en la Armada y los Marines. Sus raíces se remontan a 1882.",
+   "body": "Mucha gente conoce el NCIS por la serie de televisión del mismo nombre, que se estrenó en 2003. Pero el Servicio de Investigación Criminal Naval es una agencia real: es el principal organismo federal de investigación criminal del Departamento de la Marina de Estados Unidos. Investiga los delitos graves relacionados con la Armada y el Cuerpo de Marines, y también trabaja en contraespionaje, antiterrorismo y amenazas informáticas.\n\nSus raíces se remontan a 1882, cuando una orden de la Armada creó la Oficina de Inteligencia Naval. En 1966 se fundó el Servicio de Investigación Naval, que en 1992 se reorganizó bajo dirección civil y en 1993 adoptó su nombre actual.",
+   "deep": "Un detalle que la gente no suele saber es que alrededor de la mitad de su personal es civil, y la otra mitad son agentes especiales federales armados, con autoridad para investigar y detener. En total tiene unas 2.500 personas, y su sede está en la base de los Marines de Quantico, en Virginia. La serie de televisión, que comenzó como un derivado de otra serie de abogados militares, convirtió a esta pequeña agencia en una de las más conocidas del planeta.",
+   "sources": [
+    {
+     "t": "Wikipedia — Naval Criminal Investigative Service",
+     "org": "Wikipedia en inglés",
+     "title": "Naval Criminal Investigative Service",
+     "u": "https://en.wikipedia.org/wiki/Naval_Criminal_Investigative_Service",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-pinkerton",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "Estados Unidos",
+   "title": "Antes de existir el FBI, una agencia privada de detectives protegió a Lincoln y espió para el Norte",
+   "desc": "La agencia Pinkerton se fundó hacia 1850 en Chicago. Su logotipo de un ojo abierto y su lema «Nunca dormimos» se hicieron famosos.",
+   "body": "Hacia 1850, en Chicago, el escocés Allan Pinkerton y el abogado Edward Rucker fundaron una agencia de detectives privados. En una época en que Estados Unidos no tenía una policía federal como el FBI, la agencia Pinkerton llenó ese vacío. Entre las décadas de 1870 y 1890 llegó a ser la mayor organización privada de seguridad del mundo.\n\nSu fama empezó en 1861. Pinkerton aseguró haber frustrado un complot para asesinar al presidente electo Abraham Lincoln en Baltimore, y una de sus detectives, Kate Warne, ayudó a llevar a Lincoln a salvo hasta Washington. De ese éxito nacieron su logotipo, un ojo abierto, y su lema, «Nunca dormimos». Durante la guerra civil, la agencia fue contratada para espiar a los confederados.",
+   "deep": "Pero su historia también tiene una cara oscura. La agencia se hizo conocida por romper huelgas al servicio de grandes empresas, y en 1892 participó en la huelga de Homestead, que terminó en enfrentamientos con muertos. Al año siguiente, en 1893, el Congreso aprobó la llamada Ley Anti-Pinkerton, que limitó que el Gobierno federal contratara a esa agencia. Con el tiempo, las funciones que cumplía pasaron a agencias públicas como el Servicio Secreto y el FBI. En 1999, la empresa sueca Securitas compró la compañía, que sigue existiendo como filial. Su historia ilustra cómo nació la investigación profesional en Estados Unidos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Pinkerton (detective agency)",
+     "org": "Wikipedia en inglés",
+     "title": "Pinkerton (detective agency)",
+     "u": "https://en.wikipedia.org/wiki/Pinkerton_(detective_agency)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-cisa-ciberseguridad",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "espionaje",
+   "sub": "Estados Unidos",
+   "title": "La agencia de ciberseguridad de EE. UU. dijo que las elecciones de 2020 fueron seguras y su director fue despedido",
+   "desc": "CISA se creó en 2018 para proteger las redes del Gobierno y las infraestructuras críticas. Desde 2025 ha perdido más de un tercio de su personal.",
+   "body": "La Agencia de Ciberseguridad y Seguridad de las Infraestructuras, conocida como CISA, se creó el 16 de noviembre de 2018 dentro del Departamento de Seguridad Nacional. Su misión es proteger las infraestructuras críticas del país, físicas y digitales, como la red eléctrica, el agua o las comunicaciones, además de las redes informáticas del Gobierno federal. También colabora con los estados y con empresas privadas en materia de ciberseguridad.\n\nSu momento más conocido llegó tras las elecciones presidenciales de 2020. El 12 de noviembre de ese año, la agencia publicó un comunicado en el que afirmaba que no había pruebas de que ningún sistema de votación hubiera borrado, perdido o cambiado votos, ni de que hubiera sido comprometido de alguna forma.",
+   "deep": "El 17 de noviembre de 2020, el presidente Donald Trump destituyó al director de la agencia, Chris Krebs, después de sus declaraciones públicas sobre la seguridad electoral. A partir de 2025, la agencia empezó a desmantelar parte de su estructura, y más de un tercio de su personal ha sido despedido desde enero de ese año, incluidos recortes vinculados a una interrupción de la financiación del Departamento de Seguridad Nacional a comienzos de 2026. La historia de CISA muestra cómo la ciberseguridad se ha convertido en una parte central de la seguridad nacional, y también cómo puede verse envuelta en disputas políticas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Cybersecurity and Infrastructure Security Agency",
+     "org": "Wikipedia en inglés",
+     "title": "Cybersecurity and Infrastructure Security Agency",
+     "u": "https://en.wikipedia.org/wiki/Cybersecurity_and_Infrastructure_Security_Agency",
      "kind": "enciclopedia",
      "accessed": "2026-11-29",
      "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
@@ -46504,6 +47039,230 @@ window.SQ_CONTENT = {
    ],
    "a": 0,
    "exp": "Dejó alrededor del 94 % de su fortuna para crear los premios, entregados desde 1901."
+  },
+  {
+   "id": "q683",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-servicio-secreto-eeuu",
+   "q": "¿Para qué se creó originalmente el Servicio Secreto de Estados Unidos en 1865?",
+   "o": [
+    "Para combatir la falsificación de moneda",
+    "Para proteger al presidente",
+    "Para espiar a otros países",
+    "Para vigilar las fronteras"
+   ],
+   "a": 0,
+   "exp": "Empezó a proteger a los presidentes tras el asesinato de McKinley en 1901."
+  },
+  {
+   "id": "q684",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-dea",
+   "q": "¿En qué se especializa la DEA de Estados Unidos?",
+   "o": [
+    "En combatir el tráfico de drogas",
+    "En proteger al presidente",
+    "En espiar por satélite",
+    "En cobrar impuestos"
+   ],
+   "a": 0,
+   "exp": "Se creó en 1973 y tiene oficinas en 68 países."
+  },
+  {
+   "id": "q685",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-us-marshals",
+   "q": "¿Qué presidente creó en 1789 la agencia de los US Marshals?",
+   "o": [
+    "George Washington",
+    "Abraham Lincoln",
+    "Thomas Jefferson",
+    "Richard Nixon"
+   ],
+   "a": 0,
+   "exp": "Es la agencia federal de aplicación de la ley más antigua de Estados Unidos."
+  },
+  {
+   "id": "q686",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-oss",
+   "q": "¿Qué agencia de espionaje precedió a la CIA durante la Segunda Guerra Mundial?",
+   "o": [
+    "La OSS",
+    "El FBI",
+    "La DEA",
+    "El Servicio Secreto"
+   ],
+   "a": 0,
+   "exp": "La dirigió William «Wild Bill» Donovan; Julia Child trabajó en ella."
+  },
+  {
+   "id": "q687",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-nro-satelites",
+   "q": "¿Cómo hacían llegar a la Tierra la película de sus fotos los primeros satélites espía de EE. UU.?",
+   "o": [
+    "En cápsulas que aviones atrapaban en el aire",
+    "Por radio",
+    "Con astronautas",
+    "No podían enviarla"
+   ],
+   "a": 0,
+   "exp": "Era el programa Corona, de la Oficina Nacional de Reconocimiento."
+  },
+  {
+   "id": "q688",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-dia-ana-montes",
+   "q": "¿Para qué país espiaba Ana Montes, analista de la DIA?",
+   "o": [
+    "Para Cuba",
+    "Para Rusia",
+    "Para China",
+    "Para Irán"
+   ],
+   "a": 0,
+   "exp": "Fue detenida en 2001 y condenada a 25 años de prisión."
+  },
+  {
+   "id": "q689",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-comunidad-inteligencia-eeuu",
+   "q": "¿Cuántas agencias forman la comunidad de inteligencia de Estados Unidos?",
+   "o": [
+    "18",
+    "1",
+    "3",
+    "50"
+   ],
+   "a": 0,
+   "exp": "Desde 2005 las coordina el director de Inteligencia Nacional."
+  },
+  {
+   "id": "q690",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-seguridad-nacional-dhs",
+   "q": "¿Qué organismo revisa a los pasajeros en los aeropuertos de EE. UU. y depende del Departamento de Seguridad Nacional?",
+   "o": [
+    "La TSA",
+    "La CIA",
+    "La NASA",
+    "La DEA"
+   ],
+   "a": 0,
+   "exp": "El departamento se creó en 2002 fusionando 22 agencias."
+  },
+  {
+   "id": "q691",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-atf-eliot-ness",
+   "q": "¿Qué famoso agente que persiguió a Al Capone trabajó en la agencia antecesora de la ATF?",
+   "o": [
+    "Eliot Ness",
+    "J. Edgar Hoover",
+    "Wyatt Earp",
+    "James Bond"
+   ],
+   "a": 0,
+   "exp": "La ATF nació de una oficina de impuestos de 1886."
+  },
+  {
+   "id": "q692",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-delta-force",
+   "q": "¿Qué unidad estadounidense capturó a Nicolás Maduro en enero de 2026?",
+   "o": [
+    "La Fuerza Delta",
+    "La NASA",
+    "La DEA",
+    "Los US Marshals"
+   ],
+   "a": 0,
+   "exp": "Se fundó en 1977 a imagen del SAS británico."
+  },
+  {
+   "id": "q693",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-navy-seals",
+   "q": "¿Qué significa la sigla SEAL de la Armada de EE. UU.?",
+   "o": [
+    "Mar, aire y tierra",
+    "Seguridad, espionaje y libertad",
+    "Soldados especiales del Atlántico",
+    "Servicio de élite armado"
+   ],
+   "a": 0,
+   "exp": "Su unidad más conocida mató a Osama bin Laden en 2011."
+  },
+  {
+   "id": "q694",
+   "cat": "espionaje",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-ncis",
+   "q": "¿De qué se ocupa el NCIS en la vida real?",
+   "o": [
+    "De investigar delitos en la Armada y los Marines de EE. UU.",
+    "De proteger al presidente",
+    "De perseguir el narcotráfico",
+    "De vigilar los aeropuertos"
+   ],
+   "a": 0,
+   "exp": "Sus raíces se remontan a 1882 y la mitad de su personal son civiles."
+  },
+  {
+   "id": "q695",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-pinkerton",
+   "q": "¿Qué presidente protegió la agencia Pinkerton de un complot en 1861?",
+   "o": [
+    "Abraham Lincoln",
+    "George Washington",
+    "John F. Kennedy",
+    "Theodore Roosevelt"
+   ],
+   "a": 0,
+   "exp": "Su detective Kate Warne ayudó a llevarlo a salvo a Washington."
+  },
+  {
+   "id": "q696",
+   "cat": "espionaje",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-cisa-ciberseguridad",
+   "q": "¿Qué protege la agencia CISA de Estados Unidos?",
+   "o": [
+    "Las infraestructuras críticas y las redes del Gobierno",
+    "Al presidente",
+    "Las fronteras marítimas",
+    "Los parques nacionales"
+   ],
+   "a": 0,
+   "exp": "Se creó en 2018 dentro del Departamento de Seguridad Nacional."
   }
  ],
  "series": [
@@ -47003,7 +47762,21 @@ window.SQ_CONTENT = {
     "c-snowden",
     "m-mata-hari",
     "m-james-bond-real",
-    "c-turing-enigma"
+    "c-turing-enigma",
+    "c-servicio-secreto-eeuu",
+    "c-dea",
+    "c-us-marshals",
+    "c-oss",
+    "c-nro-satelites",
+    "c-dia-ana-montes",
+    "c-comunidad-inteligencia-eeuu",
+    "c-seguridad-nacional-dhs",
+    "c-atf-eliot-ness",
+    "c-delta-force",
+    "c-navy-seals",
+    "c-ncis",
+    "c-pinkerton",
+    "c-cisa-ciberseguridad"
    ]
   }
  ]

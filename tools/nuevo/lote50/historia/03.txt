@@ -1,0 +1,129 @@
+@c-ciudad-colonial-primeras
+cat: historia
+type: curiosidad
+sub: República Dominicana
+level: 1
+claim: hecho
+title: En la Ciudad Colonial de Santo Domingo están la primera calle y la fortaleza europea más antigua de América
+desc: Fundada en 1496, la ciudad conserva la calle Las Damas, la Fortaleza Ozama y la Catedral Primada. Es Patrimonio de la Humanidad desde 1990.
+b: Santo Domingo fue fundada el 5 de agosto de 1496 por Bartolomé Colón, hermano de Cristóbal Colón. En 1502, el gobernador Nicolás de Ovando la trasladó a la orilla occidental del río Ozama, donde está hoy la Ciudad Colonial. Allí se conservan varias de las construcciones europeas más antiguas del continente americano.
+b: La calle Las Damas se considera la primera calle construida en el Nuevo Mundo. Empieza junto a la Fortaleza Ozama, levantada entre 1502 y 1508 por iniciativa de Ovando, que es la fortificación militar europea más antigua de América. Su torre principal, la Torre del Homenaje, servía para vigilar el río Ozama y el mar Caribe, y la fortaleza tenía calabozos para prisioneros. En 1965 dejó de ser un recinto militar y se convirtió en un espacio público.
+d: Muy cerca se alza la Catedral Primada de América. Su construcción comenzó en 1512, la primera piedra se colocó en 1521, y fue consagrada en 1541. En 1546, el papa Pablo III, a petición del emperador Carlos V, le concedió el título de catedral metropolitana y primada de las Indias, de ahí su nombre. Combina estilos: su puerta principal es plateresca y dos de sus tres puertas son góticas. Durante un tiempo guardó los restos de Cristóbal Colón, que después se trasladaron al Faro a Colón. Otro edificio emblemático es el Alcázar de Colón, que perteneció a Diego Colón, hijo del almirante. La UNESCO declaró la Ciudad Colonial Patrimonio de la Humanidad el 8 de diciembre de 1990.
+src: https://es.wikipedia.org/wiki/Ciudad_Colonial_(Santo_Domingo) | Wikipedia en español | Ciudad Colonial (Santo Domingo)
+src: https://es.wikipedia.org/wiki/Fortaleza_Ozama | Wikipedia en español | Fortaleza Ozama
+src: https://es.wikipedia.org/wiki/Catedral_Primada_de_Am%C3%A9rica | Wikipedia en español | Catedral Primada de América
+q: ¿Qué calle de Santo Domingo se considera la primera construida en el Nuevo Mundo? | La calle Las Damas ; La calle El Conde ; La avenida Duarte ; La avenida Winston Churchill | 0 | Empieza junto a la Fortaleza Ozama, la fortificación europea más antigua de América.
+
+@c-meridiano-greenwich
+cat: historia
+type: curiosidad
+sub: República Dominicana
+level: 2
+claim: hecho
+title: Solo un país votó en contra de que el meridiano cero pasara por Greenwich: la República Dominicana
+desc: En la Conferencia Internacional del Meridiano de 1884, la votación quedó 22 a favor, 1 en contra y 2 abstenciones. El voto en contra fue de Santo Domingo.
+b: En el siglo XIX, cada país solía medir la longitud geográfica desde su propio meridiano de referencia: París, Cádiz, Washington… Eso complicaba la navegación y el comercio. Para resolverlo, en octubre de 1884 se reunió en Washington la Conferencia Internacional del Meridiano, convocada a petición del presidente estadounidense Chester A. Arthur. Asistieron 41 delegados de 26 países.
+b: Los delegados recomendaron adoptar el meridiano que pasa por el observatorio de Greenwich, en Londres, como el meridiano cero de longitud para todo el mundo. La votación quedó así: 22 votos a favor, 2 abstenciones, las de Francia y Brasil, y un solo voto en contra: el de Santo Domingo, es decir, la República Dominicana.
+d: Francia, que tenía su propio meridiano en París, se resistió durante décadas: siguió usando la hora de París hasta 1911. La conferencia también propuso un «día universal», que empezaría a la medianoche en Greenwich y se contaría de 0 a 24 horas. Contra lo que mucha gente cree, la conferencia no estableció los husos horarios; esos se fueron adoptando después, país por país. Hoy el meridiano de Greenwich es la referencia de los mapas, de los sistemas de navegación por satélite y de la hora mundial. Y en los registros de aquella decisión histórica figura un detalle curioso: el único «no» fue dominicano.
+src: https://en.wikipedia.org/wiki/International_Meridian_Conference | Wikipedia en inglés | International Meridian Conference
+q: ¿Qué país votó en contra de que el meridiano cero pasara por Greenwich en 1884? | La República Dominicana (Santo Domingo) ; Francia ; Brasil ; España | 0 | Francia y Brasil se abstuvieron; el único voto en contra fue el de Santo Domingo.
+
+@c-big-ben
+cat: historia
+type: curiosidad
+sub: Edad contemporánea
+level: 1
+claim: hecho
+title: El reloj del Big Ben se ajusta poniendo o quitando monedas en su péndulo
+desc: Big Ben es el apodo de la gran campana y, por extensión, de la torre. Su campana se agrietó en 1859 y nunca se reparó.
+b: Mucha gente llama Big Ben a la famosa torre del reloj del Parlamento británico, en Londres. En realidad, Big Ben es el apodo de la Gran Campana, y por extensión se usa también para la torre, que oficialmente se llamaba Torre del Reloj. En 2012 se le cambió el nombre a Torre Isabel, en honor del jubileo de diamante de la reina Isabel II.
+b: La construcción de la torre empezó en 1843 y el reloj se instaló en abril de 1859. La Gran Campana pesa unas 13,7 toneladas. En septiembre de 1859, poco después de empezar a sonar, se agrietó, y nunca se reparó: por eso su sonido tiene un tono particular.
+d: El reloj tiene un sistema de ajuste sorprendentemente sencillo: unas viejas monedas de un penique colocadas sobre el péndulo. Añadir o quitar una moneda cambia la velocidad del reloj en unos 0,4 segundos al día. Entre 2017 y noviembre de 2022, las campanadas estuvieron en silencio casi todo el tiempo por una gran restauración. Sobre el origen del nombre «Big Ben» hay dos teorías: unos creen que honra a sir Benjamin Hall, que supervisó las obras, y otros, a Ben Caunt, un boxeador famoso de la época. Ninguna de las dos se ha podido demostrar. Lo que sí es seguro es que se ha convertido en uno de los símbolos más reconocidos del Reino Unido.
+src: https://en.wikipedia.org/wiki/Big_Ben | Wikipedia en inglés | Big Ben
+q: ¿Qué es realmente el Big Ben? | El apodo de la gran campana del reloj ; El nombre del río de Londres ; Un rey británico ; El nombre del Parlamento | 0 | Por extensión se usa también para la torre, que desde 2012 se llama Torre Isabel.
+
+@m-neron-lira
+cat: historia
+type: mito
+verdict: matizado
+sub: Roma antigua
+level: 1
+claim: hecho
+title: «Nerón tocaba la lira mientras Roma ardía»
+desc: Es un rumor que nunca se confirmó. Cuando empezó el incendio, Nerón estaba a unos 56 kilómetros, y después abrió sus jardines a los damnificados.
+b: El gran incendio de Roma empezó la noche del 18 al 19 de julio del año 64, cerca del Circo Máximo. Ardió durante seis días, se reavivó y siguió otros tres. De los 14 distritos de la ciudad, tres quedaron completamente arrasados, siete muy dañados y solo cuatro se salvaron. Pronto circuló un rumor: que el emperador Nerón había cantado o tocado la lira mientras contemplaba el desastre.
+b: Ese rumor nunca se confirmó. Cuando empezó el fuego, Nerón estaba en su villa de Antium, a unos 56 kilómetros, y es posible que regresara a la ciudad antes de que se apagara el fuego. Allí abrió jardines y edificios públicos para dar refugio a quienes habían perdido su casa. La expresión popular de que «tocaba el violín» es, además, un anacronismo: el violín no existía en la Roma antigua.
+d: Otro rumor afirmaba que el propio Nerón había provocado el incendio para despejar terreno y construir su lujoso palacio, la Domus Aurea. Pero buena parte de ese terreno ya le pertenecía. Según el historiador Tácito, Nerón culpó a la comunidad cristiana del incendio, lo que dio inicio a la primera persecución de cristianos en el imperio. Hoy los historiadores destacan otras causas del desastre: la enorme densidad de población de Roma, las construcciones apiñadas y la escasa preparación de la ciudad ante las catástrofes. Nerón tuvo un gobierno con muchas sombras, pero la escena de la lira junto al fuego pertenece más a la leyenda que a la historia.
+src: https://en.wikipedia.org/wiki/Great_Fire_of_Rome | Wikipedia en inglés | Great Fire of Rome
+q: ¿Dónde estaba Nerón cuando empezó el gran incendio de Roma? | En su villa de Antium, a unos 56 kilómetros ; En el Coliseo ; En Grecia ; En el Senado | 0 | El rumor de que cantó mientras Roma ardía nunca se confirmó.
+
+@m-pulgar-gladiadores
+cat: historia
+type: mito
+verdict: matizado
+sub: Roma antigua
+level: 1
+claim: hecho
+title: «Pulgar abajo significaba la muerte del gladiador»
+desc: No se sabe con certeza. La idea la popularizó un cuadro de 1872, y algunos estudiosos creen que el pulgar hacia arriba era el que pedía la muerte.
+b: En las películas de romanos, el público del anfiteatro decide la suerte del gladiador vencido: pulgar hacia arriba para perdonarle la vida, pulgar hacia abajo para que muera. Pero los historiadores no saben con certeza cuál era el gesto. Las fuentes latinas hablan de «pollice verso», que significa «con el pulgar girado», sin explicar hacia dónde.
+b: La imagen que hoy tenemos en la cabeza se popularizó gracias a un cuadro: «Pollice verso», pintado en 1872 por el artista francés Jean-Léon Gérôme, en el que el público señala con el pulgar hacia abajo. La obra fue tan influyente que fijó la idea en la cultura popular, y desde entonces la han repetido películas como «Gladiator», del año 2000.
+d: Los estudiosos han propuesto varias interpretaciones: que el pulgar se giraba hacia arriba, hacia abajo, se ponía en horizontal o se escondía dentro del puño. El investigador Anthony Corbeill llegó a la conclusión de que un pulgar levantado hacia arriba señalaba la muerte, mientras que apretar el pulgar contra el puño cerrado era un gesto de clemencia. Es decir, podría ser exactamente al revés de lo que vemos en el cine. Como no hay una descripción clara en las fuentes antiguas, el debate sigue abierto. Lo que sí sabemos es que el gesto famoso de los «pulgares» de las películas se basa en un cuadro del siglo XIX, no en una prueba histórica.
+src: https://en.wikipedia.org/wiki/Pollice_verso | Wikipedia en inglés | Pollice verso
+q: ¿Qué popularizó la idea de que el pulgar hacia abajo condenaba al gladiador? | Un cuadro de Jean-Léon Gérôme de 1872 ; Un texto de Julio César ; Una moneda romana ; Una ley del Senado | 0 | Algunos estudiosos creen que el pulgar hacia arriba era el que pedía la muerte.
+
+@c-queja-ea-nasir
+cat: historia
+type: curiosidad
+sub: Antigüedad
+level: 1
+claim: hecho
+title: La reclamación de un cliente más antigua conocida tiene unos 3.750 años
+desc: En una tablilla de arcilla, un hombre llamado Nanni se queja de que un comerciante le vendió cobre de mala calidad y trató mal a su enviado.
+b: Hacia el año 1750 a. C., un hombre llamado Nanni envió una tablilla de arcilla escrita en escritura cuneiforme a un comerciante de cobre llamado Ea-nasir, en la ciudad sumeria de Ur, en la actual Irak. No era una carta amable: era una reclamación en toda regla.
+b: Nanni se quejaba de que Ea-nasir le había vendido lingotes de cobre de mala calidad. Él ya había pagado, pero se negaba a aceptar ese cobre. Y añadía otra queja: su sirviente, enviado a resolver el asunto, había sido tratado con desprecio. Exigía que le devolvieran su dinero.
+d: La tablilla la encontró el arqueólogo británico sir Leonard Woolley durante las excavaciones de Ur, realizadas entre 1922 y 1934 por la Universidad de Pensilvania y el Museo Británico. El Libro Guinness de los récords la considera la reclamación de un cliente por escrito más antigua conocida. Normalmente se guarda en el Museo Británico, aunque está prestada a un museo de Abu Dabi hasta aproximadamente 2027. En febrero de 2015, la historia se convirtió en un fenómeno de internet, y Ea-nasir pasó a ser famoso como «el peor comerciante de la historia». La tablilla demuestra algo muy humano: hace casi cuatro mil años, la gente ya se enfadaba por un mal servicio al cliente.
+src: https://en.wikipedia.org/wiki/Complaint_tablet_to_Ea-nasir | Wikipedia en inglés | Complaint tablet to Ea-nasir
+q: ¿De qué se quejaba Nanni en la famosa tablilla a Ea-nasir? | De que le vendió cobre de mala calidad ; De que no le pagó un caballo ; De un impuesto injusto ; De un vecino ruidoso | 0 | Es la reclamación de un cliente por escrito más antigua conocida, de hacia 1750 a. C.
+
+@c-olimpiadas-antiguas
+cat: historia
+type: curiosidad
+sub: Antigüedad
+level: 1
+claim: hecho
+title: En los primeros Juegos Olímpicos solo había una prueba: una carrera de unos 190 metros
+desc: Según la tradición empezaron en el 776 a. C. Los atletas competían desnudos y el premio era una corona de olivo.
+b: Los Juegos Olímpicos antiguos se celebraban cada cuatro años en Olimpia, un santuario griego dedicado a Zeus. La tradición sitúa los primeros en el año 776 a. C., aunque la fecha exacta se discute. Al principio había una sola prueba: el «stadion», una carrera de unos 190 metros. De su nombre procede la palabra «estadio».
+b: Con el tiempo se añadieron otras competiciones, entre ellas las carreras de carros. Durante la mayor parte de su historia, los atletas compitieron desnudos. Los ganadores no recibían medallas, sino coronas de hojas de olivo.
+d: Las mujeres casadas tenían prohibido asistir, aunque es posible que las jóvenes solteras pudieran mirar. Aun así, una mujer figura en la lista de campeones: Cinisca de Esparta, dueña de un carro de caballos que ganó una carrera; en esas pruebas, el título se otorgaba al propietario del carro, no al conductor. Durante los juegos se declaraba una tregua sagrada para que los atletas y los peregrinos pudieran viajar con seguridad. Los últimos juegos registrados con seguridad se celebraron en el año 393, bajo el emperador Teodosio I, aunque es posible que continuaran un tiempo más. Los Juegos modernos, inspirados en los antiguos, recuperaron la tradición más de mil quinientos años después.
+src: https://en.wikipedia.org/wiki/Ancient_Olympic_Games | Wikipedia en inglés | Ancient Olympic Games
+q: ¿Qué premio recibían los ganadores de los Juegos Olímpicos antiguos? | Una corona de hojas de olivo ; Una medalla de oro ; Un caballo ; Una estatua de plata | 0 | Al principio la única prueba era una carrera de unos 190 metros, el stadion.
+
+@c-chernobil
+cat: historia
+type: curiosidad
+sub: Siglo XX
+level: 2
+claim: hecho
+title: El mundo supo del accidente de Chernóbil porque saltaron las alarmas en una central de Suecia
+desc: El reactor 4 explotó el 26 de abril de 1986 durante una prueba. La Unión Soviética solo lo admitió cuando Suecia detectó la radiación.
+b: El 26 de abril de 1986, el reactor número 4 de la central nuclear de Chernóbil, cerca de la ciudad de Prípiat, en la actual Ucrania, explotó durante una prueba de seguridad. Dos ingenieros murieron en las explosiones, y otras 28 personas murieron de síndrome de radiación aguda en los tres meses siguientes.
+b: Las autoridades soviéticas tardaron en reaccionar. Los habitantes de Prípiat empezaron a ser evacuados el 27 de abril, y 36 horas después del accidente se estableció una zona de exclusión de 10 kilómetros, con unas 49.000 personas evacuadas al principio. Más tarde la zona se amplió a 30 kilómetros.
+d: El 28 de abril, en la central nuclear de Forsmark, en Suecia, saltaron las alarmas por un nivel de radiación anormal. La Unión Soviética negó al principio que hubiera ocurrido un accidente, y solo lo reconoció cuando Suecia indicó que alertaría al Organismo Internacional de Energía Atómica. Las estimaciones de muertes a largo plazo varían mucho: desde unas 4.000, según la ONU, hasta 16.000 en toda Europa. En 2016 se terminó el Nuevo Confinamiento Seguro, una gigantesca estructura que se deslizó sobre el viejo sarcófago para cubrir el reactor. Paradójicamente, sin presencia humana, la zona de exclusión se ha convertido en un bosque con abundante vida salvaje.
+src: https://en.wikipedia.org/wiki/Chernobyl_disaster | Wikipedia en inglés | Chernobyl disaster
+q: ¿Qué país detectó la radiación de Chernóbil y obligó a la Unión Soviética a admitir el accidente? | Suecia ; Estados Unidos ; Japón ; Brasil | 0 | Las alarmas saltaron en la central de Forsmark el 28 de abril de 1986.
+
+@c-escritura-cuneiforme
+cat: historia
+type: curiosidad
+sub: Antigüedad
+level: 1
+claim: hecho
+title: La escritura nació para llevar cuentas, no para contar historias
+desc: La escritura cuneiforme surgió en Sumeria hacia el 3300 a. C. a partir de fichas de arcilla para registrar ganado y mercancías. Se usó durante más de 3.000 años.
+b: La escritura cuneiforme es uno de los sistemas de escritura más antiguos del mundo. Surgió en la ciudad de Uruk, en Sumeria, en la actual Irak, a finales del cuarto milenio antes de Cristo; los primeros documentos indiscutibles son de hacia el 3300 a. C. Su origen fue práctico: se desarrolló a partir de pequeñas fichas de arcilla que servían para registrar ganado y mercancías. Es decir, la escritura nació para llevar la contabilidad.
+b: Al principio se dibujaban pictogramas sobre arcilla con una caña afilada. Más tarde se empezó a usar un punzón con punta en forma de cuña, que dejaba marcas triangulares; de ahí el nombre «cuneiforme», del latín «cuneus», cuña.
+d: Fue un sistema extraordinariamente duradero: se usó durante más de tres mil años para escribir muchas lenguas distintas, como el sumerio, el acadio, el hitita y el elamita. El último texto conocido es un texto astronómico de Uruk del año 79 o 80 d. C. Después se olvidó por completo, hasta que en el siglo XIX los estudiosos lo descifraron, en buena parte gracias a la inscripción trilingüe de Behistún, en Irán; hacia 1857 ya podía leerse. Se calcula que se han excavado entre 500.000 y 2 millones de tablillas, pero solo se han leído o publicado entre 30.000 y 100.000. Gran parte de la historia de Mesopotamia sigue esperando a que alguien la lea.
+src: https://en.wikipedia.org/wiki/Cuneiform | Wikipedia en inglés | Cuneiform
+q: ¿Para qué se usaron, en su origen, las fichas de arcilla de las que nació la escritura cuneiforme? | Para llevar cuentas de ganado y mercancías ; Para escribir poemas ; Para rezar ; Para jugar | 0 | Surgió en Sumeria hacia el 3300 a. C. y se usó más de tres mil años.

@@ -1,0 +1,139 @@
+@c-ruta-seda
+cat: historia
+type: curiosidad
+sub: Antigüedad
+level: 1
+claim: hecho
+title: La Ruta de la Seda nunca fue una sola ruta, y su nombre es del siglo XIX
+desc: Era una red de caminos terrestres y marítimos de más de 6.400 kilómetros. Por ella viajaron la seda, el papel, las religiones y también la peste.
+b: Cuando se habla de la Ruta de la Seda se imagina un único camino entre China y Europa. En realidad, fue siempre una red de rutas terrestres y marítimas, y las mercancías solían pasar por muchas manos intermediarias antes de llegar a su destino. Las rutas terrestres se extendían más de 6.400 kilómetros, conectando Oriente y Occidente.
+b: Su origen se sitúa en la expansión de la dinastía Han hacia Asia Central, impulsada en parte por el enviado chino Zhang Qian, que comenzó a formar esa red hacia el 114 a. C. El nombre, en cambio, es mucho más reciente: lo popularizó en 1877 el geógrafo alemán Ferdinand von Richthofen.
+d: Por esas rutas no solo viajó la seda. También circularon el té, la porcelana, el papel y la pólvora, y con ellos religiones, sobre todo el budismo, filosofías y conocimientos científicos. Pero también se propagaron enfermedades, como la peste, que pudo contribuir a la llegada de la peste negra a Europa. A partir de 1453, el control otomano de las rutas terrestres empujó a las potencias europeas a buscar caminos por mar, lo que ayudó a iniciar la era de los grandes viajes de exploración. En 2014, la UNESCO declaró Patrimonio de la Humanidad un tramo de esta red, el corredor de Chang'an-Tianshan. La Ruta de la Seda fue, en el fondo, una de las primeras formas de globalización.
+src: https://en.wikipedia.org/wiki/Silk_Road | Wikipedia en inglés | Silk Road
+q: ¿Quién popularizó el nombre «Ruta de la Seda» en 1877? | El geógrafo alemán Ferdinand von Richthofen ; Marco Polo ; Gengis Kan ; Cristóbal Colón | 0 | La red de rutas era mucho más antigua, de la época de la dinastía Han.
+
+@c-codigo-hammurabi
+cat: historia
+type: curiosidad
+sub: Antigüedad
+level: 1
+claim: hecho
+title: El famoso «ojo por ojo» del Código de Hammurabi castigaba distinto según la clase social
+desc: Escrito hacia el 1753 a. C. en Babilonia, tiene 282 leyes grabadas en una piedra de 2,25 metros. Hoy está en el Louvre.
+b: El Código de Hammurabi es una de las colecciones de leyes más famosas de la Antigüedad. Se escribió hacia el 1753 a. C., al final del reinado de Hammurabi, rey de Babilonia, en lengua acadia. Está grabado en una estela de basalto de 2,25 metros de altura, con un relieve que muestra al rey ante el dios del sol, Shamash.
+b: Los estudiosos cuentan 282 leyes, redactadas como casos concretos: «si alguien hace esto, entonces le ocurrirá aquello». Tratan de delitos, familia, propiedad y comercio. Su principio más conocido es la ley del talión, el «ojo por ojo», según la cual el castigo debía ser equivalente al daño.
+d: Pero ese principio no se aplicaba igual a todos: los castigos y las compensaciones variaban según la clase social de la víctima y del culpable. La estela tiene además su propia historia de viajes. Se encontró entre 1901 y 1902 en Susa, en el actual Irán, lejos de Babilonia. Se cree que el rey elamita Shutruk-Nakhunte se la llevó allí como botín de guerra. Hoy se conserva en el Museo del Louvre, en París. Aunque a menudo se dice que es el código de leyes más antiguo, no lo es: existen colecciones anteriores, como el Código de Ur-Nammu. Aun así, es uno de los textos legales más completos que conservamos del mundo antiguo.
+src: https://en.wikipedia.org/wiki/Code_of_Hammurabi | Wikipedia en inglés | Code of Hammurabi
+q: ¿Dónde se conserva hoy la estela del Código de Hammurabi? | En el Museo del Louvre, en París ; En Babilonia ; En el Museo Británico ; En el Vaticano | 0 | Se encontró en Susa, en el actual Irán, adonde se la llevaron como botín.
+
+@c-ostracismo
+cat: historia
+type: curiosidad
+sub: Antigüedad
+level: 1
+claim: hecho
+title: En la antigua Atenas se podía expulsar a un político votando con trozos de cerámica
+desc: El ostracismo desterraba durante diez años a quien recibiera más votos. De ahí viene la palabra que usamos hoy.
+b: En la democracia de Atenas existía un procedimiento curioso: el ostracismo. Una vez al año como máximo, los ciudadanos podían votar para expulsar de la ciudad durante diez años a una persona que consideraran peligrosa, a menudo un político al que se veía como un posible tirano. Según Plutarco, la votación solo era válida si se alcanzaba un mínimo de 6.000 votos.
+b: Para votar, cada ciudadano escribía un nombre en un «ostrakon», un trozo de cerámica rota, que se usaba como material de escritura barato. De esos fragmentos viene la palabra «ostracismo», que hoy usamos para hablar de aislar o excluir a alguien.
+d: No se presentaba ninguna acusación ni había defensa. Pero el castigo era limitado: el desterrado conservaba sus bienes y su posición, y podía volver al cabo de diez años. Se cuenta una anécdota famosa sobre Arístides, apodado «el Justo», desterrado en el año 482 a. C.: un votante analfabeto que no lo conocía le pidió que escribiera en su trozo de cerámica el nombre de Arístides, porque estaba cansado de oír que lo llamaban «el Justo». Arístides, según el relato, lo escribió. El último ostracismo conocido fue el de Hipérbolo, hacia el 417 a. C., y después el procedimiento dejó de usarse. Los arqueólogos han encontrado miles de esos trozos de cerámica con nombres grabados.
+src: https://en.wikipedia.org/wiki/Ostracism | Wikipedia en inglés | Ostracism
+q: ¿Con qué votaban los atenienses para desterrar a alguien mediante el ostracismo? | Con trozos de cerámica ; Con piedras blancas y negras ; Levantando la mano ; Con monedas | 0 | El nombre se escribía en un «ostrakon»; de ahí viene la palabra ostracismo.
+
+@c-hormigon-romano
+cat: historia
+type: curiosidad
+sub: Roma antigua
+level: 2
+claim: hecho
+title: El hormigón romano puede «curarse» solo, y por eso sigue en pie dos mil años después
+desc: Los romanos mezclaban cal con ceniza volcánica. Un estudio de 2023 descubrió que tiene grumos de cal que sellan las grietas.
+b: Los antiguos romanos usaban un hormigón, el «opus caementicium», de forma generalizada desde aproximadamente el 150 a. C. Combinaba un cemento que fraguaba con agua y un árido de piedras. Donde podían, usaban puzolana, una arena volcánica abundante en la bahía de Nápoles, que el arquitecto Vitruvio recomendaba para las construcciones.
+b: Con ese material construyeron obras que siguen en pie. La cúpula del Panteón de Roma, por ejemplo, es la mayor y más antigua cúpula de hormigón sin armadura de acero del mundo. Los científicos llevan años intentando entender por qué el hormigón romano dura tanto, cuando muchos hormigones modernos se deterioran en unas décadas.
+d: Una parte de la respuesta está en el mar. En los puertos romanos, el agua de mar reaccionaba con la ceniza volcánica y la cal, y formaba cristales minerales que podrían resistir las fracturas. Por eso se le ha llegado a considerar candidato a uno de los materiales de construcción más duraderos de la historia. En 2023, otro estudio encontró una pieza más del enigma: el hormigón romano contiene pequeños grumos de cal, probablemente porque se mezclaba en caliente con cal viva. Cuando el agua se filtra por una grieta, reacciona con esos grumos y forma cristales de carbonato de calcio que vuelven a sellarla. Es decir, el material tiene una capacidad de autorreparación.
+src: https://en.wikipedia.org/wiki/Roman_concrete | Wikipedia en inglés | Roman concrete
+q: ¿Qué ingrediente volcánico usaban los romanos en su hormigón? | La puzolana, una arena volcánica ; Lava fundida ; Azufre ; Obsidiana | 0 | Un estudio de 2023 mostró que su hormigón puede sellar sus propias grietas.
+
+@c-voto-mujer-nueva-zelanda
+cat: historia
+type: curiosidad
+sub: Edad contemporánea
+level: 1
+claim: hecho
+title: Nueva Zelanda fue el primer país donde todas las mujeres pudieron votar en elecciones nacionales
+desc: Ocurrió el 19 de septiembre de 1893, tras una campaña de recogida de firmas liderada por Kate Sheppard.
+b: El 19 de septiembre de 1893, Nueva Zelanda se convirtió en el primer país en el que todas las mujeres podían votar en las elecciones parlamentarias. Ese día, el gobernador dio la aprobación real a la ley electoral, que reconocía el derecho al voto a todas las mujeres mayores de 21 años.
+b: El logro fue el resultado de una larga campaña. Las sufragistas, encabezadas por Kate Sheppard, presentaron al Parlamento varias peticiones: más de 9.000 firmas en 1891, casi 20.000 en 1892 y unas 32.000 en 1893, alrededor de una cuarta parte de la población femenina adulta de origen europeo.
+d: Las mujeres votaron por primera vez en unas elecciones nacionales el 28 de noviembre de 1893, y en las circunscripciones maoríes, el 20 de diciembre. Sin embargo, el derecho a votar no incluía el derecho a ser elegidas: las mujeres no pudieron presentarse como candidatas al Parlamento hasta 1919. Ese año se presentaron tres, y ninguna resultó elegida. El ejemplo de Nueva Zelanda inspiró a los movimientos sufragistas de otros países, en los que la lucha por el voto femenino se prolongó durante décadas.
+src: https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand | Wikipedia en inglés | Women's suffrage in New Zealand
+q: ¿Qué país fue el primero en el que todas las mujeres pudieron votar en elecciones nacionales? | Nueva Zelanda ; Estados Unidos ; Francia ; Reino Unido | 0 | Ocurrió en 1893, tras la campaña liderada por Kate Sheppard.
+
+@c-fiebre-oro-california
+cat: historia
+type: curiosidad
+sub: Edad contemporánea
+level: 1
+claim: hecho
+title: En la fiebre del oro de California, los que más ganaron no fueron los mineros
+desc: En 1848 se encontró oro en Sutter's Mill. Llegaron unas 300.000 personas, pero los comerciantes ganaron más que la mayoría de los buscadores.
+b: El 24 de enero de 1848, James W. Marshall encontró oro en Sutter's Mill, un aserradero cerca de Coloma, en California. La noticia desató una de las migraciones más grandes de la historia de Estados Unidos: hacia 1855 habían llegado unas 300.000 personas, entre buscadores de oro, comerciantes y otros inmigrantes, aproximadamente la mitad por mar y la otra mitad por tierra.
+b: San Francisco se transformó por completo: pasó de unos 200 habitantes en 1846 a unos 36.000 en 1852. California se convirtió en el estado número 31 de Estados Unidos el 9 de septiembre de 1850.
+d: Pero la mayoría de los mineros obtuvo ganancias modestas o incluso perdió dinero. Quienes más se enriquecieron fueron, en general, los comerciantes que vendían herramientas, ropa y comida a los buscadores. Samuel Brannan fue el más rico de los primeros tiempos, y en 1853 un comerciante llamado Levi Strauss empezó a vender tela vaquera en San Francisco. La fiebre del oro tuvo también una cara trágica: aceleró el declive de la población indígena de California por enfermedades, hambre y violencia. El historiador Benjamin Madley estima que entre 9.400 y 16.000 indígenas fueron asesinados entre 1846 y 1873.
+src: https://en.wikipedia.org/wiki/California_gold_rush | Wikipedia en inglés | California gold rush
+q: Durante la fiebre del oro de California, ¿quiénes ganaron más en general? | Los comerciantes ; Los mineros ; Los soldados ; Los pescadores | 0 | Entre ellos estaba Levi Strauss, que empezó a vender tela vaquera en 1853.
+
+@c-canal-panama
+cat: historia
+type: curiosidad
+sub: Edad contemporánea
+level: 1
+claim: hecho
+title: El peaje más barato del Canal de Panamá lo pagó un hombre que lo cruzó nadando
+desc: Francia fracasó al construirlo y murieron unos 22.000 trabajadores. Estados Unidos lo terminó en 1914 y Panamá lo controla desde 1999.
+b: El primer intento de construir un canal en Panamá fue francés. En 1881, la compañía de Ferdinand de Lesseps, el mismo que había construido el canal de Suez, comenzó las obras. Pero en 1889 quebró. Se calcula que unos 22.000 trabajadores murieron por enfermedades y accidentes.
+b: Estados Unidos retomó el proyecto en 1904, y el canal se inauguró el 15 de agosto de 1914. Tiene 82 kilómetros de largo. Como el terreno no es llano, un sistema de esclusas eleva los barcos 26 metros hasta el lago Gatún, un gran lago artificial de agua dulce, y luego los vuelve a bajar al otro océano.
+d: Panamá asumió el control total del canal al mediodía del 31 de diciembre de 1999. En 2016 empezó a funcionar un tercer carril de esclusas más grandes, para barcos de mayor tamaño. Una travesía media entre las esclusas exteriores dura alrededor de 11 horas. El canal tiene también sus récords curiosos. El peaje más caro de un tránsito regular lo pagó en 2010 el crucero Norwegian Pearl: 375.600 dólares. Y el más barato de la historia lo pagó en 1928 el aventurero estadounidense Richard Halliburton, que cruzó el canal nadando y pagó 36 centavos, calculados según su peso, como si fuera un barco.
+src: https://en.wikipedia.org/wiki/Panama_Canal | Wikipedia en inglés | Panama Canal
+q: ¿Cuánto pagó Richard Halliburton por cruzar nadando el Canal de Panamá en 1928? | 36 centavos ; Nada ; 1.000 dólares ; 375.600 dólares | 0 | Es el peaje más barato de la historia del canal.
+
+@c-canal-suez
+cat: historia
+type: curiosidad
+sub: Edad contemporánea
+level: 1
+claim: hecho
+title: El canal de Suez estuvo cerrado ocho años y 15 barcos quedaron atrapados dentro
+desc: Se inauguró en 1869 y no tiene esclusas. Por él pasa alrededor del 8 % del comercio marítimo mundial.
+b: El canal de Suez, en Egipto, une el mar Mediterráneo con el mar Rojo y permite a los barcos viajar entre Europa y Asia sin rodear África. Lo impulsó el diplomático francés Ferdinand de Lesseps, que en 1858 fundó la compañía para construirlo, y se inauguró oficialmente el 17 de noviembre de 1869. Su construcción tuvo un alto coste humano: hasta 1864 se usó trabajo forzado, y decenas de miles de trabajadores murieron, muchos por enfermedades.
+b: Mide unos 193 kilómetros y, a diferencia del de Panamá, no tiene esclusas, porque el terreno es llano y casi no hay diferencia de nivel entre los dos mares.
+d: Su historia está llena de episodios dramáticos. En julio de 1956, el presidente egipcio Gamal Abdel Nasser lo nacionalizó, lo que desencadenó la crisis de Suez. En 1967, durante la guerra de los Seis Días, Egipto lo cerró, y permaneció cerrado ocho años; quince barcos quedaron atrapados en su interior y se les llamó la «flota amarilla», por la arena del desierto que los cubrió. Más recientemente, en marzo de 2021, el enorme portacontenedores Ever Given encalló y bloqueó el canal durante unos seis días, lo que mostró al mundo lo dependiente que es el comercio global de este paso: por él circula alrededor del 8 % del comercio marítimo mundial.
+src: https://en.wikipedia.org/wiki/Suez_Canal | Wikipedia en inglés | Suez Canal
+q: ¿Qué barco bloqueó el canal de Suez durante unos seis días en 2021? | El Ever Given ; El Titanic ; El Victoria ; El Queen Mary | 0 | Por el canal pasa alrededor del 8 % del comercio marítimo mundial.
+
+@c-estatua-libertad
+cat: historia
+type: curiosidad
+sub: Edad contemporánea
+level: 1
+claim: hecho
+title: La Estatua de la Libertad no siempre fue verde: al principio tenía color de cobre
+desc: Fue un regalo de Francia, inaugurado en 1886. Su estructura interna la diseñó Gustave Eiffel, y a sus pies hay una cadena rota.
+b: La Estatua de la Libertad fue un regalo del pueblo francés a Estados Unidos. Los franceses pagaron la estatua y los estadounidenses, el pedestal. La diseñó el escultor Frédéric Auguste Bartholdi, y su estructura interna de hierro, que sostiene la piel de cobre, es obra de Gustave Eiffel, el mismo ingeniero de la famosa torre de París. Se inauguró el 28 de octubre de 1886 en la bahía de Nueva York.
+b: Al principio no era verde: tenía el color marrón rojizo y brillante del cobre nuevo. Con los años, el cobre reaccionó con el aire y la humedad y formó una capa verde, una pátina. Empezó a extenderse hacia 1900, y en 1906 ya la cubría por completo. Esa capa, además, protege al metal.
+d: La estatua de cobre mide 46 metros, y desde el suelo hasta la antorcha hay 93 metros. Llegó desmontada a Nueva York en barco en junio de 1885. Sus detalles tienen significado: en la mano izquierda sostiene una tablilla con la inscripción «JULY IV MDCCLXXVI», el 4 de julio de 1776, fecha de la Declaración de Independencia de Estados Unidos. Y su pie izquierdo pisa una cadena y un grillete rotos, un símbolo de la abolición de la esclavitud. Para millones de inmigrantes que llegaban por mar, fue la primera imagen de su nuevo país.
+src: https://en.wikipedia.org/wiki/Statue_of_Liberty | Wikipedia en inglés | Statue of Liberty
+q: ¿De qué color era originalmente la Estatua de la Libertad? | Marrón rojizo, como el cobre nuevo ; Verde ; Blanco ; Dorado | 0 | La pátina verde la cubrió por completo hacia 1906.
+
+@c-hermanos-wright
+cat: historia
+type: curiosidad
+sub: Edad contemporánea
+level: 1
+claim: hecho
+title: El primer vuelo de los hermanos Wright duró 12 segundos y recorrió menos que un avión de pasajeros
+desc: El 17 de diciembre de 1903, Orville Wright voló 37 metros. Los hermanos tenían un taller de bicicletas.
+b: Wilbur y Orville Wright eran dos hermanos que tenían un taller de bicicletas en Dayton, Ohio. Ese trabajo les dio habilidad mecánica y una idea clave: un vehículo inestable, como una bicicleta, puede mantenerse en equilibrio con práctica y control. A finales de 1901 construyeron en su taller un pequeño túnel de viento para probar decenas de alas en miniatura.
+b: El 17 de diciembre de 1903, en Kill Devil Hills, cerca de Kitty Hawk, en Carolina del Norte, lograron el primer vuelo controlado y sostenido de un avión con motor más pesado que el aire. Orville pilotó el primero: duró 12 segundos y recorrió unos 37 metros. Ese día hicieron cuatro vuelos; el más largo, de Wilbur, duró 59 segundos y cubrió unos 260 metros.
+d: Tres días antes, el 14 de diciembre, Wilbur había ganado a cara o cruz el derecho a intentarlo primero, pero el avión perdió sustentación al despegar. El gran aporte de los Wright no fue solo volar, sino su sistema de control en los tres ejes, que permitía dirigir el avión y que sigue siendo el estándar en la aviación actual. El Flyer, su avión original, se vendió al Instituto Smithsonian por un dólar en 1948, tras la muerte de Orville,. Para hacerse una idea, aquel primer vuelo fue más corto que la longitud de muchos aviones de pasajeros actuales.
+src: https://en.wikipedia.org/wiki/Wright_brothers | Wikipedia en inglés | Wright brothers
+q: ¿Cuánto duró el primer vuelo de los hermanos Wright en 1903? | 12 segundos ; 12 minutos ; 1 hora ; 5 segundos | 0 | Lo pilotó Orville y recorrió unos 37 metros.

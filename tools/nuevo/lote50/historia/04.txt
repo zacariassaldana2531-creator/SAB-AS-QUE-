@@ -1,0 +1,139 @@
+@c-diario-ana-frank
+cat: historia
+type: curiosidad
+sub: Segunda Guerra Mundial
+level: 1
+claim: hecho
+title: El diario de Ana Frank fue un regalo de cumpleaños y se salvó gracias a dos mujeres que lo guardaron
+desc: Ana lo recibió al cumplir 13 años, en 1942. Su familia se escondió dos años en Ámsterdam. Solo sobrevivió su padre, que publicó el diario en 1947.
+b: El 12 de junio de 1942, Ana Frank, una niña judía que vivía en Ámsterdam, recibió como regalo por su 13.º cumpleaños un cuaderno en blanco. Lo convirtió en su diario. Pocas semanas después, el 6 de julio de 1942, ella y su familia se escondieron de los nazis en unas habitaciones ocultas en la parte trasera de un edificio, el llamado «anexo secreto».
+b: Vivieron allí escondidos más de dos años, hasta el 4 de agosto de 1944, cuando fueron descubiertos y detenidos. Ana fue deportada y murió de tifus en el campo de concentración de Bergen-Belsen a comienzos de 1945, con 15 años.
+d: El diario sobrevivió gracias a dos mujeres que ayudaban a la familia, Miep Gies y Bep Voskuijl, que recuperaron los cuadernos tras la detención. Gies se los entregó después a Otto Frank, el padre de Ana y el único superviviente de la familia. Otto publicó el diario en neerlandés el 25 de junio de 1947, con el título «Het Achterhuis», «La casa de atrás». Desde entonces se ha publicado en más de 70 idiomas y se ha convertido en uno de los testimonios más conocidos del Holocausto. En 2009, la UNESCO incluyó los cuadernos del diario en su registro Memoria del Mundo. A través de la voz de una adolescente, millones de lectores han conocido el horror de la persecución nazi.
+src: https://en.wikipedia.org/wiki/The_Diary_of_a_Young_Girl | Wikipedia en inglés | The Diary of a Young Girl
+q: ¿Cómo consiguió Ana Frank el cuaderno que se convirtió en su diario? | Fue un regalo por su 13.º cumpleaños ; Lo encontró en el escondite ; Se lo dio un soldado ; Lo compró en el colegio | 0 | Su padre, único superviviente de la familia, lo publicó en 1947.
+
+@c-ferrocarril-1825
+cat: historia
+type: curiosidad
+sub: Revolución industrial
+level: 1
+claim: hecho
+title: En el primer tren público de vapor, la mayoría de los pasajeros viajó en vagones de carbón
+desc: El ferrocarril de Stockton y Darlington se inauguró en 1825 en Inglaterra. Iba a unos 13 kilómetros por hora de media.
+b: El 27 de septiembre de 1825 se inauguró en el noreste de Inglaterra el ferrocarril de Stockton y Darlington, el primer ferrocarril público del mundo que usó locomotoras de vapor. La línea original tenía unos 40 kilómetros. El tren inaugural lo encabezó la locomotora Locomotion No. 1, construida en los talleres de Newcastle que había cofundado el ingeniero George Stephenson.
+b: Aquel primer viaje fue muy distinto de lo que imaginamos hoy. El tren llevó entre 450 y 600 personas, y la mayoría viajó en vagones de carbón a los que se habían añadido asientos. En las bajadas alcanzaba entre 16 y 19 kilómetros por hora, y su velocidad media en el primer tramo, contando las paradas, fue de unos 13 kilómetros por hora.
+d: Durante los primeros años, los coches de pasajeros los tiraban caballos; los vagones de pasajeros arrastrados por máquinas de vapor llegaron en 1833. Aun así, el ferrocarril de Stockton y Darlington demostró que el vapor podía mover cargas y personas por tierra de forma eficaz, y abrió el camino a la expansión del tren por todo el mundo durante el siglo XIX. El ferrocarril transformó el comercio, acortó distancias y cambió para siempre la forma de viajar. En 2025 se celebró su bicentenario con un tren réplica que recorrió durante tres días el trayecto entre Darlington y Stockton.
+src: https://en.wikipedia.org/wiki/Stockton_and_Darlington_Railway | Wikipedia en inglés | Stockton and Darlington Railway
+q: ¿En qué viajó la mayoría de los pasajeros del primer tren público de vapor en 1825? | En vagones de carbón con asientos ; En coches de lujo ; En el techo del tren ; A caballo junto al tren | 0 | El ferrocarril de Stockton y Darlington se inauguró en Inglaterra en 1825.
+
+@c-luditas
+cat: historia
+type: curiosidad
+sub: Revolución industrial
+level: 2
+claim: hecho
+title: Los luditas no odiaban las máquinas: protestaban por sus condiciones de trabajo
+desc: Entre 1811 y 1816, tejedores ingleses destruyeron máquinas en nombre de un personaje legendario, Ned Ludd. El Gobierno respondió con miles de soldados.
+b: En marzo de 1811, en Nottingham, Inglaterra, grupos de trabajadores textiles empezaron a destruir máquinas en ataques organizados. El movimiento se extendió hasta 1816 por el noroeste y por Yorkshire. Sus integrantes firmaban sus cartas amenazantes a los dueños de fábricas con el nombre de Ned Ludd, un tejedor legendario. De ahí su nombre: luditas.
+b: Hoy llamamos «ludita» a alguien que se opone a las nuevas tecnologías. Pero los luditas originales no rechazaban las máquinas por principio. Protestaban por los salarios bajos, la pérdida de empleos, el trabajo infantil y las malas condiciones laborales, y atacaban a los patronos que se saltaban las prácticas laborales habituales.
+d: La respuesta del Gobierno británico fue durísima. En 1812 se aprobó una ley que castigaba con la pena de muerte la destrucción de telares mecánicos. En 1813 se celebró un juicio masivo en York, con ejecuciones y deportaciones a colonias penales. El historiador Eric Hobsbawm señaló que los 12.000 soldados enviados contra los luditas superaban en número al ejército con el que Wellington había desembarcado en la península ibérica en 1808 para luchar contra Napoleón. La historia de los luditas sigue citándose en los debates actuales sobre la automatización y la inteligencia artificial: la cuestión no es solo la tecnología, sino quién se beneficia de ella.
+src: https://en.wikipedia.org/wiki/Luddite | Wikipedia en inglés | Luddite
+q: ¿Contra qué protestaban realmente los luditas? | Contra los salarios bajos y las malas condiciones de trabajo ; Contra la electricidad ; Contra los trenes ; Contra los impuestos al té | 0 | No rechazaban las máquinas por principio; el Gobierno envió 12.000 soldados contra ellos.
+
+@c-lei-aurea
+cat: historia
+type: curiosidad
+sub: América Latina
+level: 2
+claim: hecho
+title: Brasil fue el último país de América en abolir la esclavitud, en 1888
+desc: La princesa Isabel firmó la «Ley Áurea» el 13 de mayo de 1888. Al año siguiente cayó la monarquía.
+b: Brasil recibió alrededor del 40 % de los diez millones de africanos esclavizados que fueron llevados por la fuerza al continente americano. La esclavitud fue la base de su economía durante siglos, y el país fue el último de América en abolirla.
+b: Antes hubo leyes parciales. La Ley del Vientre Libre, de 1871, declaraba libres a los hijos de madres esclavizadas, y la Ley de los Sexagenarios, de 1885, liberaba a los esclavizados al cumplir 60 años. Finalmente, el 13 de mayo de 1888, la princesa Isabel, que gobernaba como regente mientras su padre, el emperador Pedro II, estaba en Europa, firmó la Ley Áurea, que declaró extinguida la esclavitud sin condiciones.
+d: La ley no compensó a los dueños de esclavos, pero tampoco dio ninguna indemnización ni ayuda del Estado a las personas liberadas, que quedaron en una situación muy precaria. La abolición enfureció a los propietarios de esclavos y a las clases altas, que retiraron su apoyo a la monarquía. Se considera una de las causas, aunque no la única, de que en 1889 se derrocara al emperador y se proclamara la república.
+src: https://en.wikipedia.org/wiki/Lei_%C3%81urea | Wikipedia en inglés | Lei Áurea
+q: ¿Cuál fue el último país de América en abolir la esclavitud? | Brasil ; Estados Unidos ; Cuba ; México | 0 | La Ley Áurea se firmó el 13 de mayo de 1888.
+
+@c-quipu
+cat: historia
+type: curiosidad
+sub: América antigua
+level: 2
+claim: hecho
+title: Los incas llevaban la contabilidad de un imperio con cuerdas y nudos
+desc: Los quipus registraban números en un sistema decimal. Algunos podrían guardar información no numérica que nadie ha logrado descifrar.
+b: El imperio inca no tenía escritura en el sentido habitual, pero gobernaba un territorio enorme y necesitaba registrar impuestos, censos y trabajos. Para ello usaba los quipus: conjuntos de cuerdas de colores con nudos. Los encargados de hacerlos y leerlos se llamaban quipucamayocs.
+b: Los nudos seguían un sistema decimal posicional, como el nuestro. Grupos de nudos simples marcaban las decenas, centenas y posiciones superiores; nudos largos indicaban las unidades del 2 al 9; un nudo en forma de ocho representaba el 1, y la ausencia de nudo, el cero. Así podían registrar cifras con precisión.
+d: Según un estudio de 2021, se conocen algo menos de 1.400 quipus anteriores a la llegada de los españoles. Muchos se perdieron: en 1583, el Tercer Concilio de Lima ordenó quemar algunos por considerarlos objetos idólatras. Algunos investigadores creen que ciertos rasgos de las cuerdas y los nudos podrían guardar información no numérica, quizá incluso relatos, pero ese posible sistema sigue sin descifrarse. Los incas no inventaron el método: los primeros quipus indiscutibles son de la cultura wari, entre los años 600 y 1000, aunque podría haber precursores más antiguos. Los quipus demuestran que hay muchas maneras de guardar información además de escribir con letras.
+src: https://en.wikipedia.org/wiki/Quipu | Wikipedia en inglés | Quipu
+q: ¿Qué usaban los incas para registrar números e impuestos? | Quipus, cuerdas con nudos ; Tablillas de arcilla ; Papiros ; Monedas grabadas | 0 | Los nudos seguían un sistema decimal, con un espacio vacío para el cero.
+
+@c-gran-zimbabue
+cat: historia
+type: curiosidad
+sub: África
+level: 2
+claim: hecho
+title: Un país africano tomó su nombre de una ciudad de piedra que el régimen colonial atribuía a extranjeros
+desc: Gran Zimbabue se construyó entre los siglos XI y XV sin argamasa. El Gobierno de Rodesia presionó para negar que la hubieran levantado africanos.
+b: Gran Zimbabue es un conjunto de ruinas de piedra en el sur de África, construido entre los siglos XI y XV por los antepasados del pueblo shona. Sus muros están hechos de piedra seca, sin ningún tipo de argamasa. Los del Gran Recinto alcanzan unos 11 metros de altura y se extienden a lo largo de unos 250 metros.
+b: Fue un importante centro comercial: allí se han encontrado porcelana china y cuentas de vidrio persas, prueba de sus vínculos con las rutas comerciales del océano Índico. Las estimaciones tradicionales hablaban de hasta 18.000 habitantes en su apogeo, aunque un estudio más reciente concluye que probablemente nunca superó los 10.000.
+d: Su historia tiene también un capítulo político. Durante el régimen colonial de Rodesia, el Gobierno presionó a los arqueólogos para que negaran que la ciudad la hubieran construido africanos negros, y se difundieron teorías que la atribuían a pueblos extranjeros. Los estudios científicos demostraron su origen africano, que fue consenso académico hacia los años cincuenta. En 1980, al independizarse, el país adoptó el nombre de Zimbabue en honor de estas ruinas. Allí se encontraron ocho aves talladas en esteatita, una piedra blanda, que se convirtieron en símbolo nacional: el pájaro de Zimbabue aparece hoy en la bandera del país. La arqueología, en este caso, sirvió para devolver a un pueblo su propia historia.
+src: https://en.wikipedia.org/wiki/Great_Zimbabwe | Wikipedia en inglés | Great Zimbabwe
+q: ¿Qué tienen de especial los muros de piedra de Gran Zimbabue? | Se construyeron sin argamasa ; Son de mármol ; Están bajo el agua ; Los hicieron los romanos | 0 | El país adoptó su nombre en 1980 en honor de estas ruinas.
+
+@c-manuscritos-tombuctu
+cat: historia
+type: curiosidad
+sub: África
+level: 2
+claim: hecho
+title: Cientos de miles de manuscritos africanos se salvaron de la destrucción sacándolos a escondidas de Tombuctú
+desc: Entre 2012 y 2013, rebeldes islamistas quemaron o robaron más de 4.000 manuscritos. Unos 350.000 se pusieron a salvo en Bamako.
+b: Tombuctú, en Malí, fue durante siglos un gran centro de comercio y de saber en el oeste de África. Sus familias y bibliotecas conservaron una enorme cantidad de manuscritos sobre arte, medicina, filosofía, ciencia y derecho. Entre ellos hay incluso textos de astronomía, como el relato de un cronista sobre una lluvia de meteoritos en 1593. Nadie sabe con exactitud cuántos existen.
+b: En 2012, la ciudad cayó en manos de rebeldes islamistas del grupo Ansar Dine. Durante la ocupación, que se prolongó hasta 2013, quemaron o robaron 4.203 manuscritos de Tombuctú. Según los informes, al retirarse prendieron fuego a un instituto y a una biblioteca.
+d: Pero la pérdida pudo ser mucho mayor. El investigador Abdel Kader Haidara y Stephanie Diakité organizaron una operación para sacar los manuscritos de la ciudad y llevarlos a Bamako, la capital del país. Familias de Tombuctú escondieron los documentos antes de su traslado. Así se pusieron a salvo unos 350.000 manuscritos, y en 2022 todavía había 300.000 en Bamako. La historia de los manuscritos de Tombuctú desmiente una idea muy extendida: que África no tenía tradición escrita. Durante siglos, en el corazón del Sahel, se escribieron y copiaron obras de saber. Y su rescate es un ejemplo de cómo la gente común puede proteger el patrimonio cultural en tiempos de guerra.
+src: https://en.wikipedia.org/wiki/Timbuktu_manuscripts | Wikipedia en inglés | Timbuktu manuscripts
+q: ¿Adónde se llevaron a escondidas los manuscritos de Tombuctú para salvarlos? | A Bamako, la capital de Malí ; A París ; A El Cairo ; A Londres | 0 | Unos 350.000 manuscritos se pusieron a salvo durante la ocupación de 2012-2013.
+
+@c-barco-vasa
+cat: historia
+type: curiosidad
+sub: Edad Moderna
+level: 1
+claim: hecho
+title: El buque de guerra más imponente de Suecia se hundió a los 1.300 metros de su primer viaje
+desc: El Vasa naufragó en 1628 por exceso de peso en la parte alta. Se rescató en 1961 casi intacto y hoy es un museo.
+b: El 10 de agosto de 1628, el Vasa, un enorme buque de guerra sueco, zarpó del puerto de Estocolmo en su viaje inaugural ante una multitud. Recorrió unos 1.300 metros, una ráfaga de viento poco más fuerte que una brisa lo hizo escorar, y se hundió. Murieron unas 30 personas.
+b: El problema estaba en su diseño: tenía demasiado peso en la parte superior, por lo que era peligrosamente inestable. El rey Gustavo II Adolfo, que entonces dirigía un ejército en Polonia, había exigido repetidamente que el barco se hiciera a la mar cuanto antes, lo que contribuyó a que no se corrigieran sus defectos.
+d: Durante más de tres siglos, el Vasa permaneció en el fondo del puerto. Lo localizaron a finales de los años cincuenta y lo reflotaron en 1961, con el casco en gran parte intacto. ¿Por qué se conservó tan bien? Porque las aguas frías y poco saladas del mar Báltico no tienen la broma, un molusco que suele destruir la madera sumergida. Desde 1961, más de 45 millones de personas lo han visitado, la mayoría en el Museo Vasa de Estocolmo. Paradójicamente, un barco que fracasó en su único viaje se ha convertido en una lección sobre lo que pasa cuando la prisa se impone a la ingeniería.
+src: https://en.wikipedia.org/wiki/Vasa_(ship) | Wikipedia en inglés | Vasa (ship)
+q: ¿Por qué se hundió el buque Vasa en 1628? | Tenía demasiado peso en la parte alta ; Chocó con un iceberg ; Lo atacó un barco enemigo ; Se incendió | 0 | Se reflotó en 1961 casi intacto y hoy es un museo en Estocolmo.
+
+@c-olimpiadas-1896
+cat: historia
+type: curiosidad
+sub: Edad contemporánea
+level: 1
+claim: hecho
+title: En los primeros Juegos Olímpicos modernos, los ganadores recibían plata y no oro
+desc: Se celebraron en Atenas en 1896, con unos 241 atletas, todos hombres. Un aguador griego ganó el maratón.
+b: Los primeros Juegos Olímpicos modernos internacionales se celebraron en Atenas, Grecia, del 6 al 15 de abril de 1896. Los organizó el Comité Olímpico Internacional, creado por el aristócrata francés Pierre de Coubertin. Según el comité, participaron 241 atletas de 14 países, aunque ambas cifras se discuten. Todos eran hombres.
+b: Los premios no eran como los de hoy. Los ganadores recibían una medalla de plata, una rama de olivo y un diploma; los segundos, una medalla de cobre y una rama de laurel. Las medallas de oro, plata y bronce para esos juegos las asignó el comité de forma retroactiva, mucho después.
+d: El 6 de abril, el estadounidense James Connolly ganó el triple salto y se convirtió en el primer campeón olímpico en más de 1.500 años. Pero el gran héroe de aquellos juegos fue griego: Spyridon Louis, un aguador desconocido, ganó el maratón. Su victoria lo convirtió en héroe nacional. Desde aquellos juegos modestos, el movimiento olímpico ha crecido hasta reunir a miles de deportistas de casi todos los países del mundo.
+src: https://en.wikipedia.org/wiki/1896_Summer_Olympics | Wikipedia en inglés | 1896 Summer Olympics
+q: ¿Qué medalla recibían los ganadores en los Juegos Olímpicos de 1896? | Plata ; Oro ; Bronce ; Ninguna | 0 | Los segundos recibían una de cobre; el oro se asignó de forma retroactiva.
+
+@c-muro-adriano
+cat: historia
+type: curiosidad
+sub: Roma antigua
+level: 1
+claim: hecho
+title: El Muro de Adriano nunca marcó la frontera entre Inglaterra y Escocia
+desc: Roma lo empezó en el año 122 y cruzaba 117 kilómetros del norte de Britania. Inspiró el Muro de «Juego de tronos».
+b: En el año 122, el emperador romano Adriano ordenó construir una gran fortificación defensiva en la provincia de Britania. El muro recorre unos 117 kilómetros de costa a costa del norte de la actual Inglaterra, desde Wallsend, junto al río Tyne, hasta Bowness-on-Solway.
+b: Era un muro de piedra con fuertes, pequeños fortines cada milla romana y torres de vigilancia. Sus puertas probablemente servían también como puestos de aduana para controlar el paso de personas y mercancías. Más tarde, Roma construyó más al norte otro muro, de turba, el Muro de Antonino, en lo que hoy es el centro de Escocia, que lo reemplazó brevemente antes de ser abandonado.
+d: A menudo se dice que el Muro de Adriano marca la frontera entre Inglaterra y Escocia, pero no es así: está completamente dentro de Inglaterra y nunca ha sido esa frontera. La UNESCO lo declaró Patrimonio de la Humanidad en 1987. Su fama ha llegado a la cultura popular: el escritor George R. R. Martin reconoció que el gigantesco Muro de su saga «Canción de hielo y fuego», adaptada en la serie «Juego de tronos», se inspiró en el Muro de Adriano. Casi dos mil años después, los restos de esta fortificación siguen atravesando colinas y campos del norte de Inglaterra.
+src: https://en.wikipedia.org/wiki/Hadrian%27s_Wall | Wikipedia en inglés | Hadrian's Wall
+q: ¿Marca el Muro de Adriano la frontera actual entre Inglaterra y Escocia? | No, está completamente dentro de Inglaterra ; Sí, exactamente ; Sí, pero solo en parte ; No, está en Gales | 0 | Roma lo empezó en el año 122; inspiró el Muro de «Juego de tronos».
