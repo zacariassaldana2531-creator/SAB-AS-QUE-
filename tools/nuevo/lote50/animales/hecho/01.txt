@@ -1,0 +1,125 @@
+@c-guepardo
+cat: animales
+type: curiosidad
+sub: Mamíferos
+level: 1
+claim: hecho
+title: El guepardo pasa de 0 a 97 km/h en menos de tres segundos, pero sus carreras duran unos 38 segundos
+desc: Es el animal terrestre más rápido, con hasta 104 km/h. Aun así, solo acierta en un 25 a 40 % de sus cacerías y a veces le roban las presas.
+b: El guepardo es el animal terrestre más rápido del mundo: puede correr entre 93 y 104 kilómetros por hora, y la velocidad más alta registrada de forma fiable es de 104. Su aceleración es aún más impresionante: pasa de 0 a 97 kilómetros por hora en menos de tres segundos, como un coche deportivo.
+b: Pero esa velocidad tiene un límite: no puede mantenerla mucho tiempo. Sus persecuciones duran de media unos 38 segundos y recorren unos 173 metros; la más larga que se ha medido fue de 559 metros. Sus garras son romas y solo se retraen en parte. En la cara tiene unas características líneas negras que van desde los ojos hasta la boca, cuya función no se conoce bien.
+d: Ser tan rápido no garantiza el éxito: el guepardo acierta en general entre el 25 y el 40 % de sus cacerías. Además, pierde entre el 9 y el 14 % de sus presas, que le roban depredadores más grandes, como leones y hienas. A diferencia de los grandes felinos, no ruge: ronronea y emite unos sonidos agudos parecidos a gorjeos. Es una especie vulnerable: en 2021 se calculaban unos 6.517 ejemplares adultos. Tiene además una diversidad genética muy baja, lo que le causa problemas de reproducción y enfermedades.
+src: https://en.wikipedia.org/wiki/Cheetah | Wikipedia en inglés | Cheetah
+q: ¿Cuánto dura de media una carrera de caza del guepardo? | Unos 38 segundos ; Unos 10 minutos ; Una hora ; Tres segundos | 0 | Alcanza hasta 104 km/h, pero no puede mantener esa velocidad mucho tiempo.
+
+@c-halcon-peregrino
+cat: animales
+type: curiosidad
+sub: Aves
+level: 1
+claim: hecho
+title: El halcón peregrino casi desapareció por un insecticida y hoy anida en rascacielos
+desc: Es famoso por sus picados a enorme velocidad. El DDT debilitó sus huevos, pero tras su prohibición la especie se recuperó.
+b: El halcón peregrino es célebre por la velocidad de sus picados, los descensos en los que se lanza sobre sus presas. Una grabación de 2005 afirmó que alcanzó 389 kilómetros por hora, aunque el radar solo ha confirmado de forma fiable velocidades de hasta 184 kilómetros por hora. Incluso así, es una de las aves más rápidas del planeta. Vive en casi todo el mundo, salvo en las regiones polares, las altas montañas, la mayoría de las selvas tropicales y Nueva Zelanda.
+b: A mediados del siglo XX estuvo a punto de desaparecer en muchas regiones. Entre los años cincuenta y setenta, el insecticida DDT, que se acumulaba en sus presas, hacía que las cáscaras de sus huevos fueran tan finas que se rompían. En algunas zonas, la especie se extinguió localmente.
+d: La historia tuvo un final feliz. Tras la prohibición del DDT y la protección de sus lugares de anidación, las poblaciones se recuperaron, y en 1999 Estados Unidos lo retiró de su lista de especies en peligro. Hoy el halcón peregrino se ha adaptado incluso a las ciudades: anida en rascacielos y puentes, y se alimenta en buena parte de las palomas urbanas. Desde hace más de 3.000 años se le aprecia en la cetrería, el arte de cazar con aves, por su habilidad y lo fácil que resulta entrenarlo.
+src: https://en.wikipedia.org/wiki/Peregrine_falcon | Wikipedia en inglés | Peregrine falcon
+q: ¿Qué sustancia estuvo a punto de acabar con el halcón peregrino en el siglo XX? | El insecticida DDT ; El plomo de las balas ; El plástico ; El petróleo | 0 | Debilitaba las cáscaras de sus huevos; tras su prohibición, la especie se recuperó.
+
+@c-dodo
+cat: animales
+type: curiosidad
+sub: Aves
+level: 1
+claim: hecho
+title: El dodo era pariente de las palomas y desapareció menos de un siglo después de que lo vieran los europeos
+desc: Vivía solo en la isla Mauricio. Los marineros neerlandeses lo describieron en 1598, y el último avistamiento aceptado es de 1662.
+b: El dodo era un ave que no volaba y que vivía únicamente en Mauricio, una isla del océano Índico al este de Madagascar. Los marineros neerlandeses lo registraron por primera vez en 1598. Su pariente vivo más cercano es la paloma de Nicobar, de modo que, aunque parezca increíble, el dodo pertenecía a la familia de las palomas.
+b: Durante mucho tiempo se le imaginó como un ave gorda y torpe, pero esa imagen podría estar exagerada: hoy se calcula que los ejemplares salvajes pesaban entre 10,6 y 17,5 kilos, y las cifras más altas de antes podrían proceder de aves en cautividad sobrealimentadas.
+d: El último avistamiento ampliamente aceptado es de 1662, menos de un siglo después de su descubrimiento. Aunque los marineros lo cazaban, probablemente hicieron más daño los animales que los humanos llevaron a la isla, como cerdos y macacos, que saqueaban sus nidos en el suelo y competían por la comida. La novela «Alicia en el país de las maravillas», de Lewis Carroll, lo hizo mundialmente famoso, y lo convirtió en un símbolo popular de la extinción. De él se conservan muy pocos restos: una cabeza y un pie en Oxford, un cráneo en Copenhague y una mandíbula superior en Praga. Su historia muestra lo vulnerables que son las especies de las islas.
+src: https://en.wikipedia.org/wiki/Dodo | Wikipedia en inglés | Dodo
+q: ¿Qué ave es el pariente vivo más cercano del dodo? | La paloma de Nicobar ; El avestruz ; El pato ; El águila | 0 | Vivía solo en la isla Mauricio y se extinguió en el siglo XVII.
+
+@c-lobos-yellowstone
+cat: animales
+type: curiosidad
+sub: Ecología
+level: 2
+claim: hecho
+title: Devolver los lobos a Yellowstone cambió hasta los árboles y los castores
+desc: Los lobos desaparecieron del parque en 1926 y se reintrodujeron 31 en 1995 y 1996. Al reducirse los alces, se recuperaron sauces y castores.
+b: Durante décadas, los lobos fueron perseguidos en el parque nacional de Yellowstone, en Estados Unidos, por programas de control de depredadores. Los últimos conocidos murieron en 1926. Sin su principal depredador, las poblaciones de alces crecieron mucho.
+b: En 1995 y 1996, el parque reintrodujo 31 lobos capturados en Canadá: 14 el primer año y 17 el segundo. Los científicos comenzaron a estudiar qué pasaba. Cada lobo mata unos 22 alces al año, casi el doble de lo previsto, y el número de alces disminuyó.
+d: Lo sorprendente fueron los efectos en cadena. Con menos alces comiendo sin control, se recuperaron los sauces, los álamos y otros árboles a lo largo de los ríos. Y con más sauces regresaron los castores, que los usan como alimento y material para sus presas: las colonias pasaron de una en 2001 a nueve en 2011. A este tipo de efecto, en el que un depredador influye en todo el ecosistema, se le llama cascada trófica. Hay que matizar que otros factores, como los osos, la caza, los inviernos duros y la sequía, también afectaron a los alces. En 2023 se contaron en el parque 11 manadas y 124 lobos. Su regreso es uno de los ejemplos más estudiados de cómo un solo animal puede transformar un paisaje.
+src: https://en.wikipedia.org/wiki/History_of_wolves_in_Yellowstone | Wikipedia en inglés | History of wolves in Yellowstone
+q: ¿Qué animales aumentaron en Yellowstone tras el regreso de los lobos, gracias a la recuperación de los sauces? | Los castores ; Los alces ; Los coyotes de ciudad ; Los pingüinos | 0 | Es un ejemplo de cascada trófica: un depredador influye en todo el ecosistema.
+
+@c-panda-bambu
+cat: animales
+type: curiosidad
+sub: Mamíferos
+level: 1
+claim: hecho
+title: El panda come casi solo bambú, pero tiene el aparato digestivo de un carnívoro
+desc: Su dieta es un 99 % bambú, del que saca poca energía. Al nacer, una cría pesa unas 800 veces menos que su madre.
+b: El panda gigante es un caso curioso de la naturaleza: alrededor del 99 % de su dieta es bambú, pero su sistema digestivo es el de un carnívoro, como el de sus parientes los osos. Por eso aprovecha muy poca energía y proteína de lo que come, y necesita consumir grandes cantidades: unos 9 a 14 kilos de brotes de bambú al día.
+b: Para sujetar los tallos tiene una adaptación especial, un «falso pulgar»: un hueso de la muñeca alargado que funciona como un dedo extra y le permite agarrar el bambú mientras come.
+d: Sus crías nacen diminutas: pesan entre 90 y 130 gramos, aproximadamente la ochocientosava parte del peso de su madre. Durante años, el panda fue símbolo de las especies en peligro, pero los esfuerzos de conservación de China dieron resultado: en 2016, la Unión Internacional para la Conservación de la Naturaleza lo pasó de la categoría «en peligro» a «vulnerable». El cuarto censo nacional contó 1.864 pandas salvajes de más de año y medio, y en noviembre de 2024 se estimaba que había unos 1.900 en libertad. Aunque sigue siendo vulnerable, el panda se ha convertido en un ejemplo de que la protección del hábitat puede ayudar a recuperar una especie.
+src: https://en.wikipedia.org/wiki/Giant_panda | Wikipedia en inglés | Giant panda
+q: ¿Qué tipo de aparato digestivo tiene el panda gigante, aunque coma casi solo bambú? | El de un carnívoro ; El de una vaca ; El de un pájaro ; El de un pez | 0 | Por eso aprovecha poca energía y come entre 9 y 14 kilos de brotes al día.
+
+@c-loro-alex
+cat: animales
+type: curiosidad
+sub: Inteligencia animal
+level: 2
+claim: hecho
+title: Un loro gris africano aprendió más de 100 palabras y parecía entender la idea del cero
+desc: Alex fue estudiado durante 30 años por la psicóloga Irene Pepperberg. Sus últimas palabras fueron «Sé bueno. Te quiero. Hasta mañana».
+b: Alex fue un loro gris africano macho, nacido en el Reino Unido en 1976, que se convirtió en uno de los animales más famosos de la ciencia. La psicóloga Irene Pepperberg lo estudió durante unos treinta años en varias universidades de Estados Unidos, con el objetivo de investigar la inteligencia de las aves.
+b: Los resultados sorprendieron a muchos científicos. Alex aprendió más de 100 palabras y era capaz de identificar unos 50 objetos. Reconocía colores, formas y cantidades de hasta seis elementos, y comprendía conceptos como «más grande» o «igual».
+d: En 2005, Pepperberg informó de un hallazgo llamativo: cuando le preguntaban qué diferencia había entre dos objetos que no se diferenciaban en nada, Alex respondía «ninguna», lo que sugería que comprendía algo parecido a la idea del cero. Alex murió mientras dormía el 6 de septiembre de 2007, a los 31 años. La autopsia no encontró una causa clara, aunque después se habló de un probable problema cardíaco o de un derrame. Sus últimas palabras conocidas fueron: «Sé bueno. Te quiero. Hasta mañana». Su caso cambió la imagen de la inteligencia de las aves, aunque los científicos todavía debaten hasta qué punto Alex entendía realmente lo que decía.
+src: https://en.wikipedia.org/wiki/Alex_(parrot) | Wikipedia en inglés | Alex (parrot)
+q: ¿Qué concepto parecía entender el loro Alex? | Algo parecido a la idea del cero ; La gravedad ; La escritura ; El ajedrez | 0 | Aprendió más de 100 palabras y reconocía colores, formas y cantidades.
+
+@c-goodall-herramientas
+cat: animales
+type: curiosidad
+sub: Inteligencia animal
+level: 1
+claim: hecho
+title: Una joven sin título universitario descubrió que los chimpancés fabrican herramientas
+desc: Jane Goodall empezó a estudiar chimpancés en Gombe en 1960. Su hallazgo obligó a replantear qué nos hace humanos. Murió en 2025.
+b: En 1960, la británica Jane Goodall comenzó a estudiar a los chimpancés en el parque nacional de Gombe, en Tanzania. No tenía título universitario: solo había recibido una breve formación sobre el comportamiento de los primates en Londres en 1958. Pero tenía una enorme paciencia para observar.
+b: Pronto hizo un descubrimiento histórico. Vio a un chimpancé al que llamó David Greybeard arrancar las hojas de unos tallos de hierba e introducirlos en un termitero para «pescar» termitas. Es decir, no solo usaba un objeto: lo modificaba para convertirlo en herramienta. Hasta entonces se creía que solo los seres humanos fabricaban herramientas.
+d: Su mentor, el antropólogo Louis Leakey, escribió: «Ahora debemos redefinir al hombre, redefinir la herramienta o aceptar a los chimpancés como humanos». Goodall rompió otras normas: en lugar de numerar a los chimpancés, como era habitual, les puso nombres, algo que algunos colegas criticaron por atribuirles rasgos humanos. También documentó aspectos menos amables, como la llamada guerra de los chimpancés de Gombe, entre 1974 y 1978, en la que dos grupos se enfrentaron con violencia. Jane Goodall murió el 1 de octubre de 2025, a los 91 años. Su trabajo transformó el estudio de los animales y la forma en que entendemos nuestra relación con ellos.
+src: https://en.wikipedia.org/wiki/Jane_Goodall | Wikipedia en inglés | Jane Goodall
+q: ¿Qué descubrió Jane Goodall sobre los chimpancés? | Que fabrican herramientas ; Que hablan ; Que no sienten miedo ; Que viven solos | 0 | Vio a un chimpancé usar tallos de hierba para «pescar» termitas.
+
+@c-gatos-domesticacion
+cat: animales
+type: curiosidad
+sub: Mamíferos
+level: 1
+claim: hecho
+title: Los gatos se domesticaron casi solos, atraídos por los ratones de los primeros agricultores
+desc: Descienden del gato montés africano. Hace unos 9.500 años, en Chipre, ya se enterraba a un gato junto a una persona.
+b: Todos los gatos domésticos descienden del gato montés africano, un felino salvaje del norte de África y Oriente Próximo. Su domesticación fue gradual y muy distinta de la de los perros. Cuando los seres humanos empezaron a cultivar y almacenar grano, sus poblados se llenaron de roedores, y esos roedores atrajeron a los gatos monteses.
+b: Así, gatos y humanos empezaron a convivir por interés mutuo: los gatos tenían comida fácil y los agricultores, menos plagas. Hace unos 9.500 años, en la isla de Chipre, ya existía una relación estrecha: se ha encontrado un gato enterrado junto al esqueleto de una persona. Para eso, alguien tuvo que llevarlos a la isla.
+d: El antiguo Egipto se ha considerado durante mucho tiempo un centro importante de la domesticación del gato. Allí se veneraba a Bastet, una diosa relacionada con los gatos, y en el primer milenio antes de Cristo se momificaron grandes cantidades de estos animales. Los investigadores todavía debaten qué papel tuvieron los rituales egipcios en hacer a los gatos más mansos. Lo que sí está claro es que los gatos nunca se criaron de forma tan selectiva como los perros, por lo que se consideran solo parcialmente domesticados: conservan su instinto cazador y pueden volver con facilidad a la vida salvaje. Por eso se dice que los gatos, en cierto modo, se domesticaron a sí mismos.
+src: https://en.wikipedia.org/wiki/Domestication_of_the_cat | Wikipedia en inglés | Domestication of the cat
+q: ¿De qué animal descienden los gatos domésticos? | Del gato montés africano ; Del león ; Del lince ; Del tigre | 0 | Se acercaron a los humanos atraídos por los roedores de los graneros.
+
+@c-hormiga-bala
+cat: animales
+type: curiosidad
+sub: Insectos
+level: 1
+claim: hecho
+title: La picadura de la hormiga bala se compara con un disparo y el dolor dura hasta 24 horas
+desc: Encabeza el índice de dolor de picaduras de Schmidt. Un pueblo de la Amazonía la usa en un durísimo rito de iniciación.
+b: La hormiga bala, de nombre científico Paraponera clavata, vive en las selvas húmedas de Centroamérica y Sudamérica. Sus obreras miden entre 18 y 30 milímetros, bastante para una hormiga. Su nombre lo dice todo: quienes han sufrido su picadura la comparan con recibir un disparo.
+b: Ocupa el primer puesto del índice de dolor de picaduras de Schmidt, una escala que clasifica el dolor de las picaduras de distintos insectos. Las víctimas describen oleadas de dolor ardiente, punzante y absorbente que pueden durar hasta 24 horas.
+d: Su veneno contiene poneratoxina, una neurotoxina paralizante que los científicos estudian por sus posibles usos médicos. Lo más sorprendente es su papel cultural. El pueblo sateré-mawé, de Brasil, usa estas hormigas en un rito de iniciación para los jóvenes que se convertirán en guerreros y líderes: se tejen hormigas en unos guantes, y el iniciado debe introducir las manos y soportar las picaduras. El ritual se repite 20 veces a lo largo de meses o años. Es una de las pruebas de resistencia al dolor más duras que se conocen, y muestra cómo un insecto pequeño puede tener una defensa temible.
+src: https://en.wikipedia.org/wiki/Bullet_ant | Wikipedia en inglés | Bullet ant
+q: ¿Con qué se compara el dolor de la picadura de la hormiga bala? | Con recibir un disparo ; Con una caricia ; Con una quemadura de sol leve ; Con un pellizco | 0 | Encabeza el índice de dolor de Schmidt y puede durar hasta 24 horas.

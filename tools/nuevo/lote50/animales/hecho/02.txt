@@ -1,0 +1,140 @@
+@c-escarabajo-pelotero
+cat: animales
+type: curiosidad
+sub: Insectos
+level: 1
+claim: hecho
+title: Un escarabajo se orienta de noche guiándose por la Vía Láctea
+desc: Un estudio de 2013 demostró que un escarabajo pelotero africano usa la franja de luz de nuestra galaxia para rodar su bola en línea recta.
+b: Los escarabajos peloteros tienen una costumbre muy característica: forman bolas de excremento, que les sirven de alimento y de lugar para poner sus huevos, y las hacen rodar alejándose del montón para evitar que otros escarabajos se las roben. Lo sorprendente es que lo hacen en línea recta, aunque encuentren obstáculos en el camino.
+b: ¿Cómo mantienen la dirección? En 2013, un estudio descubrió que una especie africana nocturna, Scarabaeus satyrus, se orienta gracias a la Vía Láctea: usa la franja de luz que forma nuestra galaxia en el cielo nocturno como referencia. Se conocen muy pocos invertebrados capaces de hacer algo así.
+d: Los escarabajos peloteros tienen otras cualidades asombrosas. Un macho de la especie Onthophagus taurus puede arrastrar unas 1.141 veces su propio peso, lo que equivaldría a que una persona arrastrara seis autobuses de dos pisos llenos de gente. En el antiguo Egipto, el escarabajo sagrado se asociaba con Jepri, el dios del sol naciente, porque la bola que hacía rodar recordaba al Sol moviéndose por el cielo. Además, cumplen una función muy útil en la naturaleza: al enterrar y consumir el excremento, reciclan nutrientes, mejoran la estructura del suelo y ayudan a dispersar semillas.
+src: https://en.wikipedia.org/wiki/Dung_beetle | Wikipedia en inglés | Dung beetle
+q: ¿Qué usa un escarabajo pelotero africano para orientarse de noche? | La Vía Láctea ; La Luna llena ; Las luces de las ciudades ; El olor | 0 | Así consigue rodar su bola en línea recta.
+
+@c-luciernagas
+cat: animales
+type: curiosidad
+sub: Insectos
+level: 1
+claim: hecho
+title: Algunas luciérnagas imitan las señales de otra especie para atraer a los machos y comérselos
+desc: Su luz es fría, sin calor infrarrojo. En los montes Great Smoky, en Estados Unidos, miles de luciérnagas parpadean a la vez cada junio.
+b: Las luciérnagas producen luz gracias a una reacción química: una enzima, la luciferasa, actúa sobre una sustancia llamada luciferina en presencia de oxígeno y de la molécula que almacena energía en las células. El resultado es una «luz fría», sin radiación infrarroja ni ultravioleta, que puede ser amarilla, verde o rojo pálido.
+b: Usan la luz sobre todo para comunicarse y cortejarse: cada especie tiene su propio patrón de destellos. En los montes Great Smoky, en Tennessee, Estados Unidos, se produce cada mes de junio un espectáculo famoso: miles de luciérnagas parpadean al unísono.
+d: Pero no todos los mensajes son sinceros. Las hembras del género Photuris imitan los destellos de las hembras de otra especie, Photinus, para atraer a sus machos. Cuando estos se acercan esperando encontrar pareja, la hembra los devora, y de paso obtiene de ellos unas sustancias tóxicas que la protegen de sus propios depredadores. Todas las luciérnagas brillan también cuando son larvas, en este caso como advertencia a los depredadores de que tienen mal sabor. Por desgracia, sus poblaciones parecen estar disminuyendo. La contaminación lumínica interfiere en sus señales de cortejo, y la pérdida de hábitat, los pesticidas y el cambio climático también las amenazan.
+src: https://en.wikipedia.org/wiki/Firefly | Wikipedia en inglés | Firefly
+q: ¿Qué hacen las hembras de luciérnaga del género Photuris? | Imitan las señales de otra especie para atraer machos y comérselos ; Brillan solo de día ; Viven bajo el agua ; No producen luz | 0 | La contaminación lumínica es una de las amenazas para las luciérnagas.
+
+@c-seda-arana
+cat: animales
+type: curiosidad
+sub: Arácnidos
+level: 1
+claim: hecho
+title: A igual peso, la seda de araña es unas cinco veces más resistente que el acero
+desc: Algunas arañas fabrican hasta siete tipos de seda distintos. En 2009 se tejió en Madagascar una tela con la seda de más de un millón de arañas.
+b: La seda de araña es uno de los materiales naturales más extraordinarios. A igual peso, es aproximadamente cinco veces más resistente que el acero, aunque no tanto como el kevlar. La araña de corteza de Darwin, de Madagascar, produce la seda más tenaz conocida, que según sus descubridores es más del doble de tenaz que cualquier otra seda descrita antes.
+b: Las arañas no fabrican un solo tipo de seda: algunas pueden producir hasta siete tipos distintos, cada uno con una función, como construir el armazón de la tela, atrapar presas pegajosas, envolver a las víctimas o proteger los huevos.
+d: Las arañas pequeñas usan la seda incluso para volar: sueltan hilos que el viento levanta y viajan por el aire, un comportamiento llamado «ballooning», con el que se dispersan a grandes distancias. Algunas arañas que tejen su tela cada día se comen la seda vieja para recuperar el material, porque fabricarla les cuesta mucha energía. En 2009 se presentó la mayor tela conocida hecha con seda de araña: una pieza de unos 3,4 por 1,2 metros, de tono dorado, tejida en Madagascar con la seda de más de un millón de arañas de seda dorada.
+src: https://en.wikipedia.org/wiki/Spider_silk | Wikipedia en inglés | Spider silk
+q: Comparada con el acero a igual peso, ¿cómo es la seda de araña? | Unas cinco veces más resistente ; Diez veces más débil ; Igual ; Más pesada | 0 | Algunas arañas fabrican hasta siete tipos de seda distintos.
+
+@c-rana-dorada-dardo
+cat: animales
+type: curiosidad
+sub: Anfibios
+level: 1
+claim: hecho
+title: Una rana dorada de Colombia lleva veneno suficiente para matar a 10 personas, pero en cautividad es inofensiva
+desc: La rana dorada venenosa obtiene su toxina de lo que come. El pueblo emberá la usaba para envenenar dardos.
+b: La rana dorada venenosa, de nombre científico Phyllobates terribilis, vive solo en las selvas de la costa del Pacífico de Colombia. Es la mayor de las ranas dardo: puede pesar casi 30 gramos y medir unos 6 centímetros. Su color amarillo intenso es una advertencia para los depredadores. Por la pérdida de su hábitat, está en peligro de extinción.
+b: Su piel contiene batracotoxina, uno de los venenos naturales más potentes. Una rana salvaje media lleva aproximadamente un miligramo, suficiente para matar a entre 10 y 20 personas. El pueblo indígena emberá la calentaba sobre el fuego para obtener su secreción y untar con ella las puntas de sus dardos, que seguían siendo mortales durante dos años o más.
+d: Lo más curioso es de dónde sale el veneno: la rana no lo fabrica por sí misma, sino que parece obtenerlo de lo que come en la selva, posiblemente de unos pequeños escarabajos. Por eso, las ranas en cautividad alimentadas con insectos comerciales pierden su toxicidad, y las nacidas en cautividad no son venenosas. Incluso un animal tan peligroso tiene un depredador: la serpiente Leimadophis epinephelus resiste varias toxinas de ranas, entre ellas la batracotoxina, y se come a los ejemplares jóvenes sin sufrir daño. La rana dorada es un buen ejemplo de cómo la dieta puede convertirse en un arma de defensa.
+src: https://en.wikipedia.org/wiki/Golden_poison_frog | Wikipedia en inglés | Golden poison frog
+q: ¿De dónde obtiene su veneno la rana dorada venenosa? | De lo que come en la selva ; Lo fabrica siempre por sí misma ; Del agua ; Del sol | 0 | Las nacidas en cautividad no son venenosas.
+
+@c-rana-congelada
+cat: animales
+type: curiosidad
+sub: Anfibios
+level: 1
+claim: hecho
+title: Una rana de Norteamérica se congela en invierno, su corazón se detiene y en primavera revive
+desc: La rana de bosque tolera que se congele hasta un 70 % del agua de su cuerpo. La glucosa actúa como anticongelante.
+b: La rana de bosque, que vive en Norteamérica, tiene una estrategia increíble para sobrevivir al invierno: se deja congelar. Puede tolerar que se congele entre el 65 y el 70 % del agua de su cuerpo. Mientras está congelada, no tiene latido, no respira, su sangre no circula y no se detecta actividad cerebral.
+b: ¿Cómo sobrevive? Antes de congelarse, su hígado transforma el glucógeno, una reserva de azúcar, en glucosa, que funciona como un anticongelante: limita la formación de cristales de hielo dentro de las células y reduce su encogimiento. También acumula urea en sus tejidos para prepararse para el invierno.
+d: Cuando llega la primavera, la rana se descongela, su corazón vuelve a latir y sale de la hibernación, ya activa, para dirigirse a las charcas cercanas a reproducirse. Las ranas de bosque del interior de Alaska, donde los inviernos son aún más duros, toleran todavía más congelación. Esta especie es además la única rana de Norteamérica que vive al norte del círculo polar ártico. La rana de bosque demuestra que, en la naturaleza, la línea entre la vida y una especie de pausa total puede ser sorprendentemente fina.
+src: https://en.wikipedia.org/wiki/Wood_frog | Wikipedia en inglés | Wood frog
+q: ¿Qué hace la rana de bosque para sobrevivir al invierno? | Se congela y revive en primavera ; Migra al sur ; Se esconde en casas ; Cambia de piel | 0 | La glucosa actúa como anticongelante en sus células.
+
+@c-solenodonte
+cat: animales
+type: curiosidad
+sub: Fauna dominicana
+level: 1
+claim: hecho
+title: En la República Dominicana vive un mamífero venenoso cuyo linaje es anterior a la extinción de los dinosaurios
+desc: El solenodonte de La Española inyecta veneno por un surco de sus dientes. Su linaje se separó de otros mamíferos hace unos 74 a 78 millones de años.
+b: El solenodonte de La Española es un pequeño mamífero parecido a una musaraña que vive solo en la isla de La Española, en la República Dominicana y el sur de Haití. Es nocturno, vive en madrigueras y se alimenta sobre todo de insectos y otros pequeños animales. Tiene una característica muy rara entre los mamíferos: es venenoso. Su veneno fluye por un surco de uno de sus incisivos inferiores.
+b: Es, además, un auténtico fósil viviente. Los estudios de su genoma indican que su linaje se separó del de otros mamíferos placentarios hace entre 74 y 78 millones de años, antes de que se extinguieran los dinosaurios.
+d: Su historia de supervivencia es dramática. Durante largos periodos se le dio por extinguido: fue redescubierto en la República Dominicana en 1907, y en 1981 se le consideró «funcionalmente extinto» en Haití. Lo amenazan los perros, los gatos y las mangostas introducidos por el ser humano, además de la pérdida de su hábitat. Aun así, en 2020 la Unión Internacional para la Conservación de la Naturaleza lo pasó de la categoría «en peligro» a «preocupación menor». Junto con la jutía, es uno de los últimos mamíferos terrestres nativos que sobreviven en La Española.
+src: https://en.wikipedia.org/wiki/Hispaniolan_solenodon | Wikipedia en inglés | Hispaniolan solenodon
+src: https://en.wikipedia.org/wiki/Hispaniolan_hutia | Wikipedia en inglés | Hispaniolan hutia
+q: ¿Qué tiene de raro el solenodonte de La Española? | Es un mamífero venenoso ; Vuela ; Vive en el mar ; Tiene dos cabezas | 0 | Su linaje es anterior a la extinción de los dinosaurios.
+
+@c-cigua-palmera
+cat: animales
+type: curiosidad
+sub: Fauna dominicana
+level: 1
+claim: hecho
+title: El ave nacional dominicana es tan única que forma una familia entera ella sola
+desc: La cigua palmera solo vive en La Española y islas cercanas. Construye grandes nidos comunitarios en las palmas, con un «apartamento» para cada pareja.
+b: El ave nacional de la República Dominicana es la cigua palmera, de nombre científico Dulus dominicus. Es una especie muy especial: es la única de su género y de toda su familia, la de los dúlidos. Es decir, no tiene parientes cercanos en ninguna otra parte del mundo.
+b: Es endémica de La Española, la isla que comparten la República Dominicana y Haití, y de las cercanas islas Saona y Gonâve. Es un pájaro de tamaño mediano, de tonos pardos y verdosos, fácil de ver donde abundan las palmas.
+d: Su rasgo más llamativo es su forma de anidar. Las ciguas palmeras construyen grandes nidos comunitarios con ramitas en lo alto de las palmas. Dentro de cada nido, cada pareja tiene su propia cámara y su propia entrada, como si fuera un edificio de apartamentos. En un mismo nido suelen vivir entre cuatro y diez parejas. Desde lejos, esos nidos parecen grandes bolas de ramas enredadas en lo alto de las palmas, con aves que entran y salen por distintos agujeros. Que el ave nacional de un país sea la única representante de toda una familia de aves es un rasgo excepcional, y una buena razón para protegerla junto con las palmas en las que vive.
+src: https://en.wikipedia.org/wiki/Palmchat | Wikipedia en inglés | Palmchat
+q: ¿Cuál es el ave nacional de la República Dominicana? | La cigua palmera ; El flamenco ; El colibrí ; La cotorra | 0 | Es la única especie de su familia y construye nidos comunitarios en las palmas.
+
+@c-iguana-rinoceronte
+cat: animales
+type: curiosidad
+sub: Fauna dominicana
+level: 1
+claim: hecho
+title: La iguana rinoceronte de La Española tiene «cuernos» en el hocico y puede medir más de un metro
+desc: Vive solo en La Española e islas cercanas. Está en peligro de extinción y una de sus poblaciones está alrededor del lago Enriquillo.
+b: La iguana rinoceronte, Cyclura cornuta, es una iguana de roca que vive únicamente en La Española, en la República Dominicana y Haití, y en algunas islas cercanas. Debe su nombre a unas protuberancias óseas en el hocico que parecen pequeños cuernos. Los machos tienen los cuernos y las crestas más marcados, además de una especie de almohadilla en la cabeza que parece un casco.
+b: Es un reptil grande: los adultos miden entre unos 60 y 136 centímetros de largo, y la mayoría pesa entre 4,5 y 9 kilos. Su dieta es sobre todo vegetal, con hojas, flores, semillas y frutos, aunque de vez en cuando come pequeños lagartos, cangrejos, insectos o carroña.
+d: Está en peligro de extinción según la Unión Internacional para la Conservación de la Naturaleza; en 1996 se calculaba que quedaban entre 10.000 y 17.000 en libertad. En la República Dominicana tiene poblaciones estables en la isla Beata y en la punta de la península de Barahona, dentro del parque nacional Jaragua, y poblaciones moderadamente densas alrededor del lago Enriquillo. La amenazan la deforestación, la caza para consumo, la minería de piedra caliza, el comercio de mascotas, la competencia con el ganado, los incendios y los perros, gatos, mangostas y cerdos introducidos. Proteger sus hábitats es clave para que este «dinosaurio» del Caribe no desaparezca.
+src: https://en.wikipedia.org/wiki/Rhinoceros_iguana | Wikipedia en inglés | Rhinoceros iguana
+q: ¿Por qué se llama así la iguana rinoceronte? | Por las protuberancias en forma de cuerno de su hocico ; Porque es muy grande ; Porque come rinocerontes ; Por su color gris | 0 | Vive solo en La Española y está en peligro de extinción.
+
+@c-cocodrilos-enriquillo
+cat: animales
+type: curiosidad
+sub: Fauna dominicana
+level: 1
+claim: hecho
+title: En el punto más bajo del Caribe vive una de las mayores poblaciones salvajes de cocodrilo americano
+desc: El lago Enriquillo, en la República Dominicana, está bajo el nivel del mar y fue muy salado. Allí sobrevive la última población de cocodrilos del país.
+b: El lago Enriquillo, en el suroeste de la República Dominicana, es el punto más bajo del Caribe: a mediados de 2012, su superficie estaba a 29 metros bajo el nivel del mar, y su fondo llega a unos 79 metros bajo ese nivel. Es un lago salado: antes de 2004, en su parte norte, la salinidad superaba los 110 gramos por litro, más que el agua del mar.
+b: Allí vive una de las mayores poblaciones salvajes de cocodrilo americano del mundo. En la República Dominicana, esta especie está en peligro de extinción, y la del lago Enriquillo es la única población que queda en el país.
+d: En el lago hay una sola isla, la isla Cabritos, que forma parte del parque nacional Lago Enriquillo e Isla Cabritos. En ella viven dos iguanas propias de La Española: la iguana rinoceronte y la iguana de Ricord. En los últimos años, el lago ha cambiado mucho. Tras las tormentas de 2008, creció de forma notable: pasó de unas 17.200 hectáreas a más de 37.000 en abril de 2011. La llegada de agua dulce por las lluvias y los aportes del río Yaque del Sur redujo su salinidad: en 2012 era de unos 26 gramos por litro. El lago Enriquillo es una de las maravillas naturales de la isla.
+src: https://es.wikipedia.org/wiki/Lago_Enriquillo | Wikipedia en español | Lago Enriquillo
+q: ¿Qué animal tiene en el lago Enriquillo su única población en la República Dominicana? | El cocodrilo americano ; El manatí ; El flamenco ; El tiburón | 0 | El lago es el punto más bajo del Caribe, bajo el nivel del mar.
+
+@c-jutia
+cat: animales
+type: curiosidad
+sub: Fauna dominicana
+level: 1
+claim: hecho
+title: La jutía de La Española es uno de los dos últimos mamíferos terrestres nativos de la isla
+desc: Es un roedor nocturno que vive en los bosques de la República Dominicana y Haití. Su población está disminuyendo.
+b: La jutía de La Española, Plagiodontia aedium, es un roedor parecido a una rata grande que vive solo en los bosques de La Española, en la República Dominicana y Haití. Junto con el solenodonte, es uno de los últimos mamíferos terrestres nativos que sobreviven en la isla.
+b: Es un animal nocturno y en parte arborícola: se refugia en madrigueras o en huecos de los árboles y se alimenta sobre todo de raíces y frutos que encuentra en el bosque. Es un animal de tamaño mediano: un adulto mide unos 31 centímetros de cabeza y cuerpo, más una cola de unos 15, y pesa alrededor de 1,3 kilos.
+d: La amenazan la pérdida de su hábitat, la caza, la competencia con otros roedores y los depredadores introducidos, como las mangostas, los perros y los gatos. En 2024, la Unión Internacional para la Conservación de la Naturaleza la clasificó como «preocupación menor», pero advirtió que su población está disminuyendo. La jutía y el solenodonte son los supervivientes de una fauna antigua que evolucionó durante millones de años aislada en la isla, y su conservación depende de proteger los bosques en los que viven.
+src: https://en.wikipedia.org/wiki/Hispaniolan_hutia | Wikipedia en inglés | Hispaniolan hutia
+q: ¿Qué tipo de animal es la jutía de La Española? | Un roedor nocturno ; Un ave ; Un reptil ; Un pez | 0 | Es uno de los últimos mamíferos terrestres nativos de la isla, junto con el solenodonte.

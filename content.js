@@ -1,4 +1,4 @@
-/* Lumbrario — Base de contenido v6 (764 contenidos, 846 preguntas).
+/* Lumbrario — Base de contenido v6 (783 contenidos, 865 preguntas).
  * Cada contenido tiene fuentes verificadas automáticamente contra el texto de la fuente.
  * Tipos: "articulo" | "curiosidad" | "mito". Estado: "publicado" | "borrador". Nivel: 1-3.
  * Este archivo lo puede regenerar el panel admin (admin.html → Publicar → Descargar content.js).
@@ -41622,6 +41622,718 @@ window.SQ_CONTENT = {
      "note": "Publicación, con datos verificados contra las fuentes"
     }
    ]
+  },
+  {
+   "id": "c-guepardo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "animales",
+   "sub": "Mamíferos",
+   "title": "El guepardo pasa de 0 a 97 km/h en menos de tres segundos, pero sus carreras duran unos 38 segundos",
+   "desc": "Es el animal terrestre más rápido, con hasta 104 km/h. Aun así, solo acierta en un 25 a 40 % de sus cacerías y a veces le roban las presas.",
+   "body": "El guepardo es el animal terrestre más rápido del mundo: puede correr entre 93 y 104 kilómetros por hora, y la velocidad más alta registrada de forma fiable es de 104. Su aceleración es aún más impresionante: pasa de 0 a 97 kilómetros por hora en menos de tres segundos, como un coche deportivo.\n\nPero esa velocidad tiene un límite: no puede mantenerla mucho tiempo. Sus persecuciones duran de media unos 38 segundos y recorren unos 173 metros; la más larga que se ha medido fue de 559 metros. Sus garras son romas y solo se retraen en parte. En la cara tiene unas características líneas negras que van desde los ojos hasta la boca, cuya función no se conoce bien.",
+   "deep": "Ser tan rápido no garantiza el éxito: el guepardo acierta en general entre el 25 y el 40 % de sus cacerías. Además, pierde entre el 9 y el 14 % de sus presas, que le roban depredadores más grandes, como leones y hienas. A diferencia de los grandes felinos, no ruge: ronronea y emite unos sonidos agudos parecidos a gorjeos. Es una especie vulnerable: en 2021 se calculaban unos 6.517 ejemplares adultos. Tiene además una diversidad genética muy baja, lo que le causa problemas de reproducción y enfermedades.",
+   "sources": [
+    {
+     "t": "Wikipedia — Cheetah",
+     "org": "Wikipedia en inglés",
+     "title": "Cheetah",
+     "u": "https://en.wikipedia.org/wiki/Cheetah",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-halcon-peregrino",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "animales",
+   "sub": "Aves",
+   "title": "El halcón peregrino casi desapareció por un insecticida y hoy anida en rascacielos",
+   "desc": "Es famoso por sus picados a enorme velocidad. El DDT debilitó sus huevos, pero tras su prohibición la especie se recuperó.",
+   "body": "El halcón peregrino es célebre por la velocidad de sus picados, los descensos en los que se lanza sobre sus presas. Una grabación de 2005 afirmó que alcanzó 389 kilómetros por hora, aunque el radar solo ha confirmado de forma fiable velocidades de hasta 184 kilómetros por hora. Incluso así, es una de las aves más rápidas del planeta. Vive en casi todo el mundo, salvo en las regiones polares, las altas montañas, la mayoría de las selvas tropicales y Nueva Zelanda.\n\nA mediados del siglo XX estuvo a punto de desaparecer en muchas regiones. Entre los años cincuenta y setenta, el insecticida DDT, que se acumulaba en sus presas, hacía que las cáscaras de sus huevos fueran tan finas que se rompían. En algunas zonas, la especie se extinguió localmente.",
+   "deep": "La historia tuvo un final feliz. Tras la prohibición del DDT y la protección de sus lugares de anidación, las poblaciones se recuperaron, y en 1999 Estados Unidos lo retiró de su lista de especies en peligro. Hoy el halcón peregrino se ha adaptado incluso a las ciudades: anida en rascacielos y puentes, y se alimenta en buena parte de las palomas urbanas. Desde hace más de 3.000 años se le aprecia en la cetrería, el arte de cazar con aves, por su habilidad y lo fácil que resulta entrenarlo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Peregrine falcon",
+     "org": "Wikipedia en inglés",
+     "title": "Peregrine falcon",
+     "u": "https://en.wikipedia.org/wiki/Peregrine_falcon",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-dodo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "animales",
+   "sub": "Aves",
+   "title": "El dodo era pariente de las palomas y desapareció menos de un siglo después de que lo vieran los europeos",
+   "desc": "Vivía solo en la isla Mauricio. Los marineros neerlandeses lo describieron en 1598, y el último avistamiento aceptado es de 1662.",
+   "body": "El dodo era un ave que no volaba y que vivía únicamente en Mauricio, una isla del océano Índico al este de Madagascar. Los marineros neerlandeses lo registraron por primera vez en 1598. Su pariente vivo más cercano es la paloma de Nicobar, de modo que, aunque parezca increíble, el dodo pertenecía a la familia de las palomas.\n\nDurante mucho tiempo se le imaginó como un ave gorda y torpe, pero esa imagen podría estar exagerada: hoy se calcula que los ejemplares salvajes pesaban entre 10,6 y 17,5 kilos, y las cifras más altas de antes podrían proceder de aves en cautividad sobrealimentadas.",
+   "deep": "El último avistamiento ampliamente aceptado es de 1662, menos de un siglo después de su descubrimiento. Aunque los marineros lo cazaban, probablemente hicieron más daño los animales que los humanos llevaron a la isla, como cerdos y macacos, que saqueaban sus nidos en el suelo y competían por la comida. La novela «Alicia en el país de las maravillas», de Lewis Carroll, lo hizo mundialmente famoso, y lo convirtió en un símbolo popular de la extinción. De él se conservan muy pocos restos: una cabeza y un pie en Oxford, un cráneo en Copenhague y una mandíbula superior en Praga. Su historia muestra lo vulnerables que son las especies de las islas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Dodo",
+     "org": "Wikipedia en inglés",
+     "title": "Dodo",
+     "u": "https://en.wikipedia.org/wiki/Dodo",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-lobos-yellowstone",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "animales",
+   "sub": "Ecología",
+   "title": "Devolver los lobos a Yellowstone cambió hasta los árboles y los castores",
+   "desc": "Los lobos desaparecieron del parque en 1926 y se reintrodujeron 31 en 1995 y 1996. Al reducirse los alces, se recuperaron sauces y castores.",
+   "body": "Durante décadas, los lobos fueron perseguidos en el parque nacional de Yellowstone, en Estados Unidos, por programas de control de depredadores. Los últimos conocidos murieron en 1926. Sin su principal depredador, las poblaciones de alces crecieron mucho.\n\nEn 1995 y 1996, el parque reintrodujo 31 lobos capturados en Canadá: 14 el primer año y 17 el segundo. Los científicos comenzaron a estudiar qué pasaba. Cada lobo mata unos 22 alces al año, casi el doble de lo previsto, y el número de alces disminuyó.",
+   "deep": "Lo sorprendente fueron los efectos en cadena. Con menos alces comiendo sin control, se recuperaron los sauces, los álamos y otros árboles a lo largo de los ríos. Y con más sauces regresaron los castores, que los usan como alimento y material para sus presas: las colonias pasaron de una en 2001 a nueve en 2011. A este tipo de efecto, en el que un depredador influye en todo el ecosistema, se le llama cascada trófica. Hay que matizar que otros factores, como los osos, la caza, los inviernos duros y la sequía, también afectaron a los alces. En 2023 se contaron en el parque 11 manadas y 124 lobos. Su regreso es uno de los ejemplos más estudiados de cómo un solo animal puede transformar un paisaje.",
+   "sources": [
+    {
+     "t": "Wikipedia — History of wolves in Yellowstone",
+     "org": "Wikipedia en inglés",
+     "title": "History of wolves in Yellowstone",
+     "u": "https://en.wikipedia.org/wiki/History_of_wolves_in_Yellowstone",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-panda-bambu",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "animales",
+   "sub": "Mamíferos",
+   "title": "El panda come casi solo bambú, pero tiene el aparato digestivo de un carnívoro",
+   "desc": "Su dieta es un 99 % bambú, del que saca poca energía. Al nacer, una cría pesa unas 800 veces menos que su madre.",
+   "body": "El panda gigante es un caso curioso de la naturaleza: alrededor del 99 % de su dieta es bambú, pero su sistema digestivo es el de un carnívoro, como el de sus parientes los osos. Por eso aprovecha muy poca energía y proteína de lo que come, y necesita consumir grandes cantidades: unos 9 a 14 kilos de brotes de bambú al día.\n\nPara sujetar los tallos tiene una adaptación especial, un «falso pulgar»: un hueso de la muñeca alargado que funciona como un dedo extra y le permite agarrar el bambú mientras come.",
+   "deep": "Sus crías nacen diminutas: pesan entre 90 y 130 gramos, aproximadamente la ochocientosava parte del peso de su madre. Durante años, el panda fue símbolo de las especies en peligro, pero los esfuerzos de conservación de China dieron resultado: en 2016, la Unión Internacional para la Conservación de la Naturaleza lo pasó de la categoría «en peligro» a «vulnerable». El cuarto censo nacional contó 1.864 pandas salvajes de más de año y medio, y en noviembre de 2024 se estimaba que había unos 1.900 en libertad. Aunque sigue siendo vulnerable, el panda se ha convertido en un ejemplo de que la protección del hábitat puede ayudar a recuperar una especie.",
+   "sources": [
+    {
+     "t": "Wikipedia — Giant panda",
+     "org": "Wikipedia en inglés",
+     "title": "Giant panda",
+     "u": "https://en.wikipedia.org/wiki/Giant_panda",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-loro-alex",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 2,
+   "cat": "animales",
+   "sub": "Inteligencia animal",
+   "title": "Un loro gris africano aprendió más de 100 palabras y parecía entender la idea del cero",
+   "desc": "Alex fue estudiado durante 30 años por la psicóloga Irene Pepperberg. Sus últimas palabras fueron «Sé bueno. Te quiero. Hasta mañana».",
+   "body": "Alex fue un loro gris africano macho, nacido en el Reino Unido en 1976, que se convirtió en uno de los animales más famosos de la ciencia. La psicóloga Irene Pepperberg lo estudió durante unos treinta años en varias universidades de Estados Unidos, con el objetivo de investigar la inteligencia de las aves.\n\nLos resultados sorprendieron a muchos científicos. Alex aprendió más de 100 palabras y era capaz de identificar unos 50 objetos. Reconocía colores, formas y cantidades de hasta seis elementos, y comprendía conceptos como «más grande» o «igual».",
+   "deep": "En 2005, Pepperberg informó de un hallazgo llamativo: cuando le preguntaban qué diferencia había entre dos objetos que no se diferenciaban en nada, Alex respondía «ninguna», lo que sugería que comprendía algo parecido a la idea del cero. Alex murió mientras dormía el 6 de septiembre de 2007, a los 31 años. La autopsia no encontró una causa clara, aunque después se habló de un probable problema cardíaco o de un derrame. Sus últimas palabras conocidas fueron: «Sé bueno. Te quiero. Hasta mañana». Su caso cambió la imagen de la inteligencia de las aves, aunque los científicos todavía debaten hasta qué punto Alex entendía realmente lo que decía.",
+   "sources": [
+    {
+     "t": "Wikipedia — Alex (parrot)",
+     "org": "Wikipedia en inglés",
+     "title": "Alex (parrot)",
+     "u": "https://en.wikipedia.org/wiki/Alex_(parrot)",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-goodall-herramientas",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "animales",
+   "sub": "Inteligencia animal",
+   "title": "Una joven sin título universitario descubrió que los chimpancés fabrican herramientas",
+   "desc": "Jane Goodall empezó a estudiar chimpancés en Gombe en 1960. Su hallazgo obligó a replantear qué nos hace humanos. Murió en 2025.",
+   "body": "En 1960, la británica Jane Goodall comenzó a estudiar a los chimpancés en el parque nacional de Gombe, en Tanzania. No tenía título universitario: solo había recibido una breve formación sobre el comportamiento de los primates en Londres en 1958. Pero tenía una enorme paciencia para observar.\n\nPronto hizo un descubrimiento histórico. Vio a un chimpancé al que llamó David Greybeard arrancar las hojas de unos tallos de hierba e introducirlos en un termitero para «pescar» termitas. Es decir, no solo usaba un objeto: lo modificaba para convertirlo en herramienta. Hasta entonces se creía que solo los seres humanos fabricaban herramientas.",
+   "deep": "Su mentor, el antropólogo Louis Leakey, escribió: «Ahora debemos redefinir al hombre, redefinir la herramienta o aceptar a los chimpancés como humanos». Goodall rompió otras normas: en lugar de numerar a los chimpancés, como era habitual, les puso nombres, algo que algunos colegas criticaron por atribuirles rasgos humanos. También documentó aspectos menos amables, como la llamada guerra de los chimpancés de Gombe, entre 1974 y 1978, en la que dos grupos se enfrentaron con violencia. Jane Goodall murió el 1 de octubre de 2025, a los 91 años. Su trabajo transformó el estudio de los animales y la forma en que entendemos nuestra relación con ellos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Jane Goodall",
+     "org": "Wikipedia en inglés",
+     "title": "Jane Goodall",
+     "u": "https://en.wikipedia.org/wiki/Jane_Goodall",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-gatos-domesticacion",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "animales",
+   "sub": "Mamíferos",
+   "title": "Los gatos se domesticaron casi solos, atraídos por los ratones de los primeros agricultores",
+   "desc": "Descienden del gato montés africano. Hace unos 9.500 años, en Chipre, ya se enterraba a un gato junto a una persona.",
+   "body": "Todos los gatos domésticos descienden del gato montés africano, un felino salvaje del norte de África y Oriente Próximo. Su domesticación fue gradual y muy distinta de la de los perros. Cuando los seres humanos empezaron a cultivar y almacenar grano, sus poblados se llenaron de roedores, y esos roedores atrajeron a los gatos monteses.\n\nAsí, gatos y humanos empezaron a convivir por interés mutuo: los gatos tenían comida fácil y los agricultores, menos plagas. Hace unos 9.500 años, en la isla de Chipre, ya existía una relación estrecha: se ha encontrado un gato enterrado junto al esqueleto de una persona. Para eso, alguien tuvo que llevarlos a la isla.",
+   "deep": "El antiguo Egipto se ha considerado durante mucho tiempo un centro importante de la domesticación del gato. Allí se veneraba a Bastet, una diosa relacionada con los gatos, y en el primer milenio antes de Cristo se momificaron grandes cantidades de estos animales. Los investigadores todavía debaten qué papel tuvieron los rituales egipcios en hacer a los gatos más mansos. Lo que sí está claro es que los gatos nunca se criaron de forma tan selectiva como los perros, por lo que se consideran solo parcialmente domesticados: conservan su instinto cazador y pueden volver con facilidad a la vida salvaje. Por eso se dice que los gatos, en cierto modo, se domesticaron a sí mismos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Domestication of the cat",
+     "org": "Wikipedia en inglés",
+     "title": "Domestication of the cat",
+     "u": "https://en.wikipedia.org/wiki/Domestication_of_the_cat",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-hormiga-bala",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "animales",
+   "sub": "Insectos",
+   "title": "La picadura de la hormiga bala se compara con un disparo y el dolor dura hasta 24 horas",
+   "desc": "Encabeza el índice de dolor de picaduras de Schmidt. Un pueblo de la Amazonía la usa en un durísimo rito de iniciación.",
+   "body": "La hormiga bala, de nombre científico Paraponera clavata, vive en las selvas húmedas de Centroamérica y Sudamérica. Sus obreras miden entre 18 y 30 milímetros, bastante para una hormiga. Su nombre lo dice todo: quienes han sufrido su picadura la comparan con recibir un disparo.\n\nOcupa el primer puesto del índice de dolor de picaduras de Schmidt, una escala que clasifica el dolor de las picaduras de distintos insectos. Las víctimas describen oleadas de dolor ardiente, punzante y absorbente que pueden durar hasta 24 horas.",
+   "deep": "Su veneno contiene poneratoxina, una neurotoxina paralizante que los científicos estudian por sus posibles usos médicos. Lo más sorprendente es su papel cultural. El pueblo sateré-mawé, de Brasil, usa estas hormigas en un rito de iniciación para los jóvenes que se convertirán en guerreros y líderes: se tejen hormigas en unos guantes, y el iniciado debe introducir las manos y soportar las picaduras. El ritual se repite 20 veces a lo largo de meses o años. Es una de las pruebas de resistencia al dolor más duras que se conocen, y muestra cómo un insecto pequeño puede tener una defensa temible.",
+   "sources": [
+    {
+     "t": "Wikipedia — Bullet ant",
+     "org": "Wikipedia en inglés",
+     "title": "Bullet ant",
+     "u": "https://en.wikipedia.org/wiki/Bullet_ant",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-escarabajo-pelotero",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "animales",
+   "sub": "Insectos",
+   "title": "Un escarabajo se orienta de noche guiándose por la Vía Láctea",
+   "desc": "Un estudio de 2013 demostró que un escarabajo pelotero africano usa la franja de luz de nuestra galaxia para rodar su bola en línea recta.",
+   "body": "Los escarabajos peloteros tienen una costumbre muy característica: forman bolas de excremento, que les sirven de alimento y de lugar para poner sus huevos, y las hacen rodar alejándose del montón para evitar que otros escarabajos se las roben. Lo sorprendente es que lo hacen en línea recta, aunque encuentren obstáculos en el camino.\n\n¿Cómo mantienen la dirección? En 2013, un estudio descubrió que una especie africana nocturna, Scarabaeus satyrus, se orienta gracias a la Vía Láctea: usa la franja de luz que forma nuestra galaxia en el cielo nocturno como referencia. Se conocen muy pocos invertebrados capaces de hacer algo así.",
+   "deep": "Los escarabajos peloteros tienen otras cualidades asombrosas. Un macho de la especie Onthophagus taurus puede arrastrar unas 1.141 veces su propio peso, lo que equivaldría a que una persona arrastrara seis autobuses de dos pisos llenos de gente. En el antiguo Egipto, el escarabajo sagrado se asociaba con Jepri, el dios del sol naciente, porque la bola que hacía rodar recordaba al Sol moviéndose por el cielo. Además, cumplen una función muy útil en la naturaleza: al enterrar y consumir el excremento, reciclan nutrientes, mejoran la estructura del suelo y ayudan a dispersar semillas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Dung beetle",
+     "org": "Wikipedia en inglés",
+     "title": "Dung beetle",
+     "u": "https://en.wikipedia.org/wiki/Dung_beetle",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-luciernagas",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "animales",
+   "sub": "Insectos",
+   "title": "Algunas luciérnagas imitan las señales de otra especie para atraer a los machos y comérselos",
+   "desc": "Su luz es fría, sin calor infrarrojo. En los montes Great Smoky, en Estados Unidos, miles de luciérnagas parpadean a la vez cada junio.",
+   "body": "Las luciérnagas producen luz gracias a una reacción química: una enzima, la luciferasa, actúa sobre una sustancia llamada luciferina en presencia de oxígeno y de la molécula que almacena energía en las células. El resultado es una «luz fría», sin radiación infrarroja ni ultravioleta, que puede ser amarilla, verde o rojo pálido.\n\nUsan la luz sobre todo para comunicarse y cortejarse: cada especie tiene su propio patrón de destellos. En los montes Great Smoky, en Tennessee, Estados Unidos, se produce cada mes de junio un espectáculo famoso: miles de luciérnagas parpadean al unísono.",
+   "deep": "Pero no todos los mensajes son sinceros. Las hembras del género Photuris imitan los destellos de las hembras de otra especie, Photinus, para atraer a sus machos. Cuando estos se acercan esperando encontrar pareja, la hembra los devora, y de paso obtiene de ellos unas sustancias tóxicas que la protegen de sus propios depredadores. Todas las luciérnagas brillan también cuando son larvas, en este caso como advertencia a los depredadores de que tienen mal sabor. Por desgracia, sus poblaciones parecen estar disminuyendo. La contaminación lumínica interfiere en sus señales de cortejo, y la pérdida de hábitat, los pesticidas y el cambio climático también las amenazan.",
+   "sources": [
+    {
+     "t": "Wikipedia — Firefly",
+     "org": "Wikipedia en inglés",
+     "title": "Firefly",
+     "u": "https://en.wikipedia.org/wiki/Firefly",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-seda-arana",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "animales",
+   "sub": "Arácnidos",
+   "title": "A igual peso, la seda de araña es unas cinco veces más resistente que el acero",
+   "desc": "Algunas arañas fabrican hasta siete tipos de seda distintos. En 2009 se tejió en Madagascar una tela con la seda de más de un millón de arañas.",
+   "body": "La seda de araña es uno de los materiales naturales más extraordinarios. A igual peso, es aproximadamente cinco veces más resistente que el acero, aunque no tanto como el kevlar. La araña de corteza de Darwin, de Madagascar, produce la seda más tenaz conocida, que según sus descubridores es más del doble de tenaz que cualquier otra seda descrita antes.\n\nLas arañas no fabrican un solo tipo de seda: algunas pueden producir hasta siete tipos distintos, cada uno con una función, como construir el armazón de la tela, atrapar presas pegajosas, envolver a las víctimas o proteger los huevos.",
+   "deep": "Las arañas pequeñas usan la seda incluso para volar: sueltan hilos que el viento levanta y viajan por el aire, un comportamiento llamado «ballooning», con el que se dispersan a grandes distancias. Algunas arañas que tejen su tela cada día se comen la seda vieja para recuperar el material, porque fabricarla les cuesta mucha energía. En 2009 se presentó la mayor tela conocida hecha con seda de araña: una pieza de unos 3,4 por 1,2 metros, de tono dorado, tejida en Madagascar con la seda de más de un millón de arañas de seda dorada.",
+   "sources": [
+    {
+     "t": "Wikipedia — Spider silk",
+     "org": "Wikipedia en inglés",
+     "title": "Spider silk",
+     "u": "https://en.wikipedia.org/wiki/Spider_silk",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-rana-dorada-dardo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "animales",
+   "sub": "Anfibios",
+   "title": "Una rana dorada de Colombia lleva veneno suficiente para matar a 10 personas, pero en cautividad es inofensiva",
+   "desc": "La rana dorada venenosa obtiene su toxina de lo que come. El pueblo emberá la usaba para envenenar dardos.",
+   "body": "La rana dorada venenosa, de nombre científico Phyllobates terribilis, vive solo en las selvas de la costa del Pacífico de Colombia. Es la mayor de las ranas dardo: puede pesar casi 30 gramos y medir unos 6 centímetros. Su color amarillo intenso es una advertencia para los depredadores. Por la pérdida de su hábitat, está en peligro de extinción.\n\nSu piel contiene batracotoxina, uno de los venenos naturales más potentes. Una rana salvaje media lleva aproximadamente un miligramo, suficiente para matar a entre 10 y 20 personas. El pueblo indígena emberá la calentaba sobre el fuego para obtener su secreción y untar con ella las puntas de sus dardos, que seguían siendo mortales durante dos años o más.",
+   "deep": "Lo más curioso es de dónde sale el veneno: la rana no lo fabrica por sí misma, sino que parece obtenerlo de lo que come en la selva, posiblemente de unos pequeños escarabajos. Por eso, las ranas en cautividad alimentadas con insectos comerciales pierden su toxicidad, y las nacidas en cautividad no son venenosas. Incluso un animal tan peligroso tiene un depredador: la serpiente Leimadophis epinephelus resiste varias toxinas de ranas, entre ellas la batracotoxina, y se come a los ejemplares jóvenes sin sufrir daño. La rana dorada es un buen ejemplo de cómo la dieta puede convertirse en un arma de defensa.",
+   "sources": [
+    {
+     "t": "Wikipedia — Golden poison frog",
+     "org": "Wikipedia en inglés",
+     "title": "Golden poison frog",
+     "u": "https://en.wikipedia.org/wiki/Golden_poison_frog",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-rana-congelada",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "animales",
+   "sub": "Anfibios",
+   "title": "Una rana de Norteamérica se congela en invierno, su corazón se detiene y en primavera revive",
+   "desc": "La rana de bosque tolera que se congele hasta un 70 % del agua de su cuerpo. La glucosa actúa como anticongelante.",
+   "body": "La rana de bosque, que vive en Norteamérica, tiene una estrategia increíble para sobrevivir al invierno: se deja congelar. Puede tolerar que se congele entre el 65 y el 70 % del agua de su cuerpo. Mientras está congelada, no tiene latido, no respira, su sangre no circula y no se detecta actividad cerebral.\n\n¿Cómo sobrevive? Antes de congelarse, su hígado transforma el glucógeno, una reserva de azúcar, en glucosa, que funciona como un anticongelante: limita la formación de cristales de hielo dentro de las células y reduce su encogimiento. También acumula urea en sus tejidos para prepararse para el invierno.",
+   "deep": "Cuando llega la primavera, la rana se descongela, su corazón vuelve a latir y sale de la hibernación, ya activa, para dirigirse a las charcas cercanas a reproducirse. Las ranas de bosque del interior de Alaska, donde los inviernos son aún más duros, toleran todavía más congelación. Esta especie es además la única rana de Norteamérica que vive al norte del círculo polar ártico. La rana de bosque demuestra que, en la naturaleza, la línea entre la vida y una especie de pausa total puede ser sorprendentemente fina.",
+   "sources": [
+    {
+     "t": "Wikipedia — Wood frog",
+     "org": "Wikipedia en inglés",
+     "title": "Wood frog",
+     "u": "https://en.wikipedia.org/wiki/Wood_frog",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-solenodonte",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "animales",
+   "sub": "Fauna dominicana",
+   "title": "En la República Dominicana vive un mamífero venenoso cuyo linaje es anterior a la extinción de los dinosaurios",
+   "desc": "El solenodonte de La Española inyecta veneno por un surco de sus dientes. Su linaje se separó de otros mamíferos hace unos 74 a 78 millones de años.",
+   "body": "El solenodonte de La Española es un pequeño mamífero parecido a una musaraña que vive solo en la isla de La Española, en la República Dominicana y el sur de Haití. Es nocturno, vive en madrigueras y se alimenta sobre todo de insectos y otros pequeños animales. Tiene una característica muy rara entre los mamíferos: es venenoso. Su veneno fluye por un surco de uno de sus incisivos inferiores.\n\nEs, además, un auténtico fósil viviente. Los estudios de su genoma indican que su linaje se separó del de otros mamíferos placentarios hace entre 74 y 78 millones de años, antes de que se extinguieran los dinosaurios.",
+   "deep": "Su historia de supervivencia es dramática. Durante largos periodos se le dio por extinguido: fue redescubierto en la República Dominicana en 1907, y en 1981 se le consideró «funcionalmente extinto» en Haití. Lo amenazan los perros, los gatos y las mangostas introducidos por el ser humano, además de la pérdida de su hábitat. Aun así, en 2020 la Unión Internacional para la Conservación de la Naturaleza lo pasó de la categoría «en peligro» a «preocupación menor». Junto con la jutía, es uno de los últimos mamíferos terrestres nativos que sobreviven en La Española.",
+   "sources": [
+    {
+     "t": "Wikipedia — Hispaniolan solenodon",
+     "org": "Wikipedia en inglés",
+     "title": "Hispaniolan solenodon",
+     "u": "https://en.wikipedia.org/wiki/Hispaniolan_solenodon",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Wikipedia — Hispaniolan hutia",
+     "org": "Wikipedia en inglés",
+     "title": "Hispaniolan hutia",
+     "u": "https://en.wikipedia.org/wiki/Hispaniolan_hutia",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-cigua-palmera",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "animales",
+   "sub": "Fauna dominicana",
+   "title": "El ave nacional dominicana es tan única que forma una familia entera ella sola",
+   "desc": "La cigua palmera solo vive en La Española y islas cercanas. Construye grandes nidos comunitarios en las palmas, con un «apartamento» para cada pareja.",
+   "body": "El ave nacional de la República Dominicana es la cigua palmera, de nombre científico Dulus dominicus. Es una especie muy especial: es la única de su género y de toda su familia, la de los dúlidos. Es decir, no tiene parientes cercanos en ninguna otra parte del mundo.\n\nEs endémica de La Española, la isla que comparten la República Dominicana y Haití, y de las cercanas islas Saona y Gonâve. Es un pájaro de tamaño mediano, de tonos pardos y verdosos, fácil de ver donde abundan las palmas.",
+   "deep": "Su rasgo más llamativo es su forma de anidar. Las ciguas palmeras construyen grandes nidos comunitarios con ramitas en lo alto de las palmas. Dentro de cada nido, cada pareja tiene su propia cámara y su propia entrada, como si fuera un edificio de apartamentos. En un mismo nido suelen vivir entre cuatro y diez parejas. Desde lejos, esos nidos parecen grandes bolas de ramas enredadas en lo alto de las palmas, con aves que entran y salen por distintos agujeros. Que el ave nacional de un país sea la única representante de toda una familia de aves es un rasgo excepcional, y una buena razón para protegerla junto con las palmas en las que vive.",
+   "sources": [
+    {
+     "t": "Wikipedia — Palmchat",
+     "org": "Wikipedia en inglés",
+     "title": "Palmchat",
+     "u": "https://en.wikipedia.org/wiki/Palmchat",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-iguana-rinoceronte",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "animales",
+   "sub": "Fauna dominicana",
+   "title": "La iguana rinoceronte de La Española tiene «cuernos» en el hocico y puede medir más de un metro",
+   "desc": "Vive solo en La Española e islas cercanas. Está en peligro de extinción y una de sus poblaciones está alrededor del lago Enriquillo.",
+   "body": "La iguana rinoceronte, Cyclura cornuta, es una iguana de roca que vive únicamente en La Española, en la República Dominicana y Haití, y en algunas islas cercanas. Debe su nombre a unas protuberancias óseas en el hocico que parecen pequeños cuernos. Los machos tienen los cuernos y las crestas más marcados, además de una especie de almohadilla en la cabeza que parece un casco.\n\nEs un reptil grande: los adultos miden entre unos 60 y 136 centímetros de largo, y la mayoría pesa entre 4,5 y 9 kilos. Su dieta es sobre todo vegetal, con hojas, flores, semillas y frutos, aunque de vez en cuando come pequeños lagartos, cangrejos, insectos o carroña.",
+   "deep": "Está en peligro de extinción según la Unión Internacional para la Conservación de la Naturaleza; en 1996 se calculaba que quedaban entre 10.000 y 17.000 en libertad. En la República Dominicana tiene poblaciones estables en la isla Beata y en la punta de la península de Barahona, dentro del parque nacional Jaragua, y poblaciones moderadamente densas alrededor del lago Enriquillo. La amenazan la deforestación, la caza para consumo, la minería de piedra caliza, el comercio de mascotas, la competencia con el ganado, los incendios y los perros, gatos, mangostas y cerdos introducidos. Proteger sus hábitats es clave para que este «dinosaurio» del Caribe no desaparezca.",
+   "sources": [
+    {
+     "t": "Wikipedia — Rhinoceros iguana",
+     "org": "Wikipedia en inglés",
+     "title": "Rhinoceros iguana",
+     "u": "https://en.wikipedia.org/wiki/Rhinoceros_iguana",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-cocodrilos-enriquillo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "animales",
+   "sub": "Fauna dominicana",
+   "title": "En el punto más bajo del Caribe vive una de las mayores poblaciones salvajes de cocodrilo americano",
+   "desc": "El lago Enriquillo, en la República Dominicana, está bajo el nivel del mar y fue muy salado. Allí sobrevive la última población de cocodrilos del país.",
+   "body": "El lago Enriquillo, en el suroeste de la República Dominicana, es el punto más bajo del Caribe: a mediados de 2012, su superficie estaba a 29 metros bajo el nivel del mar, y su fondo llega a unos 79 metros bajo ese nivel. Es un lago salado: antes de 2004, en su parte norte, la salinidad superaba los 110 gramos por litro, más que el agua del mar.\n\nAllí vive una de las mayores poblaciones salvajes de cocodrilo americano del mundo. En la República Dominicana, esta especie está en peligro de extinción, y la del lago Enriquillo es la única población que queda en el país.",
+   "deep": "En el lago hay una sola isla, la isla Cabritos, que forma parte del parque nacional Lago Enriquillo e Isla Cabritos. En ella viven dos iguanas propias de La Española: la iguana rinoceronte y la iguana de Ricord. En los últimos años, el lago ha cambiado mucho. Tras las tormentas de 2008, creció de forma notable: pasó de unas 17.200 hectáreas a más de 37.000 en abril de 2011. La llegada de agua dulce por las lluvias y los aportes del río Yaque del Sur redujo su salinidad: en 2012 era de unos 26 gramos por litro. El lago Enriquillo es una de las maravillas naturales de la isla.",
+   "sources": [
+    {
+     "t": "Wikipedia — Lago Enriquillo",
+     "org": "Wikipedia en español",
+     "title": "Lago Enriquillo",
+     "u": "https://es.wikipedia.org/wiki/Lago_Enriquillo",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-jutia",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-11-29",
+   "level": 1,
+   "cat": "animales",
+   "sub": "Fauna dominicana",
+   "title": "La jutía de La Española es uno de los dos últimos mamíferos terrestres nativos de la isla",
+   "desc": "Es un roedor nocturno que vive en los bosques de la República Dominicana y Haití. Su población está disminuyendo.",
+   "body": "La jutía de La Española, Plagiodontia aedium, es un roedor parecido a una rata grande que vive solo en los bosques de La Española, en la República Dominicana y Haití. Junto con el solenodonte, es uno de los últimos mamíferos terrestres nativos que sobreviven en la isla.\n\nEs un animal nocturno y en parte arborícola: se refugia en madrigueras o en huecos de los árboles y se alimenta sobre todo de raíces y frutos que encuentra en el bosque. Es un animal de tamaño mediano: un adulto mide unos 31 centímetros de cabeza y cuerpo, más una cola de unos 15, y pesa alrededor de 1,3 kilos.",
+   "deep": "La amenazan la pérdida de su hábitat, la caza, la competencia con otros roedores y los depredadores introducidos, como las mangostas, los perros y los gatos. En 2024, la Unión Internacional para la Conservación de la Naturaleza la clasificó como «preocupación menor», pero advirtió que su población está disminuyendo. La jutía y el solenodonte son los supervivientes de una fauna antigua que evolucionó durante millones de años aislada en la isla, y su conservación depende de proteger los bosques en los que viven.",
+   "sources": [
+    {
+     "t": "Wikipedia — Hispaniolan hutia",
+     "org": "Wikipedia en inglés",
+     "title": "Hispaniolan hutia",
+     "u": "https://en.wikipedia.org/wiki/Hispaniolan_hutia",
+     "kind": "enciclopedia",
+     "accessed": "2026-11-29",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-11-29",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
   }
  ],
  "questions": [
@@ -55217,6 +55929,310 @@ window.SQ_CONTENT = {
    ],
    "a": 0,
    "exp": "En octubre de 2025 había archivado más de un billón de páginas web."
+  },
+  {
+   "id": "q848",
+   "cat": "animales",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-guepardo",
+   "q": "¿Cuánto dura de media una carrera de caza del guepardo?",
+   "o": [
+    "Unos 38 segundos",
+    "Unos 10 minutos",
+    "Una hora",
+    "Tres segundos"
+   ],
+   "a": 0,
+   "exp": "Alcanza hasta 104 km/h, pero no puede mantener esa velocidad mucho tiempo."
+  },
+  {
+   "id": "q849",
+   "cat": "animales",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-halcon-peregrino",
+   "q": "¿Qué sustancia estuvo a punto de acabar con el halcón peregrino en el siglo XX?",
+   "o": [
+    "El insecticida DDT",
+    "El plomo de las balas",
+    "El plástico",
+    "El petróleo"
+   ],
+   "a": 0,
+   "exp": "Debilitaba las cáscaras de sus huevos; tras su prohibición, la especie se recuperó."
+  },
+  {
+   "id": "q850",
+   "cat": "animales",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-dodo",
+   "q": "¿Qué ave es el pariente vivo más cercano del dodo?",
+   "o": [
+    "La paloma de Nicobar",
+    "El avestruz",
+    "El pato",
+    "El águila"
+   ],
+   "a": 0,
+   "exp": "Vivía solo en la isla Mauricio y se extinguió en el siglo XVII."
+  },
+  {
+   "id": "q851",
+   "cat": "animales",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-lobos-yellowstone",
+   "q": "¿Qué animales aumentaron en Yellowstone tras el regreso de los lobos, gracias a la recuperación de los sauces?",
+   "o": [
+    "Los castores",
+    "Los alces",
+    "Los coyotes de ciudad",
+    "Los pingüinos"
+   ],
+   "a": 0,
+   "exp": "Es un ejemplo de cascada trófica: un depredador influye en todo el ecosistema."
+  },
+  {
+   "id": "q852",
+   "cat": "animales",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-panda-bambu",
+   "q": "¿Qué tipo de aparato digestivo tiene el panda gigante, aunque coma casi solo bambú?",
+   "o": [
+    "El de un carnívoro",
+    "El de una vaca",
+    "El de un pájaro",
+    "El de un pez"
+   ],
+   "a": 0,
+   "exp": "Por eso aprovecha poca energía y come entre 9 y 14 kilos de brotes al día."
+  },
+  {
+   "id": "q853",
+   "cat": "animales",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-loro-alex",
+   "q": "¿Qué concepto parecía entender el loro Alex?",
+   "o": [
+    "Algo parecido a la idea del cero",
+    "La gravedad",
+    "La escritura",
+    "El ajedrez"
+   ],
+   "a": 0,
+   "exp": "Aprendió más de 100 palabras y reconocía colores, formas y cantidades."
+  },
+  {
+   "id": "q854",
+   "cat": "animales",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-goodall-herramientas",
+   "q": "¿Qué descubrió Jane Goodall sobre los chimpancés?",
+   "o": [
+    "Que fabrican herramientas",
+    "Que hablan",
+    "Que no sienten miedo",
+    "Que viven solos"
+   ],
+   "a": 0,
+   "exp": "Vio a un chimpancé usar tallos de hierba para «pescar» termitas."
+  },
+  {
+   "id": "q855",
+   "cat": "animales",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-gatos-domesticacion",
+   "q": "¿De qué animal descienden los gatos domésticos?",
+   "o": [
+    "Del gato montés africano",
+    "Del león",
+    "Del lince",
+    "Del tigre"
+   ],
+   "a": 0,
+   "exp": "Se acercaron a los humanos atraídos por los roedores de los graneros."
+  },
+  {
+   "id": "q856",
+   "cat": "animales",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-hormiga-bala",
+   "q": "¿Con qué se compara el dolor de la picadura de la hormiga bala?",
+   "o": [
+    "Con recibir un disparo",
+    "Con una caricia",
+    "Con una quemadura de sol leve",
+    "Con un pellizco"
+   ],
+   "a": 0,
+   "exp": "Encabeza el índice de dolor de Schmidt y puede durar hasta 24 horas."
+  },
+  {
+   "id": "q857",
+   "cat": "animales",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-escarabajo-pelotero",
+   "q": "¿Qué usa un escarabajo pelotero africano para orientarse de noche?",
+   "o": [
+    "La Vía Láctea",
+    "La Luna llena",
+    "Las luces de las ciudades",
+    "El olor"
+   ],
+   "a": 0,
+   "exp": "Así consigue rodar su bola en línea recta."
+  },
+  {
+   "id": "q858",
+   "cat": "animales",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-luciernagas",
+   "q": "¿Qué hacen las hembras de luciérnaga del género Photuris?",
+   "o": [
+    "Imitan las señales de otra especie para atraer machos y comérselos",
+    "Brillan solo de día",
+    "Viven bajo el agua",
+    "No producen luz"
+   ],
+   "a": 0,
+   "exp": "La contaminación lumínica es una de las amenazas para las luciérnagas."
+  },
+  {
+   "id": "q859",
+   "cat": "animales",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-seda-arana",
+   "q": "Comparada con el acero a igual peso, ¿cómo es la seda de araña?",
+   "o": [
+    "Unas cinco veces más resistente",
+    "Diez veces más débil",
+    "Igual",
+    "Más pesada"
+   ],
+   "a": 0,
+   "exp": "Algunas arañas fabrican hasta siete tipos de seda distintos."
+  },
+  {
+   "id": "q860",
+   "cat": "animales",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-rana-dorada-dardo",
+   "q": "¿De dónde obtiene su veneno la rana dorada venenosa?",
+   "o": [
+    "De lo que come en la selva",
+    "Lo fabrica siempre por sí misma",
+    "Del agua",
+    "Del sol"
+   ],
+   "a": 0,
+   "exp": "Las nacidas en cautividad no son venenosas."
+  },
+  {
+   "id": "q861",
+   "cat": "animales",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-rana-congelada",
+   "q": "¿Qué hace la rana de bosque para sobrevivir al invierno?",
+   "o": [
+    "Se congela y revive en primavera",
+    "Migra al sur",
+    "Se esconde en casas",
+    "Cambia de piel"
+   ],
+   "a": 0,
+   "exp": "La glucosa actúa como anticongelante en sus células."
+  },
+  {
+   "id": "q862",
+   "cat": "animales",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-solenodonte",
+   "q": "¿Qué tiene de raro el solenodonte de La Española?",
+   "o": [
+    "Es un mamífero venenoso",
+    "Vuela",
+    "Vive en el mar",
+    "Tiene dos cabezas"
+   ],
+   "a": 0,
+   "exp": "Su linaje es anterior a la extinción de los dinosaurios."
+  },
+  {
+   "id": "q863",
+   "cat": "animales",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-cigua-palmera",
+   "q": "¿Cuál es el ave nacional de la República Dominicana?",
+   "o": [
+    "La cigua palmera",
+    "El flamenco",
+    "El colibrí",
+    "La cotorra"
+   ],
+   "a": 0,
+   "exp": "Es la única especie de su familia y construye nidos comunitarios en las palmas."
+  },
+  {
+   "id": "q864",
+   "cat": "animales",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-iguana-rinoceronte",
+   "q": "¿Por qué se llama así la iguana rinoceronte?",
+   "o": [
+    "Por las protuberancias en forma de cuerno de su hocico",
+    "Porque es muy grande",
+    "Porque come rinocerontes",
+    "Por su color gris"
+   ],
+   "a": 0,
+   "exp": "Vive solo en La Española y está en peligro de extinción."
+  },
+  {
+   "id": "q865",
+   "cat": "animales",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-cocodrilos-enriquillo",
+   "q": "¿Qué animal tiene en el lago Enriquillo su única población en la República Dominicana?",
+   "o": [
+    "El cocodrilo americano",
+    "El manatí",
+    "El flamenco",
+    "El tiburón"
+   ],
+   "a": 0,
+   "exp": "El lago es el punto más bajo del Caribe, bajo el nivel del mar."
+  },
+  {
+   "id": "q866",
+   "cat": "animales",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-jutia",
+   "q": "¿Qué tipo de animal es la jutía de La Española?",
+   "o": [
+    "Un roedor nocturno",
+    "Un ave",
+    "Un reptil",
+    "Un pez"
+   ],
+   "a": 0,
+   "exp": "Es uno de los últimos mamíferos terrestres nativos de la isla, junto con el solenodonte."
   }
  ],
  "series": [
