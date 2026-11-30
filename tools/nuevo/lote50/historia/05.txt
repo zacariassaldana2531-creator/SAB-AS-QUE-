@@ -1,0 +1,154 @@
+@c-plaga-baile-1518
+cat: historia
+type: curiosidad
+sub: Edad Moderna
+level: 1
+claim: hecho
+title: En 1518, cientos de personas bailaron sin parar durante semanas en Estrasburgo
+desc: La «plaga del baile» empezó con una mujer en la calle. Las autoridades contrataron músicos para curarla, y lo empeoraron.
+b: Hacia el 14 de julio de 1518, en la ciudad de Estrasburgo, que entonces formaba parte del Sacro Imperio Romano Germánico y hoy está en Francia, una mujer conocida como Frau Troffea empezó a bailar en plena calle y no podía parar. Pronto se le unieron otras personas, entre ellas su marido. Según las estimaciones, llegaron a verse afectadas entre 50 y 400 personas.
+b: Muchos bailarines caían rendidos de agotamiento, y algunos sufrieron ataques al corazón. Las autoridades reaccionaron de una forma que hoy parece increíble: pensaron que la solución era que siguieran bailando hasta sacarse la enfermedad del cuerpo. Habilitaron salones, contrataron músicos y gente fuerte para sostener a los bailarines. La medida fue contraproducente, y más tarde el consejo prohibió bailar y tocar música en público.
+d: Los afectados fueron enviados a un santuario de san Vito, y el brote terminó en septiembre. Algunas fuentes hablan de hasta 15 muertos al día en el momento álgido, pero los registros de Estrasburgo de la época no mencionan muertes, así que la cifra sigue en discusión. ¿Qué pasó? La explicación más aceptada es una enfermedad psicógena masiva, un fenómeno en el que el estrés y el miedo extremos se contagian y provocan síntomas físicos reales en un grupo de personas. También se propuso un envenenamiento por un hongo del centeno, el cornezuelo, pero el historiador John Waller considera insostenible esa teoría. Es uno de los episodios más extraños de la historia europea.
+src: https://en.wikipedia.org/wiki/Dancing_plague_of_1518 | Wikipedia en inglés | Dancing plague of 1518
+q: ¿Qué hicieron las autoridades de Estrasburgo para «curar» la plaga del baile de 1518? | Contrataron músicos para que siguieran bailando ; Encarcelaron a los bailarines ; Llamaron a un ejército ; Cerraron la ciudad | 0 | La medida empeoró las cosas y luego prohibieron la música en público.
+
+@c-gran-exposicion-1851
+cat: historia
+type: curiosidad
+sub: Revolución industrial
+level: 1
+claim: hecho
+title: La primera Exposición Universal estrenó los baños públicos con cisterna, y costaban un penique
+desc: La Gran Exposición de Londres de 1851 se celebró en el Palacio de Cristal. La visitaron unos seis millones de personas.
+b: Del 1 de mayo al 15 de octubre de 1851, Londres celebró la Gran Exposición de los Trabajos de la Industria de Todas las Naciones, considerada la primera exposición universal. Se organizó en Hyde Park, impulsada sobre todo por el príncipe Alberto, el esposo de la reina Victoria, junto a Henry Cole y otros organizadores. Su objetivo era mostrar los avances de la industria de la época.
+b: El edificio fue toda una novedad: el Palacio de Cristal, diseñado por Joseph Paxton, una enorme estructura de hierro fundido y vidrio. La exposición recibió unos seis millones de visitantes, alrededor de un tercio de la población de Inglaterra y Gales de entonces.
+d: Entre sus innovaciones hubo una muy práctica: George Jennings instaló los primeros baños públicos con cisterna, que costaban un penique. De ahí viene la expresión inglesa «spend a penny», gastar un penique, que todavía se usa como forma educada de decir que se va al baño. La exposición dejó un beneficio de 186.000 libras, que ayudó a fundar en Londres el Museo de Victoria y Alberto, el Museo de Ciencias y el Museo de Historia Natural. El Palacio de Cristal se trasladó en 1854 a Sydenham Hill, en el sur de Londres, donde fue destruido por un incendio el 30 de noviembre de 1936. Aquella primera feria inauguró una tradición que continúa con las exposiciones universales actuales.
+src: https://en.wikipedia.org/wiki/The_Great_Exhibition | Wikipedia en inglés | The Great Exhibition
+q: ¿En qué edificio se celebró la Gran Exposición de Londres de 1851? | En el Palacio de Cristal ; En el Palacio de Buckingham ; En la Torre de Londres ; En la catedral de San Pablo | 0 | Lo diseñó Joseph Paxton con hierro y vidrio.
+
+@m-viernes-13-templarios
+cat: historia
+type: mito
+verdict: matizado
+sub: Edad Media
+level: 1
+claim: hecho
+title: «La mala suerte del viernes 13 viene de la detención de los templarios»
+desc: No hay pruebas. No hay registros que relacionen el viernes con el 13 antes del siglo XIX. Y en el mundo hispano, el día de mala suerte es el martes 13.
+b: Cada vez que un mes tiene un viernes 13, alguien recuerda la misma historia: que la superstición nació el viernes 13 de octubre de 1307, cuando el rey de Francia ordenó detener a los caballeros templarios. Es una explicación atractiva, pero los historiadores no la respaldan.
+b: El viernes y el número 13 se consideraban por separado de mala suerte en algunas tradiciones, pero no hay ningún registro que los combine como un día especialmente desafortunado antes del siglo XIX. Es decir, la superstición parece mucho más reciente de lo que se cree. Sus verdaderos orígenes no están claros, y la relación con los templarios se considera una explicación poco fiable surgida a posteriori.
+d: Además, la superstición cambia según el país. En España y América Latina, el día de mala suerte no es el viernes 13, sino el martes 13. En Italia, el día temido es el viernes 17, y el 13 suele considerarse de buena suerte. El miedo al viernes 13 tiene incluso un nombre técnico: parascevedecatriafobia. Según una estimación de un centro especializado en fobias, afecta a entre 17 y 21 millones de estadounidenses. Que la fecha de mala suerte cambie de un país a otro es la mejor prueba de que se trata de una costumbre cultural, no de un hecho histórico ni de una realidad.
+src: https://en.wikipedia.org/wiki/Friday_the_13th | Wikipedia en inglés | Friday the 13th
+q: En España y América Latina, ¿qué día se considera de mala suerte? | El martes 13 ; El viernes 13 ; El lunes 1 ; El domingo 7 | 0 | En Italia es el viernes 17; la relación con los templarios no tiene pruebas.
+
+@c-revolucion-octubre-noviembre
+cat: historia
+type: curiosidad
+sub: Siglo XX
+level: 1
+claim: hecho
+title: La Revolución de Octubre ocurrió en noviembre
+desc: Rusia usaba todavía el calendario juliano: el 25 de octubre de 1917 era el 7 de noviembre en el resto del mundo.
+b: La Revolución de Octubre, que llevó a los bolcheviques al poder en Rusia en 1917, tiene una curiosidad en su propio nombre. Comenzó el 25 de octubre según el calendario juliano, que Rusia todavía usaba. Pero en el calendario gregoriano, el que usaba la mayor parte del mundo y usamos hoy, esa fecha era el 7 de noviembre.
+b: La revolución la encabezaron los bolcheviques de Vladímir Lenin, y la organizó León Trotski, presidente del sóviet de Petrogrado. En la madrugada del 26 de octubre, según el calendario juliano, tomaron el Palacio de Invierno, sede del Gobierno provisional. Después, cuando la Unión Soviética modernizó su calendario, el 7 de noviembre se convirtió en la fiesta nacional del país a partir de 1918.
+d: La imagen épica del asalto al Palacio de Invierno, con masas de revolucionarios luchando, es en gran parte una construcción posterior. Los relatos soviéticos presentaron combates heroicos, y la película «Octubre», de Serguéi Eisenstein, fijó esa imagen en la memoria colectiva. En realidad, el asalto final apenas encontró resistencia, y la primera fase de la toma de Petrogrado se produjo casi sin víctimas. La revolución dio paso a una guerra civil y al nacimiento de la Unión Soviética. Todavía hoy, el 7 de noviembre es festivo en Bielorrusia y en Transnistria.
+src: https://en.wikipedia.org/wiki/October_Revolution | Wikipedia en inglés | October Revolution
+q: ¿Por qué la Revolución de Octubre se celebraba en noviembre? | Porque Rusia usaba el calendario juliano ; Porque se aplazó un mes ; Por un error de imprenta ; Porque empezó en octubre y terminó en noviembre | 0 | El 25 de octubre juliano equivalía al 7 de noviembre gregoriano.
+
+@c-mary-rose
+cat: historia
+type: curiosidad
+sub: Edad Moderna
+level: 1
+claim: hecho
+title: El barco favorito de Enrique VIII se hundió y, 437 años después, lo sacaron del mar con su perro a bordo
+desc: El Mary Rose naufragó en 1545 y se rescató en 1982. De sus al menos 400 tripulantes sobrevivieron menos de 35.
+b: El Mary Rose fue un buque de guerra del rey Enrique VIII de Inglaterra. Se botó en julio de 1511 en Portsmouth y participó en varias guerras. El 19 de julio de 1545, durante un enfrentamiento con una flota de invasión francesa frente a Spithead, en el estrecho de Solent, se hundió. De una tripulación de al menos 400 hombres, sobrevivieron menos de 35.
+b: El barco permaneció en el fondo del mar durante más de cuatro siglos. Los restos se localizaron en 1971 y se reflotaron el 11 de octubre de 1982, en una de las operaciones de rescate marítimo más complejas y costosas de la historia.
+d: Lo que salió del mar fue una auténtica cápsula del tiempo de la época Tudor. Se recuperaron más de 26.000 objetos y piezas de madera, desde armas y herramientas hasta objetos personales de los marineros, además de los restos de aproximadamente la mitad de la tripulación. Entre los hallazgos más queridos está el esqueleto de Hatch, un perro que vivía a bordo para cazar ratas, que hoy se exhibe en el Museo del Mary Rose, en el antiguo astillero de Portsmouth. Gracias al barco, los historiadores saben con un detalle excepcional cómo vivían, trabajaban y combatían los marineros ingleses del siglo XVI.
+src: https://en.wikipedia.org/wiki/Mary_Rose | Wikipedia en inglés | Mary Rose
+q: ¿Qué animal se encontró a bordo del Mary Rose, hundido en 1545? | Un perro que cazaba ratas ; Un loro ; Un caballo ; Un mono | 0 | Se llamaba Hatch y su esqueleto se exhibe en un museo de Portsmouth.
+
+@c-penny-black
+cat: historia
+type: curiosidad
+sub: Edad contemporánea
+level: 1
+claim: hecho
+title: Los sellos del Reino Unido no llevan el nombre del país desde el primero, de 1840
+desc: El Penny Black fue el primer sello postal adhesivo del mundo. Su color negro tenía un problema: el matasellos rojo casi no se veía.
+b: Antes de 1840, en el Reino Unido normalmente pagaba el correo quien recibía la carta, y el precio dependía de la distancia. El reformador Rowland Hill propuso un sistema nuevo: que el remitente pagara por adelantado una tarifa fija de un penique, sin importar la distancia, para cartas de hasta media onza. Para demostrar que se había pagado se creó el sello.
+b: El Penny Black, el primer sello postal adhesivo del mundo usado en un sistema de correos público, se puso a la venta el 1 de mayo de 1840, aunque no fue válido hasta el 6 de mayo. Mostraba de perfil a la reina Victoria, a partir de un retrato de 1834. Se imprimieron unos 68,8 millones, y se calcula que sobreviven alrededor de 1,3 millones.
+d: Como fue el primero, no necesitaba decir de qué país era. Esa tradición se mantiene: los sellos británicos nunca han llevado impreso el nombre del país, y es la imagen del monarca la que identifica al Reino Unido. El Penny Black tenía un problema: el matasellos rojo que se usaba para inutilizarlo casi no se veía sobre el fondo negro y se podía borrar con facilidad, lo que permitía reutilizar los sellos. Por eso, en febrero de 1841 se sustituyó por el Penny Red, un sello rojo. Aquel pequeño invento de 1840 se extendió rápidamente por todo el mundo y transformó las comunicaciones.
+src: https://en.wikipedia.org/wiki/Penny_Black | Wikipedia en inglés | Penny Black
+q: ¿Qué tienen de particular los sellos del Reino Unido? | No llevan el nombre del país ; Son todos negros ; No llevan precio ; Son triangulares | 0 | El primero, el Penny Black de 1840, no lo necesitaba, y la tradición se mantuvo.
+
+@c-tratado-tordesillas
+cat: historia
+type: curiosidad
+sub: Exploraciones
+level: 1
+claim: hecho
+title: En 1494, España y Portugal se repartieron el mundo con una línea en el mapa
+desc: El Tratado de Tordesillas dividió las tierras por descubrir. Gracias a él, Portugal se quedó con la parte oriental de Brasil.
+b: Tras el primer viaje de Colón, España y Portugal compitieron por las nuevas tierras. En 1493, el papa Alejandro VI otorgó a Castilla, mediante la bula Inter caetera, las tierras situadas al oeste de una línea trazada a 100 leguas de las Azores y Cabo Verde. Como el documento no tenía en cuenta a Portugal, ambas coronas negociaron directamente.
+b: El 7 de junio de 1494 firmaron el Tratado de Tordesillas, en esa localidad española. Movieron la línea más al oeste: 270 leguas más allá de la del papa. Las tierras no cristianas descubiertas al este de esa línea serían para Portugal, y las del oeste, para Castilla.
+d: Esa línea tuvo consecuencias enormes. En 1500, el navegante portugués Pedro Álvares Cabral llegó a la costa de Brasil, que quedaba al este de la línea, y Portugal reclamó esa parte del actual Brasil. Las demás potencias europeas no reconocieron el reparto: Inglaterra, los Países Bajos y Francia lo ignoraron. El rey Francisco I de Francia bromeó con que quería ver la cláusula del testamento de Adán que lo excluía del mundo. En 1529, el Tratado de Zaragoza trazó una segunda línea en el otro lado del planeta para resolver la disputa por las islas de las especias; Portugal pagó a España 350.000 ducados de oro. Así, dos reinos de la península ibérica dibujaron fronteras sobre continentes que apenas conocían.
+src: https://en.wikipedia.org/wiki/Treaty_of_Tordesillas | Wikipedia en inglés | Treaty of Tordesillas
+q: ¿Qué dos reinos se repartieron las tierras por descubrir en el Tratado de Tordesillas de 1494? | España y Portugal ; Inglaterra y Francia ; España y Francia ; Portugal y los Países Bajos | 0 | Gracias a ese reparto, Portugal reclamó la parte oriental de Brasil.
+
+@c-schliemann-troya
+cat: historia
+type: curiosidad
+sub: Antigüedad
+level: 2
+claim: hecho
+title: El «tesoro de Príamo» que encontró Schliemann en Troya era siglos más antiguo que Príamo
+desc: El empresario Heinrich Schliemann excavó la colina de Hisarlik en busca de la Troya de Homero. Destruyó capas enteras y adornó su propia historia.
+b: Heinrich Schliemann fue un empresario alemán que se convirtió en arqueólogo aficionado, obsesionado con demostrar que la Troya de la «Ilíada» de Homero había existido. El arqueólogo aficionado británico Frank Calvert había identificado la colina de Hisarlik, en la actual Turquía, como el lugar de Troya, y le sugirió excavar allí, en terrenos que pertenecían a su familia. Schliemann empezó a cavar en 1870.
+b: En junio de 1873 encontró un conjunto de objetos de oro y lo llamó «el tesoro de Príamo», el rey de Troya en la leyenda. Pero aquel tesoro procedía de una capa varios siglos más antigua que la Troya de la guerra de Troya. Además, la historia de que su esposa, Sophia, sacó el oro escondido en su chal era falsa: él mismo admitió más tarde que se la había inventado.
+d: Sus excavaciones tuvieron un coste enorme: con sus métodos bruscos y sus pobres registros, destruyó capas importantes del yacimiento, y los arqueólogos posteriores lo criticaron con dureza. También se cuestionó su honestidad y se señalaron exageraciones sobre su pasado; un artículo de National Geographic de 2004 llegó a calificarlo de embaucador. El tesoro tuvo su propia odisea: las tropas soviéticas se lo llevaron de Berlín en 1945, y el Museo Pushkin de Moscú no admitió que lo tenía hasta 1994. Aun así, Schliemann contribuyó a que el mundo se interesara por la arqueología, y Troya sigue siendo un yacimiento clave.
+src: https://en.wikipedia.org/wiki/Heinrich_Schliemann | Wikipedia en inglés | Heinrich Schliemann
+q: ¿Qué problema tenía el «tesoro de Príamo» descubierto por Schliemann? | Era siglos más antiguo que la Troya de la guerra ; Era falso ; Era de plástico ; Estaba en Grecia | 0 | Además, Schliemann destruyó capas del yacimiento con sus métodos bruscos.
+
+@c-revolucion-claveles
+cat: historia
+type: curiosidad
+sub: Siglo XX
+level: 1
+claim: hecho
+title: Una dictadura cayó en Portugal con canciones en la radio y claveles en los fusiles
+desc: El 25 de abril de 1974, unos militares derrocaron al régimen del Estado Novo. Casi no se disparó un tiro.
+b: Portugal vivió durante décadas bajo una dictadura, el Estado Novo. El 25 de abril de 1974, un grupo de oficiales del Ejército, el Movimiento de las Fuerzas Armadas, derrocó al Gobierno de Marcelo Caetano con un golpe que pronto recibió el apoyo masivo de la población.
+b: La señal para empezar fueron dos canciones emitidas por la radio. A las 22:55 del 24 de abril sonó «E depois do adeus», que puso en alerta a los rebeldes, y a las 00:20 del 25 de abril, «Grândola, Vila Morena», de Zeca Afonso, la segunda señal para iniciar las operaciones.
+d: Una trabajadora de un restaurante, Celeste Caeiro, ofreció claveles a los soldados, y otras personas los colocaron en los cañones de los fusiles. Esa imagen dio nombre a la revolución. Casi no se dispararon tiros: murieron seis personas en total, cuatro de ellas civiles abatidos cuando la policía política disparó contra una multitud. El cambio tuvo consecuencias más allá de Portugal: el fin de la guerra colonial llevó a la independencia de Guinea-Bisáu, Cabo Verde, Mozambique, Santo Tomé y Príncipe y Angola. Hoy el 25 de abril es fiesta nacional en Portugal, el Día de la Libertad.
+src: https://en.wikipedia.org/wiki/Carnation_Revolution | Wikipedia en inglés | Carnation Revolution
+q: ¿Qué flor dio nombre a la revolución portuguesa de 1974? | El clavel ; La rosa ; El tulipán ; La margarita | 0 | La gente puso claveles en los fusiles de los soldados; casi no hubo disparos.
+
+@c-otzi
+cat: historia
+type: curiosidad
+sub: Antigüedad
+level: 1
+claim: hecho
+title: Un hombre de hace 5.300 años apareció en los Alpes con 61 tatuajes y una flecha en el hombro
+desc: Ötzi, el «hombre de hielo», lo encontraron dos excursionistas en 1991. Al principio no se sabía si estaba en Austria o en Italia.
+b: El 19 de septiembre de 1991, dos excursionistas alemanes, Helmut y Erika Simon, encontraron un cuerpo atrapado en el hielo de los Alpes de Ötztal, en la frontera entre Austria e Italia. Pensaron que era un montañero muerto recientemente. En realidad, era un hombre que había vivido hacia el 3300 a. C. y que murió alrededor del 3230 a. C., con unos 45 años. Lo llamaron Ötzi.
+b: El hielo lo conservó de forma extraordinaria, junto con su ropa y su equipo. Llevaba un hacha de cobre con mango de tejo, una herramienta muy valiosa y un símbolo de estatus. Tenía 61 tatuajes, que quizá se relacionaban con el alivio del dolor. Los análisis de su estómago revelaron su última comida: carne de íbice y de ciervo, trigo antiguo y otras plantas.
+d: Durante años se pensó que había muerto de frío. Pero en 2001, las radiografías y los escáneres revelaron una punta de flecha clavada en su hombro izquierdo, y los investigadores creen que murió desangrado: Ötzi fue, probablemente, víctima de un asesinato. Su hallazgo provocó incluso una disputa fronteriza, porque no estaba claro si el lugar estaba en Austria o en Italia; una medición posterior lo situó en territorio italiano. Desde 1998 se exhibe en el Museo Arqueológico del Tirol del Sur, en Bolzano, Italia. Es una de las ventanas más directas que tenemos a la vida en la Europa de la Edad del Cobre.
+src: https://en.wikipedia.org/wiki/%C3%96tzi | Wikipedia en inglés | Ötzi
+q: ¿Qué revelaron los escáneres de 2001 sobre Ötzi, el hombre de hielo? | Que tenía una punta de flecha en el hombro ; Que era una mujer ; Que era un astronauta ; Que tenía 20 años | 0 | Probablemente murió desangrado; vivió hacia el 3300 a. C.
+
+@c-lindbergh
+cat: historia
+type: curiosidad
+sub: Siglo XX
+level: 1
+claim: hecho
+title: El primer vuelo en solitario sobre el Atlántico se hizo en un avión sin ventana delantera
+desc: Charles Lindbergh voló de Nueva York a París en 1927 en 33 horas y media. El tanque de combustible le tapaba la vista al frente.
+b: El 20 y 21 de mayo de 1927, el piloto estadounidense Charles Lindbergh hizo el primer vuelo sin escalas y en solitario entre Nueva York y París, a bordo del avión Spirit of St. Louis. Despegó del aeródromo Roosevelt, en Nueva York, y aterrizó en el aeropuerto de Le Bourget, en París, tras 33 horas y 30 minutos de vuelo y unos 5.800 kilómetros.
+b: La hazaña le valió el Premio Orteig, de 25.000 dólares, que se ofrecía a quien lograra ese vuelo. Pero lo más curioso era el diseño de su avión: la cabina no tenía parabrisas delantero. Lindbergh solo veía por las ventanillas laterales.
+d: La razón era el combustible. Para cruzar el océano hacía falta mucha gasolina, y el depósito principal se colocó delante del piloto, con el tanque de aceite haciendo de cortafuegos. Esa posición mejoraba el equilibrio del avión y reducía el riesgo de que el piloto quedara aplastado entre el motor y el depósito en caso de accidente. A cambio, Lindbergh no podía ver hacia delante. Se instaló un periscopio para mirar al frente, aunque no está claro si llegó a usarlo durante el vuelo. Hoy el Spirit of St. Louis se exhibe de forma permanente en el Museo Nacional del Aire y el Espacio, en Washington.
+src: https://en.wikipedia.org/wiki/Spirit_of_St._Louis | Wikipedia en inglés | Spirit of St. Louis
+q: ¿Qué tenía de especial el avión de Lindbergh, el Spirit of St. Louis? | No tenía parabrisas delantero ; No tenía motor ; Tenía dos pilotos ; Era de papel | 0 | El depósito de combustible estaba delante del piloto y le tapaba la vista.
