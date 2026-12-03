@@ -1,0 +1,139 @@
+@c-capilla-sixtina
+cat: cultura
+type: curiosidad
+sub: Arte
+level: 1
+claim: hecho
+title: Miguel Ángel pintó la Capilla Sixtina de pie, no tumbado, y ni siquiera quería el encargo
+desc: Entre 1508 y 1512 pintó al fresco más de 300 figuras en la bóveda. Él se consideraba escultor y propuso que lo hiciera su rival Rafael.
+b: Entre 1508 y 1512, Miguel Ángel pintó al fresco la bóveda de la Capilla Sixtina, en el Vaticano, por encargo del papa Julio II. Es una de las obras más famosas de la historia del arte. Sin embargo, el artista no estaba entusiasmado: se consideraba ante todo escultor, no pintor, y se mostró reacio a aceptar el trabajo. Incluso sugirió que se lo encargaran a su rival, Rafael.
+b: Existe una imagen muy extendida de Miguel Ángel pintando tumbado boca arriba sobre un andamio. Pero según sus biógrafos de la época, Giorgio Vasari y Ascanio Condivi, pintaba de pie, con la cabeza inclinada hacia atrás, lo que también resultaba agotador.
+d: El resultado final incluye más de 300 figuras. En el centro de la bóveda hay nueve escenas del libro del Génesis, entre ellas «La creación de Adán», con la célebre imagen de los dedos de Dios y de Adán a punto de tocarse, una de las más reproducidas del mundo. Con los siglos, el humo de las velas y la suciedad oscurecieron los colores. La bóveda se ha restaurado varias veces; la restauración más reciente, entre 1980 y 1994, devolvió a las pinturas unos colores mucho más vivos y generó un intenso debate entre los expertos.
+src: https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling | Wikipedia en inglés | Sistine Chapel ceiling
+q: ¿Cómo pintó Miguel Ángel la bóveda de la Capilla Sixtina, según sus biógrafos? | De pie, con la cabeza inclinada hacia atrás ; Tumbado boca arriba ; Sentado en una silla ; Desde el suelo con pinceles largos | 0 | Se consideraba escultor y no quería el encargo.
+
+@c-el-grito
+cat: cultura
+type: curiosidad
+sub: Arte
+level: 1
+claim: hecho
+title: Hay cuatro versiones de «El grito», y dos de ellas fueron robadas
+desc: Edvard Munch las hizo entre 1893 y 1910. Una versión en pastel se vendió en 2012 por casi 120 millones de dólares.
+b: «El grito», del noruego Edvard Munch, es una de las imágenes más reconocibles del arte: una figura angustiada se lleva las manos a la cara bajo un cielo rojo encendido. Pero no existe un solo «Grito». Munch hizo cuatro versiones: dos pinturas y dos al pastel, además de una piedra litográfica de 1895 para hacer copias. La primera se fecha en 1893.
+b: Munch explicó el origen de la escena: durante un paseo al atardecer, escribió, sintió «un grito infinito que atravesaba la naturaleza». El cielo rojizo se ha relacionado con la erupción del volcán Krakatoa de 1883, con un tipo de nubes iridiscentes o con el estado psicológico del pintor, sin que haya una respuesta definitiva.
+d: La obra ha sufrido dos robos famosos. En 1994, unos ladrones se llevaron la versión de la Galería Nacional de Oslo; se recuperó intacta en mayo gracias a una operación encubierta. En 2004, otros robaron la versión de 1910 del Museo Munch, que se recuperó en 2006. En 2012, la versión al pastel de 1895 se vendió en una subasta de Sotheby's por 119,9 millones de dólares, un récord para una subasta pública en ese momento.
+src: https://en.wikipedia.org/wiki/The_Scream | Wikipedia en inglés | The Scream
+q: ¿Cuántas versiones de «El grito» hizo Edvard Munch? | Cuatro, entre pinturas y pasteles ; Solo una ; Cien ; Dos dibujos | 0 | Dos de ellas fueron robadas, en 1994 y 2004.
+
+@c-bohemian-rhapsody
+cat: cultura
+type: curiosidad
+sub: Música
+level: 1
+claim: hecho
+title: Los directivos no querían lanzar «Bohemian Rhapsody» porque duraba casi seis minutos y no tenía estribillo
+desc: Queen se negó a acortarla. Un locutor la puso 14 veces en dos días y llegó al número 1 en 1975 y otra vez en 1991.
+b: En 1975, Queen lanzó «Bohemian Rhapsody» como primer sencillo de su álbum «A Night at the Opera». Era una canción muy poco convencional: duraba 5 minutos y 55 segundos y no tenía estribillo, sino partes muy distintas, desde una balada hasta un fragmento operístico y otro de rock duro.
+b: Los directivos dudaban de que las radios aceptaran emitir una canción tan larga, pero la banda se negó a recortarla. El locutor Kenny Everett la emitió completa 14 veces en dos días, lo que disparó el interés del público. La grabación llevó unas tres semanas, y algunas partes vocales se construyeron superponiendo hasta 180 grabaciones.
+d: La apuesta salió bien: la canción llegó al número 1 en el Reino Unido en 1975, y volvió al número 1 en 1991, con la misma versión, tras la muerte del cantante Freddie Mercury. Su vídeo promocional también fue importante en la historia de la música: ayudó a que los videoclips se convirtieran en una herramienta habitual para promocionar canciones. «Bohemian Rhapsody» demuestra que las reglas de la industria no siempre aciertan: lo que parecía demasiado largo y raro para triunfar se convirtió en una de las canciones más famosas del rock.
+src: https://en.wikipedia.org/wiki/Bohemian_Rhapsody | Wikipedia en inglés | Bohemian Rhapsody
+q: ¿Por qué dudaban los directivos de lanzar «Bohemian Rhapsody»? | Porque duraba casi seis minutos y no tenía estribillo ; Porque era instrumental ; Porque era en latín ; Porque era muy corta | 0 | Un locutor la emitió 14 veces en dos días y fue número 1.
+
+@c-thriller
+cat: cultura
+type: curiosidad
+sub: Música
+level: 1
+claim: hecho
+title: «Thriller», de Michael Jackson, es el álbum más vendido de la historia
+desc: Salió en 1982, se calcula que ha vendido unos 70 millones de copias y ganó un récord de ocho premios Grammy.
+b: El 29 de noviembre de 1982, Michael Jackson publicó «Thriller», su sexto álbum de estudio, producido por Quincy Jones, con quien ya había trabajado en «Off the Wall». Se calcula que ha vendido unos 70 millones de copias en todo el mundo, lo que lo convierte en el álbum más vendido de todos los tiempos.
+b: Su éxito fue arrollador. En la 26.ª edición de los premios Grammy ganó un récord de ocho premios, incluido el de álbum del año. Además, siete de sus sencillos llegaron al top 10 de la lista Billboard Hot 100 de Estados Unidos, un récord para un solo álbum.
+d: El disco también marcó la historia del videoclip. El vídeo de la canción «Thriller», de unos 14 minutos, era más un cortometraje que un simple videoclip, con una historia de terror y una coreografía de zombis que se hizo célebre en todo el mundo. En 2009, la Biblioteca del Congreso de Estados Unidos lo incluyó en su Registro Nacional de Cine, que conserva obras de especial valor cultural. El álbum consolidó a Michael Jackson como el «Rey del pop» y mostró el enorme poder de unir la música con la imagen.
+src: https://en.wikipedia.org/wiki/Thriller_(album) | Wikipedia en inglés | Thriller (album)
+q: ¿Cuál es el álbum más vendido de todos los tiempos? | «Thriller», de Michael Jackson ; «Abbey Road», de los Beatles ; «Back in Black», de AC/DC ; «21», de Adele | 0 | Se calcula que ha vendido unos 70 millones de copias y ganó ocho Grammy.
+
+@c-mozart
+cat: cultura
+type: curiosidad
+sub: Música
+level: 1
+claim: hecho
+title: Mozart compuso más de 800 obras y murió a los 35 años sin terminar su Réquiem
+desc: Empezó a componer a los cinco años. La causa de su muerte sigue siendo un misterio, y no lo enterraron en una fosa común.
+b: Wolfgang Amadeus Mozart fue un niño prodigio. Según los recuerdos de su hermana, empezó a componer a los cinco años, y de niño recorrió Europa tocando ante reyes y nobles. A lo largo de su corta vida completó más de 800 obras de casi todos los géneros de su época: sinfonías, óperas, conciertos, música de cámara y música religiosa.
+b: Murió en Viena el 5 de diciembre de 1791, con solo 35 años. Dejó en gran parte sin terminar su Réquiem, una misa de difuntos, lo que ha alimentado muchas leyendas. La causa de su muerte no se conoce con certeza: los investigadores han propuesto más de cien explicaciones distintas.
+d: Hay un mito muy extendido: que Mozart fue enterrado pobre en una fosa común. En realidad, recibió una tumba individual para gente corriente, no una fosa colectiva ni de indigentes. Lo que ocurría es que esas tumbas podían excavarse al cabo de diez años, y por eso no se conoce el lugar exacto donde reposan sus restos. Según los relatos, el compositor Antonio Salieri, al que la leyenda presenta como su gran enemigo, estuvo presente en el entierro. A pesar de su corta vida, Mozart dejó una de las obras más extensas e influyentes de la música clásica, y sigue siendo uno de los compositores más interpretados del mundo.
+src: https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart | Wikipedia en inglés | Wolfgang Amadeus Mozart
+q: ¿A qué edad murió Mozart? | A los 35 años ; A los 80 años ; A los 18 años ; A los 50 años | 0 | Compuso más de 800 obras y dejó sin terminar su Réquiem.
+
+@c-himno-dominicano
+cat: cultura
+type: curiosidad
+sub: República Dominicana
+level: 1
+claim: hecho
+title: El himno dominicano se estrenó en 1883, pero no se hizo oficial hasta 1934
+desc: La letra es de Emilio Prud'Homme y la música de José Reyes. La letra se corrigió en 1897 tras las críticas de intelectuales.
+b: El himno nacional de la República Dominicana tiene letra de Emilio Prud'Homme y música de José Reyes. Se estrenó el 17 de agosto de 1883 en los salones de la Respetable Logia Esperanza n.º 9, en Santo Domingo. Popularmente se le conoce por sus primeras palabras, «Quisqueyanos valientes», aunque su nombre oficial es simplemente «Himno Nacional».
+b: La letra original recibió críticas de algunos intelectuales de la época. Por eso, Prud'Homme presentó en 1897 una versión corregida, que es la base de la letra que se canta hoy.
+d: Curiosamente, el himno se cantó durante décadas sin ser oficial. No fue hasta 1934 cuando el Congreso Nacional lo adoptó formalmente como himno de la nación, durante el régimen de Rafael Leónidas Trujillo. Es decir, pasaron más de cincuenta años entre su estreno y su oficialización. El himno es uno de los símbolos patrios de la República Dominicana, junto con la bandera y el escudo, y se entona en actos oficiales, escuelas y eventos deportivos. Su música, de José Reyes, y su letra, de Emilio Prud'Homme, convirtieron a ambos en figuras recordadas de la cultura dominicana del siglo XIX, y muchos niños aprenden el himno en la escuela desde pequeños.
+src: https://es.wikipedia.org/wiki/Himno_nacional_de_la_Rep%C3%BAblica_Dominicana | Wikipedia en español | Himno nacional de la República Dominicana
+q: ¿Quién compuso la música del himno nacional dominicano? | José Reyes ; Emilio Prud'Homme ; Juan Pablo Duarte ; Juan Luis Guerra | 0 | Se estrenó en 1883 y se hizo oficial en 1934.
+
+@c-stradivarius
+cat: cultura
+type: curiosidad
+sub: Música
+level: 2
+claim: hecho
+title: En pruebas a ciegas, muchos violinistas no distinguen un Stradivarius de un buen violín moderno
+desc: Antonio Stradivari hizo más de 1.100 instrumentos; sobreviven unos 650. Uno se vendió en 2011 por 15,9 millones de dólares.
+b: Antonio Stradivari fue un constructor de instrumentos de cuerda que trabajó en Cremona, Italia, a finales del siglo XVII y comienzos del XVIII. Fabricó más de 1.100 instrumentos, sobre todo violines, y se conservan unos 650. Sus violines, conocidos como Stradivarius, se consideran tesoros y alcanzan precios enormes: el violín «Lady Blunt», de 1721, se vendió en Londres en 2011 por 15,9 millones de dólares.
+b: Durante siglos se ha intentado explicar el secreto de su sonido. Se ha propuesto que la madera era especialmente densa por haber crecido durante la llamada Pequeña Edad de Hielo, o que la madera o el barniz recibían tratamientos químicos especiales. Ninguna teoría se ha demostrado de forma concluyente.
+d: Y hay un dato que desconcierta a muchos: desde el siglo XIX se han hecho pruebas a ciegas, y estudios de 2012 y 2014 encontraron a menudo que no había una diferencia clara entre los Stradivarius y violines modernos de alta calidad. En algunas de esas pruebas, intérpretes expertos llegaron a preferir los instrumentos nuevos. Esto no significa que los Stradivarius no sean excelentes, sino que su enorme valor se explica también por su historia, su rareza y su prestigio.
+src: https://en.wikipedia.org/wiki/Stradivarius | Wikipedia en inglés | Stradivarius
+q: ¿Qué han encontrado varias pruebas a ciegas sobre los violines Stradivarius? | Que a menudo no se distinguen de buenos violines modernos ; Que suenan mucho peor ; Que son de plástico ; Que no se pueden tocar | 0 | Su enorme valor se explica también por su historia y su rareza.
+
+@c-piano-cristofori
+cat: cultura
+type: curiosidad
+sub: Música
+level: 1
+claim: hecho
+title: El piano se llama así porque podía tocar suave y fuerte, algo que el clavecín no lograba
+desc: Bartolomeo Cristofori lo inventó hacia 1700 en Florencia para los Médici. El más antiguo que se conserva es de 1720.
+b: Hacia 1700, en Florencia, el italiano Bartolomeo Cristofori inventó el piano mientras trabajaba para el príncipe Fernando de Médici, que lo había contratado para cuidar y desarrollar sus instrumentos musicales. Un inventario de los Médici de 1700 describe un instrumento que «hace el piano y el forte», es decir, que puede sonar suave y fuerte.
+b: Esa era la gran novedad. En el clavecín, el instrumento de teclado más común de la época, las cuerdas se pellizcan, y el volumen apenas cambia aunque se pulse la tecla con más o menos fuerza. En el invento de Cristofori, en cambio, unos martillos golpean las cuerdas, de modo que el músico puede controlar el volumen con la fuerza de sus dedos. De esa capacidad viene el nombre: pianoforte, y luego simplemente piano.
+d: Uno de los elementos clave de su mecanismo es el escape: una pieza que suelta el martillo justo antes de que toque la cuerda, para que caiga y pueda volver a golpear. Sin él, el martillo quedaría apoyado en la cuerda y apagaría el sonido. Se conservan tres pianos de Cristofori, todos de la década de 1720. El más antiguo, fechado en 1720, está en el Museo Metropolitano de Arte de Nueva York, aunque constructores posteriores lo modificaron mucho.
+src: https://en.wikipedia.org/wiki/Bartolomeo_Cristofori | Wikipedia en inglés | Bartolomeo Cristofori
+q: ¿Por qué el piano se llama así? | Porque puede sonar suave (piano) y fuerte (forte) ; Por su inventor ; Por una ciudad italiana ; Por su madera | 0 | Lo inventó Bartolomeo Cristofori hacia 1700 en Florencia.
+
+@c-do-re-mi
+cat: cultura
+type: curiosidad
+sub: Música
+level: 1
+claim: hecho
+title: Las notas «do, re, mi» salen de un himno medieval a san Juan Bautista
+desc: El monje Guido de Arezzo tomó las primeras sílabas de cada verso. Al principio la primera nota no era «do» sino «ut».
+b: El monje benedictino italiano Guido de Arezzo, que vivió aproximadamente entre el año 991 y después de 1033, es considerado el inventor, o al menos uno de los desarrolladores, de la notación musical moderna con pentagrama, el sistema de líneas en el que se escriben las notas.
+b: También le debemos los nombres de las notas. Guido usó un himno en latín dedicado a san Juan Bautista, «Ut queant laxis». Cada uno de sus seis medios versos empezaba una nota más alta que el anterior, y tomó la primera sílaba de cada uno: ut, re, mi, fa, sol, la. Así, los cantores podían recordar la altura de cada nota.
+d: Como se ve, la primera nota no era «do», sino «ut». Más tarde, el estudioso Giovanni Battista Doni la cambió por «do», más fácil de cantar. Poco después se añadió una séptima nota, «si», formada con las iniciales de «Sancte Iohannes», San Juan, las palabras finales del mismo himno. Por eso en español, francés, italiano y otros idiomas las notas se llaman do, re, mi, fa, sol, la, si. A Guido también se le atribuye la llamada «mano guidoniana», un sistema para enseñar música usando las partes de la mano, aunque los historiadores creen que él solo describió una versión rudimentaria. Su obra «Micrologus» fue uno de los tratados musicales más difundidos de la Edad Media.
+src: https://en.wikipedia.org/wiki/Guido_of_Arezzo | Wikipedia en inglés | Guido of Arezzo
+q: ¿Cómo se llamaba originalmente la nota que hoy llamamos «do»? | Ut ; La ; Fa ; Si | 0 | Los nombres salen de las primeras sílabas de un himno a san Juan Bautista.
+
+@c-cumpleanos-feliz
+cat: cultura
+type: curiosidad
+sub: Música
+level: 1
+claim: hecho
+title: Hasta 2016, una empresa cobraba unos 2 millones de dólares al año por la canción «Cumpleaños feliz»
+desc: La melodía viene de una canción infantil de 1893. En 2015 un juez anuló los derechos que reclamaba Warner/Chappell.
+b: La canción que se canta en los cumpleaños de medio mundo tiene una historia legal sorprendente. Su melodía procede de «Good Morning to All», una canción infantil que se atribuye tradicionalmente a las hermanas estadounidenses Patty y Mildred Hill, de 1893, aunque su autoría se discute.
+b: Durante décadas, la empresa Warner/Chappell aseguró tener los derechos de autor de «Happy Birthday to You», la versión en inglés. Por eso cobraba por su uso comercial, por ejemplo en películas o anuncios, y ganaba unos 2 millones de dólares al año. Por eso, durante años, muchas producciones preferían evitarla.
+d: En septiembre de 2015, un juez federal de Estados Unidos concluyó que los derechos que reclamaba Warner/Chappell no eran válidos, porque solo cubrían un arreglo concreto para piano, no la canción. En 2016, la empresa llegó a un acuerdo y pagó 14 millones de dólares, y el tribunal declaró la canción de dominio público. Desde entonces, cualquiera puede usarla libremente. En 1998, el libro Guinness de los récords la nombró la canción más reconocida en lengua inglesa. En español se canta con otras letras, como «Cumpleaños feliz», sobre la misma melodía.
+src: https://en.wikipedia.org/wiki/Happy_Birthday_to_You | Wikipedia en inglés | Happy Birthday to You
+q: ¿Qué ocurrió con los derechos de autor de «Happy Birthday to You» en 2016? | La canción fue declarada de dominio público ; Se vendieron a otra empresa ; Se prohibió cantarla ; Se duplicó su precio | 0 | Antes, una empresa ganaba unos 2 millones de dólares al año con ella.

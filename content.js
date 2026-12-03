@@ -1,11 +1,11 @@
-/* Lumbrario — Base de contenido v6 (801 contenidos, 883 preguntas).
+/* Lumbrario — Base de contenido v6 (847 contenidos, 929 preguntas).
  * Cada contenido tiene fuentes verificadas automáticamente contra el texto de la fuente.
  * Tipos: "articulo" | "curiosidad" | "mito". Estado: "publicado" | "borrador". Nivel: 1-3.
  * Este archivo lo puede regenerar el panel admin (admin.html → Publicar → Descargar content.js).
  */
 window.SQ_CONTENT = {
  "version": 6,
- "updated": "2026-11-30",
+ "updated": "2026-12-03",
  "categories": [
   {
    "id": "ciencia",
@@ -43001,6 +43001,1718 @@ window.SQ_CONTENT = {
      "note": "Publicación, con datos verificados contra las fuentes"
     }
    ]
+  },
+  {
+   "id": "c-capilla-sixtina",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arte",
+   "title": "Miguel Ángel pintó la Capilla Sixtina de pie, no tumbado, y ni siquiera quería el encargo",
+   "desc": "Entre 1508 y 1512 pintó al fresco más de 300 figuras en la bóveda. Él se consideraba escultor y propuso que lo hiciera su rival Rafael.",
+   "body": "Entre 1508 y 1512, Miguel Ángel pintó al fresco la bóveda de la Capilla Sixtina, en el Vaticano, por encargo del papa Julio II. Es una de las obras más famosas de la historia del arte. Sin embargo, el artista no estaba entusiasmado: se consideraba ante todo escultor, no pintor, y se mostró reacio a aceptar el trabajo. Incluso sugirió que se lo encargaran a su rival, Rafael.\n\nExiste una imagen muy extendida de Miguel Ángel pintando tumbado boca arriba sobre un andamio. Pero según sus biógrafos de la época, Giorgio Vasari y Ascanio Condivi, pintaba de pie, con la cabeza inclinada hacia atrás, lo que también resultaba agotador.",
+   "deep": "El resultado final incluye más de 300 figuras. En el centro de la bóveda hay nueve escenas del libro del Génesis, entre ellas «La creación de Adán», con la célebre imagen de los dedos de Dios y de Adán a punto de tocarse, una de las más reproducidas del mundo. Con los siglos, el humo de las velas y la suciedad oscurecieron los colores. La bóveda se ha restaurado varias veces; la restauración más reciente, entre 1980 y 1994, devolvió a las pinturas unos colores mucho más vivos y generó un intenso debate entre los expertos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Sistine Chapel ceiling",
+     "org": "Wikipedia en inglés",
+     "title": "Sistine Chapel ceiling",
+     "u": "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-el-grito",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arte",
+   "title": "Hay cuatro versiones de «El grito», y dos de ellas fueron robadas",
+   "desc": "Edvard Munch las hizo entre 1893 y 1910. Una versión en pastel se vendió en 2012 por casi 120 millones de dólares.",
+   "body": "«El grito», del noruego Edvard Munch, es una de las imágenes más reconocibles del arte: una figura angustiada se lleva las manos a la cara bajo un cielo rojo encendido. Pero no existe un solo «Grito». Munch hizo cuatro versiones: dos pinturas y dos al pastel, además de una piedra litográfica de 1895 para hacer copias. La primera se fecha en 1893.\n\nMunch explicó el origen de la escena: durante un paseo al atardecer, escribió, sintió «un grito infinito que atravesaba la naturaleza». El cielo rojizo se ha relacionado con la erupción del volcán Krakatoa de 1883, con un tipo de nubes iridiscentes o con el estado psicológico del pintor, sin que haya una respuesta definitiva.",
+   "deep": "La obra ha sufrido dos robos famosos. En 1994, unos ladrones se llevaron la versión de la Galería Nacional de Oslo; se recuperó intacta en mayo gracias a una operación encubierta. En 2004, otros robaron la versión de 1910 del Museo Munch, que se recuperó en 2006. En 2012, la versión al pastel de 1895 se vendió en una subasta de Sotheby's por 119,9 millones de dólares, un récord para una subasta pública en ese momento.",
+   "sources": [
+    {
+     "t": "Wikipedia — The Scream",
+     "org": "Wikipedia en inglés",
+     "title": "The Scream",
+     "u": "https://en.wikipedia.org/wiki/The_Scream",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-bohemian-rhapsody",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Música",
+   "title": "Los directivos no querían lanzar «Bohemian Rhapsody» porque duraba casi seis minutos y no tenía estribillo",
+   "desc": "Queen se negó a acortarla. Un locutor la puso 14 veces en dos días y llegó al número 1 en 1975 y otra vez en 1991.",
+   "body": "En 1975, Queen lanzó «Bohemian Rhapsody» como primer sencillo de su álbum «A Night at the Opera». Era una canción muy poco convencional: duraba 5 minutos y 55 segundos y no tenía estribillo, sino partes muy distintas, desde una balada hasta un fragmento operístico y otro de rock duro.\n\nLos directivos dudaban de que las radios aceptaran emitir una canción tan larga, pero la banda se negó a recortarla. El locutor Kenny Everett la emitió completa 14 veces en dos días, lo que disparó el interés del público. La grabación llevó unas tres semanas, y algunas partes vocales se construyeron superponiendo hasta 180 grabaciones.",
+   "deep": "La apuesta salió bien: la canción llegó al número 1 en el Reino Unido en 1975, y volvió al número 1 en 1991, con la misma versión, tras la muerte del cantante Freddie Mercury. Su vídeo promocional también fue importante en la historia de la música: ayudó a que los videoclips se convirtieran en una herramienta habitual para promocionar canciones. «Bohemian Rhapsody» demuestra que las reglas de la industria no siempre aciertan: lo que parecía demasiado largo y raro para triunfar se convirtió en una de las canciones más famosas del rock.",
+   "sources": [
+    {
+     "t": "Wikipedia — Bohemian Rhapsody",
+     "org": "Wikipedia en inglés",
+     "title": "Bohemian Rhapsody",
+     "u": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-thriller",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Música",
+   "title": "«Thriller», de Michael Jackson, es el álbum más vendido de la historia",
+   "desc": "Salió en 1982, se calcula que ha vendido unos 70 millones de copias y ganó un récord de ocho premios Grammy.",
+   "body": "El 29 de noviembre de 1982, Michael Jackson publicó «Thriller», su sexto álbum de estudio, producido por Quincy Jones, con quien ya había trabajado en «Off the Wall». Se calcula que ha vendido unos 70 millones de copias en todo el mundo, lo que lo convierte en el álbum más vendido de todos los tiempos.\n\nSu éxito fue arrollador. En la 26.ª edición de los premios Grammy ganó un récord de ocho premios, incluido el de álbum del año. Además, siete de sus sencillos llegaron al top 10 de la lista Billboard Hot 100 de Estados Unidos, un récord para un solo álbum.",
+   "deep": "El disco también marcó la historia del videoclip. El vídeo de la canción «Thriller», de unos 14 minutos, era más un cortometraje que un simple videoclip, con una historia de terror y una coreografía de zombis que se hizo célebre en todo el mundo. En 2009, la Biblioteca del Congreso de Estados Unidos lo incluyó en su Registro Nacional de Cine, que conserva obras de especial valor cultural. El álbum consolidó a Michael Jackson como el «Rey del pop» y mostró el enorme poder de unir la música con la imagen.",
+   "sources": [
+    {
+     "t": "Wikipedia — Thriller (album)",
+     "org": "Wikipedia en inglés",
+     "title": "Thriller (album)",
+     "u": "https://en.wikipedia.org/wiki/Thriller_(album)",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-mozart",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Música",
+   "title": "Mozart compuso más de 800 obras y murió a los 35 años sin terminar su Réquiem",
+   "desc": "Empezó a componer a los cinco años. La causa de su muerte sigue siendo un misterio, y no lo enterraron en una fosa común.",
+   "body": "Wolfgang Amadeus Mozart fue un niño prodigio. Según los recuerdos de su hermana, empezó a componer a los cinco años, y de niño recorrió Europa tocando ante reyes y nobles. A lo largo de su corta vida completó más de 800 obras de casi todos los géneros de su época: sinfonías, óperas, conciertos, música de cámara y música religiosa.\n\nMurió en Viena el 5 de diciembre de 1791, con solo 35 años. Dejó en gran parte sin terminar su Réquiem, una misa de difuntos, lo que ha alimentado muchas leyendas. La causa de su muerte no se conoce con certeza: los investigadores han propuesto más de cien explicaciones distintas.",
+   "deep": "Hay un mito muy extendido: que Mozart fue enterrado pobre en una fosa común. En realidad, recibió una tumba individual para gente corriente, no una fosa colectiva ni de indigentes. Lo que ocurría es que esas tumbas podían excavarse al cabo de diez años, y por eso no se conoce el lugar exacto donde reposan sus restos. Según los relatos, el compositor Antonio Salieri, al que la leyenda presenta como su gran enemigo, estuvo presente en el entierro. A pesar de su corta vida, Mozart dejó una de las obras más extensas e influyentes de la música clásica, y sigue siendo uno de los compositores más interpretados del mundo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Wolfgang Amadeus Mozart",
+     "org": "Wikipedia en inglés",
+     "title": "Wolfgang Amadeus Mozart",
+     "u": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-himno-dominicano",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "República Dominicana",
+   "title": "El himno dominicano se estrenó en 1883, pero no se hizo oficial hasta 1934",
+   "desc": "La letra es de Emilio Prud'Homme y la música de José Reyes. La letra se corrigió en 1897 tras las críticas de intelectuales.",
+   "body": "El himno nacional de la República Dominicana tiene letra de Emilio Prud'Homme y música de José Reyes. Se estrenó el 17 de agosto de 1883 en los salones de la Respetable Logia Esperanza n.º 9, en Santo Domingo. Popularmente se le conoce por sus primeras palabras, «Quisqueyanos valientes», aunque su nombre oficial es simplemente «Himno Nacional».\n\nLa letra original recibió críticas de algunos intelectuales de la época. Por eso, Prud'Homme presentó en 1897 una versión corregida, que es la base de la letra que se canta hoy.",
+   "deep": "Curiosamente, el himno se cantó durante décadas sin ser oficial. No fue hasta 1934 cuando el Congreso Nacional lo adoptó formalmente como himno de la nación, durante el régimen de Rafael Leónidas Trujillo. Es decir, pasaron más de cincuenta años entre su estreno y su oficialización. El himno es uno de los símbolos patrios de la República Dominicana, junto con la bandera y el escudo, y se entona en actos oficiales, escuelas y eventos deportivos. Su música, de José Reyes, y su letra, de Emilio Prud'Homme, convirtieron a ambos en figuras recordadas de la cultura dominicana del siglo XIX, y muchos niños aprenden el himno en la escuela desde pequeños.",
+   "sources": [
+    {
+     "t": "Wikipedia — Himno nacional de la República Dominicana",
+     "org": "Wikipedia en español",
+     "title": "Himno nacional de la República Dominicana",
+     "u": "https://es.wikipedia.org/wiki/Himno_nacional_de_la_Rep%C3%BAblica_Dominicana",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-stradivarius",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 2,
+   "cat": "cultura",
+   "sub": "Música",
+   "title": "En pruebas a ciegas, muchos violinistas no distinguen un Stradivarius de un buen violín moderno",
+   "desc": "Antonio Stradivari hizo más de 1.100 instrumentos; sobreviven unos 650. Uno se vendió en 2011 por 15,9 millones de dólares.",
+   "body": "Antonio Stradivari fue un constructor de instrumentos de cuerda que trabajó en Cremona, Italia, a finales del siglo XVII y comienzos del XVIII. Fabricó más de 1.100 instrumentos, sobre todo violines, y se conservan unos 650. Sus violines, conocidos como Stradivarius, se consideran tesoros y alcanzan precios enormes: el violín «Lady Blunt», de 1721, se vendió en Londres en 2011 por 15,9 millones de dólares.\n\nDurante siglos se ha intentado explicar el secreto de su sonido. Se ha propuesto que la madera era especialmente densa por haber crecido durante la llamada Pequeña Edad de Hielo, o que la madera o el barniz recibían tratamientos químicos especiales. Ninguna teoría se ha demostrado de forma concluyente.",
+   "deep": "Y hay un dato que desconcierta a muchos: desde el siglo XIX se han hecho pruebas a ciegas, y estudios de 2012 y 2014 encontraron a menudo que no había una diferencia clara entre los Stradivarius y violines modernos de alta calidad. En algunas de esas pruebas, intérpretes expertos llegaron a preferir los instrumentos nuevos. Esto no significa que los Stradivarius no sean excelentes, sino que su enorme valor se explica también por su historia, su rareza y su prestigio.",
+   "sources": [
+    {
+     "t": "Wikipedia — Stradivarius",
+     "org": "Wikipedia en inglés",
+     "title": "Stradivarius",
+     "u": "https://en.wikipedia.org/wiki/Stradivarius",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-piano-cristofori",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Música",
+   "title": "El piano se llama así porque podía tocar suave y fuerte, algo que el clavecín no lograba",
+   "desc": "Bartolomeo Cristofori lo inventó hacia 1700 en Florencia para los Médici. El más antiguo que se conserva es de 1720.",
+   "body": "Hacia 1700, en Florencia, el italiano Bartolomeo Cristofori inventó el piano mientras trabajaba para el príncipe Fernando de Médici, que lo había contratado para cuidar y desarrollar sus instrumentos musicales. Un inventario de los Médici de 1700 describe un instrumento que «hace el piano y el forte», es decir, que puede sonar suave y fuerte.\n\nEsa era la gran novedad. En el clavecín, el instrumento de teclado más común de la época, las cuerdas se pellizcan, y el volumen apenas cambia aunque se pulse la tecla con más o menos fuerza. En el invento de Cristofori, en cambio, unos martillos golpean las cuerdas, de modo que el músico puede controlar el volumen con la fuerza de sus dedos. De esa capacidad viene el nombre: pianoforte, y luego simplemente piano.",
+   "deep": "Uno de los elementos clave de su mecanismo es el escape: una pieza que suelta el martillo justo antes de que toque la cuerda, para que caiga y pueda volver a golpear. Sin él, el martillo quedaría apoyado en la cuerda y apagaría el sonido. Se conservan tres pianos de Cristofori, todos de la década de 1720. El más antiguo, fechado en 1720, está en el Museo Metropolitano de Arte de Nueva York, aunque constructores posteriores lo modificaron mucho.",
+   "sources": [
+    {
+     "t": "Wikipedia — Bartolomeo Cristofori",
+     "org": "Wikipedia en inglés",
+     "title": "Bartolomeo Cristofori",
+     "u": "https://en.wikipedia.org/wiki/Bartolomeo_Cristofori",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-do-re-mi",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Música",
+   "title": "Las notas «do, re, mi» salen de un himno medieval a san Juan Bautista",
+   "desc": "El monje Guido de Arezzo tomó las primeras sílabas de cada verso. Al principio la primera nota no era «do» sino «ut».",
+   "body": "El monje benedictino italiano Guido de Arezzo, que vivió aproximadamente entre el año 991 y después de 1033, es considerado el inventor, o al menos uno de los desarrolladores, de la notación musical moderna con pentagrama, el sistema de líneas en el que se escriben las notas.\n\nTambién le debemos los nombres de las notas. Guido usó un himno en latín dedicado a san Juan Bautista, «Ut queant laxis». Cada uno de sus seis medios versos empezaba una nota más alta que el anterior, y tomó la primera sílaba de cada uno: ut, re, mi, fa, sol, la. Así, los cantores podían recordar la altura de cada nota.",
+   "deep": "Como se ve, la primera nota no era «do», sino «ut». Más tarde, el estudioso Giovanni Battista Doni la cambió por «do», más fácil de cantar. Poco después se añadió una séptima nota, «si», formada con las iniciales de «Sancte Iohannes», San Juan, las palabras finales del mismo himno. Por eso en español, francés, italiano y otros idiomas las notas se llaman do, re, mi, fa, sol, la, si. A Guido también se le atribuye la llamada «mano guidoniana», un sistema para enseñar música usando las partes de la mano, aunque los historiadores creen que él solo describió una versión rudimentaria. Su obra «Micrologus» fue uno de los tratados musicales más difundidos de la Edad Media.",
+   "sources": [
+    {
+     "t": "Wikipedia — Guido of Arezzo",
+     "org": "Wikipedia en inglés",
+     "title": "Guido of Arezzo",
+     "u": "https://en.wikipedia.org/wiki/Guido_of_Arezzo",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-cumpleanos-feliz",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Música",
+   "title": "Hasta 2016, una empresa cobraba unos 2 millones de dólares al año por la canción «Cumpleaños feliz»",
+   "desc": "La melodía viene de una canción infantil de 1893. En 2015 un juez anuló los derechos que reclamaba Warner/Chappell.",
+   "body": "La canción que se canta en los cumpleaños de medio mundo tiene una historia legal sorprendente. Su melodía procede de «Good Morning to All», una canción infantil que se atribuye tradicionalmente a las hermanas estadounidenses Patty y Mildred Hill, de 1893, aunque su autoría se discute.\n\nDurante décadas, la empresa Warner/Chappell aseguró tener los derechos de autor de «Happy Birthday to You», la versión en inglés. Por eso cobraba por su uso comercial, por ejemplo en películas o anuncios, y ganaba unos 2 millones de dólares al año. Por eso, durante años, muchas producciones preferían evitarla.",
+   "deep": "En septiembre de 2015, un juez federal de Estados Unidos concluyó que los derechos que reclamaba Warner/Chappell no eran válidos, porque solo cubrían un arreglo concreto para piano, no la canción. En 2016, la empresa llegó a un acuerdo y pagó 14 millones de dólares, y el tribunal declaró la canción de dominio público. Desde entonces, cualquiera puede usarla libremente. En 1998, el libro Guinness de los récords la nombró la canción más reconocida en lengua inglesa. En español se canta con otras letras, como «Cumpleaños feliz», sobre la misma melodía.",
+   "sources": [
+    {
+     "t": "Wikipedia — Happy Birthday to You",
+     "org": "Wikipedia en inglés",
+     "title": "Happy Birthday to You",
+     "u": "https://en.wikipedia.org/wiki/Happy_Birthday_to_You",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-estatuilla-oscar",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Cine",
+   "title": "Durante la Segunda Guerra Mundial, los premios Óscar se entregaron de yeso",
+   "desc": "La escasez de metal obligó a usar estatuillas de yeso pintado durante tres años. Hoy, quien gana uno no puede venderlo sin ofrecerlo antes a la Academia por un dólar.",
+   "body": "La estatuilla del Óscar representa a un caballero de estilo art déco que sostiene una espada sobre un rollo de película de cinco radios. Es de bronce bañado en oro, sobre una base negra; mide 34,3 centímetros y pesa unos 3,9 kilos. La diseñó Cedric Gibbons, y la esculpió George Stanley.\n\nNadie sabe con certeza por qué se la llama «Óscar», un apodo que terminó siendo el nombre con el que todos conocen el premio. Varias personas se atribuyeron el apodo, entre ellas Margaret Herrick, bibliotecaria de la Academia, la actriz Bette Davis y el periodista Sidney Skolsky.",
+   "deep": "La estatuilla tiene episodios curiosos. Durante la Segunda Guerra Mundial, la escasez de metal obligó a entregar estatuillas de yeso pintado durante tres años; después, los ganadores pudieron cambiarlas por otras de metal. Y tiene una regla especial: antes de 1950, las estatuillas pertenecían por completo a quienes las ganaban, pero desde entonces los ganadores deben ofrecerlas primero a la Academia por un dólar antes de venderlas. Por eso, los Óscar recientes casi nunca aparecen en el mercado. La primera ceremonia de los premios, en 1929, duró apenas unos 15 minutos y los ganadores se conocían desde tres meses antes.",
+   "sources": [
+    {
+     "t": "Wikipedia — Academy Awards",
+     "org": "Wikipedia en inglés",
+     "title": "Academy Awards",
+     "u": "https://en.wikipedia.org/wiki/Academy_Awards",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Wikipedia — 1st Academy Awards",
+     "org": "Wikipedia en inglés",
+     "title": "1st Academy Awards",
+     "u": "https://en.wikipedia.org/wiki/1st_Academy_Awards",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-primeros-oscar",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Cine",
+   "title": "La primera ceremonia de los Óscar duró 15 minutos y la entrada costaba 5 dólares",
+   "desc": "Se celebró el 16 de mayo de 1929 en un hotel de Hollywood ante unas 270 personas. Los ganadores se sabían desde tres meses antes.",
+   "body": "La primera entrega de los premios de la Academia de Hollywood, los Óscar, se celebró el 16 de mayo de 1929 en el hotel Hollywood Roosevelt, en Los Ángeles. Nada que ver con la gran gala televisada de hoy: asistieron unas 270 personas, que pagaron 5 dólares por la entrada, y la ceremonia duró apenas unos 15 minutos.\n\nNo había ningún suspenso. Los ganadores se habían anunciado tres meses antes de la ceremonia, de modo que todo el mundo sabía quién iba a recibir cada premio. Hoy, en cambio, los nombres se guardan en sobres sellados hasta el último momento.",
+   "deep": "La película «Alas», sobre pilotos de la Primera Guerra Mundial, ganó el premio a la mejor película, el primero de esa categoría en la historia. El actor alemán Emil Jannings se convirtió en el primer ganador del Óscar al mejor actor. Desde aquella modesta cena en un hotel, los premios crecieron hasta convertirse en el gran acontecimiento anual de la industria del cine, seguido por millones de espectadores en todo el mundo. La primera ceremonia muestra cómo muchas tradiciones famosas empezaron de forma sencilla: un pequeño encuentro de profesionales del cine que, con el tiempo, se transformó en un espectáculo global con alfombra roja, discursos y sorpresas.",
+   "sources": [
+    {
+     "t": "Wikipedia — 1st Academy Awards",
+     "org": "Wikipedia en inglés",
+     "title": "1st Academy Awards",
+     "u": "https://en.wikipedia.org/wiki/1st_Academy_Awards",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-letrero-hollywood",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Cine",
+   "title": "El famoso letrero de Hollywood era el anuncio de una urbanización y decía «Hollywoodland»",
+   "desc": "Se instaló en 1923 como publicidad temporal. Las letras «LAND» se quitaron en 1949, y en 1978 lo reconstruyeron donantes famosos.",
+   "body": "El letrero de Hollywood, en las colinas de Los Ángeles, es uno de los símbolos más reconocidos del cine. Pero no se instaló para representar a la industria del cine. Se construyó en 1923 como un anuncio temporal de una urbanización de viviendas llamada Hollywoodland, en las colinas sobre el barrio de Hollywood. Por eso, originalmente, decía «HOLLYWOODLAND».\n\nEl letrero debía ser provisional, pero se quedó. En 1949 se retiraron las letras «LAND», y el cartel pasó a decir simplemente «HOLLYWOOD», en referencia al barrio y, por extensión, a toda la industria del cine estadounidense.",
+   "deep": "Con los años, el letrero original se deterioró mucho. En 1978 se reconstruyó con letras de acero de unos 13,7 metros de altura. Para financiarlo, nueve donantes aportaron cada uno unos 27.700 dólares para patrocinar una de las letras. Entre ellos estuvo el editor Hugh Hefner, en cuyo honor se hizo una de las donaciones, y el músico Alice Cooper, que donó en memoria del cómico Groucho Marx. El letrero tiene también una historia triste: en septiembre de 1932, la joven actriz Peg Entwistle murió tras saltar desde lo alto de la letra H.",
+   "sources": [
+    {
+     "t": "Wikipedia — Hollywood Sign",
+     "org": "Wikipedia en inglés",
+     "title": "Hollywood Sign",
+     "u": "https://en.wikipedia.org/wiki/Hollywood_Sign",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-mickey-dominio-publico",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Cine",
+   "title": "La primera versión de Mickey Mouse pasó a ser de dominio público en Estados Unidos en 2024",
+   "desc": "«Steamboat Willie», el corto de 1928 con sonido sincronizado, quedó libre de derechos de autor el 1 de enero de 2024. Walt Disney hacía todas las voces.",
+   "body": "El 18 de noviembre de 1928 se estrenó en el teatro Colony de Nueva York el cortometraje «Steamboat Willie», el primer corto de Mickey Mouse que se distribuyó oficialmente. Contaba además con sonido sincronizado, algo novedoso en los dibujos animados de la época, y fue un gran éxito. Muchas personas consideran ese estreno como el nacimiento de Mickey, aunque la fecha no es una celebración oficial reconocida por todas las fuentes.\n\nLo dirigieron Walt Disney y Ub Iwerks, que se encargó de la animación. Walt Disney puso todas las voces de los breves diálogos de la película.",
+   "deep": "El 1 de enero de 2024, «Steamboat Willie» pasó a ser de dominio público en Estados Unidos, al terminar el periodo de protección de los derechos de autor. Eso significa que esa primera versión de Mickey puede usarse libremente, aunque las versiones posteriores del personaje siguen protegidas, y Disney conserva sus derechos sobre Mickey como marca comercial. Su paso al dominio público, a los 95 años de su estreno, abrió un debate sobre cuánto deben durar los derechos de autor y cuándo una obra debe pasar a ser de todos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Steamboat Willie",
+     "org": "Wikipedia en inglés",
+     "title": "Steamboat Willie",
+     "u": "https://en.wikipedia.org/wiki/Steamboat_Willie",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-toy-story",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Cine",
+   "title": "En las primeras versiones de «Toy Story», Woody era un tirano antipático",
+   "desc": "Fue el primer largometraje hecho completamente por computadora, en 1995. Una proyección desastrosa en 1993 obligó a reescribir el guion.",
+   "body": "«Toy Story», de 1995, fue el primer largometraje animado hecho completamente por computadora y la primera película de Pixar. Su producción fue un enorme desafío técnico: necesitó unas 800.000 horas de máquina, y el estudio no podía generar más de 30 segundos de película al día.\n\nPero el mayor problema no fue técnico, sino de guion. En las primeras versiones, Woody era un tirano duro y desagradable. El propio Tom Hanks, que le puso voz, dijo que el personaje se había vuelto un auténtico «imbécil». En noviembre de 1993, la proyección de la primera mitad de la película fue tan desastrosa que se le llamó el «incidente del Viernes Negro», y la producción se detuvo hasta que se reescribió el guion.",
+   "deep": "El cambio funcionó. La película fue un éxito: con un presupuesto de 30 millones de dólares, recaudó unos 374,6 millones en todo el mundo. En 2005, la Biblioteca del Congreso de Estados Unidos la incluyó en su Registro Nacional de Cine. «Toy Story» inauguró una nueva era de la animación por computadora. Su historia demuestra que hasta los grandes éxitos pueden estar a punto de fracasar, y que un buen guion importa tanto como la tecnología.",
+   "sources": [
+    {
+     "t": "Wikipedia — Toy Story",
+     "org": "Wikipedia en inglés",
+     "title": "Toy Story",
+     "u": "https://en.wikipedia.org/wiki/Toy_Story",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-psicosis-inodoro",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Cine",
+   "title": "«Psicosis» fue una de las primeras películas estadounidenses en mostrar un inodoro con la cisterna",
+   "desc": "Hitchcock la financió con su propio dinero. Rodó la escena de la ducha durante siete días y prohibió entrar a la sala con la película empezada.",
+   "body": "«Psicosis», de Alfred Hitchcock, se estrenó en 1960. Hitchcock la produjo él mismo, con su productora Shamley Productions y un presupuesto de unos 806.947 dólares, bastante modesto. La película escandalizó en su época por varias razones, algunas hoy sorprendentes.\n\nUna de ellas: muestra en pantalla un inodoro al que se le tira de la cadena, algo que casi nunca aparecía en el cine estadounidense de entonces. Hitchcock decidió además rodarla en blanco y negro, en parte para que la famosa escena del asesinato en la ducha no resultara demasiado sangrienta.",
+   "deep": "Esa escena de la ducha es una de las más famosas de la historia del cine. Se rodó durante siete días, del 17 al 23 de diciembre de 1959, y en la película dura unos tres minutos. Hitchcock tuvo también una idea innovadora para el estreno: prohibió que el público entrara en la sala una vez empezada la película, algo que nunca se había hecho con una película estadounidense. Así se aseguraba de que nadie se perdiera el comienzo ni el gran giro de la historia. «Psicosis» es considerada una de las obras maestras del suspense.",
+   "sources": [
+    {
+     "t": "Wikipedia — Psycho (1960 film)",
+     "org": "Wikipedia en inglés",
+     "title": "Psycho (1960 film)",
+     "u": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-titanic-pelicula",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Cine",
+   "title": "El dibujo de Rose en «Titanic» lo hizo el propio director, James Cameron",
+   "desc": "La película costó 200 millones de dólares, fue la primera en recaudar mil millones y ganó 11 Óscar. Su equipo filmó el naufragio real 12 veces.",
+   "body": "«Titanic», de James Cameron, se estrenó en 1997 con un presupuesto de 200 millones de dólares, la película más cara jamás hecha hasta entonces. Muchos pensaban que sería un fracaso, pero se convirtió en la primera película de la historia en recaudar mil millones de dólares en todo el mundo, y ganó 11 premios Óscar, empatando el récord de «Ben-Hur».\n\nCameron tenía una fascinación personal por el barco hundido: en 1995, su equipo filmó el pecio real del Titanic 12 veces, en el fondo del Atlántico. Para el rodaje se construyó una réplica del barco a tamaño real en los estudios Baja, en México, aunque hubo que quitar parte de la estructura superior para que cupiera en el tanque.",
+   "deep": "Una de las escenas más recordadas es aquella en la que Jack dibuja a Rose. Las manos que se ven dibujando no son las del actor: el retrato lo hizo el propio James Cameron, mientras Kate Winslet posaba. El rodaje fue duro para los actores. Tras las escenas en agua fría, Winslet y otros miembros del reparto sufrieron resfriados, gripe o infecciones de riñón, y ella se fracturó un hueso del codo. «Titanic» combinó una historia de amor ficticia con el naufragio real de 1912.",
+   "sources": [
+    {
+     "t": "Wikipedia — Titanic (1997 film)",
+     "org": "Wikipedia en inglés",
+     "title": "Titanic (1997 film)",
+     "u": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-star-wars-fracaso",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Cine",
+   "title": "El equipo de «La guerra de las galaxias» creía que la película iba a fracasar",
+   "desc": "Varios estudios rechazaron el proyecto. Se estrenó en 1977 y superó a «Tiburón» como la película más taquillera de su época.",
+   "body": "Antes de ser una de las sagas más famosas de la historia, «La guerra de las galaxias» fue un proyecto que pocos querían. Estudios como United Artists y Universal lo rechazaron, hasta que 20th Century Fox le dio luz verde en 1973. El presupuesto, que empezó en 8 millones de dólares, terminó en 11 millones.\n\nCasi nadie confiaba en su éxito. El reparto y el equipo técnico creían que la película iba a fracasar. George Lucas, su creador, había conseguido algo importante gracias al éxito de su película anterior, «American Graffiti»: los derechos de los productos derivados y de las secuelas.",
+   "deep": "La película se estrenó en 1977 y fue un fenómeno. Superó a «Tiburón» como la película más taquillera hasta entonces, y llegó a recaudar unos 775 millones de dólares en todo el mundo. La película tiene también curiosidades sobre su villano, Darth Vader: el actor británico David Prowse lo interpretaba físicamente, pero Lucas consideró que su acento del suroeste de Inglaterra no encajaba con el personaje. Por eso la voz se la puso James Earl Jones, que ni siquiera apareció en los créditos de aquella primera película.",
+   "sources": [
+    {
+     "t": "Wikipedia — Star Wars (film)",
+     "org": "Wikipedia en inglés",
+     "title": "Star Wars (film)",
+     "u": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-godzilla",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Cine",
+   "title": "Godzilla nació del miedo a las bombas atómicas, y su nombre mezcla «gorila» y «ballena»",
+   "desc": "La película japonesa de 1954 se inspiró en Hiroshima, Nagasaki y un barco pesquero contaminado por una prueba nuclear. Es la saga de cine más larga.",
+   "body": "«Godzilla», o «Gojira» en japonés, se estrenó en 1954 bajo la dirección de Ishirō Honda. No era una simple película de monstruos: Honda filmó la destrucción de Tokio por la criatura como un eco de los bombardeos atómicos de Hiroshima y Nagasaki, ocurridos menos de diez años antes.\n\nLa película se inspiró también en un suceso de ese mismo año: en marzo de 1954, un barco pesquero japonés, el Daigo Fukuryū Maru, o Dragón Afortunado n.º 5, quedó contaminado por la lluvia radiactiva de una prueba estadounidense de bomba de hidrógeno. El comienzo de la película evoca ese incidente.",
+   "deep": "El nombre japonés, Gojira, combina según se cuenta las palabras japonesas para «gorila» y «ballena». El actor Haruo Nakajima se metía dentro de un pesado traje de Godzilla y caminaba entre maquetas de la ciudad, una técnica conocida como «suitmation». Aquella primera película dio origen a una enorme saga: el libro Guinness de los récords reconoce a Godzilla como la serie de películas más larga de la historia. Detrás del monstruo gigante hay, en realidad, una reflexión sobre los peligros de las armas nucleares, nacida en el único país que ha sufrido ataques atómicos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Godzilla (1954 film)",
+     "org": "Wikipedia en inglés",
+     "title": "Godzilla (1954 film)",
+     "u": "https://en.wikipedia.org/wiki/Godzilla_(1954_film)",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-origen-sushi",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Gastronomía",
+   "title": "El sushi nació como una forma de conservar pescado, y el arroz se tiraba",
+   "desc": "El primer sushi fermentaba pescado con sal y arroz en los arrozales del sudeste asiático. El nigiri moderno fue comida rápida en el Tokio del siglo XIX.",
+   "body": "Hoy el sushi se asocia con Japón, pero su origen está en los arrozales del sudeste asiático. Allí se conservaba el pescado fermentándolo con sal y arroz. Pasado un tiempo, se comía el pescado y el arroz se tiraba: no era parte del plato, solo servía para conservarlo.\n\nEsa forma antigua se llama narezushi. Probablemente surgió en las cuencas de los ríos Mekong e Irawadi, y está documentada en China hacia el siglo IV. Desde allí llegó a Japón, donde fue cambiando con los siglos hasta que el arroz pasó a comerse junto con el pescado.",
+   "deep": "El sushi que hoy conocemos como nigiri, una pequeña bola de arroz con una lámina de pescado encima, nació mucho después. Durante el periodo Edo, se atribuye a Hanaya Yohei su invención en 1824, en el barrio de Ryōgoku, en la actual Tokio. Era una especie de comida rápida para la gente común de la ciudad. Con el tiempo, el sushi se extendió por todo el mundo y se adaptó a gustos locales. El famoso rollo California, con aguacate en lugar de atún graso, se habría creado en Los Ángeles, aunque su origen exacto se discute. Lo que empezó como un método para que el pescado no se pudriera terminó siendo uno de los platos más famosos del planeta.",
+   "sources": [
+    {
+     "t": "Wikipedia — History of sushi",
+     "org": "Wikipedia en inglés",
+     "title": "History of sushi",
+     "u": "https://en.wikipedia.org/wiki/History_of_sushi",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-croissant-viena",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Gastronomía",
+   "verdict": "falso",
+   "title": "«El cruasán se inventó en Viena para celebrar una victoria contra los otomanos»",
+   "desc": "No hay fuentes de la época que lo confirmen. Su forma viene del kipferl austriaco, y el cruasán moderno de hojaldre es una creación francesa.",
+   "body": "Una historia muy repetida cuenta que el cruasán nació en 1683, durante el asedio de Viena por el ejército otomano: los panaderos vieneses habrían creado un pan con forma de media luna, el símbolo de las banderas otomanas, para celebrar la victoria. Es una leyenda atractiva, pero no hay fuentes de la época que la respalden.\n\nLo que sí está documentado es que la forma del cruasán procede del kipferl, un bollo austriaco en forma de media luna que existe en Austria al menos desde el siglo XIII, mucho antes del asedio. Así que la forma no tiene relación con aquella batalla.",
+   "deep": "El cruasán moderno es, en realidad, una creación francesa. En 1838 o 1839, el oficial de artillería austriaco August Zang abrió en París, en la calle Richelieu, una panadería llamada Boulangerie Viennoise. Sus especialidades vienesas tuvieron éxito, y los panaderos franceses empezaron a imitarlas. Con el tiempo sustituyeron la masa original, de tipo brioche, por una masa de hojaldre con levadura, hecha con capas de mantequilla. El nombre «croissant» aparece por escrito en 1853, y la receta más antigua conocida del cruasán moderno de hojaldre es de 1905. La panadería de Zang ayudó a crear en Francia lo que hoy se llama «viennoiserie», la bollería de estilo vienés.",
+   "sources": [
+    {
+     "t": "Wikipedia — Croissant",
+     "org": "Wikipedia en inglés",
+     "title": "Croissant",
+     "u": "https://en.wikipedia.org/wiki/Croissant",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "leyenda",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-vainilla-albius",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Gastronomía",
+   "title": "Un niño esclavizado de 12 años descubrió cómo polinizar la vainilla, y casi toda se cultiva aún con su técnica",
+   "desc": "Edmond Albius ideó en 1841, en la isla de Reunión, un método manual que se sigue usando hoy. Murió en la pobreza en 1880.",
+   "body": "La vainilla es el fruto de una orquídea originaria de México. Cuando se intentó cultivarla en otros lugares, apareció un problema: las plantas florecían, pero casi no daban frutos, porque faltaban los insectos que la polinizaban en su tierra de origen.\n\nEn 1841, en la isla de Reunión, en el océano Índico, un niño esclavizado de unos 12 años llamado Edmond Albius encontró la solución. Ideó un método rápido para polinizar las flores a mano: con un palito fino o una brizna de hierba levantaba una pequeña membrana de la flor y, con el pulgar, ponía en contacto el polen con la parte femenina. Su técnica sigue siendo la estándar: casi toda la vainilla del mundo se poliniza todavía a mano.",
+   "deep": "Gracias a su descubrimiento, Reunión llegó a ser por un tiempo el mayor proveedor de vainilla del mundo; después, Madagascar adoptó el método y hoy lidera la producción. Un botánico, Jean Michel Claude Richard, afirmó haber hecho antes el descubrimiento, pero esa afirmación se ha desmentido. Albius no recibió ninguna recompensa: los intentos locales de concederle una pensión fracasaron. Tras la abolición de la esclavitud en las colonias francesas en 1848, fue encarcelado por robo, y murió en la pobreza en Sainte-Suzanne en 1880. Cada vez que comes algo con vainilla natural, estás disfrutando del ingenio de aquel niño.",
+   "sources": [
+    {
+     "t": "Wikipedia — Edmond Albius",
+     "org": "Wikipedia en inglés",
+     "title": "Edmond Albius",
+     "u": "https://en.wikipedia.org/wiki/Edmond_Albius",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-azafran",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Gastronomía",
+   "title": "Para obtener un kilo de azafrán hacen falta unas 150.000 flores recogidas a mano",
+   "desc": "Es una de las especias más caras del mundo. Irán produce alrededor del 90 % y la planta no da semillas que germinen.",
+   "body": "El azafrán se considera a menudo la especia más cara del mundo, y la razón está en su cosecha. Lo que se usa son los estigmas, unos finos filamentos rojos de la flor de una planta llamada Crocus sativus, y hay que recogerlos a mano, uno a uno. Para obtener un solo kilo hacen falta unas 150.000 flores, es decir, unos 440.000 estigmas.\n\nSu precio varía mucho según la calidad: al por mayor y al por menor va de unos 1.100 a 11.000 dólares por kilo, y las calidades más altas superan con frecuencia los 5.000 dólares el kilo. Por eso, a veces se le llama el «oro rojo».",
+   "deep": "Irán produce alrededor del 90 % del azafrán del mundo, aunque también se cultiva en otros países. La planta tiene una particularidad: es estéril. No produce semillas que puedan germinar, de modo que los agricultores la multiplican dividiendo y replantando sus bulbos, llamados cormos. Es decir, todo el azafrán cultivado procede de plantas multiplicadas de esta forma durante siglos. Basta una pequeña cantidad para dar color amarillo y aroma a platos como la paella o el risotto a la milanesa.",
+   "sources": [
+    {
+     "t": "Wikipedia — Saffron",
+     "org": "Wikipedia en inglés",
+     "title": "Saffron",
+     "u": "https://en.wikipedia.org/wiki/Saffron",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ketchup-pescado",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Gastronomía",
+   "title": "El kétchup original no llevaba tomate: era una salsa de pescado o de setas",
+   "desc": "La palabra pudo venir del chino o del malayo. La primera receta conocida de kétchup de tomate es de 1812.",
+   "body": "Hoy pensamos en el kétchup como una salsa de tomate, pero su historia empezó muy lejos de ese ingrediente. Una teoría relaciona la palabra con los dialectos hokkien de la costa de Fujian, en China, donde «kê-chiap» o una palabra parecida designaba la salmuera de pescado o marisco en conserva. Otra teoría propone que llegó al inglés a través del malayo «kicap», que significa salsa de soja y procede también del chino.\n\nLa palabra aparece impresa en inglés en 1682. Los kétchups británicos de aquella época solían hacerse con setas, y algunas recetas antiguas usaban también nueces y anchoas. El tomate no formaba parte de la receta.",
+   "deep": "La primera receta conocida de kétchup de tomate la publicó en 1812 el científico estadounidense James Mease. A partir de ahí, el tomate fue desplazando a los demás ingredientes. A comienzos del siglo XX hubo una polémica importante: el químico Harvey W. Wiley cuestionó el uso del benzoato de sodio como conservante, que quedó prohibido por la Ley de Alimentos y Medicamentos Puros de 1906. En 1909, la investigadora Katherine Bitting demostró que añadir más azúcar y vinagre permitía que el kétchup se conservara sin ese conservante.",
+   "sources": [
+    {
+     "t": "Wikipedia — Ketchup",
+     "org": "Wikipedia en inglés",
+     "title": "Ketchup",
+     "u": "https://en.wikipedia.org/wiki/Ketchup",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-coca-cola-origen",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Gastronomía",
+   "title": "La Coca-Cola se inventó en 1886 como medicina y al principio llevaba cocaína",
+   "desc": "La creó un farmacéutico de Atlanta. Su nombre viene de la hoja de coca y la nuez de cola. Su fórmula se guardó 86 años en la bóveda de un banco.",
+   "body": "En 1886, el farmacéutico John Pemberton creó en Atlanta, Estados Unidos, una bebida que vendía como medicina patentada y como alternativa sin alcohol a las bebidas alcohólicas. La llamó Coca-Cola por dos de sus ingredientes originales: las hojas de coca y las nueces de cola, una fuente de cafeína.\n\nLas primeras versiones contenían cocaína, procedente de la hoja de coca: según una estimación, unos nueve miligramos por vaso. En 1903 se dejaron de usar hojas de coca frescas, y hacia 1929 la empresa ya usaba un extracto de hoja de coca sin cocaína, que se sigue empleando para dar sabor.",
+   "deep": "En 1888, el empresario Asa Griggs Candler se hizo con el control del negocio y desarrolló una intensa estrategia de publicidad. La fórmula de los aromas naturales de la Coca-Cola es un secreto comercial. Durante 86 años, la copia original de la fórmula se guardó en la bóveda de un banco de Atlanta. Ese secretismo forma parte de la leyenda de la marca. Su historia muestra cómo muchas bebidas populares nacieron en las farmacias del siglo XIX, cuando se vendían como remedios para todo tipo de males.",
+   "sources": [
+    {
+     "t": "Wikipedia — Coca-Cola",
+     "org": "Wikipedia en inglés",
+     "title": "Coca-Cola",
+     "u": "https://en.wikipedia.org/wiki/Coca-Cola",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-papa-andes",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Gastronomía",
+   "title": "La papa se domesticó en los Andes hace unos 7.000 a 10.000 años, y Europa tardó en aceptarla",
+   "desc": "Nació cerca del lago Titicaca. Hay unas 5.000 variedades, unas 3.000 de ellas en los Andes. En Europa no se volvió básica hasta después de 1750.",
+   "body": "La papa, o patata, es uno de los grandes regalos de América al mundo. Se domesticó hace unos 7.000 a 10.000 años en el sur del actual Perú y el noroeste de Bolivia, en la zona del lago Titicaca. Durante milenios fue un alimento básico de los pueblos andinos.\n\nHoy existen unas 5.000 variedades en el mundo, y alrededor de 3.000 de ellas se encuentran en los Andes, con formas, colores y sabores muy distintos. En la segunda mitad del siglo XVI, los colonizadores españoles la llevaron a Europa.",
+   "deep": "Pero la papa no triunfó de inmediato. Los agricultores europeos y de las colonias tardaron en adoptarla, y no se convirtió en un alimento básico hasta después de 1750. Sin embargo, la escasa diversidad genética de las papas que se llevaron a Europa las hizo vulnerables. Una enfermedad, el tizón tardío, arrasó los cultivos y provocó la Gran Hambruna de Irlanda en el siglo XIX, que causó alrededor de un millón de muertes. Hoy la papa sigue siendo uno de los cultivos alimentarios más importantes del mundo, con China y la India como mayores productores. Un tubérculo andino terminó alimentando a medio planeta.",
+   "sources": [
+    {
+     "t": "Wikipedia — Potato",
+     "org": "Wikipedia en inglés",
+     "title": "Potato",
+     "u": "https://en.wikipedia.org/wiki/Potato",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-mamajuana",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "República Dominicana",
+   "title": "La mamajuana empezó como un té de hierbas taíno, y el alcohol llegó después",
+   "desc": "Se prepara macerando cortezas y hierbas en ron, vino tinto y miel. Su fama de afrodisíaca no tiene pruebas.",
+   "body": "La mamajuana es un licor típico de la República Dominicana, de color rojo intenso y un sabor que recuerda al vino de Oporto. Se prepara dejando macerar cortezas de árboles y hierbas en una mezcla de ron, normalmente oscuro, vino tinto y miel. Cuanto más tiempo reposa, mejor sabor adquiere.\n\nSu origen es antiguo. Según su historia, las hierbas se tomaban originalmente como un té entre los taínos, los pobladores originarios de la isla. Tras la llegada de los europeos con Cristóbal Colón, se añadió el alcohol a la receta, y así nació la bebida que conocemos hoy. El nombre se refiere a la botella grande que se usaba para la maceración, la damajuana.",
+   "deep": "La mamajuana se suele beber a temperatura ambiente, en vasitos pequeños, como un chupito. Tiene fama popular de potenciar el desempeño sexual, y muchos turistas la compran por esa razón, pero no hay pruebas científicas que respalden esa creencia. Como cualquier bebida alcohólica, conviene tomarla con moderación. Más allá de los mitos, la mamajuana es una parte muy conocida de la identidad dominicana: se vende en botellas con las cortezas dentro. Es un buen ejemplo de cómo la historia de la isla, con su herencia taína y europea, se refleja también en lo que se bebe.",
+   "sources": [
+    {
+     "t": "Wikipedia — Mamajuana",
+     "org": "Wikipedia en español",
+     "title": "Mamajuana",
+     "u": "https://es.wikipedia.org/wiki/Mamajuana",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-habichuelas-con-dulce",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "República Dominicana",
+   "title": "Las habichuelas con dulce son un postre de Cuaresma cuyo origen nadie conoce con certeza",
+   "desc": "Se hacen con habichuelas, leche de coco, batata y especias. Se proponen orígenes franceses, canarios, africanos y otros; la primera mención escrita es de 1929.",
+   "body": "Las habichuelas con dulce son uno de los postres más típicos de la República Dominicana. Se preparan sobre todo durante la Cuaresma y la Semana Santa. Llevan habichuelas, que suelen ser rojas en el norte y en la capital y habas blancas en el sur, además de leche de coco, leche evaporada, batata, azúcar, pasas, sal y especias como canela, anís, nuez moscada, vainilla o clavo.\n\nPara prepararlas, se dejan las habichuelas en remojo durante la noche, se cuecen hasta ablandarlas, se hace un puré con parte de ellas y se cocinan a fuego lento con el resto de los ingredientes. Se sirven calientes o frías, con galletitas por encima, generalmente de la marca Guarina, o con casabe de yuca.",
+   "deep": "¿De dónde viene esta receta? No hay registros precisos. Se han propuesto varias teorías: que la crearon personas esclavizadas, inmigrantes turcos o canarios, que tiene influencias asiáticas o que llegó de Francia, esta última muy difundida. La primera mención escrita conocida es de 1929. Sea cual sea su origen, el postre se ha convertido en un símbolo de la cocina dominicana y de sus tradiciones de Semana Santa. Su mezcla de legumbres con dulce sorprende a muchos visitantes, porque en otros países las habichuelas se comen casi siempre saladas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Habichuelas con dulce",
+     "org": "Wikipedia en español",
+     "title": "Habichuelas con dulce",
+     "u": "https://es.wikipedia.org/wiki/Habichuelas_con_dulce",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-te-misma-planta",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Gastronomía",
+   "title": "El té verde, el negro y el oolong salen de la misma planta",
+   "desc": "Todos proceden de Camellia sinensis; la diferencia está en cómo se procesan las hojas. El té es la bebida más consumida del mundo después del agua.",
+   "body": "Parece que el té verde, el té negro y el oolong son plantas distintas, pero no es así: los tres proceden de la misma especie, la Camellia sinensis. La diferencia está en cómo se procesan las hojas después de recogerlas, sobre todo en el grado de oxidación: el té verde apenas se oxida, el negro se oxida por completo y el oolong queda en un punto intermedio.\n\nLa planta del té es originaria de las zonas fronterizas entre el suroeste de China, el noreste de la India y el norte de Birmania. Es posible que la costumbre de beber té comenzara en la provincia china de Yunnan.",
+   "deep": "Según una leyenda, el mítico emperador chino Shennong inventó el té en el año 2737 a. C., aunque se trata de un relato tradicional y no de un hecho histórico comprobado. Desde China se extendió por Asia y, siglos después, por el resto del mundo. Hoy es la bebida más consumida del planeta después del agua, y en muchas culturas tiene un gran significado social, como la ceremonia del té en Japón. Conviene saber que muchas infusiones que llamamos «té», como las de manzanilla o menta, en realidad no lo son, porque no proceden de la planta del té.",
+   "sources": [
+    {
+     "t": "Wikipedia — Tea",
+     "org": "Wikipedia en inglés",
+     "title": "Tea",
+     "u": "https://en.wikipedia.org/wiki/Tea",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-halloween-nabos",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Tradiciones",
+   "title": "Las primeras linternas de Halloween se tallaban en nabos, no en calabazas",
+   "desc": "En Irlanda y Escocia se tallaban nabos para ahuyentar a los malos espíritus. Los emigrantes a Norteamérica los cambiaron por calabazas.",
+   "body": "El nombre «Halloween» viene de «All Hallows' Eve», la víspera de Todos los Santos, que se celebra el 31 de octubre. Muchas de sus costumbres podrían proceder de Samhain, una fiesta gaélica de la cosecha que marcaba el comienzo del invierno, aunque otros estudiosos sostienen que Halloween surgió de forma independiente como vigilia cristiana del Día de Todos los Santos.\n\nSu símbolo más famoso, la calabaza tallada con una cara y una vela dentro, tiene un origen curioso. En Irlanda y Escocia, la gente tallaba nabos para hacer linternas que ahuyentaran a los malos espíritus. Cuando los emigrantes llegaron a Norteamérica, cambiaron los nabos por calabazas, que son más grandes y fáciles de tallar.",
+   "deep": "La costumbre de ir de casa en casa pidiendo dulces también tiene raíces antiguas. Probablemente desciende del «souling» medieval, cuando los pobres recogían unos panecillos llamados «tortas de almas» a cambio de rezar por los difuntos. Más tarde surgió el «guising»: niños disfrazados que pedían de puerta en puerta, registrado en Escocia en 1895 y en Norteamérica en 1911. La famosa frase «truco o trato» apareció impresa por primera vez en 1917.",
+   "sources": [
+    {
+     "t": "Wikipedia — Halloween",
+     "org": "Wikipedia en inglés",
+     "title": "Halloween",
+     "u": "https://en.wikipedia.org/wiki/Halloween",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-doce-uvas",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Tradiciones",
+   "title": "Las 12 uvas de Año Nuevo se popularizaron por una enorme cosecha de uva en 1909",
+   "desc": "La costumbre de comer una uva por cada campanada es española, de al menos 1895. Los viticultores de Alicante la impulsaron para vender su excedente.",
+   "body": "En España, y en muchos otros países, se recibe el Año Nuevo comiendo doce uvas, una por cada campanada de la medianoche del 31 de diciembre. Cada uva representa uno de los meses del año que empieza, y tradicionalmente se pensaba que traía buena suerte y prosperidad, y en algunas zonas incluso que alejaba a las brujas y los males.\n\nLa tradición se remonta al menos a 1895. Pero se popularizó sobre todo a partir de 1909: según se cuenta, ese año los viticultores de Alicante tuvieron una cosecha excelente y una gran sobreproducción de uva, y difundieron la costumbre para aumentar las ventas.",
+   "deep": "El lugar más famoso para comer las uvas es la Puerta del Sol de Madrid, donde el reloj de la Real Casa de Correos marca el cambio de año. La televisión pública española, TVE, retransmite las campanadas desde 1962. La costumbre se ha extendido a Filipinas, a países de América Latina y el Caribe, a comunidades hispanas de Estados Unidos e incluso a algunos jamaicanos. Así, una tradición que pudo nacer, al menos en parte, para vender un excedente de fruta, se ha convertido en uno de los rituales más queridos del fin de año.",
+   "sources": [
+    {
+     "t": "Wikipedia — Twelve Grapes",
+     "org": "Wikipedia en inglés",
+     "title": "Twelve Grapes",
+     "u": "https://en.wikipedia.org/wiki/Twelve_Grapes",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-oktoberfest",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Tradiciones",
+   "title": "El Oktoberfest nació de una boda real en 1810 y hoy se celebra sobre todo en septiembre",
+   "desc": "Empezó con una carrera de caballos para celebrar el matrimonio del príncipe Luis de Baviera. Recibe entre 6 y 7 millones de visitantes al año.",
+   "body": "El Oktoberfest de Múnich, la fiesta de la cerveza más famosa del mundo, empezó el 12 de octubre de 1810 para celebrar la boda del príncipe heredero Luis de Baviera con la princesa Teresa de Sajonia-Hildburghausen. La celebración incluyó una carrera de caballos, que se repitió en 1811 y se convirtió en el centro de la tradición.\n\nAl año siguiente, el prado donde se celebraba recibió el nombre de Theresienwiese, «el prado de Teresa», en honor de la princesa. Allí se sigue celebrando la fiesta hoy.",
+   "deep": "Aunque se llama «fiesta de octubre», hoy se celebra desde mediados de septiembre hasta el primer domingo de octubre, así que la mayoría de sus días caen en septiembre. Recibe entre 6 y 7 millones de visitantes al año, y en 2023 alcanzó un récord de 7,2 millones. Tiene reglas estrictas: solo se puede vender cerveza elaborada dentro de los límites de la ciudad de Múnich, siguiendo la antigua ley de pureza alemana, con el nombre de «Oktoberfestbier». La fiesta se ha suspendido varias veces a lo largo de su historia, por guerras, epidemias de cólera y la pandemia de COVID-19, en 2020 y 2021.",
+   "sources": [
+    {
+     "t": "Wikipedia — Oktoberfest",
+     "org": "Wikipedia en inglés",
+     "title": "Oktoberfest",
+     "u": "https://en.wikipedia.org/wiki/Oktoberfest",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-tomatina",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Tradiciones",
+   "title": "La Tomatina empezó en 1945 con una pelea de jóvenes durante un desfile",
+   "desc": "En Buñol, Valencia, se lanzan miles de kilos de tomates cada último miércoles de agosto. Franco la prohibió, y un «entierro del tomate» ayudó a recuperarla.",
+   "body": "Cada último miércoles de agosto, el pueblo de Buñol, en Valencia, España, se convierte en un campo de batalla de tomates. Es la Tomatina, una fiesta en la que miles de personas se lanzan tomates maduros durante una hora. En 2015 se lanzaron unos 145.000 kilos, una cantidad enorme para un pueblo pequeño.\n\nSu origen fue casual. En 1945, un incidente durante un desfile terminó en una pelea entre jóvenes que se lanzaron tomates de un puesto cercano. Al año siguiente, los jóvenes repitieron la pelea de forma planeada, y así nació la tradición.",
+   "deep": "La fiesta tuvo problemas al principio. A comienzos de los años cincuenta, el dictador Francisco Franco la prohibió. En 1957, los vecinos organizaron como protesta un «entierro del tomate», un desfile fúnebre con un ataúd que contenía un tomate gigante, y eso ayudó a que la fiesta obtuviera permiso oficial. Desde 2013, la participación está limitada a 20.000 personas con entrada de pago. Tiene sus propias normas: hay que aplastar los tomates antes de lanzarlos, para que no hagan daño, apuntar solo a personas visibles y parar al oír el segundo disparo que marca el final.",
+   "sources": [
+    {
+     "t": "Wikipedia — La Tomatina",
+     "org": "Wikipedia en inglés",
+     "title": "La Tomatina",
+     "u": "https://en.wikipedia.org/wiki/La_Tomatina",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-holi",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Tradiciones",
+   "title": "En Holi, la fiesta de los colores de la India, se celebra el triunfo del bien sobre el mal",
+   "desc": "La noche anterior se enciende una hoguera. Al día siguiente se lanzan polvos de colores, en recuerdo de un juego del dios Krishna con Radha.",
+   "body": "Holi es una fiesta hindú de los colores, el amor y la primavera, que se celebra en todo el subcontinente indio y entre las comunidades hindúes de otros países. Cae en la luna llena del mes de Phalguna, normalmente en marzo, y marca la llegada de la primavera.\n\nLa celebración tiene dos partes. La noche anterior se enciende una gran hoguera, llamada Holika Dahan. Recuerda una historia mitológica en la que el joven devoto Prahlada sobrevivió al fuego mientras la malvada Holika ardía, un símbolo del triunfo del bien sobre el mal.",
+   "deep": "Al día siguiente llega la parte más conocida: la gente sale a la calle a lanzarse polvos de colores y agua, mientras canta, baila y comparte dulces típicos. Es un día de alegría en el que se olvidan por un rato las diferencias y todo el mundo puede acabar teñido de colores. La costumbre de pintarse recuerda la leyenda del dios Krishna, que jugaba a teñir de colores la cara de su amada Radha. Tradicionalmente, los polvos de colores, llamados gulal, se fabricaban con plantas, como las flores de palash y la cúrcuma.",
+   "sources": [
+    {
+     "t": "Wikipedia — Holi",
+     "org": "Wikipedia en inglés",
+     "title": "Holi",
+     "u": "https://en.wikipedia.org/wiki/Holi",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ano-nuevo-chino",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Tradiciones",
+   "title": "El Año Nuevo chino provoca la mayor migración humana anual del planeta",
+   "desc": "Su fecha cambia cada año. Según la leyenda, el rojo y los petardos espantaban a un monstruo llamado Nian. 2026 es el año del Caballo.",
+   "body": "El Año Nuevo chino, o Fiesta de la Primavera, no cae siempre en la misma fecha: sigue un calendario lunisolar y se celebra con la luna nueva que cae entre el 21 de enero y el 20 de febrero. En 2026 empezó el martes 17 de febrero, y es el año del Caballo, porque cada año se asocia a uno de los doce animales del zodiaco chino.\n\nMuchas de sus tradiciones tienen que ver con una leyenda: la de Nian, una bestia que atacaba las aldeas. Según el relato, los aldeanos descubrieron que el monstruo temía el color rojo y el ruido de los petardos, y así lo ahuyentaron. Por eso las calles se llenan de adornos rojos y fuegos artificiales.",
+   "deep": "Otra costumbre son los sobres rojos, llamados hongbao, con dinero dentro, que los familiares mayores regalan a los niños y a los más jóvenes como deseo de buena suerte. El Año Nuevo es, sobre todo, una fiesta familiar, y millones de personas viajan para reunirse con los suyos. Ese periodo de viajes, llamado Chunyun, se considera la mayor migración humana anual del mundo, con desplazamientos en tren, autobús, avión y coche.",
+   "sources": [
+    {
+     "t": "Wikipedia — Chinese New Year",
+     "org": "Wikipedia en inglés",
+     "title": "Chinese New Year",
+     "u": "https://en.wikipedia.org/wiki/Chinese_New_Year",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-arbol-navidad",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Tradiciones",
+   "title": "El árbol de Navidad se hizo popular en el mundo gracias a un dibujo de la reina Victoria",
+   "desc": "La costumbre nació en Alemania y las actuales Estonia y Letonia en los siglos XV y XVI. En 1848, una ilustración de la familia real británica la puso de moda.",
+   "body": "El árbol de Navidad moderno se desarrolló en Alemania y en Livonia, una región que hoy corresponde a Estonia y Letonia, durante los siglos XV y XVI. Hay registros muy antiguos: la Hermandad de las Cabezas Negras, una asociación de comerciantes, levantó árboles festivos en sus casas gremiales de Tallin y Riga en 1441, 1442, 1510 y 1514. En 1539 se documenta un árbol en la catedral de Estrasburgo.\n\nDurante mucho tiempo fue sobre todo una costumbre alemana. Su gran salto internacional llegó en 1848, cuando el periódico «Illustrated London News» publicó un grabado del árbol de Navidad de la reina Victoria y su esposo, el príncipe Alberto, de origen alemán, en el castillo de Windsor.",
+   "deep": "La imagen causó sensación. La revista estadounidense «Godey's Lady's Book» la copió poco después para sus lectores, lo que ayudó a popularizar la costumbre tanto en el Reino Unido como en Estados Unidos. Desde allí se extendió por el resto del mundo. Otro hito llegó con la electricidad: en 1882, Edward Hibberd Johnson, colaborador de Thomas Edison, creó en su casa de Nueva York el primer árbol de Navidad conocido iluminado con luces eléctricas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Christmas tree",
+     "org": "Wikipedia en inglés",
+     "title": "Christmas tree",
+     "u": "https://en.wikipedia.org/wiki/Christmas_tree",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-san-valentin",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Tradiciones",
+   "title": "San Valentín no tuvo nada de romántico hasta que lo relacionó un poeta inglés en el siglo XIV",
+   "desc": "Hubo varios mártires llamados Valentín y se sabe muy poco de ellos. Geoffrey Chaucer unió la fecha a las aves que eligen pareja hacia 1382.",
+   "body": "El Día de San Valentín, el 14 de febrero, se asocia hoy con el amor, pero sus orígenes son confusos. Hubo varios mártires cristianos antiguos llamados Valentín, y los relatos sobre ellos son poco fiables, de modo que su historia real es muy incierta.\n\nDurante siglos, la fecha no tuvo ningún significado romántico conocido. El primer vínculo aparece en el poema «El parlamento de las aves», del poeta inglés Geoffrey Chaucer, hacia 1382, que relacionó el día con el momento en que las aves eligen pareja. A partir de ahí, la fecha fue asociándose al amor.",
+   "deep": "A menudo se dice que San Valentín sustituyó a una fiesta romana, las Lupercales, pero esa idea carece de pruebas sólidas. En 1969, la Iglesia católica retiró la fiesta de san Valentín del calendario general, porque apenas se sabe de él algo más que su nombre y la fecha de su entierro. La tradición de enviar tarjetas tuvo un gran impulso a mediados del siglo XIX, cuando Esther Howland, de Worcester, en Massachusetts, empezó a fabricar y vender en serie tarjetas decoradas con encaje de papel en Estados Unidos, que se hicieron muy populares.",
+   "sources": [
+    {
+     "t": "Wikipedia — Valentine's Day",
+     "org": "Wikipedia en inglés",
+     "title": "Valentine's Day",
+     "u": "https://en.wikipedia.org/wiki/Valentine%27s_Day",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-lego",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Juegos y juguetes",
+   "title": "Con solo seis piezas de LEGO de 2×4 se pueden hacer más de 915 millones de combinaciones",
+   "desc": "La empresa empezó en 1932 haciendo juguetes de madera. Las piezas de 1958 encajan todavía con las actuales, y LEGO fabrica más neumáticos que nadie.",
+   "body": "En 1932, Ole Kirk Christiansen, un carpintero de Billund, en Dinamarca, empezó a fabricar juguetes de madera. En 1934 eligió el nombre de su empresa: LEGO, a partir de la expresión danesa «leg godt», que significa «juega bien».\n\nEl diseño moderno del ladrillo de LEGO se presentó a patente en Dinamarca el 28 de enero de 1958. Lo más admirable es su compatibilidad: las piezas fabricadas aquel año siguen encajando con las que se hacen hoy, casi siete décadas después.",
+   "deep": "Las posibilidades de combinación son asombrosas. Con solo seis ladrillos de 2×4 tetones, del mismo color, se pueden formar 915.103.765 combinaciones distintas. Por eso, con unas pocas piezas se pueden construir infinidad de figuras. LEGO tiene además un récord curioso: según un artículo de la revista BusinessWeek de 2006, podría considerarse el mayor fabricante de neumáticos del mundo por número de unidades, porque producía unos 306 millones de pequeños neumáticos de goma al año para sus juguetes. Hoy, los ladrillos de plástico se venden en todo el mundo en cajas temáticas de todos los tamaños. Lo que nació como un taller de juguetes de madera en un pueblo danés se convirtió en uno de los juguetes más famosos del planeta.",
+   "sources": [
+    {
+     "t": "Wikipedia — Lego",
+     "org": "Wikipedia en inglés",
+     "title": "Lego",
+     "u": "https://en.wikipedia.org/wiki/Lego",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-barbie",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Juegos y juguetes",
+   "title": "La muñeca Barbie se inspiró en una muñeca alemana y se llama como la hija de su creadora",
+   "desc": "Ruth Handler, cofundadora de Mattel, la presentó en 1959. Su nombre completo es Barbara Millicent Roberts y se han vendido más de mil millones.",
+   "body": "El 9 de marzo de 1959, en la Feria Internacional del Juguete de Nueva York, se presentó una muñeca que cambiaría la industria: Barbie. La creó Ruth Handler, cofundadora de la empresa Mattel, que se inspiró en una muñeca alemana, Bild Lilli, que había comprado durante un viaje por Europa.\n\nHandler le puso el nombre de su hija, Barbara. Según una serie de novelas de los años sesenta, su nombre completo es Barbara Millicent Roberts. Así, un nombre familiar acabó dando nombre a una de las marcas de juguetes más conocidas del mundo.",
+   "deep": "En su primer año se vendieron unas 350.000 muñecas. Desde entonces, Mattel ha vendido más de mil millones de Barbies, y es la línea de productos más grande y rentable de la empresa. Con los años, Barbie ha tenido muchas versiones distintas, con diferentes profesiones, peinados, ropa y estilos, que se han ido adaptando a cada época. También ha recibido críticas por el tipo de cuerpo y de belleza que representa, un debate que sigue abierto. En 2023 se estrenó una película sobre el personaje. Lo que empezó como una muñeca inspirada en otra europea se convirtió en uno de los juguetes más famosos y debatidos de la historia.",
+   "sources": [
+    {
+     "t": "Wikipedia — Barbie",
+     "org": "Wikipedia en inglés",
+     "title": "Barbie",
+     "u": "https://en.wikipedia.org/wiki/Barbie",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-cubo-rubik",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Juegos y juguetes",
+   "title": "A su propio inventor le costó un mes resolver el cubo de Rubik",
+   "desc": "Ernő Rubik lo creó en 1974. Tiene unos 43 trillones de posiciones, pero cualquiera se resuelve en 20 movimientos o menos. El récord es de 2,76 segundos.",
+   "body": "En 1974, Ernő Rubik, escultor y profesor de arquitectura húngaro, inventó un cubo de colores cuyas caras podían girar. Después de desordenarlo por primera vez, según se cuenta, tardó alrededor de un mes de ensayo y error en volver a resolverlo. Es decir, ni su creador sabía al principio cómo ordenarlo.\n\nSu dificultad tiene una explicación matemática: el cubo estándar de 3×3×3 puede adoptar unos 43 trillones de combinaciones posibles. Sin embargo, en 2010 se demostró algo sorprendente: cualquier posición puede resolverse en 20 movimientos o menos. A esa cifra se la llama el «número de Dios».",
+   "deep": "El cubo de Rubik es el rompecabezas más vendido del mundo: hasta enero de 2024 se habían vendido alrededor de 500 millones de unidades. Ha dado lugar además a competiciones de velocidad en todo el mundo, en las que los participantes, llamados «speedcubers», usan métodos y algoritmos para resolverlo lo más rápido posible. El récord mundial de una sola resolución del cubo de 3×3×3 es de 2,76 segundos, logrado por el polaco Teodor Zajder el 8 de febrero de 2026. Medio siglo después de su invención, un juguete diseñado para enseñar a pensar en tres dimensiones sigue fascinando a millones de personas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Rubik's Cube",
+     "org": "Wikipedia en inglés",
+     "title": "Rubik's Cube",
+     "u": "https://en.wikipedia.org/wiki/Rubik%27s_Cube",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-sudoku",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Juegos y juguetes",
+   "title": "El sudoku no lo inventaron en Japón, sino en Estados Unidos",
+   "desc": "Lo creó Howard Garns en 1979 con el nombre de Number Place. Japón le dio su nombre en 1984 y un neozelandés lo hizo famoso en 2004.",
+   "body": "Aunque su nombre es japonés, el sudoku moderno nació en Estados Unidos. Lo diseñó, muy probablemente, Howard Garns, de forma anónima, y lo publicó por primera vez en 1979 la editorial Dell Magazines con el nombre de «Number Place», es decir, «Lugar de números».\n\nEn 1984, la editorial japonesa Nikoli lo introdujo en Japón con un nombre larguísimo que significa algo así como «los números deben ser únicos». En 1986, Maki Kaji lo abrevió a «sudoku». Fue allí donde el pasatiempo se hizo popular.",
+   "deep": "Su gran salto internacional llegó en 2004, cuando el neozelandés Wayne Gould lo popularizó fuera de Japón: primero en el periódico Conway Daily Sun, en septiembre, y en noviembre en el británico The Times. A partir de ahí, se extendió por periódicos de todo el mundo. Un dato que sorprende a muchos: aunque usa números, el sudoku no requiere hacer ninguna operación matemática, ya que los números podrían sustituirse por cualquier otro símbolo; es un juego de lógica. Los matemáticos han estudiado sus propiedades y han concluido que un sudoku correcto, con una sola solución, necesita como mínimo 17 pistas iniciales. Un juego estadounidense con nombre japonés acabó convirtiéndose en una afición mundial.",
+   "sources": [
+    {
+     "t": "Wikipedia — Sudoku",
+     "org": "Wikipedia en inglés",
+     "title": "Sudoku",
+     "u": "https://en.wikipedia.org/wiki/Sudoku",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-primer-crucigrama",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Juegos y juguetes",
+   "title": "El primer crucigrama se publicó en 1913 en un periódico de Nueva York, y tenía forma de rombo",
+   "desc": "Lo creó el periodista Arthur Wynne. En los años veinte los crucigramas fueron una auténtica fiebre.",
+   "body": "El 21 de diciembre de 1913, el periódico New York World publicó un pasatiempo nuevo llamado «word-cross», cruce de palabras. Lo había creado Arthur Wynne, un periodista nacido en Liverpool, Inglaterra. Se suele citar como el primer crucigrama moderno. A diferencia de los actuales, tenía forma de rombo.\n\nPoco después, el nombre cambió a «cross-word» y luego a «crossword», que en inglés significa crucigrama. El nuevo pasatiempo tardó en extenderse a otros periódicos, pero en la década de 1920 se convirtió en una auténtica fiebre en Estados Unidos.",
+   "deep": "En 1924, la editorial Simon & Schuster publicó el primer libro de crucigramas, con una tirada inicial pequeña, y fue un éxito. La moda de aquel año despertó tanto entusiasmo como críticas: algunos lo consideraban una pérdida de tiempo. Curiosamente, el prestigioso periódico The New York Times tardó en sumarse: no empezó a publicar su crucigrama hasta el 15 de febrero de 1942, en plena Segunda Guerra Mundial. Desde entonces, los crucigramas se han extendido a periódicos y revistas de muchos idiomas, incluido el español, y siguen siendo un pasatiempo muy popular para poner a prueba el vocabulario y la memoria.",
+   "sources": [
+    {
+     "t": "Wikipedia — Crossword",
+     "org": "Wikipedia en inglés",
+     "title": "Crossword",
+     "u": "https://en.wikipedia.org/wiki/Crossword",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-naipes-china",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Juegos y juguetes",
+   "title": "Los naipes se inventaron en China y llegaron a Europa a través de Egipto",
+   "desc": "Probablemente surgieron en la dinastía Tang, hacia el siglo IX. La baraja española conserva los palos más antiguos, y el comodín es de Estados Unidos.",
+   "body": "Los naipes se inventaron muy probablemente en China durante la dinastía Tang, hacia el siglo IX, gracias a la impresión con bloques de madera. Desde allí viajaron hacia el oeste, y lo más probable es que llegaran a Europa desde los mamelucos de Egipto. La primera mención europea es de Cataluña, en 1371.\n\nLos palos de la baraja española, copas, oros, espadas y bastos, descienden de los diseños mamelucos y son los llamados palos latinos, que todavía se usan en las barajas españolas e italianas. Los palos franceses, corazones, diamantes, tréboles y picas, surgieron en Francia hacia 1480, simplificando los símbolos de las barajas alemanas.",
+   "deep": "Las figuras también cambiaron con el viaje. En las barajas mamelucas había personajes de la corte de aquel reino, y en Europa se sustituyeron por reyes, caballeros y sirvientes. Las reinas aparecieron de forma esporádica a partir de 1377. El comodín, o joker, es el añadido más reciente: se incorporó en Estados Unidos hacia 1860 como la carta más alta de un juego llamado euchre. Así, una simple baraja contiene la huella de un viaje de siglos entre China, el mundo islámico y Europa. Cuando juegas a las cartas con la baraja española, estás usando los palos más antiguos que se conservan en Europa.",
+   "sources": [
+    {
+     "t": "Wikipedia — Playing card",
+     "org": "Wikipedia en inglés",
+     "title": "Playing card",
+     "u": "https://en.wikipedia.org/wiki/Playing_card",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-domino",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Juegos y juguetes",
+   "title": "El dominó quizá debe su nombre a una capa con capucha de carnaval",
+   "desc": "El juego tiene 28 fichas en su versión clásica. Se extendió por Europa desde Francia en el siglo XVIII y hoy forma parte de la cultura del Caribe.",
+   "body": "El dominó es un juego con fichas rectangulares marcadas con puntos. La versión clásica europea, llamada doble seis, tiene 28 fichas, una por cada combinación posible de valores del cero al seis. Es uno de los juegos de mesa más populares en muchos países.\n\nSu origen es incierto. La mención más antigua de un juego de fichas parecido procede de la China de la dinastía Song, pero no se ha confirmado que exista una relación directa con el dominó europeo. Lo que sí está documentado es que el juego apareció en Francia a mediados del siglo XVIII y se extendió rápidamente por Gran Bretaña, Austria, el sur de Alemania e Italia.",
+   "deep": "Su nombre tiene una explicación curiosa: probablemente procede del «dominó», una túnica con capucha que se usaba en los bailes de máscaras. La ficha del doble uno, con sus dos puntos, recuerda además a un antifaz, lo que pudo ayudar a que el nombre pasara al juego. Con el tiempo, el dominó se convirtió en una actividad cultural muy arraigada en el Caribe. Es un juego que combina suerte, memoria y estrategia, y en el que recordar las fichas ya jugadas es clave para ganar.",
+   "sources": [
+    {
+     "t": "Wikipedia — Dominoes",
+     "org": "Wikipedia en inglés",
+     "title": "Dominoes",
+     "u": "https://en.wikipedia.org/wiki/Dominoes",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-scrabble",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Juegos y juguetes",
+   "title": "El inventor del Scrabble decidió el valor de cada letra contándolas en periódicos",
+   "desc": "Alfred Mosher Butts lo creó en 1931 con otro nombre. Analizó la frecuencia de las letras en textos como The New York Times.",
+   "body": "En 1931, el estadounidense Alfred Mosher Butts inventó un juego de palabras. Primero lo llamó Lexiko, y después creó una variante llamada Criss-Crosswords, con el mismo conjunto de fichas de letras. Ese juego fue el antecesor del Scrabble, en el que los jugadores forman palabras sobre un tablero para sumar puntos.\n\nPara decidir cuántas fichas de cada letra incluir y cuántos puntos valdría cada una, Butts hizo un análisis de la frecuencia de las letras en distintos textos, entre ellos el periódico The New York Times. Las letras más comunes tendrían más fichas y menos puntos, y las más raras, menos fichas y más puntos.",
+   "deep": "Su método se mantiene en el juego: en la versión en inglés, letras muy comunes como la «e» abundan y valen solo un punto, mientras que letras raras como la «q» o la «z» valen muchos más. Hasta 2008 se habían vendido unos 150 millones de juegos en todo el mundo. Existen versiones adaptadas a muchos idiomas, incluido el español, con su propia distribución de letras y puntos, porque la frecuencia de las letras cambia de una lengua a otra; por ejemplo, en español hay fichas para la «ñ». El Scrabble es un buen ejemplo de cómo un análisis sencillo de datos, contar letras en periódicos, puede dar forma a un juego que entretiene a millones de personas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Scrabble",
+     "org": "Wikipedia en inglés",
+     "title": "Scrabble",
+     "u": "https://en.wikipedia.org/wiki/Scrabble",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-juego-uno",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Juegos y juguetes",
+   "title": "El juego de cartas UNO lo inventó un barbero y lo vendía en su barbería",
+   "desc": "Merle Robbins lo creó en 1971 en Ohio. Vendió los derechos por 50.000 dólares más 10 centavos por cada juego.",
+   "body": "En 1971, Merle Robbins, un barbero de Reading, un suburbio de Cincinnati, en Ohio, Estados Unidos, inventó un juego de cartas que su familia y sus amigos empezaron a jugar cada vez más. Al principio vendía las copias en su propia barbería.\n\nEl juego, llamado UNO, consiste en deshacerse de todas las cartas combinando colores y números, con cartas especiales que obligan a robar, invierten el sentido del juego o saltan turnos. Cuando a un jugador le queda una sola carta, debe decir «¡UNO!», que significa uno en español e italiano.",
+   "deep": "Robbins vendió los derechos del juego a un grupo encabezado por Robert Tezak por 50.000 dólares, más 10 centavos por cada juego vendido. Tezak creó la empresa International Games para comercializarlo, y en 1992 la gran juguetera Mattel compró esa empresa. Hoy pertenece a una de las jugueteras más grandes del mundo. La baraja estándar tiene 108 cartas, aunque los juegos fabricados desde 2015 incluyen 112. Hay además numerosas ediciones especiales con distintos diseños. Un barbero que inventó un pasatiempo para jugar con los suyos terminó creando un clásico que se juega en casas de todo el planeta.",
+   "sources": [
+    {
+     "t": "Wikipedia — Uno (card game)",
+     "org": "Wikipedia en inglés",
+     "title": "Uno (card game)",
+     "u": "https://en.wikipedia.org/wiki/Uno_(card_game)",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
   }
  ],
  "questions": [
@@ -57188,6 +58900,742 @@ window.SQ_CONTENT = {
    ],
    "a": 0,
    "exp": "Velázquez lo pintó en 1656; Picasso hizo 58 versiones en 1957."
+  },
+  {
+   "id": "q885",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-capilla-sixtina",
+   "q": "¿Cómo pintó Miguel Ángel la bóveda de la Capilla Sixtina, según sus biógrafos?",
+   "o": [
+    "De pie, con la cabeza inclinada hacia atrás",
+    "Tumbado boca arriba",
+    "Sentado en una silla",
+    "Desde el suelo con pinceles largos"
+   ],
+   "a": 0,
+   "exp": "Se consideraba escultor y no quería el encargo."
+  },
+  {
+   "id": "q886",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-el-grito",
+   "q": "¿Cuántas versiones de «El grito» hizo Edvard Munch?",
+   "o": [
+    "Cuatro, entre pinturas y pasteles",
+    "Solo una",
+    "Cien",
+    "Dos dibujos"
+   ],
+   "a": 0,
+   "exp": "Dos de ellas fueron robadas, en 1994 y 2004."
+  },
+  {
+   "id": "q887",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-bohemian-rhapsody",
+   "q": "¿Por qué dudaban los directivos de lanzar «Bohemian Rhapsody»?",
+   "o": [
+    "Porque duraba casi seis minutos y no tenía estribillo",
+    "Porque era instrumental",
+    "Porque era en latín",
+    "Porque era muy corta"
+   ],
+   "a": 0,
+   "exp": "Un locutor la emitió 14 veces en dos días y fue número 1."
+  },
+  {
+   "id": "q888",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-thriller",
+   "q": "¿Cuál es el álbum más vendido de todos los tiempos?",
+   "o": [
+    "«Thriller», de Michael Jackson",
+    "«Abbey Road», de los Beatles",
+    "«Back in Black», de AC/DC",
+    "«21», de Adele"
+   ],
+   "a": 0,
+   "exp": "Se calcula que ha vendido unos 70 millones de copias y ganó ocho Grammy."
+  },
+  {
+   "id": "q889",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-mozart",
+   "q": "¿A qué edad murió Mozart?",
+   "o": [
+    "A los 35 años",
+    "A los 80 años",
+    "A los 18 años",
+    "A los 50 años"
+   ],
+   "a": 0,
+   "exp": "Compuso más de 800 obras y dejó sin terminar su Réquiem."
+  },
+  {
+   "id": "q890",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-himno-dominicano",
+   "q": "¿Quién compuso la música del himno nacional dominicano?",
+   "o": [
+    "José Reyes",
+    "Emilio Prud'Homme",
+    "Juan Pablo Duarte",
+    "Juan Luis Guerra"
+   ],
+   "a": 0,
+   "exp": "Se estrenó en 1883 y se hizo oficial en 1934."
+  },
+  {
+   "id": "q891",
+   "cat": "cultura",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-stradivarius",
+   "q": "¿Qué han encontrado varias pruebas a ciegas sobre los violines Stradivarius?",
+   "o": [
+    "Que a menudo no se distinguen de buenos violines modernos",
+    "Que suenan mucho peor",
+    "Que son de plástico",
+    "Que no se pueden tocar"
+   ],
+   "a": 0,
+   "exp": "Su enorme valor se explica también por su historia y su rareza."
+  },
+  {
+   "id": "q892",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-piano-cristofori",
+   "q": "¿Por qué el piano se llama así?",
+   "o": [
+    "Porque puede sonar suave (piano) y fuerte (forte)",
+    "Por su inventor",
+    "Por una ciudad italiana",
+    "Por su madera"
+   ],
+   "a": 0,
+   "exp": "Lo inventó Bartolomeo Cristofori hacia 1700 en Florencia."
+  },
+  {
+   "id": "q893",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-do-re-mi",
+   "q": "¿Cómo se llamaba originalmente la nota que hoy llamamos «do»?",
+   "o": [
+    "Ut",
+    "La",
+    "Fa",
+    "Si"
+   ],
+   "a": 0,
+   "exp": "Los nombres salen de las primeras sílabas de un himno a san Juan Bautista."
+  },
+  {
+   "id": "q894",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-cumpleanos-feliz",
+   "q": "¿Qué ocurrió con los derechos de autor de «Happy Birthday to You» en 2016?",
+   "o": [
+    "La canción fue declarada de dominio público",
+    "Se vendieron a otra empresa",
+    "Se prohibió cantarla",
+    "Se duplicó su precio"
+   ],
+   "a": 0,
+   "exp": "Antes, una empresa ganaba unos 2 millones de dólares al año con ella."
+  },
+  {
+   "id": "q895",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-estatuilla-oscar",
+   "q": "¿De qué material se hicieron los Óscar durante la Segunda Guerra Mundial?",
+   "o": [
+    "De yeso pintado",
+    "De oro macizo",
+    "De madera",
+    "De vidrio"
+   ],
+   "a": 0,
+   "exp": "Por la escasez de metal, durante tres años; después se cambiaron por otros de metal."
+  },
+  {
+   "id": "q896",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-primeros-oscar",
+   "q": "¿Cuánto duró la primera ceremonia de los premios Óscar, en 1929?",
+   "o": [
+    "Unos 15 minutos",
+    "Cinco horas",
+    "Tres días",
+    "Una semana"
+   ],
+   "a": 0,
+   "exp": "Los ganadores se conocían desde tres meses antes."
+  },
+  {
+   "id": "q897",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-letrero-hollywood",
+   "q": "¿Qué decía originalmente el letrero de Hollywood?",
+   "o": [
+    "«HOLLYWOODLAND»",
+    "«HOLLYWOOD STUDIOS»",
+    "«WELCOME TO HOLLYWOOD»",
+    "«LOS ÁNGELES»"
+   ],
+   "a": 0,
+   "exp": "Era un anuncio de una urbanización de 1923; las letras «LAND» se quitaron en 1949."
+  },
+  {
+   "id": "q898",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-mickey-dominio-publico",
+   "q": "¿Qué ocurrió con el corto «Steamboat Willie», de Mickey Mouse, el 1 de enero de 2024?",
+   "o": [
+    "Pasó a ser de dominio público en EE. UU.",
+    "Se perdió",
+    "Se prohibió",
+    "Se coloreó"
+   ],
+   "a": 0,
+   "exp": "Se estrenó en 1928 y Walt Disney hacía todas las voces."
+  },
+  {
+   "id": "q899",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-toy-story",
+   "q": "¿Qué tenía de especial «Toy Story» (1995)?",
+   "o": [
+    "Fue el primer largometraje hecho completamente por computadora",
+    "Fue la primera película en color",
+    "Fue la primera con sonido",
+    "Fue la primera en 3D"
+   ],
+   "a": 0,
+   "exp": "En las primeras versiones del guion, Woody era un tirano."
+  },
+  {
+   "id": "q900",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-psicosis-inodoro",
+   "q": "¿Qué prohibió Hitchcock en los cines para el estreno de «Psicosis»?",
+   "o": [
+    "Entrar a la sala con la película empezada",
+    "Comer palomitas",
+    "Hablar",
+    "Sentarse en primera fila"
+   ],
+   "a": 0,
+   "exp": "Además, la película mostró un inodoro con la cisterna, algo casi inédito."
+  },
+  {
+   "id": "q901",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-titanic-pelicula",
+   "q": "¿Quién hizo el dibujo de Rose que aparece en la película «Titanic»?",
+   "o": [
+    "El director James Cameron",
+    "Leonardo DiCaprio",
+    "Un pintor famoso",
+    "Kate Winslet"
+   ],
+   "a": 0,
+   "exp": "La película fue la primera en recaudar mil millones de dólares."
+  },
+  {
+   "id": "q902",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-star-wars-fracaso",
+   "q": "¿Quién puso la voz de Darth Vader en la primera película de «La guerra de las galaxias»?",
+   "o": [
+    "James Earl Jones",
+    "David Prowse",
+    "George Lucas",
+    "Harrison Ford"
+   ],
+   "a": 0,
+   "exp": "David Prowse lo interpretaba físicamente, pero su acento no convenció a Lucas."
+  },
+  {
+   "id": "q903",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-godzilla",
+   "q": "¿Qué inspiró la película «Godzilla» de 1954?",
+   "o": [
+    "Los bombardeos atómicos y una prueba nuclear",
+    "Un terremoto",
+    "Un cuento infantil",
+    "Un dinosaurio real"
+   ],
+   "a": 0,
+   "exp": "Su nombre japonés, Gojira, combina «gorila» y «ballena»."
+  },
+  {
+   "id": "q904",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-origen-sushi",
+   "q": "¿Qué se hacía con el arroz en el sushi más antiguo?",
+   "o": [
+    "Se tiraba: solo servía para conservar el pescado",
+    "Se comía crudo",
+    "Se usaba para hacer vino",
+    "Se daba a los animales"
+   ],
+   "a": 0,
+   "exp": "Esa forma antigua, el narezushi, fermentaba pescado con sal y arroz."
+  },
+  {
+   "id": "q905",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-croissant-viena",
+   "q": "¿De qué bollo austriaco procede la forma del cruasán?",
+   "o": [
+    "Del kipferl",
+    "Del strudel",
+    "Del pretzel",
+    "Del panettone"
+   ],
+   "a": 0,
+   "exp": "El cruasán moderno de hojaldre es una creación francesa; la leyenda otomana no tiene fuentes."
+  },
+  {
+   "id": "q906",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-vainilla-albius",
+   "q": "¿Qué descubrió Edmond Albius en 1841?",
+   "o": [
+    "Cómo polinizar a mano las flores de vainilla",
+    "Una nueva especie de café",
+    "El chocolate blanco",
+    "Una isla"
+   ],
+   "a": 0,
+   "exp": "Su técnica se sigue usando: casi toda la vainilla se poliniza a mano."
+  },
+  {
+   "id": "q907",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-azafran",
+   "q": "¿Cuántas flores hacen falta, aproximadamente, para un kilo de azafrán?",
+   "o": [
+    "Unas 150.000",
+    "Unas 100",
+    "Unas 10",
+    "Unos 10 millones"
+   ],
+   "a": 0,
+   "exp": "Los estigmas se recogen a mano; Irán produce alrededor del 90 %."
+  },
+  {
+   "id": "q908",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-ketchup-pescado",
+   "q": "¿Con qué se hacían muchos kétchups británicos antiguos?",
+   "o": [
+    "Con setas",
+    "Con tomate",
+    "Con chocolate",
+    "Con mango"
+   ],
+   "a": 0,
+   "exp": "La palabra pudo venir de una salmuera de pescado china; la receta de tomate es de 1812."
+  },
+  {
+   "id": "q909",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-coca-cola-origen",
+   "q": "¿De dónde viene el nombre «Coca-Cola»?",
+   "o": [
+    "De la hoja de coca y la nuez de cola",
+    "De su inventor",
+    "De una ciudad",
+    "De un animal"
+   ],
+   "a": 0,
+   "exp": "Se inventó en 1886 como medicina; sus primeras versiones llevaban cocaína."
+  },
+  {
+   "id": "q910",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-papa-andes",
+   "q": "¿Dónde se domesticó la papa?",
+   "o": [
+    "En los Andes, cerca del lago Titicaca",
+    "En Irlanda",
+    "En China",
+    "En España"
+   ],
+   "a": 0,
+   "exp": "Hay unas 5.000 variedades; Europa tardó en aceptarla."
+  },
+  {
+   "id": "q911",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-mamajuana",
+   "q": "¿Qué era originalmente la mamajuana, según su historia?",
+   "o": [
+    "Un té de hierbas de los taínos",
+    "Un vino francés",
+    "Un ron de Cuba",
+    "Un refresco"
+   ],
+   "a": 0,
+   "exp": "Tras la llegada de los europeos se le añadió alcohol."
+  },
+  {
+   "id": "q912",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-habichuelas-con-dulce",
+   "q": "¿En qué época del año se comen sobre todo las habichuelas con dulce?",
+   "o": [
+    "En Cuaresma y Semana Santa",
+    "En Navidad",
+    "En verano",
+    "En el Día de Reyes"
+   ],
+   "a": 0,
+   "exp": "Llevan habichuelas, leche de coco, batata y especias; su origen exacto es desconocido."
+  },
+  {
+   "id": "q913",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-te-misma-planta",
+   "q": "¿De qué planta proceden el té verde, el negro y el oolong?",
+   "o": [
+    "De la misma, la Camellia sinensis",
+    "De plantas distintas",
+    "Del café",
+    "De la menta"
+   ],
+   "a": 0,
+   "exp": "La diferencia está en el procesado de las hojas."
+  },
+  {
+   "id": "q914",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-halloween-nabos",
+   "q": "¿En qué tallaban originalmente las linternas de Halloween en Irlanda y Escocia?",
+   "o": [
+    "En nabos",
+    "En calabazas",
+    "En melones",
+    "En cocos"
+   ],
+   "a": 0,
+   "exp": "Los emigrantes a Norteamérica los cambiaron por calabazas, más fáciles de tallar."
+  },
+  {
+   "id": "q915",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-doce-uvas",
+   "q": "¿Qué representan las doce uvas de Año Nuevo?",
+   "o": [
+    "Los doce meses del año que empieza",
+    "Los doce apóstoles",
+    "Las doce horas del día",
+    "Los signos del zodiaco"
+   ],
+   "a": 0,
+   "exp": "Se popularizaron hacia 1909 por una gran cosecha de uva en Alicante."
+  },
+  {
+   "id": "q916",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-oktoberfest",
+   "q": "¿Qué se celebraba en el primer Oktoberfest, en 1810?",
+   "o": [
+    "La boda del príncipe Luis de Baviera",
+    "Una cosecha de cebada",
+    "El fin de una guerra",
+    "El cumpleaños del rey"
+   ],
+   "a": 0,
+   "exp": "Hoy se celebra sobre todo en septiembre y recibe millones de visitantes."
+  },
+  {
+   "id": "q917",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-tomatina",
+   "q": "¿Cómo empezó la Tomatina de Buñol?",
+   "o": [
+    "Con una pelea de jóvenes durante un desfile en 1945",
+    "Por una cosecha perdida",
+    "Por orden del rey",
+    "Por un concurso de cocina"
+   ],
+   "a": 0,
+   "exp": "Hay que aplastar los tomates antes de lanzarlos para que no hagan daño."
+  },
+  {
+   "id": "q918",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-holi",
+   "q": "¿Qué celebra la hoguera de la víspera de Holi?",
+   "o": [
+    "El triunfo del bien sobre el mal",
+    "El fin de la cosecha",
+    "Un cumpleaños real",
+    "El año nuevo"
+   ],
+   "a": 0,
+   "exp": "Al día siguiente la gente se lanza polvos de colores y agua."
+  },
+  {
+   "id": "q919",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-ano-nuevo-chino",
+   "q": "¿Qué animal del zodiaco chino corresponde al año 2026?",
+   "o": [
+    "El Caballo",
+    "El Dragón",
+    "La Rata",
+    "El Tigre"
+   ],
+   "a": 0,
+   "exp": "El periodo de viajes del Año Nuevo, Chunyun, es la mayor migración humana anual."
+  },
+  {
+   "id": "q920",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-arbol-navidad",
+   "q": "¿Qué ayudó a popularizar el árbol de Navidad en el Reino Unido y Estados Unidos?",
+   "o": [
+    "Un grabado de 1848 del árbol de la reina Victoria",
+    "Una película de Hollywood",
+    "Una ley del Parlamento",
+    "Un anuncio de televisión"
+   ],
+   "a": 0,
+   "exp": "La costumbre nació en Alemania y la actual zona de Estonia y Letonia."
+  },
+  {
+   "id": "q921",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-san-valentin",
+   "q": "¿Quién relacionó por primera vez el día de San Valentín con el amor?",
+   "o": [
+    "El poeta inglés Geoffrey Chaucer",
+    "Un papa",
+    "Shakespeare",
+    "Una empresa de tarjetas"
+   ],
+   "a": 0,
+   "exp": "Lo hizo hacia 1382, uniendo la fecha a las aves que eligen pareja."
+  },
+  {
+   "id": "q922",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-lego",
+   "q": "¿Qué significa la expresión danesa de la que viene el nombre LEGO?",
+   "o": [
+    "«Juega bien»",
+    "«Construye mucho»",
+    "«Pieza pequeña»",
+    "«Bloque de color»"
+   ],
+   "a": 0,
+   "exp": "Las piezas de 1958 siguen encajando con las actuales."
+  },
+  {
+   "id": "q923",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-barbie",
+   "q": "¿De dónde viene el nombre de la muñeca Barbie?",
+   "o": [
+    "De Barbara, la hija de su creadora",
+    "De una actriz",
+    "De una ciudad",
+    "De una flor"
+   ],
+   "a": 0,
+   "exp": "Ruth Handler la presentó en 1959, inspirada en una muñeca alemana."
+  },
+  {
+   "id": "q924",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-cubo-rubik",
+   "q": "¿En cuántos movimientos, como máximo, se puede resolver cualquier posición del cubo de Rubik?",
+   "o": [
+    "20",
+    "100",
+    "5",
+    "1.000"
+   ],
+   "a": 0,
+   "exp": "A esa cifra se la llama el «número de Dios»; se demostró en 2010."
+  },
+  {
+   "id": "q925",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-sudoku",
+   "q": "¿En qué país se publicó por primera vez el sudoku moderno?",
+   "o": [
+    "En Estados Unidos",
+    "En Japón",
+    "En China",
+    "En Nueva Zelanda"
+   ],
+   "a": 0,
+   "exp": "Se llamaba «Number Place»; Japón le dio su nombre en los años ochenta."
+  },
+  {
+   "id": "q926",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-primer-crucigrama",
+   "q": "¿Qué forma tenía el primer crucigrama, de 1913?",
+   "o": [
+    "Forma de rombo",
+    "Forma de círculo",
+    "Forma de estrella",
+    "Forma de corazón"
+   ],
+   "a": 0,
+   "exp": "Lo creó Arthur Wynne para el periódico New York World."
+  },
+  {
+   "id": "q927",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-naipes-china",
+   "q": "¿Dónde se inventaron muy probablemente los naipes?",
+   "o": [
+    "En China",
+    "En España",
+    "En Francia",
+    "En Estados Unidos"
+   ],
+   "a": 0,
+   "exp": "Llegaron a Europa a través de Egipto; la primera mención europea es de 1371."
+  },
+  {
+   "id": "q928",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-domino",
+   "q": "¿Cuántas fichas tiene un dominó clásico doble seis?",
+   "o": [
+    "28",
+    "32",
+    "40",
+    "52"
+   ],
+   "a": 0,
+   "exp": "Su nombre probablemente viene de una capa con capucha de los bailes de máscaras."
+  },
+  {
+   "id": "q929",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-scrabble",
+   "q": "¿Cómo decidió el inventor del Scrabble el valor de cada letra?",
+   "o": [
+    "Analizando la frecuencia de las letras en textos",
+    "Al azar",
+    "Por orden alfabético",
+    "Preguntando a sus amigos"
+   ],
+   "a": 0,
+   "exp": "Las letras más raras valen más puntos."
+  },
+  {
+   "id": "q930",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-juego-uno",
+   "q": "¿A qué se dedicaba el inventor del juego UNO?",
+   "o": [
+    "Era barbero",
+    "Era profesor",
+    "Era piloto",
+    "Era cocinero"
+   ],
+   "a": 0,
+   "exp": "Merle Robbins lo creó en 1971 y lo vendía en su barbería de Ohio."
   }
  ],
  "series": [

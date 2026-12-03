@@ -1,0 +1,111 @@
+@c-halloween-nabos
+cat: cultura
+type: curiosidad
+sub: Tradiciones
+level: 1
+claim: hecho
+title: Las primeras linternas de Halloween se tallaban en nabos, no en calabazas
+desc: En Irlanda y Escocia se tallaban nabos para ahuyentar a los malos espíritus. Los emigrantes a Norteamérica los cambiaron por calabazas.
+b: El nombre «Halloween» viene de «All Hallows' Eve», la víspera de Todos los Santos, que se celebra el 31 de octubre. Muchas de sus costumbres podrían proceder de Samhain, una fiesta gaélica de la cosecha que marcaba el comienzo del invierno, aunque otros estudiosos sostienen que Halloween surgió de forma independiente como vigilia cristiana del Día de Todos los Santos.
+b: Su símbolo más famoso, la calabaza tallada con una cara y una vela dentro, tiene un origen curioso. En Irlanda y Escocia, la gente tallaba nabos para hacer linternas que ahuyentaran a los malos espíritus. Cuando los emigrantes llegaron a Norteamérica, cambiaron los nabos por calabazas, que son más grandes y fáciles de tallar.
+d: La costumbre de ir de casa en casa pidiendo dulces también tiene raíces antiguas. Probablemente desciende del «souling» medieval, cuando los pobres recogían unos panecillos llamados «tortas de almas» a cambio de rezar por los difuntos. Más tarde surgió el «guising»: niños disfrazados que pedían de puerta en puerta, registrado en Escocia en 1895 y en Norteamérica en 1911. La famosa frase «truco o trato» apareció impresa por primera vez en 1917.
+src: https://en.wikipedia.org/wiki/Halloween | Wikipedia en inglés | Halloween
+q: ¿En qué tallaban originalmente las linternas de Halloween en Irlanda y Escocia? | En nabos ; En calabazas ; En melones ; En cocos | 0 | Los emigrantes a Norteamérica los cambiaron por calabazas, más fáciles de tallar.
+
+@c-doce-uvas
+cat: cultura
+type: curiosidad
+sub: Tradiciones
+level: 1
+claim: hecho
+title: Las 12 uvas de Año Nuevo se popularizaron por una enorme cosecha de uva en 1909
+desc: La costumbre de comer una uva por cada campanada es española, de al menos 1895. Los viticultores de Alicante la impulsaron para vender su excedente.
+b: En España, y en muchos otros países, se recibe el Año Nuevo comiendo doce uvas, una por cada campanada de la medianoche del 31 de diciembre. Cada uva representa uno de los meses del año que empieza, y tradicionalmente se pensaba que traía buena suerte y prosperidad, y en algunas zonas incluso que alejaba a las brujas y los males.
+b: La tradición se remonta al menos a 1895. Pero se popularizó sobre todo a partir de 1909: según se cuenta, ese año los viticultores de Alicante tuvieron una cosecha excelente y una gran sobreproducción de uva, y difundieron la costumbre para aumentar las ventas.
+d: El lugar más famoso para comer las uvas es la Puerta del Sol de Madrid, donde el reloj de la Real Casa de Correos marca el cambio de año. La televisión pública española, TVE, retransmite las campanadas desde 1962. La costumbre se ha extendido a Filipinas, a países de América Latina y el Caribe, a comunidades hispanas de Estados Unidos e incluso a algunos jamaicanos. Así, una tradición que pudo nacer, al menos en parte, para vender un excedente de fruta, se ha convertido en uno de los rituales más queridos del fin de año.
+src: https://en.wikipedia.org/wiki/Twelve_Grapes | Wikipedia en inglés | Twelve Grapes
+q: ¿Qué representan las doce uvas de Año Nuevo? | Los doce meses del año que empieza ; Los doce apóstoles ; Las doce horas del día ; Los signos del zodiaco | 0 | Se popularizaron hacia 1909 por una gran cosecha de uva en Alicante.
+
+@c-oktoberfest
+cat: cultura
+type: curiosidad
+sub: Tradiciones
+level: 1
+claim: hecho
+title: El Oktoberfest nació de una boda real en 1810 y hoy se celebra sobre todo en septiembre
+desc: Empezó con una carrera de caballos para celebrar el matrimonio del príncipe Luis de Baviera. Recibe entre 6 y 7 millones de visitantes al año.
+b: El Oktoberfest de Múnich, la fiesta de la cerveza más famosa del mundo, empezó el 12 de octubre de 1810 para celebrar la boda del príncipe heredero Luis de Baviera con la princesa Teresa de Sajonia-Hildburghausen. La celebración incluyó una carrera de caballos, que se repitió en 1811 y se convirtió en el centro de la tradición.
+b: Al año siguiente, el prado donde se celebraba recibió el nombre de Theresienwiese, «el prado de Teresa», en honor de la princesa. Allí se sigue celebrando la fiesta hoy.
+d: Aunque se llama «fiesta de octubre», hoy se celebra desde mediados de septiembre hasta el primer domingo de octubre, así que la mayoría de sus días caen en septiembre. Recibe entre 6 y 7 millones de visitantes al año, y en 2023 alcanzó un récord de 7,2 millones. Tiene reglas estrictas: solo se puede vender cerveza elaborada dentro de los límites de la ciudad de Múnich, siguiendo la antigua ley de pureza alemana, con el nombre de «Oktoberfestbier». La fiesta se ha suspendido varias veces a lo largo de su historia, por guerras, epidemias de cólera y la pandemia de COVID-19, en 2020 y 2021.
+src: https://en.wikipedia.org/wiki/Oktoberfest | Wikipedia en inglés | Oktoberfest
+q: ¿Qué se celebraba en el primer Oktoberfest, en 1810? | La boda del príncipe Luis de Baviera ; Una cosecha de cebada ; El fin de una guerra ; El cumpleaños del rey | 0 | Hoy se celebra sobre todo en septiembre y recibe millones de visitantes.
+
+@c-tomatina
+cat: cultura
+type: curiosidad
+sub: Tradiciones
+level: 1
+claim: hecho
+title: La Tomatina empezó en 1945 con una pelea de jóvenes durante un desfile
+desc: En Buñol, Valencia, se lanzan miles de kilos de tomates cada último miércoles de agosto. Franco la prohibió, y un «entierro del tomate» ayudó a recuperarla.
+b: Cada último miércoles de agosto, el pueblo de Buñol, en Valencia, España, se convierte en un campo de batalla de tomates. Es la Tomatina, una fiesta en la que miles de personas se lanzan tomates maduros durante una hora. En 2015 se lanzaron unos 145.000 kilos, una cantidad enorme para un pueblo pequeño.
+b: Su origen fue casual. En 1945, un incidente durante un desfile terminó en una pelea entre jóvenes que se lanzaron tomates de un puesto cercano. Al año siguiente, los jóvenes repitieron la pelea de forma planeada, y así nació la tradición.
+d: La fiesta tuvo problemas al principio. A comienzos de los años cincuenta, el dictador Francisco Franco la prohibió. En 1957, los vecinos organizaron como protesta un «entierro del tomate», un desfile fúnebre con un ataúd que contenía un tomate gigante, y eso ayudó a que la fiesta obtuviera permiso oficial. Desde 2013, la participación está limitada a 20.000 personas con entrada de pago. Tiene sus propias normas: hay que aplastar los tomates antes de lanzarlos, para que no hagan daño, apuntar solo a personas visibles y parar al oír el segundo disparo que marca el final.
+src: https://en.wikipedia.org/wiki/La_Tomatina | Wikipedia en inglés | La Tomatina
+q: ¿Cómo empezó la Tomatina de Buñol? | Con una pelea de jóvenes durante un desfile en 1945 ; Por una cosecha perdida ; Por orden del rey ; Por un concurso de cocina | 0 | Hay que aplastar los tomates antes de lanzarlos para que no hagan daño.
+
+@c-holi
+cat: cultura
+type: curiosidad
+sub: Tradiciones
+level: 1
+claim: hecho
+title: En Holi, la fiesta de los colores de la India, se celebra el triunfo del bien sobre el mal
+desc: La noche anterior se enciende una hoguera. Al día siguiente se lanzan polvos de colores, en recuerdo de un juego del dios Krishna con Radha.
+b: Holi es una fiesta hindú de los colores, el amor y la primavera, que se celebra en todo el subcontinente indio y entre las comunidades hindúes de otros países. Cae en la luna llena del mes de Phalguna, normalmente en marzo, y marca la llegada de la primavera.
+b: La celebración tiene dos partes. La noche anterior se enciende una gran hoguera, llamada Holika Dahan. Recuerda una historia mitológica en la que el joven devoto Prahlada sobrevivió al fuego mientras la malvada Holika ardía, un símbolo del triunfo del bien sobre el mal.
+d: Al día siguiente llega la parte más conocida: la gente sale a la calle a lanzarse polvos de colores y agua, mientras canta, baila y comparte dulces típicos. Es un día de alegría en el que se olvidan por un rato las diferencias y todo el mundo puede acabar teñido de colores. La costumbre de pintarse recuerda la leyenda del dios Krishna, que jugaba a teñir de colores la cara de su amada Radha. Tradicionalmente, los polvos de colores, llamados gulal, se fabricaban con plantas, como las flores de palash y la cúrcuma.
+src: https://en.wikipedia.org/wiki/Holi | Wikipedia en inglés | Holi
+q: ¿Qué celebra la hoguera de la víspera de Holi? | El triunfo del bien sobre el mal ; El fin de la cosecha ; Un cumpleaños real ; El año nuevo | 0 | Al día siguiente la gente se lanza polvos de colores y agua.
+
+@c-ano-nuevo-chino
+cat: cultura
+type: curiosidad
+sub: Tradiciones
+level: 1
+claim: hecho
+title: El Año Nuevo chino provoca la mayor migración humana anual del planeta
+desc: Su fecha cambia cada año. Según la leyenda, el rojo y los petardos espantaban a un monstruo llamado Nian. 2026 es el año del Caballo.
+b: El Año Nuevo chino, o Fiesta de la Primavera, no cae siempre en la misma fecha: sigue un calendario lunisolar y se celebra con la luna nueva que cae entre el 21 de enero y el 20 de febrero. En 2026 empezó el martes 17 de febrero, y es el año del Caballo, porque cada año se asocia a uno de los doce animales del zodiaco chino.
+b: Muchas de sus tradiciones tienen que ver con una leyenda: la de Nian, una bestia que atacaba las aldeas. Según el relato, los aldeanos descubrieron que el monstruo temía el color rojo y el ruido de los petardos, y así lo ahuyentaron. Por eso las calles se llenan de adornos rojos y fuegos artificiales.
+d: Otra costumbre son los sobres rojos, llamados hongbao, con dinero dentro, que los familiares mayores regalan a los niños y a los más jóvenes como deseo de buena suerte. El Año Nuevo es, sobre todo, una fiesta familiar, y millones de personas viajan para reunirse con los suyos. Ese periodo de viajes, llamado Chunyun, se considera la mayor migración humana anual del mundo, con desplazamientos en tren, autobús, avión y coche.
+src: https://en.wikipedia.org/wiki/Chinese_New_Year | Wikipedia en inglés | Chinese New Year
+q: ¿Qué animal del zodiaco chino corresponde al año 2026? | El Caballo ; El Dragón ; La Rata ; El Tigre | 0 | El periodo de viajes del Año Nuevo, Chunyun, es la mayor migración humana anual.
+
+@c-arbol-navidad
+cat: cultura
+type: curiosidad
+sub: Tradiciones
+level: 1
+claim: hecho
+title: El árbol de Navidad se hizo popular en el mundo gracias a un dibujo de la reina Victoria
+desc: La costumbre nació en Alemania y las actuales Estonia y Letonia en los siglos XV y XVI. En 1848, una ilustración de la familia real británica la puso de moda.
+b: El árbol de Navidad moderno se desarrolló en Alemania y en Livonia, una región que hoy corresponde a Estonia y Letonia, durante los siglos XV y XVI. Hay registros muy antiguos: la Hermandad de las Cabezas Negras, una asociación de comerciantes, levantó árboles festivos en sus casas gremiales de Tallin y Riga en 1441, 1442, 1510 y 1514. En 1539 se documenta un árbol en la catedral de Estrasburgo.
+b: Durante mucho tiempo fue sobre todo una costumbre alemana. Su gran salto internacional llegó en 1848, cuando el periódico «Illustrated London News» publicó un grabado del árbol de Navidad de la reina Victoria y su esposo, el príncipe Alberto, de origen alemán, en el castillo de Windsor.
+d: La imagen causó sensación. La revista estadounidense «Godey's Lady's Book» la copió poco después para sus lectores, lo que ayudó a popularizar la costumbre tanto en el Reino Unido como en Estados Unidos. Desde allí se extendió por el resto del mundo. Otro hito llegó con la electricidad: en 1882, Edward Hibberd Johnson, colaborador de Thomas Edison, creó en su casa de Nueva York el primer árbol de Navidad conocido iluminado con luces eléctricas.
+src: https://en.wikipedia.org/wiki/Christmas_tree | Wikipedia en inglés | Christmas tree
+q: ¿Qué ayudó a popularizar el árbol de Navidad en el Reino Unido y Estados Unidos? | Un grabado de 1848 del árbol de la reina Victoria ; Una película de Hollywood ; Una ley del Parlamento ; Un anuncio de televisión | 0 | La costumbre nació en Alemania y la actual zona de Estonia y Letonia.
+
+@c-san-valentin
+cat: cultura
+type: curiosidad
+sub: Tradiciones
+level: 1
+claim: hecho
+title: San Valentín no tuvo nada de romántico hasta que lo relacionó un poeta inglés en el siglo XIV
+desc: Hubo varios mártires llamados Valentín y se sabe muy poco de ellos. Geoffrey Chaucer unió la fecha a las aves que eligen pareja hacia 1382.
+b: El Día de San Valentín, el 14 de febrero, se asocia hoy con el amor, pero sus orígenes son confusos. Hubo varios mártires cristianos antiguos llamados Valentín, y los relatos sobre ellos son poco fiables, de modo que su historia real es muy incierta.
+b: Durante siglos, la fecha no tuvo ningún significado romántico conocido. El primer vínculo aparece en el poema «El parlamento de las aves», del poeta inglés Geoffrey Chaucer, hacia 1382, que relacionó el día con el momento en que las aves eligen pareja. A partir de ahí, la fecha fue asociándose al amor.
+d: A menudo se dice que San Valentín sustituyó a una fiesta romana, las Lupercales, pero esa idea carece de pruebas sólidas. En 1969, la Iglesia católica retiró la fiesta de san Valentín del calendario general, porque apenas se sabe de él algo más que su nombre y la fecha de su entierro. La tradición de enviar tarjetas tuvo un gran impulso a mediados del siglo XIX, cuando Esther Howland, de Worcester, en Massachusetts, empezó a fabricar y vender en serie tarjetas decoradas con encaje de papel en Estados Unidos, que se hicieron muy populares.
+src: https://en.wikipedia.org/wiki/Valentine%27s_Day | Wikipedia en inglés | Valentine's Day
+q: ¿Quién relacionó por primera vez el día de San Valentín con el amor? | El poeta inglés Geoffrey Chaucer ; Un papa ; Shakespeare ; Una empresa de tarjetas | 0 | Lo hizo hacia 1382, uniendo la fecha a las aves que eligen pareja.

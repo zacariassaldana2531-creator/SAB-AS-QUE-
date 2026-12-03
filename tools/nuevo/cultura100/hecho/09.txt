@@ -1,0 +1,125 @@
+@c-lego
+cat: cultura
+type: curiosidad
+sub: Juegos y juguetes
+level: 1
+claim: hecho
+title: Con solo seis piezas de LEGO de 2×4 se pueden hacer más de 915 millones de combinaciones
+desc: La empresa empezó en 1932 haciendo juguetes de madera. Las piezas de 1958 encajan todavía con las actuales, y LEGO fabrica más neumáticos que nadie.
+b: En 1932, Ole Kirk Christiansen, un carpintero de Billund, en Dinamarca, empezó a fabricar juguetes de madera. En 1934 eligió el nombre de su empresa: LEGO, a partir de la expresión danesa «leg godt», que significa «juega bien».
+b: El diseño moderno del ladrillo de LEGO se presentó a patente en Dinamarca el 28 de enero de 1958. Lo más admirable es su compatibilidad: las piezas fabricadas aquel año siguen encajando con las que se hacen hoy, casi siete décadas después.
+d: Las posibilidades de combinación son asombrosas. Con solo seis ladrillos de 2×4 tetones, del mismo color, se pueden formar 915.103.765 combinaciones distintas. Por eso, con unas pocas piezas se pueden construir infinidad de figuras. LEGO tiene además un récord curioso: según un artículo de la revista BusinessWeek de 2006, podría considerarse el mayor fabricante de neumáticos del mundo por número de unidades, porque producía unos 306 millones de pequeños neumáticos de goma al año para sus juguetes. Hoy, los ladrillos de plástico se venden en todo el mundo en cajas temáticas de todos los tamaños. Lo que nació como un taller de juguetes de madera en un pueblo danés se convirtió en uno de los juguetes más famosos del planeta.
+src: https://en.wikipedia.org/wiki/Lego | Wikipedia en inglés | Lego
+q: ¿Qué significa la expresión danesa de la que viene el nombre LEGO? | «Juega bien» ; «Construye mucho» ; «Pieza pequeña» ; «Bloque de color» | 0 | Las piezas de 1958 siguen encajando con las actuales.
+
+@c-barbie
+cat: cultura
+type: curiosidad
+sub: Juegos y juguetes
+level: 1
+claim: hecho
+title: La muñeca Barbie se inspiró en una muñeca alemana y se llama como la hija de su creadora
+desc: Ruth Handler, cofundadora de Mattel, la presentó en 1959. Su nombre completo es Barbara Millicent Roberts y se han vendido más de mil millones.
+b: El 9 de marzo de 1959, en la Feria Internacional del Juguete de Nueva York, se presentó una muñeca que cambiaría la industria: Barbie. La creó Ruth Handler, cofundadora de la empresa Mattel, que se inspiró en una muñeca alemana, Bild Lilli, que había comprado durante un viaje por Europa.
+b: Handler le puso el nombre de su hija, Barbara. Según una serie de novelas de los años sesenta, su nombre completo es Barbara Millicent Roberts. Así, un nombre familiar acabó dando nombre a una de las marcas de juguetes más conocidas del mundo.
+d: En su primer año se vendieron unas 350.000 muñecas. Desde entonces, Mattel ha vendido más de mil millones de Barbies, y es la línea de productos más grande y rentable de la empresa. Con los años, Barbie ha tenido muchas versiones distintas, con diferentes profesiones, peinados, ropa y estilos, que se han ido adaptando a cada época. También ha recibido críticas por el tipo de cuerpo y de belleza que representa, un debate que sigue abierto. En 2023 se estrenó una película sobre el personaje. Lo que empezó como una muñeca inspirada en otra europea se convirtió en uno de los juguetes más famosos y debatidos de la historia.
+src: https://en.wikipedia.org/wiki/Barbie | Wikipedia en inglés | Barbie
+q: ¿De dónde viene el nombre de la muñeca Barbie? | De Barbara, la hija de su creadora ; De una actriz ; De una ciudad ; De una flor | 0 | Ruth Handler la presentó en 1959, inspirada en una muñeca alemana.
+
+@c-cubo-rubik
+cat: cultura
+type: curiosidad
+sub: Juegos y juguetes
+level: 1
+claim: hecho
+title: A su propio inventor le costó un mes resolver el cubo de Rubik
+desc: Ernő Rubik lo creó en 1974. Tiene unos 43 trillones de posiciones, pero cualquiera se resuelve en 20 movimientos o menos. El récord es de 2,76 segundos.
+b: En 1974, Ernő Rubik, escultor y profesor de arquitectura húngaro, inventó un cubo de colores cuyas caras podían girar. Después de desordenarlo por primera vez, según se cuenta, tardó alrededor de un mes de ensayo y error en volver a resolverlo. Es decir, ni su creador sabía al principio cómo ordenarlo.
+b: Su dificultad tiene una explicación matemática: el cubo estándar de 3×3×3 puede adoptar unos 43 trillones de combinaciones posibles. Sin embargo, en 2010 se demostró algo sorprendente: cualquier posición puede resolverse en 20 movimientos o menos. A esa cifra se la llama el «número de Dios».
+d: El cubo de Rubik es el rompecabezas más vendido del mundo: hasta enero de 2024 se habían vendido alrededor de 500 millones de unidades. Ha dado lugar además a competiciones de velocidad en todo el mundo, en las que los participantes, llamados «speedcubers», usan métodos y algoritmos para resolverlo lo más rápido posible. El récord mundial de una sola resolución del cubo de 3×3×3 es de 2,76 segundos, logrado por el polaco Teodor Zajder el 8 de febrero de 2026. Medio siglo después de su invención, un juguete diseñado para enseñar a pensar en tres dimensiones sigue fascinando a millones de personas.
+src: https://en.wikipedia.org/wiki/Rubik%27s_Cube | Wikipedia en inglés | Rubik's Cube
+q: ¿En cuántos movimientos, como máximo, se puede resolver cualquier posición del cubo de Rubik? | 20 ; 100 ; 5 ; 1.000 | 0 | A esa cifra se la llama el «número de Dios»; se demostró en 2010.
+
+@c-sudoku
+cat: cultura
+type: curiosidad
+sub: Juegos y juguetes
+level: 1
+claim: hecho
+title: El sudoku no lo inventaron en Japón, sino en Estados Unidos
+desc: Lo creó Howard Garns en 1979 con el nombre de Number Place. Japón le dio su nombre en 1984 y un neozelandés lo hizo famoso en 2004.
+b: Aunque su nombre es japonés, el sudoku moderno nació en Estados Unidos. Lo diseñó, muy probablemente, Howard Garns, de forma anónima, y lo publicó por primera vez en 1979 la editorial Dell Magazines con el nombre de «Number Place», es decir, «Lugar de números».
+b: En 1984, la editorial japonesa Nikoli lo introdujo en Japón con un nombre larguísimo que significa algo así como «los números deben ser únicos». En 1986, Maki Kaji lo abrevió a «sudoku». Fue allí donde el pasatiempo se hizo popular.
+d: Su gran salto internacional llegó en 2004, cuando el neozelandés Wayne Gould lo popularizó fuera de Japón: primero en el periódico Conway Daily Sun, en septiembre, y en noviembre en el británico The Times. A partir de ahí, se extendió por periódicos de todo el mundo. Un dato que sorprende a muchos: aunque usa números, el sudoku no requiere hacer ninguna operación matemática, ya que los números podrían sustituirse por cualquier otro símbolo; es un juego de lógica. Los matemáticos han estudiado sus propiedades y han concluido que un sudoku correcto, con una sola solución, necesita como mínimo 17 pistas iniciales. Un juego estadounidense con nombre japonés acabó convirtiéndose en una afición mundial.
+src: https://en.wikipedia.org/wiki/Sudoku | Wikipedia en inglés | Sudoku
+q: ¿En qué país se publicó por primera vez el sudoku moderno? | En Estados Unidos ; En Japón ; En China ; En Nueva Zelanda | 0 | Se llamaba «Number Place»; Japón le dio su nombre en los años ochenta.
+
+@c-primer-crucigrama
+cat: cultura
+type: curiosidad
+sub: Juegos y juguetes
+level: 1
+claim: hecho
+title: El primer crucigrama se publicó en 1913 en un periódico de Nueva York, y tenía forma de rombo
+desc: Lo creó el periodista Arthur Wynne. En los años veinte los crucigramas fueron una auténtica fiebre.
+b: El 21 de diciembre de 1913, el periódico New York World publicó un pasatiempo nuevo llamado «word-cross», cruce de palabras. Lo había creado Arthur Wynne, un periodista nacido en Liverpool, Inglaterra. Se suele citar como el primer crucigrama moderno. A diferencia de los actuales, tenía forma de rombo.
+b: Poco después, el nombre cambió a «cross-word» y luego a «crossword», que en inglés significa crucigrama. El nuevo pasatiempo tardó en extenderse a otros periódicos, pero en la década de 1920 se convirtió en una auténtica fiebre en Estados Unidos.
+d: En 1924, la editorial Simon & Schuster publicó el primer libro de crucigramas, con una tirada inicial pequeña, y fue un éxito. La moda de aquel año despertó tanto entusiasmo como críticas: algunos lo consideraban una pérdida de tiempo. Curiosamente, el prestigioso periódico The New York Times tardó en sumarse: no empezó a publicar su crucigrama hasta el 15 de febrero de 1942, en plena Segunda Guerra Mundial. Desde entonces, los crucigramas se han extendido a periódicos y revistas de muchos idiomas, incluido el español, y siguen siendo un pasatiempo muy popular para poner a prueba el vocabulario y la memoria.
+src: https://en.wikipedia.org/wiki/Crossword | Wikipedia en inglés | Crossword
+q: ¿Qué forma tenía el primer crucigrama, de 1913? | Forma de rombo ; Forma de círculo ; Forma de estrella ; Forma de corazón | 0 | Lo creó Arthur Wynne para el periódico New York World.
+
+@c-naipes-china
+cat: cultura
+type: curiosidad
+sub: Juegos y juguetes
+level: 1
+claim: hecho
+title: Los naipes se inventaron en China y llegaron a Europa a través de Egipto
+desc: Probablemente surgieron en la dinastía Tang, hacia el siglo IX. La baraja española conserva los palos más antiguos, y el comodín es de Estados Unidos.
+b: Los naipes se inventaron muy probablemente en China durante la dinastía Tang, hacia el siglo IX, gracias a la impresión con bloques de madera. Desde allí viajaron hacia el oeste, y lo más probable es que llegaran a Europa desde los mamelucos de Egipto. La primera mención europea es de Cataluña, en 1371.
+b: Los palos de la baraja española, copas, oros, espadas y bastos, descienden de los diseños mamelucos y son los llamados palos latinos, que todavía se usan en las barajas españolas e italianas. Los palos franceses, corazones, diamantes, tréboles y picas, surgieron en Francia hacia 1480, simplificando los símbolos de las barajas alemanas.
+d: Las figuras también cambiaron con el viaje. En las barajas mamelucas había personajes de la corte de aquel reino, y en Europa se sustituyeron por reyes, caballeros y sirvientes. Las reinas aparecieron de forma esporádica a partir de 1377. El comodín, o joker, es el añadido más reciente: se incorporó en Estados Unidos hacia 1860 como la carta más alta de un juego llamado euchre. Así, una simple baraja contiene la huella de un viaje de siglos entre China, el mundo islámico y Europa. Cuando juegas a las cartas con la baraja española, estás usando los palos más antiguos que se conservan en Europa.
+src: https://en.wikipedia.org/wiki/Playing_card | Wikipedia en inglés | Playing card
+q: ¿Dónde se inventaron muy probablemente los naipes? | En China ; En España ; En Francia ; En Estados Unidos | 0 | Llegaron a Europa a través de Egipto; la primera mención europea es de 1371.
+
+@c-domino
+cat: cultura
+type: curiosidad
+sub: Juegos y juguetes
+level: 1
+claim: hecho
+title: El dominó quizá debe su nombre a una capa con capucha de carnaval
+desc: El juego tiene 28 fichas en su versión clásica. Se extendió por Europa desde Francia en el siglo XVIII y hoy forma parte de la cultura del Caribe.
+b: El dominó es un juego con fichas rectangulares marcadas con puntos. La versión clásica europea, llamada doble seis, tiene 28 fichas, una por cada combinación posible de valores del cero al seis. Es uno de los juegos de mesa más populares en muchos países.
+b: Su origen es incierto. La mención más antigua de un juego de fichas parecido procede de la China de la dinastía Song, pero no se ha confirmado que exista una relación directa con el dominó europeo. Lo que sí está documentado es que el juego apareció en Francia a mediados del siglo XVIII y se extendió rápidamente por Gran Bretaña, Austria, el sur de Alemania e Italia.
+d: Su nombre tiene una explicación curiosa: probablemente procede del «dominó», una túnica con capucha que se usaba en los bailes de máscaras. La ficha del doble uno, con sus dos puntos, recuerda además a un antifaz, lo que pudo ayudar a que el nombre pasara al juego. Con el tiempo, el dominó se convirtió en una actividad cultural muy arraigada en el Caribe. Es un juego que combina suerte, memoria y estrategia, y en el que recordar las fichas ya jugadas es clave para ganar.
+src: https://en.wikipedia.org/wiki/Dominoes | Wikipedia en inglés | Dominoes
+q: ¿Cuántas fichas tiene un dominó clásico doble seis? | 28 ; 32 ; 40 ; 52 | 0 | Su nombre probablemente viene de una capa con capucha de los bailes de máscaras.
+
+@c-scrabble
+cat: cultura
+type: curiosidad
+sub: Juegos y juguetes
+level: 1
+claim: hecho
+title: El inventor del Scrabble decidió el valor de cada letra contándolas en periódicos
+desc: Alfred Mosher Butts lo creó en 1931 con otro nombre. Analizó la frecuencia de las letras en textos como The New York Times.
+b: En 1931, el estadounidense Alfred Mosher Butts inventó un juego de palabras. Primero lo llamó Lexiko, y después creó una variante llamada Criss-Crosswords, con el mismo conjunto de fichas de letras. Ese juego fue el antecesor del Scrabble, en el que los jugadores forman palabras sobre un tablero para sumar puntos.
+b: Para decidir cuántas fichas de cada letra incluir y cuántos puntos valdría cada una, Butts hizo un análisis de la frecuencia de las letras en distintos textos, entre ellos el periódico The New York Times. Las letras más comunes tendrían más fichas y menos puntos, y las más raras, menos fichas y más puntos.
+d: Su método se mantiene en el juego: en la versión en inglés, letras muy comunes como la «e» abundan y valen solo un punto, mientras que letras raras como la «q» o la «z» valen muchos más. Hasta 2008 se habían vendido unos 150 millones de juegos en todo el mundo. Existen versiones adaptadas a muchos idiomas, incluido el español, con su propia distribución de letras y puntos, porque la frecuencia de las letras cambia de una lengua a otra; por ejemplo, en español hay fichas para la «ñ». El Scrabble es un buen ejemplo de cómo un análisis sencillo de datos, contar letras en periódicos, puede dar forma a un juego que entretiene a millones de personas.
+src: https://en.wikipedia.org/wiki/Scrabble | Wikipedia en inglés | Scrabble
+q: ¿Cómo decidió el inventor del Scrabble el valor de cada letra? | Analizando la frecuencia de las letras en textos ; Al azar ; Por orden alfabético ; Preguntando a sus amigos | 0 | Las letras más raras valen más puntos.
+
+@c-juego-uno
+cat: cultura
+type: curiosidad
+sub: Juegos y juguetes
+level: 1
+claim: hecho
+title: El juego de cartas UNO lo inventó un barbero y lo vendía en su barbería
+desc: Merle Robbins lo creó en 1971 en Ohio. Vendió los derechos por 50.000 dólares más 10 centavos por cada juego.
+b: En 1971, Merle Robbins, un barbero de Reading, un suburbio de Cincinnati, en Ohio, Estados Unidos, inventó un juego de cartas que su familia y sus amigos empezaron a jugar cada vez más. Al principio vendía las copias en su propia barbería.
+b: El juego, llamado UNO, consiste en deshacerse de todas las cartas combinando colores y números, con cartas especiales que obligan a robar, invierten el sentido del juego o saltan turnos. Cuando a un jugador le queda una sola carta, debe decir «¡UNO!», que significa uno en español e italiano.
+d: Robbins vendió los derechos del juego a un grupo encabezado por Robert Tezak por 50.000 dólares, más 10 centavos por cada juego vendido. Tezak creó la empresa International Games para comercializarlo, y en 1992 la gran juguetera Mattel compró esa empresa. Hoy pertenece a una de las jugueteras más grandes del mundo. La baraja estándar tiene 108 cartas, aunque los juegos fabricados desde 2015 incluyen 112. Hay además numerosas ediciones especiales con distintos diseños. Un barbero que inventó un pasatiempo para jugar con los suyos terminó creando un clásico que se juega en casas de todo el planeta.
+src: https://en.wikipedia.org/wiki/Uno_(card_game) | Wikipedia en inglés | Uno (card game)
+q: ¿A qué se dedicaba el inventor del juego UNO? | Era barbero ; Era profesor ; Era piloto ; Era cocinero | 0 | Merle Robbins lo creó en 1971 y lo vendía en su barbería de Ohio.

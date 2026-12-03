@@ -1,0 +1,126 @@
+@c-estatuilla-oscar
+cat: cultura
+type: curiosidad
+sub: Cine
+level: 1
+claim: hecho
+title: Durante la Segunda Guerra Mundial, los premios Óscar se entregaron de yeso
+desc: La escasez de metal obligó a usar estatuillas de yeso pintado durante tres años. Hoy, quien gana uno no puede venderlo sin ofrecerlo antes a la Academia por un dólar.
+b: La estatuilla del Óscar representa a un caballero de estilo art déco que sostiene una espada sobre un rollo de película de cinco radios. Es de bronce bañado en oro, sobre una base negra; mide 34,3 centímetros y pesa unos 3,9 kilos. La diseñó Cedric Gibbons, y la esculpió George Stanley.
+b: Nadie sabe con certeza por qué se la llama «Óscar», un apodo que terminó siendo el nombre con el que todos conocen el premio. Varias personas se atribuyeron el apodo, entre ellas Margaret Herrick, bibliotecaria de la Academia, la actriz Bette Davis y el periodista Sidney Skolsky.
+d: La estatuilla tiene episodios curiosos. Durante la Segunda Guerra Mundial, la escasez de metal obligó a entregar estatuillas de yeso pintado durante tres años; después, los ganadores pudieron cambiarlas por otras de metal. Y tiene una regla especial: antes de 1950, las estatuillas pertenecían por completo a quienes las ganaban, pero desde entonces los ganadores deben ofrecerlas primero a la Academia por un dólar antes de venderlas. Por eso, los Óscar recientes casi nunca aparecen en el mercado. La primera ceremonia de los premios, en 1929, duró apenas unos 15 minutos y los ganadores se conocían desde tres meses antes.
+src: https://en.wikipedia.org/wiki/Academy_Awards | Wikipedia en inglés | Academy Awards
+src: https://en.wikipedia.org/wiki/1st_Academy_Awards | Wikipedia en inglés | 1st Academy Awards
+q: ¿De qué material se hicieron los Óscar durante la Segunda Guerra Mundial? | De yeso pintado ; De oro macizo ; De madera ; De vidrio | 0 | Por la escasez de metal, durante tres años; después se cambiaron por otros de metal.
+
+@c-primeros-oscar
+cat: cultura
+type: curiosidad
+sub: Cine
+level: 1
+claim: hecho
+title: La primera ceremonia de los Óscar duró 15 minutos y la entrada costaba 5 dólares
+desc: Se celebró el 16 de mayo de 1929 en un hotel de Hollywood ante unas 270 personas. Los ganadores se sabían desde tres meses antes.
+b: La primera entrega de los premios de la Academia de Hollywood, los Óscar, se celebró el 16 de mayo de 1929 en el hotel Hollywood Roosevelt, en Los Ángeles. Nada que ver con la gran gala televisada de hoy: asistieron unas 270 personas, que pagaron 5 dólares por la entrada, y la ceremonia duró apenas unos 15 minutos.
+b: No había ningún suspenso. Los ganadores se habían anunciado tres meses antes de la ceremonia, de modo que todo el mundo sabía quién iba a recibir cada premio. Hoy, en cambio, los nombres se guardan en sobres sellados hasta el último momento.
+d: La película «Alas», sobre pilotos de la Primera Guerra Mundial, ganó el premio a la mejor película, el primero de esa categoría en la historia. El actor alemán Emil Jannings se convirtió en el primer ganador del Óscar al mejor actor. Desde aquella modesta cena en un hotel, los premios crecieron hasta convertirse en el gran acontecimiento anual de la industria del cine, seguido por millones de espectadores en todo el mundo. La primera ceremonia muestra cómo muchas tradiciones famosas empezaron de forma sencilla: un pequeño encuentro de profesionales del cine que, con el tiempo, se transformó en un espectáculo global con alfombra roja, discursos y sorpresas.
+src: https://en.wikipedia.org/wiki/1st_Academy_Awards | Wikipedia en inglés | 1st Academy Awards
+q: ¿Cuánto duró la primera ceremonia de los premios Óscar, en 1929? | Unos 15 minutos ; Cinco horas ; Tres días ; Una semana | 0 | Los ganadores se conocían desde tres meses antes.
+
+@c-letrero-hollywood
+cat: cultura
+type: curiosidad
+sub: Cine
+level: 1
+claim: hecho
+title: El famoso letrero de Hollywood era el anuncio de una urbanización y decía «Hollywoodland»
+desc: Se instaló en 1923 como publicidad temporal. Las letras «LAND» se quitaron en 1949, y en 1978 lo reconstruyeron donantes famosos.
+b: El letrero de Hollywood, en las colinas de Los Ángeles, es uno de los símbolos más reconocidos del cine. Pero no se instaló para representar a la industria del cine. Se construyó en 1923 como un anuncio temporal de una urbanización de viviendas llamada Hollywoodland, en las colinas sobre el barrio de Hollywood. Por eso, originalmente, decía «HOLLYWOODLAND».
+b: El letrero debía ser provisional, pero se quedó. En 1949 se retiraron las letras «LAND», y el cartel pasó a decir simplemente «HOLLYWOOD», en referencia al barrio y, por extensión, a toda la industria del cine estadounidense.
+d: Con los años, el letrero original se deterioró mucho. En 1978 se reconstruyó con letras de acero de unos 13,7 metros de altura. Para financiarlo, nueve donantes aportaron cada uno unos 27.700 dólares para patrocinar una de las letras. Entre ellos estuvo el editor Hugh Hefner, en cuyo honor se hizo una de las donaciones, y el músico Alice Cooper, que donó en memoria del cómico Groucho Marx. El letrero tiene también una historia triste: en septiembre de 1932, la joven actriz Peg Entwistle murió tras saltar desde lo alto de la letra H.
+src: https://en.wikipedia.org/wiki/Hollywood_Sign | Wikipedia en inglés | Hollywood Sign
+q: ¿Qué decía originalmente el letrero de Hollywood? | «HOLLYWOODLAND» ; «HOLLYWOOD STUDIOS» ; «WELCOME TO HOLLYWOOD» ; «LOS ÁNGELES» | 0 | Era un anuncio de una urbanización de 1923; las letras «LAND» se quitaron en 1949.
+
+@c-mickey-dominio-publico
+cat: cultura
+type: curiosidad
+sub: Cine
+level: 1
+claim: hecho
+title: La primera versión de Mickey Mouse pasó a ser de dominio público en Estados Unidos en 2024
+desc: «Steamboat Willie», el corto de 1928 con sonido sincronizado, quedó libre de derechos de autor el 1 de enero de 2024. Walt Disney hacía todas las voces.
+b: El 18 de noviembre de 1928 se estrenó en el teatro Colony de Nueva York el cortometraje «Steamboat Willie», el primer corto de Mickey Mouse que se distribuyó oficialmente. Contaba además con sonido sincronizado, algo novedoso en los dibujos animados de la época, y fue un gran éxito. Muchas personas consideran ese estreno como el nacimiento de Mickey, aunque la fecha no es una celebración oficial reconocida por todas las fuentes.
+b: Lo dirigieron Walt Disney y Ub Iwerks, que se encargó de la animación. Walt Disney puso todas las voces de los breves diálogos de la película.
+d: El 1 de enero de 2024, «Steamboat Willie» pasó a ser de dominio público en Estados Unidos, al terminar el periodo de protección de los derechos de autor. Eso significa que esa primera versión de Mickey puede usarse libremente, aunque las versiones posteriores del personaje siguen protegidas, y Disney conserva sus derechos sobre Mickey como marca comercial. Su paso al dominio público, a los 95 años de su estreno, abrió un debate sobre cuánto deben durar los derechos de autor y cuándo una obra debe pasar a ser de todos.
+src: https://en.wikipedia.org/wiki/Steamboat_Willie | Wikipedia en inglés | Steamboat Willie
+q: ¿Qué ocurrió con el corto «Steamboat Willie», de Mickey Mouse, el 1 de enero de 2024? | Pasó a ser de dominio público en EE. UU. ; Se perdió ; Se prohibió ; Se coloreó | 0 | Se estrenó en 1928 y Walt Disney hacía todas las voces.
+
+@c-toy-story
+cat: cultura
+type: curiosidad
+sub: Cine
+level: 1
+claim: hecho
+title: En las primeras versiones de «Toy Story», Woody era un tirano antipático
+desc: Fue el primer largometraje hecho completamente por computadora, en 1995. Una proyección desastrosa en 1993 obligó a reescribir el guion.
+b: «Toy Story», de 1995, fue el primer largometraje animado hecho completamente por computadora y la primera película de Pixar. Su producción fue un enorme desafío técnico: necesitó unas 800.000 horas de máquina, y el estudio no podía generar más de 30 segundos de película al día.
+b: Pero el mayor problema no fue técnico, sino de guion. En las primeras versiones, Woody era un tirano duro y desagradable. El propio Tom Hanks, que le puso voz, dijo que el personaje se había vuelto un auténtico «imbécil». En noviembre de 1993, la proyección de la primera mitad de la película fue tan desastrosa que se le llamó el «incidente del Viernes Negro», y la producción se detuvo hasta que se reescribió el guion.
+d: El cambio funcionó. La película fue un éxito: con un presupuesto de 30 millones de dólares, recaudó unos 374,6 millones en todo el mundo. En 2005, la Biblioteca del Congreso de Estados Unidos la incluyó en su Registro Nacional de Cine. «Toy Story» inauguró una nueva era de la animación por computadora. Su historia demuestra que hasta los grandes éxitos pueden estar a punto de fracasar, y que un buen guion importa tanto como la tecnología.
+src: https://en.wikipedia.org/wiki/Toy_Story | Wikipedia en inglés | Toy Story
+q: ¿Qué tenía de especial «Toy Story» (1995)? | Fue el primer largometraje hecho completamente por computadora ; Fue la primera película en color ; Fue la primera con sonido ; Fue la primera en 3D | 0 | En las primeras versiones del guion, Woody era un tirano.
+
+@c-psicosis-inodoro
+cat: cultura
+type: curiosidad
+sub: Cine
+level: 1
+claim: hecho
+title: «Psicosis» fue una de las primeras películas estadounidenses en mostrar un inodoro con la cisterna
+desc: Hitchcock la financió con su propio dinero. Rodó la escena de la ducha durante siete días y prohibió entrar a la sala con la película empezada.
+b: «Psicosis», de Alfred Hitchcock, se estrenó en 1960. Hitchcock la produjo él mismo, con su productora Shamley Productions y un presupuesto de unos 806.947 dólares, bastante modesto. La película escandalizó en su época por varias razones, algunas hoy sorprendentes.
+b: Una de ellas: muestra en pantalla un inodoro al que se le tira de la cadena, algo que casi nunca aparecía en el cine estadounidense de entonces. Hitchcock decidió además rodarla en blanco y negro, en parte para que la famosa escena del asesinato en la ducha no resultara demasiado sangrienta.
+d: Esa escena de la ducha es una de las más famosas de la historia del cine. Se rodó durante siete días, del 17 al 23 de diciembre de 1959, y en la película dura unos tres minutos. Hitchcock tuvo también una idea innovadora para el estreno: prohibió que el público entrara en la sala una vez empezada la película, algo que nunca se había hecho con una película estadounidense. Así se aseguraba de que nadie se perdiera el comienzo ni el gran giro de la historia. «Psicosis» es considerada una de las obras maestras del suspense.
+src: https://en.wikipedia.org/wiki/Psycho_(1960_film) | Wikipedia en inglés | Psycho (1960 film)
+q: ¿Qué prohibió Hitchcock en los cines para el estreno de «Psicosis»? | Entrar a la sala con la película empezada ; Comer palomitas ; Hablar ; Sentarse en primera fila | 0 | Además, la película mostró un inodoro con la cisterna, algo casi inédito.
+
+@c-titanic-pelicula
+cat: cultura
+type: curiosidad
+sub: Cine
+level: 1
+claim: hecho
+title: El dibujo de Rose en «Titanic» lo hizo el propio director, James Cameron
+desc: La película costó 200 millones de dólares, fue la primera en recaudar mil millones y ganó 11 Óscar. Su equipo filmó el naufragio real 12 veces.
+b: «Titanic», de James Cameron, se estrenó en 1997 con un presupuesto de 200 millones de dólares, la película más cara jamás hecha hasta entonces. Muchos pensaban que sería un fracaso, pero se convirtió en la primera película de la historia en recaudar mil millones de dólares en todo el mundo, y ganó 11 premios Óscar, empatando el récord de «Ben-Hur».
+b: Cameron tenía una fascinación personal por el barco hundido: en 1995, su equipo filmó el pecio real del Titanic 12 veces, en el fondo del Atlántico. Para el rodaje se construyó una réplica del barco a tamaño real en los estudios Baja, en México, aunque hubo que quitar parte de la estructura superior para que cupiera en el tanque.
+d: Una de las escenas más recordadas es aquella en la que Jack dibuja a Rose. Las manos que se ven dibujando no son las del actor: el retrato lo hizo el propio James Cameron, mientras Kate Winslet posaba. El rodaje fue duro para los actores. Tras las escenas en agua fría, Winslet y otros miembros del reparto sufrieron resfriados, gripe o infecciones de riñón, y ella se fracturó un hueso del codo. «Titanic» combinó una historia de amor ficticia con el naufragio real de 1912.
+src: https://en.wikipedia.org/wiki/Titanic_(1997_film) | Wikipedia en inglés | Titanic (1997 film)
+q: ¿Quién hizo el dibujo de Rose que aparece en la película «Titanic»? | El director James Cameron ; Leonardo DiCaprio ; Un pintor famoso ; Kate Winslet | 0 | La película fue la primera en recaudar mil millones de dólares.
+
+@c-star-wars-fracaso
+cat: cultura
+type: curiosidad
+sub: Cine
+level: 1
+claim: hecho
+title: El equipo de «La guerra de las galaxias» creía que la película iba a fracasar
+desc: Varios estudios rechazaron el proyecto. Se estrenó en 1977 y superó a «Tiburón» como la película más taquillera de su época.
+b: Antes de ser una de las sagas más famosas de la historia, «La guerra de las galaxias» fue un proyecto que pocos querían. Estudios como United Artists y Universal lo rechazaron, hasta que 20th Century Fox le dio luz verde en 1973. El presupuesto, que empezó en 8 millones de dólares, terminó en 11 millones.
+b: Casi nadie confiaba en su éxito. El reparto y el equipo técnico creían que la película iba a fracasar. George Lucas, su creador, había conseguido algo importante gracias al éxito de su película anterior, «American Graffiti»: los derechos de los productos derivados y de las secuelas.
+d: La película se estrenó en 1977 y fue un fenómeno. Superó a «Tiburón» como la película más taquillera hasta entonces, y llegó a recaudar unos 775 millones de dólares en todo el mundo. La película tiene también curiosidades sobre su villano, Darth Vader: el actor británico David Prowse lo interpretaba físicamente, pero Lucas consideró que su acento del suroeste de Inglaterra no encajaba con el personaje. Por eso la voz se la puso James Earl Jones, que ni siquiera apareció en los créditos de aquella primera película.
+src: https://en.wikipedia.org/wiki/Star_Wars_(film) | Wikipedia en inglés | Star Wars (film)
+q: ¿Quién puso la voz de Darth Vader en la primera película de «La guerra de las galaxias»? | James Earl Jones ; David Prowse ; George Lucas ; Harrison Ford | 0 | David Prowse lo interpretaba físicamente, pero su acento no convenció a Lucas.
+
+@c-godzilla
+cat: cultura
+type: curiosidad
+sub: Cine
+level: 1
+claim: hecho
+title: Godzilla nació del miedo a las bombas atómicas, y su nombre mezcla «gorila» y «ballena»
+desc: La película japonesa de 1954 se inspiró en Hiroshima, Nagasaki y un barco pesquero contaminado por una prueba nuclear. Es la saga de cine más larga.
+b: «Godzilla», o «Gojira» en japonés, se estrenó en 1954 bajo la dirección de Ishirō Honda. No era una simple película de monstruos: Honda filmó la destrucción de Tokio por la criatura como un eco de los bombardeos atómicos de Hiroshima y Nagasaki, ocurridos menos de diez años antes.
+b: La película se inspiró también en un suceso de ese mismo año: en marzo de 1954, un barco pesquero japonés, el Daigo Fukuryū Maru, o Dragón Afortunado n.º 5, quedó contaminado por la lluvia radiactiva de una prueba estadounidense de bomba de hidrógeno. El comienzo de la película evoca ese incidente.
+d: El nombre japonés, Gojira, combina según se cuenta las palabras japonesas para «gorila» y «ballena». El actor Haruo Nakajima se metía dentro de un pesado traje de Godzilla y caminaba entre maquetas de la ciudad, una técnica conocida como «suitmation». Aquella primera película dio origen a una enorme saga: el libro Guinness de los récords reconoce a Godzilla como la serie de películas más larga de la historia. Detrás del monstruo gigante hay, en realidad, una reflexión sobre los peligros de las armas nucleares, nacida en el único país que ha sufrido ataques atómicos.
+src: https://en.wikipedia.org/wiki/Godzilla_(1954_film) | Wikipedia en inglés | Godzilla (1954 film)
+q: ¿Qué inspiró la película «Godzilla» de 1954? | Los bombardeos atómicos y una prueba nuclear ; Un terremoto ; Un cuento infantil ; Un dinosaurio real | 0 | Su nombre japonés, Gojira, combina «gorila» y «ballena».
