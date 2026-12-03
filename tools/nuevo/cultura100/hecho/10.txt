@@ -1,0 +1,139 @@
+@c-burj-khalifa
+cat: cultura
+type: curiosidad
+sub: Arquitectura
+level: 1
+claim: hecho
+title: El edificio más alto del mundo cambió de nombre el mismo día de su inauguración
+desc: El Burj Khalifa, en Dubái, mide casi 830 metros. Se iba a llamar Burj Dubái, pero se rebautizó en honor al presidente de los Emiratos.
+b: El Burj Khalifa, en Dubái, Emiratos Árabes Unidos, es la estructura más alta construida por el ser humano. Mide 828 metros hasta el techo y unos 830 metros hasta la punta de su aguja. Tiene 154 plantas utilizables y otras nueve de mantenimiento, 163 en total, más que ningún otro edificio.
+b: Las obras empezaron en enero de 2004 y el rascacielos se inauguró oficialmente el 4 de enero de 2010. Durante la construcción se llamaba Burj Dubái, es decir, «Torre de Dubái». Pero el día de la inauguración se anunció un nombre nuevo: Burj Khalifa, en honor al jeque Khalifa bin Zayed Al Nahyan, entonces presidente del país.
+d: El cambio de nombre tuvo una razón económica: se hizo como reconocimiento al apoyo financiero que el emirato vecino de Abu Dabi, gobernado por Khalifa, prestó a Dubái durante su crisis de deuda. El edificio lo diseñó el arquitecto Adrian Smith, del estudio estadounidense Skidmore, Owings & Merrill, con sede en Chicago, y su ingeniero estructural jefe fue Bill Baker. Según el presidente de la promotora Emaar Properties, costó unos 1.500 millones de dólares. Con él, Dubái le arrebató el título de edificio más alto del mundo al Taipei 101, de Taiwán, que lo tenía desde 2004. El Burj Khalifa tiene además la instalación de ascensores a mayor altura del mundo.
+src: https://en.wikipedia.org/wiki/Burj_Khalifa | Wikipedia en inglés | Burj Khalifa
+q: ¿Cómo se llamaba el Burj Khalifa antes de su inauguración? | Burj Dubái ; Torre Emiratos ; Burj Al Arab ; Torre del Golfo | 0 | Se rebautizó en 2010 en honor al presidente de los Emiratos, Khalifa bin Zayed.
+
+@c-opera-sidney
+cat: cultura
+type: curiosidad
+sub: Arquitectura
+level: 1
+claim: hecho
+title: El arquitecto de la Ópera de Sídney nunca vio su obra terminada
+desc: Jørn Utzon ganó el concurso en 1957, dimitió en 1966 y no volvió a Australia. La obra acabó diez años tarde y costó muchísimo más de lo previsto.
+b: En enero de 1957, un jurado anunció el ganador del concurso internacional para diseñar una ópera en Sídney, Australia: el arquitecto danés Jørn Utzon, elegido entre 233 propuestas. Su diseño, con unas cubiertas en forma de velas o conchas sobre el puerto, era muy audaz y muy difícil de construir.
+b: Las obras empezaron en marzo de 1959. Se esperaba terminarlas en enero de 1963, con un presupuesto de 3,5 millones de libras. Pero los problemas técnicos y los retrasos se acumularon, y Utzon se enfrentó con el gobierno de Nueva Gales del Sur por los honorarios y el control del proyecto.
+d: El 28 de febrero de 1966, Utzon abandonó la obra. Otros arquitectos, con Peter Hall al frente del diseño, la terminaron. La reina Isabel II inauguró la Ópera el 20 de octubre de 1973, diez años más tarde de lo previsto. El coste final fue de 102 millones de dólares australianos, un sobrecoste enorme respecto al presupuesto inicial. Utzon no asistió a la inauguración, nunca regresó a Australia y murió en 2008 sin haber visto el edificio terminado. Sin embargo, su obra se convirtió en el símbolo de Australia. Sus cubiertas están revestidas con 1.056.006 tejas de dos tonos, blanco brillante y crema mate. En 2007, la Ópera fue declarada Patrimonio de la Humanidad por la UNESCO.
+src: https://en.wikipedia.org/wiki/Sydney_Opera_House | Wikipedia en inglés | Sydney Opera House
+q: ¿Qué le pasó al arquitecto de la Ópera de Sídney? | Abandonó la obra y nunca la vio terminada ; Murió durante la construcción ; La inauguró él mismo ; Diseñó solo el interior | 0 | Jørn Utzon dimitió en 1966 y murió en 2008 sin volver a Australia.
+
+@c-cristo-redentor
+cat: cultura
+type: curiosidad
+sub: Arquitectura
+level: 1
+claim: hecho
+title: El Cristo Redentor de Río perdió un dedo por culpa de un rayo
+desc: La estatua mide 30 metros y sus brazos abiertos abarcan 28. Su cara la esculpió un artista rumano, y los rayos la han dañado varias veces.
+b: El Cristo Redentor domina la ciudad de Río de Janeiro, en Brasil, desde la cima del cerro del Corcovado. Mide 30 metros de altura, 38 si se cuenta el pedestal, y sus brazos abiertos abarcan 28 metros de punta a punta. Se construyó entre 1922 y 1931, y se inauguró el 12 de octubre de 1931.
+b: Fue una obra de varios países. El escultor franco-polaco Paul Landowski creó la estatua; el ingeniero brasileño Heitor da Silva Costa la construyó, en colaboración con el ingeniero francés Albert Caquot; y su rostro lo esculpió el rumano Gheorghe Leonida.
+d: La estatua está hecha de hormigón armado y recubierta por fuera con piedra esteatita, una roca blanda. Por su altura y su situación en lo alto de una montaña, es un blanco frecuente de los rayos. Un rayo la dañó el 10 de febrero de 2008, y otro, el 17 de enero de 2014, le arrancó un dedo de la mano derecha. A pesar de esos golpes, el Cristo Redentor sigue siendo el gran símbolo de Río y de Brasil. El 7 de julio de 2007 fue elegido una de las Nuevas Siete Maravillas del Mundo, en una votación popular internacional.
+src: https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue) | Wikipedia en inglés | Christ the Redeemer (statue)
+q: ¿Qué daño le causó un rayo al Cristo Redentor en 2014? | Le arrancó un dedo de la mano derecha ; Le partió la cabeza ; Lo derribó ; Le quemó el pedestal | 0 | La estatua, en lo alto del Corcovado, es un blanco frecuente de los rayos.
+
+@c-golden-gate
+cat: cultura
+type: curiosidad
+sub: Arquitectura
+level: 1
+claim: hecho
+title: El puente Golden Gate es naranja para que se vea entre la niebla
+desc: La Marina de EE. UU. quería pintarlo con rayas negras y amarillas. Una red de seguridad salvó a 19 obreros durante su construcción.
+b: El puente Golden Gate, en San Francisco, Estados Unidos, se abrió al público el 27 de mayo de 1937. Su tramo central mide unos 1.280 metros, y fue el puente colgante con el vano principal más largo del mundo hasta 1964, cuando lo superó el puente Verrazzano-Narrows, en Nueva York.
+b: Su famoso color tiene nombre propio: «naranja internacional». Lo eligió el arquitecto consultor Irving Morrow porque armoniza con el paisaje y porque hace que el puente se vea mejor en la niebla, muy frecuente en la bahía. La Marina de Estados Unidos había propuesto pintarlo con rayas negras y amarillas.
+d: La construcción del puente estuvo dirigida por el ingeniero Joseph Strauss, aunque gran parte del trabajo de ingeniería la hicieron Leon Moisseiff y Charles Ellis; en 2007, el distrito del puente reconoció a Ellis un papel principal en el diseño. Durante las obras se instaló una red de seguridad bajo el puente. Esa red salvó la vida de 19 hombres que cayeron, que formaron un club con un nombre irónico: el «Club de la mitad del camino al infierno». Aun así, once trabajadores murieron en caídas, diez de ellos el 17 de febrero de 1937, cuando un andamio cayó y rompió la red.
+src: https://en.wikipedia.org/wiki/Golden_Gate_Bridge | Wikipedia en inglés | Golden Gate Bridge
+q: ¿Por qué se eligió el color naranja para el puente Golden Gate? | Porque armoniza con el paisaje y se ve mejor en la niebla ; Porque era la pintura más barata ; Por los colores de la ciudad ; Por orden de la Marina | 0 | La Marina había propuesto rayas negras y amarillas.
+
+@c-sagrada-familia
+cat: cultura
+type: curiosidad
+sub: Arquitectura
+level: 1
+claim: hecho
+title: La Sagrada Familia estuvo más de 130 años en obras sin licencia de construcción
+desc: Las obras empezaron en 1882 y el permiso llegó en 2019. Con su torre central de 172,5 metros, es la iglesia más alta del mundo.
+b: La Sagrada Familia, en Barcelona, España, empezó a construirse el 19 de marzo de 1882, bajo la dirección del arquitecto Francisco de Paula del Villar. Al año siguiente, en 1883, el proyecto pasó a manos de Antoni Gaudí, que lo transformó por completo y le dedicó el resto de su vida.
+b: Cuando Gaudí murió, en 1926, la obra apenas estaba terminada entre un 15 y un 25 por ciento. Desde entonces, otros arquitectos han continuado el trabajo durante generaciones. Un dato curioso: durante unos 136 años, la basílica se construyó sin licencia municipal. El Ayuntamiento de Barcelona no concedió el permiso hasta el 7 de junio de 2019.
+d: En 2010, el papa Benedicto XVI la consagró y la proclamó basílica. El 20 de febrero de 2026, la torre central, dedicada a Jesucristo, alcanzó su altura definitiva: 172,5 metros. Gaudí la diseñó para que fuera un metro más baja que la montaña de Montjuïc. Con esa torre, la Sagrada Familia se convirtió en la iglesia más alta del mundo, 11 metros por encima de la catedral de Ulm, en Alemania. Parte de la obra de Gaudí en el templo, como la fachada del Nacimiento y la cripta, es Patrimonio de la Humanidad desde 2005.
+src: https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia | Wikipedia en inglés | Sagrada Família
+q: ¿En qué año obtuvo la Sagrada Familia su licencia de construcción? | 2019 ; 1882 ; 1926 ; 2010 | 0 | Las obras empezaron en 1882, pero el permiso municipal llegó en 2019.
+
+@c-alhambra
+cat: cultura
+type: curiosidad
+sub: Arquitectura
+level: 1
+claim: hecho
+title: El nombre de la Alhambra significa «la roja»
+desc: El palacio nazarí de Granada debe su nombre al color de sus muros. Allí, en 1492, Colón recibió el apoyo de los Reyes Católicos.
+b: La Alhambra es un conjunto de palacios y fortalezas en Granada, España. Empezó a construirla en 1238 Muhammad I ibn al-Ahmar, primer emir de la dinastía nazarí y fundador del Emirato de Granada, el último reino musulmán de la península ibérica.
+b: Su nombre viene del árabe «al-Hamrá», que significa «la roja». Se refiere al color rojizo de sus muros, construidos con tierra apisonada que contenía óxido de hierro de la arcilla local. Uno de sus rincones más famosos es el Patio de los Leones, construido en el siglo XIV por Muhammad V. Su fuente central está sostenida por doce leones de mármol, y en el borde de la taza hay grabado un poema de Ibn Zamrak.
+d: En enero de 1492, el último sultán nazarí, Muhammad XI, conocido en España como Boabdil, entregó el Emirato de Granada a los Reyes Católicos. La Alhambra no fue atacada. Desde entonces se convirtió en residencia real, y fue allí donde Cristóbal Colón obtuvo el respaldo de los reyes para su expedición, que ese mismo año llegaría a América. Siglos más tarde, el escritor estadounidense Washington Irving vivió en Granada en 1830 y publicó en 1832 sus «Cuentos de la Alhambra», un libro que despertó el interés internacional por el monumento. En 1984, la Alhambra fue declarada Patrimonio de la Humanidad por la UNESCO, y hoy es uno de los lugares más visitados de España.
+src: https://en.wikipedia.org/wiki/Alhambra | Wikipedia en inglés | Alhambra
+q: ¿Qué significa el nombre «Alhambra»? | La roja ; La grande ; La sagrada ; La blanca | 0 | Se refiere al color rojizo de sus muros, por el óxido de hierro de la arcilla.
+
+@c-altos-chavon
+cat: cultura
+type: curiosidad
+sub: República Dominicana
+level: 1
+claim: hecho
+title: Altos de Chavón parece un pueblo del siglo XVI, pero se construyó a partir de 1976
+desc: Este pueblo de piedra en La Romana es una recreación de un pueblo mediterráneo. Su anfiteatro de 5.000 asientos abrió en 1982 con un concierto en el que cantó Frank Sinatra.
+b: Altos de Chavón, en La Romana, República Dominicana, se alza sobre el río Chavón y parece un antiguo pueblo europeo, con calles empedradas, una iglesia y casas de piedra. Pero no es antiguo: es una recreación de un pueblo mediterráneo al estilo del siglo XVI.
+b: El proyecto lo idearon el arquitecto italiano Roberto Copa y el empresario Charles Bluhdorn, presidente de Gulf+Western, la compañía matriz de los estudios Paramount Pictures. Las obras empezaron en 1976 y se terminaron a principios de los años ochenta. Para levantarlo se usó la piedra de una montaña que se había volado para construir una carretera cercana. Su arquitectura recuerda a la de la Zona Colonial de Santo Domingo.
+d: Una de sus joyas es un anfiteatro de estilo romano con capacidad para 5.000 personas, que se abrió en agosto de 1982. Ese mismo mes se celebró allí el Concierto de las Américas, en el que actuó, entre otros, Frank Sinatra. Altos de Chavón alberga además una escuela de diseño, fundada en 1983 y afiliada a la prestigiosa Parsons School of Design de Nueva York. Todo el conjunto se asoma al río Chavón desde lo alto.
+src: https://en.wikipedia.org/wiki/Altos_de_Chav%C3%B3n | Wikipedia en inglés | Altos de Chavón
+q: ¿Cuándo empezó a construirse Altos de Chavón? | En 1976 ; En el siglo XVI ; En 1844 ; En 1930 | 0 | Es una recreación moderna de un pueblo mediterráneo del siglo XVI.
+
+@c-ambar-dominicano
+cat: cultura
+type: curiosidad
+sub: República Dominicana
+level: 1
+claim: hecho
+title: El ámbar dominicano guarda insectos de hace millones de años
+desc: Procede de la resina de un árbol extinto. Es casi siempre transparente y tiene muchos fósiles atrapados. Existe una rara variedad azul.
+b: El ámbar es resina de árbol fosilizada. La República Dominicana es famosa por el suyo, que procede de la resina de un árbol ya extinto, llamado Hymenaea protera. Su edad se discute: un estudio de principios de los años noventa le atribuyó hasta 40 millones de años, mientras que otros investigadores proponen entre 15 y 20 millones, según los microfósiles marinos de los sedimentos que lo rodean.
+b: A diferencia del ámbar del Báltico, el otro gran ámbar del mundo, el dominicano es casi siempre transparente. Además, contiene una cantidad mayor de inclusiones fósiles: insectos, arañas, plantas y otros pequeños seres vivos que quedaron atrapados en la resina cuando aún era pegajosa.
+d: Gracias a esos fósiles, los científicos han podido reconstruir cómo era un bosque tropical que desapareció hace millones de años. Cada pieza con una inclusión es como una pequeña cápsula del tiempo. El ámbar dominicano se extrae principalmente en la Cordillera Septentrional, en el norte del país, y en zonas del este como Bayaguana y Sabana de la Mar. Existe además una variedad muy rara y apreciada: el ámbar azul, que brilla con un tono azulado bajo ciertas luces gracias a la fluorescencia. Se encuentra sobre todo en la mina de Palo Quemado, al sur de La Cumbre. El ámbar es hoy uno de los productos más emblemáticos de la artesanía y la joyería dominicanas.
+src: https://en.wikipedia.org/wiki/Dominican_amber | Wikipedia en inglés | Dominican amber
+q: ¿Qué distingue al ámbar dominicano del ámbar del Báltico? | Es casi siempre transparente y tiene más fósiles ; Es más antiguo ; Es siempre negro ; Es de origen volcánico | 0 | Procede de la resina de un árbol extinto, Hymenaea protera.
+
+@c-oscar-de-la-renta
+cat: cultura
+type: curiosidad
+sub: República Dominicana
+level: 1
+claim: hecho
+title: Un dominicano vistió a varias primeras damas de Estados Unidos
+desc: Óscar de la Renta nació en Santo Domingo en 1932, se formó con Balenciaga y dirigió la alta costura de la casa Balmain.
+b: Óscar de la Renta nació en Santo Domingo el 22 de julio de 1932. A los 18 años se fue a Madrid a estudiar pintura en la Real Academia de Bellas Artes de San Fernando. Pero su camino terminó siendo la moda: se formó como aprendiz con el gran diseñador español Cristóbal Balenciaga, a quien consideraba su mentor.
+b: En 1961 trabajó en París como asistente de alta costura en la casa Lanvin, y después pasó dos años en Nueva York trabajando para Elizabeth Arden. En 1965 tomó las riendas de la marca de la diseñadora Jane Derby tras su muerte, y desde ahí construyó su propia firma.
+d: Sus diseños elegantes lo hicieron famoso entre las mujeres más influyentes. Vistió a Jacqueline Kennedy y, más tarde, a otras primeras damas de Estados Unidos, como Laura Bush. Entre 1993 y 2002 diseñó además las colecciones de alta costura de la casa francesa Balmain. Fue presidente del Consejo de Diseñadores de Moda de América en dos etapas y en 1990 recibió su premio a toda una carrera. Nunca olvidó su país: tenía la doble nacionalidad dominicana y estadounidense, casas en Casa de Campo y Punta Cana, y actuaba como un embajador no oficial de la República Dominicana. Murió el 20 de octubre de 2014, a los 82 años, en su casa de Kent, Connecticut.
+src: https://en.wikipedia.org/wiki/Oscar_de_la_Renta | Wikipedia en inglés | Oscar de la Renta
+q: ¿Con qué gran diseñador se formó Óscar de la Renta? | Cristóbal Balenciaga ; Coco Chanel ; Christian Dior ; Giorgio Armani | 0 | Lo consideraba su mentor; luego trabajó en Lanvin y Elizabeth Arden.
+
+@c-juan-marichal
+cat: cultura
+type: curiosidad
+sub: Deporte
+level: 1
+claim: hecho
+title: Juan Marichal fue el primer dominicano en el Salón de la Fama del béisbol
+desc: El «Dominicano Dandy», famoso por su patada alta, fue el lanzador con más victorias de los años sesenta. Entró al Salón de la Fama en 1983.
+b: Juan Marichal nació el 20 de octubre de 1937 en Laguna Verde, República Dominicana. Jugó 16 temporadas en las Grandes Ligas, entre 1960 y 1975, casi todas con los Gigantes de San Francisco. En Estados Unidos lo apodaron «el Dandy Dominicano».
+b: Era inconfundible por su forma de lanzar: levantaba la pierna muy alto antes de soltar la pelota. A esa patada alta sumaba un control preciso y una gran variedad de lanzamientos. Terminó su carrera con 243 victorias y 142 derrotas, una efectividad de 2,89 y 2.303 ponches. Ganó 191 partidos en la década de 1960, más que ningún otro lanzador en esos años.
+d: Tuvo días memorables. El 15 de junio de 1963 lanzó un juego sin hits, una victoria por 1 a 0. Y el 2 de julio de ese año venció al gran Warren Spahn, también por 1 a 0, en un duelo de 16 entradas. Su carrera tuvo también un episodio oscuro: el 22 de agosto de 1965, en un partido contra los Dodgers, golpeó con su bate al receptor John Roseboro y fue suspendido y multado. Con el tiempo, ambos se reconciliaron, y Roseboro llegó a apoyar su candidatura al Salón de la Fama. En 1983, Marichal fue elegido para el Salón de la Fama, el primer nacido en la República Dominicana en lograrlo. Entre 1996 y 2000 fue ministro de Deportes de su país.
+src: https://en.wikipedia.org/wiki/Juan_Marichal | Wikipedia en inglés | Juan Marichal
+q: ¿Qué gesto hacía famoso a Juan Marichal al lanzar? | Levantaba la pierna muy alto ; Lanzaba con las dos manos ; Giraba de espaldas ; Lanzaba sin guante | 0 | Fue el primer dominicano en el Salón de la Fama, en 1983.

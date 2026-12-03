@@ -1,0 +1,84 @@
+@c-taj-mahal
+cat: cultura
+type: curiosidad
+sub: Arquitectura
+level: 1
+claim: hecho
+title: El Taj Mahal es una tumba construida por amor
+desc: El emperador Shah Jahan lo mandó levantar para su esposa, muerta al dar a luz a su hijo número catorce. Él acabó preso viéndolo desde lejos.
+b: El 17 de junio de 1631 murió Mumtaz Mahal, esposa del emperador mogol Shah Jahan, al dar a luz a su decimocuarto hijo. Ese mismo año, el emperador mandó construir en Agra, en la India, un mausoleo en su honor: el Taj Mahal.
+b: Las obras empezaron en 1632. El mausoleo se terminó en 1648 y el conjunto completo, hacia 1653. Se cree que participaron más de 20.000 obreros y artesanos, dirigidos por el arquitecto de la corte Ustad Ahmad Lahori. El edificio principal es de mármol blanco traído de Makrana, en Rajastán, con incrustaciones de piedras semipreciosas.
+d: Ese mármol parece cambiar de color a lo largo del día: rosado por la mañana, blanco lechoso al mediodía y dorado a la luz de la luna. La historia del emperador tuvo un final triste. En 1658, su propio hijo Aurangzeb lo destronó y lo mantuvo bajo arresto en el cercano Fuerte de Agra, desde donde podía ver el Taj Mahal. Cuando Shah Jahan murió, en 1666, fue enterrado junto a su esposa. En 1983, la UNESCO lo declaró Patrimonio de la Humanidad y lo describió como la joya del arte islámico en la India. Hoy recibe alrededor de cinco millones de visitantes al año.
+src: https://en.wikipedia.org/wiki/Taj_Mahal | Wikipedia en inglés | Taj Mahal
+q: ¿Para quién mandó construir Shah Jahan el Taj Mahal? | Para su esposa Mumtaz Mahal ; Para su padre ; Para sí mismo ; Para su hijo Aurangzeb | 0 | Ella murió en 1631 al dar a luz; él fue enterrado a su lado en 1666.
+
+@m-taj-mahal-manos
+cat: cultura
+type: mito
+verdict: falso
+sub: Arquitectura
+level: 1
+claim: leyenda
+title: «Shah Jahan mandó cortar las manos a los obreros del Taj Mahal»
+desc: Es una leyenda muy contada, pero no hay pruebas de que ocurriera. Tampoco hay pruebas de un «Taj Mahal negro» al otro lado del río.
+b: Una de las historias más repetidas sobre el Taj Mahal dice que, al terminar la obra, el emperador Shah Jahan mandó cortar las manos o mutilar a los obreros y artesanos que lo construyeron, para que nunca pudieran levantar otro edificio tan bello.
+b: Es una leyenda impactante, pero no hay pruebas concretas de que ocurriera. Se construyó entre 1632 y 1653 con la participación, según se cree, de más de 20.000 trabajadores, dirigidos por el arquitecto Ustad Ahmad Lahori.
+d: Otra leyenda famosa cuenta que Shah Jahan planeaba construir un segundo mausoleo, idéntico pero de mármol negro, al otro lado del río Yamuna, para ser enterrado allí, y que su caída del poder lo impidió. Tampoco hay pruebas. Las excavaciones en ese lugar encontraron piedras blancas que se habían oscurecido con el tiempo, no un edificio negro. Una reconstrucción posterior de un estanque en esa zona sugirió que el reflejo oscuro del Taj Mahal en el agua pudo haber dado origen al mito. Lo que sí es cierto es que el emperador acabó sus días preso en el Fuerte de Agra, depuesto por su hijo Aurangzeb, y que fue enterrado junto a su esposa, Mumtaz Mahal, en el mismo Taj Mahal.
+src: https://en.wikipedia.org/wiki/Taj_Mahal | Wikipedia en inglés | Taj Mahal
+q: ¿Hay pruebas de que Shah Jahan cortara las manos a los obreros del Taj Mahal? | No, no hay pruebas concretas ; Sí, está documentado ; Sí, lo confirmó la UNESCO ; Solo a los arquitectos | 0 | Es una leyenda sin respaldo documental, igual que la del «Taj Mahal negro».
+
+@c-chichen-itza
+cat: cultura
+type: curiosidad
+sub: Arquitectura
+level: 1
+claim: hecho
+title: En la pirámide de Chichén Itzá, una palmada devuelve un eco que suena como un pájaro
+desc: El templo de Kukulcán tiene unos 365 escalones, como los días del año. En los equinoccios, una sombra parece una serpiente que baja por la escalera.
+b: El Castillo, o templo de Kukulcán, es la gran pirámide escalonada de Chichén Itzá, en Yucatán, México. La construyeron los mayas entre los siglos VIII y XII, en honor a Kukulcán, la serpiente emplumada. Mide unos 24 metros, más unos seis del templo de la cima.
+b: Cada uno de sus cuatro lados tiene unos 91 escalones. Si se suma la plataforma superior como último escalón, el total es de unos 365, el número de días del año en el calendario maya haab. En los equinoccios de primavera y otoño, al caer la tarde, el sol proyecta sombras triangulares sobre una de las barandillas que crean la ilusión de una serpiente que desciende por la pirámide. No se sabe con certeza si fue intencionado.
+d: La pirámide guarda otras sorpresas. Si alguien da una palmada al pie de la escalera, el eco vuelve como un gorjeo descendente, que se ha comparado con el canto del quetzal. Un investigador llegó a plantear que la escalera se diseñó para imitarlo. En los años treinta, las excavaciones descubrieron una pirámide anterior escondida dentro, con un templo que contenía una estatua de Chac Mool y un trono rojo en forma de jaguar. Y en 2015 se encontró debajo un gran cenote, un pozo natural de agua. Desde alrededor de 2006 está prohibido subir a la pirámide, después de que una visitante muriera al caer.
+src: https://en.wikipedia.org/wiki/El_Castillo,_Chichen_Itza | Wikipedia en inglés | El Castillo, Chichen Itza
+q: ¿Cuántos escalones suma aproximadamente la pirámide de Kukulcán? | Unos 365, como los días del año ; 100 ; 52 ; 1.000 | 0 | Cada lado tiene unos 91 y la plataforma superior cuenta como el último.
+
+@c-flamenco
+cat: cultura
+type: curiosidad
+sub: Música
+level: 1
+claim: hecho
+title: Nadie sabe con seguridad por qué el flamenco se llama así
+desc: El arte andaluz, nacido con gran aporte gitano, es Patrimonio de la Humanidad desde 2010. Su nombre podría venir de «flamenco», es decir, de Flandes.
+b: El flamenco es un arte que se desarrolló en Andalucía, en el sur de España, con raíces también en Extremadura y Murcia. El pueblo gitano contribuyó de forma decisiva a su origen y a su profesionalización, aunque su estilo se considera propiamente andaluz. El 16 de noviembre de 2010, la UNESCO lo declaró Patrimonio Cultural Inmaterial de la Humanidad.
+b: Tiene varios elementos: el cante, la guitarra, el baile, conocido por el movimiento expresivo de los brazos y el zapateado, las palmas, que marcan el ritmo o compás, y el jaleo, los gritos de ánimo como el famoso «¡olé!».
+d: El registro más antiguo de la música flamenca es de 1774, en las «Cartas marruecas» de José Cadalso. La palabra «flamenco» para referirse a este género aparece por primera vez en un artículo de 1847. El origen del nombre sigue siendo un misterio. Una teoría sostiene que a los gitanos se les llamaba «flamencos», es decir, de Flandes, por una confusión entre lo alemán y lo flamenco. Otra lo relaciona con los cantores flamencos que trajo a España el rey Carlos I en 1516. Una tercera, propuesta por Blas Infante, defiende un origen árabe, pero no tiene mucha aceptación. Con el tiempo, el flamenco incorporó instrumentos nuevos, como el cajón peruano, que introdujo el guitarrista Paco de Lucía.
+src: https://en.wikipedia.org/wiki/Flamenco | Wikipedia en inglés | Flamenco
+q: ¿De dónde trajo Paco de Lucía el cajón que se usa en el flamenco? | De Perú ; De Cuba ; De Marruecos ; De la India | 0 | El flamenco es Patrimonio de la Humanidad desde 2010.
+
+@c-juan-luis-guerra
+cat: cultura
+type: curiosidad
+sub: República Dominicana
+level: 1
+claim: hecho
+title: El nombre del grupo 4.40 de Juan Luis Guerra viene de una nota musical
+desc: El 4.40 hace referencia a la afinación estándar de 440 hercios. Guerra estudió jazz en Boston y ha ganado 31 Grammy Latinos.
+b: Juan Luis Guerra nació en Santo Domingo el 7 de junio de 1957. Estudió en la Universidad Autónoma de Santo Domingo y en el Conservatorio Nacional de Música, y después se fue a Boston, en Estados Unidos, a estudiar en la prestigiosa escuela Berklee College of Music, donde se graduó en 1982 en composición de jazz.
+b: Al volver, formó su grupo, Juan Luis Guerra y 4.40. Ese nombre tan curioso tiene una explicación musical: viene de la afinación estándar, en la que la nota la vibra a 440 hercios. Es la referencia con la que se afinan los instrumentos en buena parte del mundo. El primer disco del grupo, «Soplando», salió en 1984.
+d: En 1988 grabó «Ojalá que llueva café», una de sus obras más aclamadas, que encabezó las listas en muchos países de América Latina. Pero su gran éxito llegó en 1990 con el disco «Bachata Rosa», que vendió más de cinco millones de copias y le dio su primer premio Grammy. Con canciones de merengue y de bachata, Guerra llevó la música dominicana a todo el mundo. A lo largo de su carrera ha vendido unos 15 millones de discos y ha ganado 31 premios Grammy Latinos y tres premios Grammy.
+src: https://en.wikipedia.org/wiki/Juan_Luis_Guerra | Wikipedia en inglés | Juan Luis Guerra
+q: ¿De dónde viene el nombre del grupo 4.40 de Juan Luis Guerra? | De la afinación estándar de 440 hercios ; De su dirección ; Del año de su fundación ; De una emisora de radio | 0 | La nota la vibra a 440 hercios en la afinación estándar.
+
+@c-david-ortiz
+cat: cultura
+type: curiosidad
+sub: Deporte
+level: 1
+claim: hecho
+title: Un dominicano ayudó a romper la «maldición del Bambino» de los Medias Rojas
+desc: David Ortiz, «Big Papi», ganó tres Series Mundiales con Boston y entró al Salón de la Fama en su primer intento, en 2022.
+b: David Ortiz nació en Santo Domingo el 18 de noviembre de 1975. Jugó 20 temporadas en las Grandes Ligas de béisbol: seis con los Mellizos de Minnesota, entre 1997 y 2002, y catorce con los Medias Rojas de Boston, entre 2003 y 2016. Era bateador designado, y los aficionados lo apodaron «Big Papi».
+b: En 2004, su juego ayudó a los Medias Rojas a ganar la Serie Mundial y a terminar con una sequía de 86 años sin títulos, conocida como la «maldición del Bambino». Según la leyenda, el equipo estaba maldito desde que vendió al legendario Babe Ruth, apodado «el Bambino», a los Yankees de Nueva York.
+d: Ortiz ganó otras dos Series Mundiales con Boston, en 2007 y en 2013, y en esta última fue elegido el jugador más valioso de la serie. Ese mismo año, poco después del atentado del maratón de Boston, pronunció en el estadio Fenway Park un discurso breve y apasionado en el que animó a la ciudad a mantenerse fuerte, y que se hizo muy famoso. Terminó su carrera con 541 jonrones. En 2022 fue elegido para el Salón de la Fama del Béisbol en su primera oportunidad, con el 77,9 % de los votos. En junio de 2019 sobrevivió a un ataque a tiros en un bar de Santo Domingo Este, donde resultó gravemente herido.
+src: https://en.wikipedia.org/wiki/David_Ortiz | Wikipedia en inglés | David Ortiz
+q: ¿Con qué equipo ganó David Ortiz tres Series Mundiales? | Los Medias Rojas de Boston ; Los Yankees de Nueva York ; Los Mellizos de Minnesota ; Los Gigantes de San Francisco | 0 | Su primer título, en 2004, rompió la «maldición del Bambino».

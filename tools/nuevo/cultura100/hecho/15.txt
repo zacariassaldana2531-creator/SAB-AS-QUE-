@@ -1,0 +1,70 @@
+@c-monte-rushmore
+cat: cultura
+type: curiosidad
+sub: Arquitectura
+level: 1
+claim: hecho
+title: El monte Rushmore iba a mostrar a los presidentes hasta la cintura, pero se acabó el dinero
+desc: Las caras de 18 metros se tallaron entre 1927 y 1941. Solo Washington tiene detalle por debajo de la barbilla, y la montaña es sagrada para los lakota.
+b: En el monte Rushmore, en las Colinas Negras de Dakota del Sur, Estados Unidos, se tallaron las cabezas de cuatro presidentes: George Washington, Thomas Jefferson, Theodore Roosevelt y Abraham Lincoln. Cada cabeza mide unos 18 metros de alto.
+b: La obra la dirigió el escultor Gutzon Borglum entre 1927 y 1941. Los trabajadores usaron dinamita y luego taladros para quitar unas 400.000 toneladas de roca. A pesar de lo peligroso del trabajo, no murió ningún obrero. Cuando Borglum falleció, en marzo de 1941, su hijo Lincoln Borglum se hizo cargo de la obra.
+d: El proyecto original era mucho más ambicioso: las figuras debían tallarse de la cabeza a la cintura. Pero el dinero se acabó, y los trabajos terminaron el 31 de octubre de 1941. Por eso, solo la escultura de Washington tiene algo de detalle por debajo de la barbilla. También se empezó a excavar una sala de archivos dentro de la montaña, a unos 20 metros de profundidad, que nunca se terminó. El monumento tiene además una historia polémica. La montaña es sagrada para el pueblo lakota, que la llama Tȟuŋkášila Šákpe Pahá, «los Seis Abuelos». Sus tierras les fueron arrebatadas a los sioux en la década de 1870, y los lakota siguen reclamando su devolución.
+src: https://en.wikipedia.org/wiki/Mount_Rushmore | Wikipedia en inglés | Mount Rushmore
+q: ¿Por qué las figuras del monte Rushmore no llegan hasta la cintura? | Porque se acabó el dinero ; Porque la roca se rompió ; Porque lo prohibió el Congreso ; Porque así se diseñó desde el principio | 0 | Solo la de Washington tiene detalle por debajo de la barbilla.
+
+@m-mariachi-frances
+cat: cultura
+type: mito
+verdict: falso
+sub: Música
+level: 1
+claim: leyenda
+title: «La palabra mariachi viene del francés "mariage", boda»
+desc: Fue una explicación popular, pero una carta de un sacerdote de 1852 demuestra que la palabra se usaba antes de la intervención francesa en México.
+b: El mariachi es una tradición musical mexicana nacida en el oeste del país. La mayoría de las fuentes sitúan su origen en Cocula, Jalisco, en el siglo XIX, a partir de una música más antigua, el son jalisciense, aunque los estados vecinos de Colima, Nayarit y Michoacán también lo reclaman. En 2011, la UNESCO lo declaró Patrimonio Cultural Inmaterial de la Humanidad.
+b: Durante mucho tiempo se repitió que la palabra «mariachi» venía del francés «mariage», boda, porque los músicos habrían tocado en las bodas durante la intervención francesa en México, en la década de 1860. Esa explicación está descartada: una carta escrita por un sacerdote en 1852 demuestra que la palabra ya se usaba antes de que llegaran los franceses.
+d: El mariachi también ha cambiado con el tiempo. Los primeros grupos solo usaban instrumentos de cuerda, como guitarras y arpas. Hoy, un mariachi típico incluye violines, una vihuela, un guitarrón, que funciona como bajo, y trompetas. Las trompetas se añadieron en la década de 1920, cuando el jazz y la música cubana se hicieron populares. Los músicos adoptaron además el traje de charro, inspirado en la ropa de los vaqueros mexicanos, que se convirtió en un símbolo visual de la identidad del país. En la ciudad de México, la plaza Garibaldi es el centro tradicional del mariachi: allí los músicos buscan contratos y tocan para quienes pasan.
+src: https://en.wikipedia.org/wiki/Mariachi | Wikipedia en inglés | Mariachi
+q: ¿Qué prueba que «mariachi» no viene del francés «mariage»? | Una carta de 1852, anterior a la llegada de los franceses ; Un diccionario francés ; Una canción de 1900 ; Un decreto de la UNESCO | 0 | La intervención francesa en México fue en la década de 1860.
+
+@c-capoeira
+cat: cultura
+type: curiosidad
+sub: Tradiciones
+level: 1
+claim: hecho
+title: La capoeira, mezcla de lucha y baile, estuvo prohibida en Brasil
+desc: Nació entre los africanos esclavizados en Brasil. El código penal de 1890 la convirtió en delito, y no se legalizó hasta 1937.
+b: La capoeira es un arte marcial afrobrasileño que combina lucha, baile, acrobacias y música. Su origen exacto es incierto: surgió entre los africanos llevados a Brasil durante la época colonial, y algunos estudiosos la relacionan con un arte marcial de Angola llamado engolo. La primera mención documentada es un expediente judicial de 1789 que la trataba como un delito grave.
+b: Durante buena parte del siglo XIX fue reprimida, y el código penal de Brasil de 1890 la incluyó oficialmente entre los delitos. Los capoeiristas podían ser castigados por practicarla.
+d: Su recuperación llegó en el siglo XX. A principios de los años treinta, el maestro Bimba creó un estilo más estructurado, conocido como capoeira regional, y en 1937 el gobierno legalizó la capoeira y la promovió como deporte nacional. Se practica en una «roda», un círculo ceremonial en el que dos jugadores se enfrentan mientras los demás cantan, tocan palmas e instrumentos. El instrumento principal es el berimbau, un arco musical con una sola cuerda. Su movimiento fundamental es la «ginga», un balanceo rítmico de un lado a otro que mantiene al jugador siempre en movimiento. En 2014, la UNESCO incluyó la roda de capoeira en su lista del Patrimonio Cultural Inmaterial de la Humanidad.
+src: https://en.wikipedia.org/wiki/Capoeira | Wikipedia en inglés | Capoeira
+q: ¿En qué año se legalizó la capoeira en Brasil? | En 1937 ; En 1789 ; En 1890 ; En 2014 | 0 | El código penal de 1890 la había convertido en delito.
+
+@c-origami-ciencia
+cat: cultura
+type: curiosidad
+sub: Arte
+level: 1
+claim: hecho
+title: El arte japonés de doblar papel se usa para desplegar paneles solares en el espacio
+desc: Un pliegue inventado para mapas, el pliegue Miura, sirve para abrir grandes paneles de satélites. El origami también ha inspirado airbags y stents.
+b: La palabra «origami» une dos palabras japonesas: «oru», doblar, y «kami», papel. Antes de que este término se hiciera común, el arte de doblar papel se conocía con otros nombres, como «orikata» u «orimono». El papel llegó a Japón desde China, a través de la península de Corea, hacia el siglo VII, aunque no se sabe con exactitud cuándo empezó la práctica de doblarlo.
+b: En el siglo XX, el japonés Akira Yoshizawa renovó este arte. Desarrolló la técnica del plegado en húmedo y un sistema de diagramas, junto con Samuel Randlett, que permitió enseñar figuras en todo el mundo con los mismos símbolos.
+d: Lo sorprendente es que el origami ha salido del mundo de las manualidades para llegar a la ciencia y la ingeniería. Las ideas del plegado de papel han ayudado a diseñar los stents, pequeños tubos que se despliegan dentro de las arterias, y las bolsas de aire de los coches. El llamado pliegue Miura, un pliegue rígido pensado para mapas, se ha usado para desplegar grandes paneles solares de satélites. El origami interesa también a los matemáticos: con pliegues de papel se pueden resolver problemas que no se pueden resolver con regla y compás, como dividir un ángulo en tres partes iguales o duplicar un cubo. Un simple trozo de papel esconde mucha más ciencia de lo que parece.
+src: https://en.wikipedia.org/wiki/Origami | Wikipedia en inglés | Origami
+q: ¿Qué significa la palabra japonesa «origami»? | Doblar papel ; Grulla de papel ; Arte antiguo ; Papel de colores | 0 | Une «oru», doblar, y «kami», papel.
+
+@c-samba
+cat: cultura
+type: curiosidad
+sub: Música
+level: 1
+claim: hecho
+title: El samba fue perseguido por la policía antes de convertirse en símbolo de Brasil
+desc: Nació en comunidades afrobrasileñas de Bahía. Su primer gran hito como canción, «Pelo Telefone», se registró en 1916.
+b: El samba es un conjunto de ritmos que forman los géneros musicales más conocidos de Brasil. Nació en las comunidades afrobrasileñas de Bahía, a finales del siglo XIX y principios del XX, a partir de tradiciones musicales de África occidental y de danzas rurales como el samba de roda. Al principio, la palabra se refería a un baile popular, y más tarde a un baile en círculo y a un género musical.
+b: En sus inicios, el samba fue perseguido, y sus músicos sufrían a menudo la vigilancia de la policía. Con el tiempo, sin embargo, pasó de ser una música marginada a convertirse en uno de los grandes símbolos de la identidad brasileña.
+d: En Río de Janeiro, la canción «Pelo Telefone», registrada en 1916 y publicada en 1917, se considera el gran hito fundacional del samba como género de canción. La registró el músico Donga, aunque se discutió que fuera su único autor. A finales de los años veinte, en el barrio de Estácio, el samba adoptó un ritmo más sincopado, el que hoy se reconoce. Las escuelas de samba y la radio lo popularizaron en todo el país. Del samba nacieron después otros estilos, como la bossa nova y el pagode. En 2005, la UNESCO declaró el samba de roda Patrimonio Cultural Inmaterial de la Humanidad, y en 2007 Brasil reconoció el samba carioca como patrimonio cultural del país.
+src: https://en.wikipedia.org/wiki/Samba | Wikipedia en inglés | Samba
+q: ¿Qué canción se considera el hito fundacional del samba como género de canción? | «Pelo Telefone» ; «La garota de Ipanema» ; «Aquarela do Brasil» ; «Mas que nada» | 0 | Se registró en 1916 y se publicó en 1917.

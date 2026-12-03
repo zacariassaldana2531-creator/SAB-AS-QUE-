@@ -1,4 +1,4 @@
-/* Lumbrario — Base de contenido v6 (847 contenidos, 929 preguntas).
+/* Lumbrario — Base de contenido v6 (883 contenidos, 965 preguntas).
  * Cada contenido tiene fuentes verificadas automáticamente contra el texto de la fuente.
  * Tipos: "articulo" | "curiosidad" | "mito". Estado: "publicado" | "borrador". Nivel: 1-3.
  * Este archivo lo puede regenerar el panel admin (admin.html → Publicar → Descargar content.js).
@@ -44713,6 +44713,1345 @@ window.SQ_CONTENT = {
      "note": "Publicación, con datos verificados contra las fuentes"
     }
    ]
+  },
+  {
+   "id": "c-burj-khalifa",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arquitectura",
+   "title": "El edificio más alto del mundo cambió de nombre el mismo día de su inauguración",
+   "desc": "El Burj Khalifa, en Dubái, mide casi 830 metros. Se iba a llamar Burj Dubái, pero se rebautizó en honor al presidente de los Emiratos.",
+   "body": "El Burj Khalifa, en Dubái, Emiratos Árabes Unidos, es la estructura más alta construida por el ser humano. Mide 828 metros hasta el techo y unos 830 metros hasta la punta de su aguja. Tiene 154 plantas utilizables y otras nueve de mantenimiento, 163 en total, más que ningún otro edificio.\n\nLas obras empezaron en enero de 2004 y el rascacielos se inauguró oficialmente el 4 de enero de 2010. Durante la construcción se llamaba Burj Dubái, es decir, «Torre de Dubái». Pero el día de la inauguración se anunció un nombre nuevo: Burj Khalifa, en honor al jeque Khalifa bin Zayed Al Nahyan, entonces presidente del país.",
+   "deep": "El cambio de nombre tuvo una razón económica: se hizo como reconocimiento al apoyo financiero que el emirato vecino de Abu Dabi, gobernado por Khalifa, prestó a Dubái durante su crisis de deuda. El edificio lo diseñó el arquitecto Adrian Smith, del estudio estadounidense Skidmore, Owings & Merrill, con sede en Chicago, y su ingeniero estructural jefe fue Bill Baker. Según el presidente de la promotora Emaar Properties, costó unos 1.500 millones de dólares. Con él, Dubái le arrebató el título de edificio más alto del mundo al Taipei 101, de Taiwán, que lo tenía desde 2004. El Burj Khalifa tiene además la instalación de ascensores a mayor altura del mundo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Burj Khalifa",
+     "org": "Wikipedia en inglés",
+     "title": "Burj Khalifa",
+     "u": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-opera-sidney",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arquitectura",
+   "title": "El arquitecto de la Ópera de Sídney nunca vio su obra terminada",
+   "desc": "Jørn Utzon ganó el concurso en 1957, dimitió en 1966 y no volvió a Australia. La obra acabó diez años tarde y costó muchísimo más de lo previsto.",
+   "body": "En enero de 1957, un jurado anunció el ganador del concurso internacional para diseñar una ópera en Sídney, Australia: el arquitecto danés Jørn Utzon, elegido entre 233 propuestas. Su diseño, con unas cubiertas en forma de velas o conchas sobre el puerto, era muy audaz y muy difícil de construir.\n\nLas obras empezaron en marzo de 1959. Se esperaba terminarlas en enero de 1963, con un presupuesto de 3,5 millones de libras. Pero los problemas técnicos y los retrasos se acumularon, y Utzon se enfrentó con el gobierno de Nueva Gales del Sur por los honorarios y el control del proyecto.",
+   "deep": "El 28 de febrero de 1966, Utzon abandonó la obra. Otros arquitectos, con Peter Hall al frente del diseño, la terminaron. La reina Isabel II inauguró la Ópera el 20 de octubre de 1973, diez años más tarde de lo previsto. El coste final fue de 102 millones de dólares australianos, un sobrecoste enorme respecto al presupuesto inicial. Utzon no asistió a la inauguración, nunca regresó a Australia y murió en 2008 sin haber visto el edificio terminado. Sin embargo, su obra se convirtió en el símbolo de Australia. Sus cubiertas están revestidas con 1.056.006 tejas de dos tonos, blanco brillante y crema mate. En 2007, la Ópera fue declarada Patrimonio de la Humanidad por la UNESCO.",
+   "sources": [
+    {
+     "t": "Wikipedia — Sydney Opera House",
+     "org": "Wikipedia en inglés",
+     "title": "Sydney Opera House",
+     "u": "https://en.wikipedia.org/wiki/Sydney_Opera_House",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-cristo-redentor",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arquitectura",
+   "title": "El Cristo Redentor de Río perdió un dedo por culpa de un rayo",
+   "desc": "La estatua mide 30 metros y sus brazos abiertos abarcan 28. Su cara la esculpió un artista rumano, y los rayos la han dañado varias veces.",
+   "body": "El Cristo Redentor domina la ciudad de Río de Janeiro, en Brasil, desde la cima del cerro del Corcovado. Mide 30 metros de altura, 38 si se cuenta el pedestal, y sus brazos abiertos abarcan 28 metros de punta a punta. Se construyó entre 1922 y 1931, y se inauguró el 12 de octubre de 1931.\n\nFue una obra de varios países. El escultor franco-polaco Paul Landowski creó la estatua; el ingeniero brasileño Heitor da Silva Costa la construyó, en colaboración con el ingeniero francés Albert Caquot; y su rostro lo esculpió el rumano Gheorghe Leonida.",
+   "deep": "La estatua está hecha de hormigón armado y recubierta por fuera con piedra esteatita, una roca blanda. Por su altura y su situación en lo alto de una montaña, es un blanco frecuente de los rayos. Un rayo la dañó el 10 de febrero de 2008, y otro, el 17 de enero de 2014, le arrancó un dedo de la mano derecha. A pesar de esos golpes, el Cristo Redentor sigue siendo el gran símbolo de Río y de Brasil. El 7 de julio de 2007 fue elegido una de las Nuevas Siete Maravillas del Mundo, en una votación popular internacional.",
+   "sources": [
+    {
+     "t": "Wikipedia — Christ the Redeemer (statue)",
+     "org": "Wikipedia en inglés",
+     "title": "Christ the Redeemer (statue)",
+     "u": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue)",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-golden-gate",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arquitectura",
+   "title": "El puente Golden Gate es naranja para que se vea entre la niebla",
+   "desc": "La Marina de EE. UU. quería pintarlo con rayas negras y amarillas. Una red de seguridad salvó a 19 obreros durante su construcción.",
+   "body": "El puente Golden Gate, en San Francisco, Estados Unidos, se abrió al público el 27 de mayo de 1937. Su tramo central mide unos 1.280 metros, y fue el puente colgante con el vano principal más largo del mundo hasta 1964, cuando lo superó el puente Verrazzano-Narrows, en Nueva York.\n\nSu famoso color tiene nombre propio: «naranja internacional». Lo eligió el arquitecto consultor Irving Morrow porque armoniza con el paisaje y porque hace que el puente se vea mejor en la niebla, muy frecuente en la bahía. La Marina de Estados Unidos había propuesto pintarlo con rayas negras y amarillas.",
+   "deep": "La construcción del puente estuvo dirigida por el ingeniero Joseph Strauss, aunque gran parte del trabajo de ingeniería la hicieron Leon Moisseiff y Charles Ellis; en 2007, el distrito del puente reconoció a Ellis un papel principal en el diseño. Durante las obras se instaló una red de seguridad bajo el puente. Esa red salvó la vida de 19 hombres que cayeron, que formaron un club con un nombre irónico: el «Club de la mitad del camino al infierno». Aun así, once trabajadores murieron en caídas, diez de ellos el 17 de febrero de 1937, cuando un andamio cayó y rompió la red.",
+   "sources": [
+    {
+     "t": "Wikipedia — Golden Gate Bridge",
+     "org": "Wikipedia en inglés",
+     "title": "Golden Gate Bridge",
+     "u": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-sagrada-familia",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arquitectura",
+   "title": "La Sagrada Familia estuvo más de 130 años en obras sin licencia de construcción",
+   "desc": "Las obras empezaron en 1882 y el permiso llegó en 2019. Con su torre central de 172,5 metros, es la iglesia más alta del mundo.",
+   "body": "La Sagrada Familia, en Barcelona, España, empezó a construirse el 19 de marzo de 1882, bajo la dirección del arquitecto Francisco de Paula del Villar. Al año siguiente, en 1883, el proyecto pasó a manos de Antoni Gaudí, que lo transformó por completo y le dedicó el resto de su vida.\n\nCuando Gaudí murió, en 1926, la obra apenas estaba terminada entre un 15 y un 25 por ciento. Desde entonces, otros arquitectos han continuado el trabajo durante generaciones. Un dato curioso: durante unos 136 años, la basílica se construyó sin licencia municipal. El Ayuntamiento de Barcelona no concedió el permiso hasta el 7 de junio de 2019.",
+   "deep": "En 2010, el papa Benedicto XVI la consagró y la proclamó basílica. El 20 de febrero de 2026, la torre central, dedicada a Jesucristo, alcanzó su altura definitiva: 172,5 metros. Gaudí la diseñó para que fuera un metro más baja que la montaña de Montjuïc. Con esa torre, la Sagrada Familia se convirtió en la iglesia más alta del mundo, 11 metros por encima de la catedral de Ulm, en Alemania. Parte de la obra de Gaudí en el templo, como la fachada del Nacimiento y la cripta, es Patrimonio de la Humanidad desde 2005.",
+   "sources": [
+    {
+     "t": "Wikipedia — Sagrada Família",
+     "org": "Wikipedia en inglés",
+     "title": "Sagrada Família",
+     "u": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-alhambra",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arquitectura",
+   "title": "El nombre de la Alhambra significa «la roja»",
+   "desc": "El palacio nazarí de Granada debe su nombre al color de sus muros. Allí, en 1492, Colón recibió el apoyo de los Reyes Católicos.",
+   "body": "La Alhambra es un conjunto de palacios y fortalezas en Granada, España. Empezó a construirla en 1238 Muhammad I ibn al-Ahmar, primer emir de la dinastía nazarí y fundador del Emirato de Granada, el último reino musulmán de la península ibérica.\n\nSu nombre viene del árabe «al-Hamrá», que significa «la roja». Se refiere al color rojizo de sus muros, construidos con tierra apisonada que contenía óxido de hierro de la arcilla local. Uno de sus rincones más famosos es el Patio de los Leones, construido en el siglo XIV por Muhammad V. Su fuente central está sostenida por doce leones de mármol, y en el borde de la taza hay grabado un poema de Ibn Zamrak.",
+   "deep": "En enero de 1492, el último sultán nazarí, Muhammad XI, conocido en España como Boabdil, entregó el Emirato de Granada a los Reyes Católicos. La Alhambra no fue atacada. Desde entonces se convirtió en residencia real, y fue allí donde Cristóbal Colón obtuvo el respaldo de los reyes para su expedición, que ese mismo año llegaría a América. Siglos más tarde, el escritor estadounidense Washington Irving vivió en Granada en 1830 y publicó en 1832 sus «Cuentos de la Alhambra», un libro que despertó el interés internacional por el monumento. En 1984, la Alhambra fue declarada Patrimonio de la Humanidad por la UNESCO, y hoy es uno de los lugares más visitados de España.",
+   "sources": [
+    {
+     "t": "Wikipedia — Alhambra",
+     "org": "Wikipedia en inglés",
+     "title": "Alhambra",
+     "u": "https://en.wikipedia.org/wiki/Alhambra",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-altos-chavon",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "República Dominicana",
+   "title": "Altos de Chavón parece un pueblo del siglo XVI, pero se construyó a partir de 1976",
+   "desc": "Este pueblo de piedra en La Romana es una recreación de un pueblo mediterráneo. Su anfiteatro de 5.000 asientos abrió en 1982 con un concierto en el que cantó Frank Sinatra.",
+   "body": "Altos de Chavón, en La Romana, República Dominicana, se alza sobre el río Chavón y parece un antiguo pueblo europeo, con calles empedradas, una iglesia y casas de piedra. Pero no es antiguo: es una recreación de un pueblo mediterráneo al estilo del siglo XVI.\n\nEl proyecto lo idearon el arquitecto italiano Roberto Copa y el empresario Charles Bluhdorn, presidente de Gulf+Western, la compañía matriz de los estudios Paramount Pictures. Las obras empezaron en 1976 y se terminaron a principios de los años ochenta. Para levantarlo se usó la piedra de una montaña que se había volado para construir una carretera cercana. Su arquitectura recuerda a la de la Zona Colonial de Santo Domingo.",
+   "deep": "Una de sus joyas es un anfiteatro de estilo romano con capacidad para 5.000 personas, que se abrió en agosto de 1982. Ese mismo mes se celebró allí el Concierto de las Américas, en el que actuó, entre otros, Frank Sinatra. Altos de Chavón alberga además una escuela de diseño, fundada en 1983 y afiliada a la prestigiosa Parsons School of Design de Nueva York. Todo el conjunto se asoma al río Chavón desde lo alto.",
+   "sources": [
+    {
+     "t": "Wikipedia — Altos de Chavón",
+     "org": "Wikipedia en inglés",
+     "title": "Altos de Chavón",
+     "u": "https://en.wikipedia.org/wiki/Altos_de_Chav%C3%B3n",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ambar-dominicano",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "República Dominicana",
+   "title": "El ámbar dominicano guarda insectos de hace millones de años",
+   "desc": "Procede de la resina de un árbol extinto. Es casi siempre transparente y tiene muchos fósiles atrapados. Existe una rara variedad azul.",
+   "body": "El ámbar es resina de árbol fosilizada. La República Dominicana es famosa por el suyo, que procede de la resina de un árbol ya extinto, llamado Hymenaea protera. Su edad se discute: un estudio de principios de los años noventa le atribuyó hasta 40 millones de años, mientras que otros investigadores proponen entre 15 y 20 millones, según los microfósiles marinos de los sedimentos que lo rodean.\n\nA diferencia del ámbar del Báltico, el otro gran ámbar del mundo, el dominicano es casi siempre transparente. Además, contiene una cantidad mayor de inclusiones fósiles: insectos, arañas, plantas y otros pequeños seres vivos que quedaron atrapados en la resina cuando aún era pegajosa.",
+   "deep": "Gracias a esos fósiles, los científicos han podido reconstruir cómo era un bosque tropical que desapareció hace millones de años. Cada pieza con una inclusión es como una pequeña cápsula del tiempo. El ámbar dominicano se extrae principalmente en la Cordillera Septentrional, en el norte del país, y en zonas del este como Bayaguana y Sabana de la Mar. Existe además una variedad muy rara y apreciada: el ámbar azul, que brilla con un tono azulado bajo ciertas luces gracias a la fluorescencia. Se encuentra sobre todo en la mina de Palo Quemado, al sur de La Cumbre. El ámbar es hoy uno de los productos más emblemáticos de la artesanía y la joyería dominicanas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Dominican amber",
+     "org": "Wikipedia en inglés",
+     "title": "Dominican amber",
+     "u": "https://en.wikipedia.org/wiki/Dominican_amber",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-oscar-de-la-renta",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "República Dominicana",
+   "title": "Un dominicano vistió a varias primeras damas de Estados Unidos",
+   "desc": "Óscar de la Renta nació en Santo Domingo en 1932, se formó con Balenciaga y dirigió la alta costura de la casa Balmain.",
+   "body": "Óscar de la Renta nació en Santo Domingo el 22 de julio de 1932. A los 18 años se fue a Madrid a estudiar pintura en la Real Academia de Bellas Artes de San Fernando. Pero su camino terminó siendo la moda: se formó como aprendiz con el gran diseñador español Cristóbal Balenciaga, a quien consideraba su mentor.\n\nEn 1961 trabajó en París como asistente de alta costura en la casa Lanvin, y después pasó dos años en Nueva York trabajando para Elizabeth Arden. En 1965 tomó las riendas de la marca de la diseñadora Jane Derby tras su muerte, y desde ahí construyó su propia firma.",
+   "deep": "Sus diseños elegantes lo hicieron famoso entre las mujeres más influyentes. Vistió a Jacqueline Kennedy y, más tarde, a otras primeras damas de Estados Unidos, como Laura Bush. Entre 1993 y 2002 diseñó además las colecciones de alta costura de la casa francesa Balmain. Fue presidente del Consejo de Diseñadores de Moda de América en dos etapas y en 1990 recibió su premio a toda una carrera. Nunca olvidó su país: tenía la doble nacionalidad dominicana y estadounidense, casas en Casa de Campo y Punta Cana, y actuaba como un embajador no oficial de la República Dominicana. Murió el 20 de octubre de 2014, a los 82 años, en su casa de Kent, Connecticut.",
+   "sources": [
+    {
+     "t": "Wikipedia — Oscar de la Renta",
+     "org": "Wikipedia en inglés",
+     "title": "Oscar de la Renta",
+     "u": "https://en.wikipedia.org/wiki/Oscar_de_la_Renta",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-juan-marichal",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Deporte",
+   "title": "Juan Marichal fue el primer dominicano en el Salón de la Fama del béisbol",
+   "desc": "El «Dominicano Dandy», famoso por su patada alta, fue el lanzador con más victorias de los años sesenta. Entró al Salón de la Fama en 1983.",
+   "body": "Juan Marichal nació el 20 de octubre de 1937 en Laguna Verde, República Dominicana. Jugó 16 temporadas en las Grandes Ligas, entre 1960 y 1975, casi todas con los Gigantes de San Francisco. En Estados Unidos lo apodaron «el Dandy Dominicano».\n\nEra inconfundible por su forma de lanzar: levantaba la pierna muy alto antes de soltar la pelota. A esa patada alta sumaba un control preciso y una gran variedad de lanzamientos. Terminó su carrera con 243 victorias y 142 derrotas, una efectividad de 2,89 y 2.303 ponches. Ganó 191 partidos en la década de 1960, más que ningún otro lanzador en esos años.",
+   "deep": "Tuvo días memorables. El 15 de junio de 1963 lanzó un juego sin hits, una victoria por 1 a 0. Y el 2 de julio de ese año venció al gran Warren Spahn, también por 1 a 0, en un duelo de 16 entradas. Su carrera tuvo también un episodio oscuro: el 22 de agosto de 1965, en un partido contra los Dodgers, golpeó con su bate al receptor John Roseboro y fue suspendido y multado. Con el tiempo, ambos se reconciliaron, y Roseboro llegó a apoyar su candidatura al Salón de la Fama. En 1983, Marichal fue elegido para el Salón de la Fama, el primer nacido en la República Dominicana en lograrlo. Entre 1996 y 2000 fue ministro de Deportes de su país.",
+   "sources": [
+    {
+     "t": "Wikipedia — Juan Marichal",
+     "org": "Wikipedia en inglés",
+     "title": "Juan Marichal",
+     "u": "https://en.wikipedia.org/wiki/Juan_Marichal",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-taj-mahal",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arquitectura",
+   "title": "El Taj Mahal es una tumba construida por amor",
+   "desc": "El emperador Shah Jahan lo mandó levantar para su esposa, muerta al dar a luz a su hijo número catorce. Él acabó preso viéndolo desde lejos.",
+   "body": "El 17 de junio de 1631 murió Mumtaz Mahal, esposa del emperador mogol Shah Jahan, al dar a luz a su decimocuarto hijo. Ese mismo año, el emperador mandó construir en Agra, en la India, un mausoleo en su honor: el Taj Mahal.\n\nLas obras empezaron en 1632. El mausoleo se terminó en 1648 y el conjunto completo, hacia 1653. Se cree que participaron más de 20.000 obreros y artesanos, dirigidos por el arquitecto de la corte Ustad Ahmad Lahori. El edificio principal es de mármol blanco traído de Makrana, en Rajastán, con incrustaciones de piedras semipreciosas.",
+   "deep": "Ese mármol parece cambiar de color a lo largo del día: rosado por la mañana, blanco lechoso al mediodía y dorado a la luz de la luna. La historia del emperador tuvo un final triste. En 1658, su propio hijo Aurangzeb lo destronó y lo mantuvo bajo arresto en el cercano Fuerte de Agra, desde donde podía ver el Taj Mahal. Cuando Shah Jahan murió, en 1666, fue enterrado junto a su esposa. En 1983, la UNESCO lo declaró Patrimonio de la Humanidad y lo describió como la joya del arte islámico en la India. Hoy recibe alrededor de cinco millones de visitantes al año.",
+   "sources": [
+    {
+     "t": "Wikipedia — Taj Mahal",
+     "org": "Wikipedia en inglés",
+     "title": "Taj Mahal",
+     "u": "https://en.wikipedia.org/wiki/Taj_Mahal",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-taj-mahal-manos",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arquitectura",
+   "verdict": "falso",
+   "title": "«Shah Jahan mandó cortar las manos a los obreros del Taj Mahal»",
+   "desc": "Es una leyenda muy contada, pero no hay pruebas de que ocurriera. Tampoco hay pruebas de un «Taj Mahal negro» al otro lado del río.",
+   "body": "Una de las historias más repetidas sobre el Taj Mahal dice que, al terminar la obra, el emperador Shah Jahan mandó cortar las manos o mutilar a los obreros y artesanos que lo construyeron, para que nunca pudieran levantar otro edificio tan bello.\n\nEs una leyenda impactante, pero no hay pruebas concretas de que ocurriera. Se construyó entre 1632 y 1653 con la participación, según se cree, de más de 20.000 trabajadores, dirigidos por el arquitecto Ustad Ahmad Lahori.",
+   "deep": "Otra leyenda famosa cuenta que Shah Jahan planeaba construir un segundo mausoleo, idéntico pero de mármol negro, al otro lado del río Yamuna, para ser enterrado allí, y que su caída del poder lo impidió. Tampoco hay pruebas. Las excavaciones en ese lugar encontraron piedras blancas que se habían oscurecido con el tiempo, no un edificio negro. Una reconstrucción posterior de un estanque en esa zona sugirió que el reflejo oscuro del Taj Mahal en el agua pudo haber dado origen al mito. Lo que sí es cierto es que el emperador acabó sus días preso en el Fuerte de Agra, depuesto por su hijo Aurangzeb, y que fue enterrado junto a su esposa, Mumtaz Mahal, en el mismo Taj Mahal.",
+   "sources": [
+    {
+     "t": "Wikipedia — Taj Mahal",
+     "org": "Wikipedia en inglés",
+     "title": "Taj Mahal",
+     "u": "https://en.wikipedia.org/wiki/Taj_Mahal",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "leyenda",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-chichen-itza",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arquitectura",
+   "title": "En la pirámide de Chichén Itzá, una palmada devuelve un eco que suena como un pájaro",
+   "desc": "El templo de Kukulcán tiene unos 365 escalones, como los días del año. En los equinoccios, una sombra parece una serpiente que baja por la escalera.",
+   "body": "El Castillo, o templo de Kukulcán, es la gran pirámide escalonada de Chichén Itzá, en Yucatán, México. La construyeron los mayas entre los siglos VIII y XII, en honor a Kukulcán, la serpiente emplumada. Mide unos 24 metros, más unos seis del templo de la cima.\n\nCada uno de sus cuatro lados tiene unos 91 escalones. Si se suma la plataforma superior como último escalón, el total es de unos 365, el número de días del año en el calendario maya haab. En los equinoccios de primavera y otoño, al caer la tarde, el sol proyecta sombras triangulares sobre una de las barandillas que crean la ilusión de una serpiente que desciende por la pirámide. No se sabe con certeza si fue intencionado.",
+   "deep": "La pirámide guarda otras sorpresas. Si alguien da una palmada al pie de la escalera, el eco vuelve como un gorjeo descendente, que se ha comparado con el canto del quetzal. Un investigador llegó a plantear que la escalera se diseñó para imitarlo. En los años treinta, las excavaciones descubrieron una pirámide anterior escondida dentro, con un templo que contenía una estatua de Chac Mool y un trono rojo en forma de jaguar. Y en 2015 se encontró debajo un gran cenote, un pozo natural de agua. Desde alrededor de 2006 está prohibido subir a la pirámide, después de que una visitante muriera al caer.",
+   "sources": [
+    {
+     "t": "Wikipedia — El Castillo, Chichen Itza",
+     "org": "Wikipedia en inglés",
+     "title": "El Castillo, Chichen Itza",
+     "u": "https://en.wikipedia.org/wiki/El_Castillo,_Chichen_Itza",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-flamenco",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Música",
+   "title": "Nadie sabe con seguridad por qué el flamenco se llama así",
+   "desc": "El arte andaluz, nacido con gran aporte gitano, es Patrimonio de la Humanidad desde 2010. Su nombre podría venir de «flamenco», es decir, de Flandes.",
+   "body": "El flamenco es un arte que se desarrolló en Andalucía, en el sur de España, con raíces también en Extremadura y Murcia. El pueblo gitano contribuyó de forma decisiva a su origen y a su profesionalización, aunque su estilo se considera propiamente andaluz. El 16 de noviembre de 2010, la UNESCO lo declaró Patrimonio Cultural Inmaterial de la Humanidad.\n\nTiene varios elementos: el cante, la guitarra, el baile, conocido por el movimiento expresivo de los brazos y el zapateado, las palmas, que marcan el ritmo o compás, y el jaleo, los gritos de ánimo como el famoso «¡olé!».",
+   "deep": "El registro más antiguo de la música flamenca es de 1774, en las «Cartas marruecas» de José Cadalso. La palabra «flamenco» para referirse a este género aparece por primera vez en un artículo de 1847. El origen del nombre sigue siendo un misterio. Una teoría sostiene que a los gitanos se les llamaba «flamencos», es decir, de Flandes, por una confusión entre lo alemán y lo flamenco. Otra lo relaciona con los cantores flamencos que trajo a España el rey Carlos I en 1516. Una tercera, propuesta por Blas Infante, defiende un origen árabe, pero no tiene mucha aceptación. Con el tiempo, el flamenco incorporó instrumentos nuevos, como el cajón peruano, que introdujo el guitarrista Paco de Lucía.",
+   "sources": [
+    {
+     "t": "Wikipedia — Flamenco",
+     "org": "Wikipedia en inglés",
+     "title": "Flamenco",
+     "u": "https://en.wikipedia.org/wiki/Flamenco",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-juan-luis-guerra",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "República Dominicana",
+   "title": "El nombre del grupo 4.40 de Juan Luis Guerra viene de una nota musical",
+   "desc": "El 4.40 hace referencia a la afinación estándar de 440 hercios. Guerra estudió jazz en Boston y ha ganado 31 Grammy Latinos.",
+   "body": "Juan Luis Guerra nació en Santo Domingo el 7 de junio de 1957. Estudió en la Universidad Autónoma de Santo Domingo y en el Conservatorio Nacional de Música, y después se fue a Boston, en Estados Unidos, a estudiar en la prestigiosa escuela Berklee College of Music, donde se graduó en 1982 en composición de jazz.\n\nAl volver, formó su grupo, Juan Luis Guerra y 4.40. Ese nombre tan curioso tiene una explicación musical: viene de la afinación estándar, en la que la nota la vibra a 440 hercios. Es la referencia con la que se afinan los instrumentos en buena parte del mundo. El primer disco del grupo, «Soplando», salió en 1984.",
+   "deep": "En 1988 grabó «Ojalá que llueva café», una de sus obras más aclamadas, que encabezó las listas en muchos países de América Latina. Pero su gran éxito llegó en 1990 con el disco «Bachata Rosa», que vendió más de cinco millones de copias y le dio su primer premio Grammy. Con canciones de merengue y de bachata, Guerra llevó la música dominicana a todo el mundo. A lo largo de su carrera ha vendido unos 15 millones de discos y ha ganado 31 premios Grammy Latinos y tres premios Grammy.",
+   "sources": [
+    {
+     "t": "Wikipedia — Juan Luis Guerra",
+     "org": "Wikipedia en inglés",
+     "title": "Juan Luis Guerra",
+     "u": "https://en.wikipedia.org/wiki/Juan_Luis_Guerra",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-david-ortiz",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Deporte",
+   "title": "Un dominicano ayudó a romper la «maldición del Bambino» de los Medias Rojas",
+   "desc": "David Ortiz, «Big Papi», ganó tres Series Mundiales con Boston y entró al Salón de la Fama en su primer intento, en 2022.",
+   "body": "David Ortiz nació en Santo Domingo el 18 de noviembre de 1975. Jugó 20 temporadas en las Grandes Ligas de béisbol: seis con los Mellizos de Minnesota, entre 1997 y 2002, y catorce con los Medias Rojas de Boston, entre 2003 y 2016. Era bateador designado, y los aficionados lo apodaron «Big Papi».\n\nEn 2004, su juego ayudó a los Medias Rojas a ganar la Serie Mundial y a terminar con una sequía de 86 años sin títulos, conocida como la «maldición del Bambino». Según la leyenda, el equipo estaba maldito desde que vendió al legendario Babe Ruth, apodado «el Bambino», a los Yankees de Nueva York.",
+   "deep": "Ortiz ganó otras dos Series Mundiales con Boston, en 2007 y en 2013, y en esta última fue elegido el jugador más valioso de la serie. Ese mismo año, poco después del atentado del maratón de Boston, pronunció en el estadio Fenway Park un discurso breve y apasionado en el que animó a la ciudad a mantenerse fuerte, y que se hizo muy famoso. Terminó su carrera con 541 jonrones. En 2022 fue elegido para el Salón de la Fama del Béisbol en su primera oportunidad, con el 77,9 % de los votos. En junio de 2019 sobrevivió a un ataque a tiros en un bar de Santo Domingo Este, donde resultó gravemente herido.",
+   "sources": [
+    {
+     "t": "Wikipedia — David Ortiz",
+     "org": "Wikipedia en inglés",
+     "title": "David Ortiz",
+     "u": "https://en.wikipedia.org/wiki/David_Ortiz",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-torre-pisa",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arquitectura",
+   "title": "La torre de Pisa empezó a inclinarse antes de terminarse, y tardó casi 200 años en construirse",
+   "desc": "Se levantó sobre un suelo blando que cedió durante las obras. Entre 1990 y 2001 estuvo cerrada para corregir parte de su inclinación.",
+   "body": "La torre inclinada de Pisa, en Italia, es el campanario de la catedral de la ciudad. Empezó a construirse en 1173 y no se terminó hasta 1372, unos 199 años después. Las obras estuvieron detenidas durante largos periodos, en parte por las guerras.\n\nSu famosa inclinación no fue intencionada. La torre se levantó sobre unos cimientos poco profundos, en un suelo blando e inestable, y empezó a hundirse por un lado cuando todavía se estaba construyendo. Con los siglos, la inclinación fue aumentando, hasta alcanzar unos 5,5 grados en 1990.",
+   "deep": "Ese año, el 7 de enero de 1990, la torre se cerró al público por miedo a que se derrumbara. Entre 1993 y 2001 se hicieron trabajos de estabilización que redujeron su inclinación a unos 3,97 grados, y el 15 de diciembre de 2001 volvió a abrir. Mide unos 56 metros y tiene 296 escalones hasta la cima. En lo alto hay siete campanas, una por cada nota de la escala musical. Durante la Segunda Guerra Mundial, un sargento del ejército estadounidense, Leon Weckstein, fue enviado a comprobar si había soldados alemanes en la torre, y decidió no ordenar un ataque de artillería, lo que la salvó. La conocida historia de que Galileo dejó caer bolas desde ella no está bien documentada.",
+   "sources": [
+    {
+     "t": "Wikipedia — Leaning Tower of Pisa",
+     "org": "Wikipedia en inglés",
+     "title": "Leaning Tower of Pisa",
+     "u": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-neuschwanstein",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arquitectura",
+   "title": "El rey que construyó el castillo de Neuschwanstein solo vivió en él 172 días",
+   "desc": "Luis II de Baviera lo mandó levantar como refugio privado. Murió antes de terminarlo y, seis semanas después, ya se cobraba por visitarlo.",
+   "body": "El castillo de Neuschwanstein, en Baviera, Alemania, parece salido de un cuento. Lo mandó construir el rey Luis II de Baviera como un refugio privado y como homenaje al compositor Richard Wagner, al que admiraba. Las obras empezaron el 5 de septiembre de 1869.\n\nPero el rey apenas lo disfrutó: en total vivió en el castillo solo 172 días. Murió en 1886, antes de que estuviera terminado. De hecho, nunca se completó. Solo se acabaron unas 15 salas y estancias, y una gran torre del homenaje de 90 metros que estaba prevista no se llegó a construir; de ella solo quedan los cimientos.",
+   "deep": "Lo más irónico es lo que pasó después. El rey había querido un lugar íntimo y apartado, pero no más de seis semanas después de su muerte, por orden del príncipe regente Luitpold, el castillo se abrió a visitantes de pago. Hoy lo visitan entre 1,3 y casi 1,5 millones de personas al año, y en los días de más afluencia del verano llegan a unas 6.000. Su silueta de cuento sirvió además de inspiración para los castillos de la Bella Durmiente y de Cenicienta de los parques de Disney. En julio de 2025, el castillo fue declarado Patrimonio de la Humanidad por la UNESCO, junto con otros palacios del mismo rey.",
+   "sources": [
+    {
+     "t": "Wikipedia — Neuschwanstein Castle",
+     "org": "Wikipedia en inglés",
+     "title": "Neuschwanstein Castle",
+     "u": "https://en.wikipedia.org/wiki/Neuschwanstein_Castle",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-chaplin",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Cine",
+   "title": "Robaron el ataúd de Charlie Chaplin para pedir un rescate",
+   "desc": "El gran cómico del cine mudo murió en 1977 y, meses después, unos ladrones se llevaron su ataúd. Antes había recibido la ovación más larga de la historia de los Óscar.",
+   "body": "Charlie Chaplin nació en Londres en 1889 y tuvo una infancia muy pobre: antes de cumplir nueve años lo enviaron dos veces a un asilo para pobres. En 1914 entró en los estudios Keystone, en Estados Unidos, y ese mismo año creó a su personaje más famoso, el vagabundo, con bombín, bastón y bigote. En 1918 ya era una de las personas más famosas y mejor pagadas del mundo.\n\nEn 1919 fundó, junto con otros artistas, la productora United Artists, que le dio el control total de sus películas. Se resistió durante años al cine sonoro: su primera película hablada fue «El gran dictador», de 1940, una sátira de Hitler.",
+   "deep": "En los años cuarenta, varias polémicas, entre ellas la vigilancia del FBI por sus supuestas simpatías comunistas, hicieron que en 1952 le retiraran el permiso para volver a Estados Unidos. Se instaló en Suiza. Veinte años después, en 1972, regresó para recibir un Óscar honorífico, y el público lo ovacionó de pie durante doce minutos, la ovación más larga de la historia de la Academia. Murió el día de Navidad de 1977, a los 88 años. Pero la historia tuvo un epílogo increíble: en 1978, unos ladrones robaron su ataúd y pidieron un rescate. El ataúd se recuperó y se volvió a enterrar en Corsier-sur-Vevey, en Suiza.",
+   "sources": [
+    {
+     "t": "Wikipedia — Charlie Chaplin",
+     "org": "Wikipedia en inglés",
+     "title": "Charlie Chaplin",
+     "u": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-pinata",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Tradiciones",
+   "title": "Las siete puntas de la piñata representan los siete pecados capitales",
+   "desc": "Así lo interpreta la tradición católica mexicana. La piñata llegó a México con los frailes agustinos, y su nombre viene del italiano.",
+   "body": "El origen de la piñata no está claro. Una teoría la relaciona con un buey de barro que se rompía en China en las celebraciones de Año Nuevo. Lo que sí parece seguro es su nombre: viene del italiano «pignatta», que significa olla frágil. En Europa, la costumbre se asoció desde el siglo XIV con la Cuaresma y, más tarde, con el carnaval italiano.\n\nEn México, los registros locales indican que las piñatas se usaron por primera vez en 1586 en Acolman, al norte de la ciudad de México, como herramienta de evangelización. Los frailes agustinos adaptaron la piñata europea y crearon las posadas, para sustituir una fiesta azteca de mediados de diciembre en honor al dios Huitzilopochtli.",
+   "deep": "Los pueblos de Mesoamérica ya tenían costumbres parecidas: los mayas vendaban los ojos a quien golpeaba un recipiente, y los aztecas rompían una olla de barro decorada como ofrenda. La interpretación católica mexicana le dio a la piñata un significado simbólico. Las siete puntas de la estrella representan los siete pecados capitales, y la olla, el mal. La venda en los ojos simboliza la fe, las vueltas y los gritos representan la confusión que provoca la tentación, y los dulces del interior son la recompensa por mantener la fe. Hoy la piñata ha perdido casi por completo su sentido religioso y es protagonista de cumpleaños y fiestas en México, en otros países de América Latina y en Estados Unidos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Piñata",
+     "org": "Wikipedia en inglés",
+     "title": "Piñata",
+     "u": "https://en.wikipedia.org/wiki/Pi%C3%B1ata",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-beatles-decca",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Música",
+   "title": "Una discográfica rechazó a los Beatles porque «los grupos de guitarras están pasados de moda»",
+   "desc": "Decca los descartó en 1962. Después se convirtieron en el grupo musical que más discos ha vendido de la historia.",
+   "body": "Los Beatles se formaron en Liverpool, Inglaterra, en 1960. Sus miembros más conocidos fueron John Lennon, Paul McCartney, George Harrison y Ringo Starr, que se unió en 1962. El nombre del grupo cambió varias veces; uno de los primeros, «Beatals», lo propuso Stuart Sutcliffe como homenaje a Buddy Holly y su grupo, los Crickets, es decir, «los grillos».\n\nEl 1 de enero de 1962 hicieron una prueba para la discográfica Decca Records. La compañía los rechazó con una frase que se haría célebre, dirigida a su representante, Brian Epstein: los grupos de guitarras estaban pasados de moda.",
+   "deep": "Pocas decisiones han envejecido peor. En febrero de 1964, su primera actuación en directo en la televisión de Estados Unidos, en el programa de Ed Sullivan, la vieron unos 73 millones de espectadores. Los Beatles se convirtieron en el grupo musical más vendido de todos los tiempos, con más de 600 millones de unidades vendidas en todo el mundo, según las estimaciones, y son el grupo con más sencillos en el número uno de la lista Billboard Hot 100 de Estados Unidos: 20. Su último concierto comercial fue en 1966, y su última actuación en directo, el 30 de enero de 1969, en la azotea de un edificio de Londres. El grupo se separó en 1970.",
+   "sources": [
+    {
+     "t": "Wikipedia — The Beatles",
+     "org": "Wikipedia en inglés",
+     "title": "The Beatles",
+     "u": "https://en.wikipedia.org/wiki/The_Beatles",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-pedro-martinez",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Deporte",
+   "title": "Pedro Martínez era pequeño para ser lanzador, y aun así ganó tres premios Cy Young",
+   "desc": "El lanzador de Manoguayabo medía alrededor de 1,80 metros, poco para un lanzador de potencia. Entró al Salón de la Fama en 2015 con el 91 % de los votos.",
+   "body": "Pedro Martínez nació el 25 de octubre de 1971 en Manoguayabo, en las afueras de Santo Domingo. Su hermano mayor, Ramón Martínez, también lanzador de los Dodgers de Los Ángeles, fue de los primeros en ver su talento. Pedro debutó en las Grandes Ligas con ese mismo equipo en 1992.\n\nOficialmente medía unos 1,80 metros y pesaba unos 77 kilos, y posiblemente menos. Era una estatura poco habitual para un lanzador de potencia, de los que dominan con lanzamientos muy rápidos. Aun así, se convirtió en uno de los mejores de su época.",
+   "deep": "Jugó con los Dodgers, los Expos de Montreal, los Medias Rojas de Boston, los Mets de Nueva York y los Filis de Filadelfia. Ganó tres premios Cy Young al mejor lanzador, en 1997, 1999 y 2000. En 2000 terminó la temporada con una efectividad de 1,74, la más baja de la Liga Americana desde 1978. En 2004 ganó la Serie Mundial con los Medias Rojas, el título que puso fin a una sequía que el equipo arrastraba desde 1918. A lo largo de su carrera sumó 3.154 ponches. En 2015 fue elegido para el Salón de la Fama del Béisbol en su primer año como candidato, con el 91,1 % de los votos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Pedro Martínez",
+     "org": "Wikipedia en inglés",
+     "title": "Pedro Martínez",
+     "u": "https://en.wikipedia.org/wiki/Pedro_Mart%C3%ADnez",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-johnny-ventura",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "República Dominicana",
+   "title": "Johnny Ventura, «el Caballo Mayor» del merengue, también fue alcalde de Santo Domingo",
+   "desc": "Modernizó el merengue con su Combo Show, más pequeño y bailable que las grandes orquestas. Gobernó la capital entre 1998 y 2002.",
+   "body": "Johnny Ventura, cuyo nombre real era Juan de Dios Ventura Soriano, nació en Santo Domingo el 8 de marzo de 1940. Se le conoció con el apodo de «el Caballo Mayor» y fue una de las grandes figuras del merengue.\n\nEn 1964 formó el Combo Show, un grupo de diez a doce músicos, mucho más pequeño que las grandes orquestas de la época. Con él modernizó el merengue: le dio ritmos más rápidos, coreografías en el escenario e influencias de la salsa. Esa nueva forma de presentar el merengue le dio enorme popularidad dentro y fuera del país.",
+   "deep": "Su carrera fue larguísima: grabó decenas de discos a lo largo de varias décadas. En 2006 recibió el Grammy Latino a la excelencia musical, un premio a toda una carrera. Pero Johnny Ventura no solo se dedicó a la música. También entró en la política, y entre 1998 y 2002 fue alcalde de Santo Domingo, la capital del país. Murió el 28 de julio de 2021, a los 81 años, de un ataque al corazón, tras ser trasladado de urgencia a un hospital de Santiago de los Caballeros.",
+   "sources": [
+    {
+     "t": "Wikipedia — Johnny Ventura",
+     "org": "Wikipedia en inglés",
+     "title": "Johnny Ventura",
+     "u": "https://en.wikipedia.org/wiki/Johnny_Ventura",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-mangu-man-good",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Gastronomía",
+   "verdict": "matizado",
+   "title": "«El mangú se llama así porque un soldado estadounidense dijo \"Man, good!\"»",
+   "desc": "Es la explicación más popular del nombre, pero ningún documento oficial la confirma. Existe también una teoría de origen africano.",
+   "body": "El mangú es el desayuno nacional de la República Dominicana, aunque también se come en el almuerzo o la cena. Se hace con plátanos verdes hervidos, que se majan con un tenedor y un poco del agua de la cocción hasta que quedan suaves, y se sirve con cebolla roja encurtida por encima. Su acompañamiento clásico son «los tres golpes»: queso frito, huevos fritos y salami dominicano frito.\n\nSobre el origen de su nombre circula una historia muy popular: durante la ocupación estadounidense de la República Dominicana, que comenzó en 1916, un soldado probó el plato y exclamó en inglés «Man, good!», es decir, «¡Hombre, qué bueno!». Los dominicanos habrían convertido esa frase en «mangú».",
+   "deep": "Es una explicación simpática, pero ningún documento oficial la confirma. Otra teoría propone un origen africano: el nombre vendría de una palabra parecida a «mangusi», que se habría usado para referirse a raíces o tubérculos hervidos y machacados. Sin embargo, esta teoría tampoco tiene respaldo verificado en diccionarios de lenguas africanas. La fuente consultada señala que, aun sin confirmación, la historia del soldado encaja algo mejor con los datos históricos que la teoría africana. Por eso, lo más honesto es decir que el origen del nombre no se conoce con seguridad. Lo que nadie discute es que el mangú es uno de los platos más queridos de la cocina dominicana.",
+   "sources": [
+    {
+     "t": "Wikipedia — Mangú",
+     "org": "Wikipedia en inglés",
+     "title": "Mangú",
+     "u": "https://en.wikipedia.org/wiki/Mang%C3%BA",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "leyenda",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-dali-chupa-chups",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arte",
+   "title": "Salvador Dalí diseñó el logotipo de los caramelos Chupa Chups",
+   "desc": "El pintor surrealista lo creó en 1969. También dijo que sus famosos relojes blandos se le ocurrieron mirando un queso camembert.",
+   "body": "Salvador Dalí nació en Figueres, Cataluña, el 11 de mayo de 1904, y se convirtió en uno de los pintores más famosos del surrealismo. Su imagen era tan conocida como su obra, sobre todo por su llamativo bigote con las puntas hacia arriba, inspirado en el del pintor Diego Velázquez.\n\nDalí no solo pintó cuadros. En 1969 diseñó el logotipo de la marca de caramelos Chupa Chups, la famosa flor amarilla con el nombre en su interior.",
+   "deep": "Su cuadro más famoso es «La persistencia de la memoria», de 1931, con sus relojes blandos que parecen derretirse. Suele interpretarse como un rechazo a la idea de un tiempo rígido y fijo. El propio Dalí contó más tarde que la idea se le ocurrió mientras contemplaba un queso camembert. Su esposa, Gala, fue su musa y la administradora de sus negocios. En 1960 empezó a crear el Teatro-Museo Dalí en Figueres, que se inauguró en 1974, y en su cripta está enterrado. Murió el 23 de enero de 1989. En 2017, un juez ordenó exhumar su cuerpo para una prueba de ADN por una demanda de paternidad, y la prueba demostró que no era el padre de la demandante.",
+   "sources": [
+    {
+     "t": "Wikipedia — Salvador Dalí",
+     "org": "Wikipedia en inglés",
+     "title": "Salvador Dalí",
+     "u": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-dom-perignon",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Gastronomía",
+   "verdict": "falso",
+   "title": "«El monje Dom Pérignon inventó el champán»",
+   "desc": "No lo inventó. De hecho, sus superiores le encargaron eliminar las burbujas del vino. Un inglés describió el método años antes.",
+   "body": "Según una leyenda muy extendida, el monje benedictino Dom Pérignon inventó el champán en la abadía de Hautvillers, en la región francesa de Champaña. Su nombre está asociado hoy a una de las marcas de champán más prestigiosas.\n\nPero la historia no es cierta. Dom Pérignon no inventó el vino espumoso, aunque sí contribuyó a mejorar la calidad de los vinos de la región, tanto los tranquilos como los espumosos. Lo más curioso es que sus superiores le encargaron, en un principio, justo lo contrario: deshacerse de las burbujas, que se consideraban un defecto del vino.",
+   "deep": "Los ingleses tuvieron un papel importante en la historia del champán. En 1662, el científico Christopher Merret presentó un trabajo ante la Royal Society de Londres en el que describía cómo añadir azúcar a un vino ya terminado para provocar una segunda fermentación, la que produce las burbujas. Lo hizo seis años antes de que Dom Pérignon llegara a la abadía de Hautvillers. Además, los vidrieros ingleses fabricaron botellas lo bastante resistentes como para aguantar la presión del gas. Esa presión es considerable: unos seis bares dentro de la botella. Hoy, solo los vinos que cumplen las normas de la región de Champaña pueden llamarse champán, un nombre protegido por la ley europea y por tratados internacionales.",
+   "sources": [
+    {
+     "t": "Wikipedia — Champagne",
+     "org": "Wikipedia en inglés",
+     "title": "Champagne",
+     "u": "https://en.wikipedia.org/wiki/Champagne",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "leyenda",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-elvis-cintura",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Música",
+   "verdict": "matizado",
+   "title": "«En la televisión solo filmaban a Elvis de la cintura para arriba»",
+   "desc": "Solo ocurrió en su tercera y última actuación en el programa de Ed Sullivan, en 1957. En la primera se le vio de cuerpo entero.",
+   "body": "Elvis Presley nació el 8 de enero de 1935 en Tupelo, Misisipi, Estados Unidos. Tenía un hermano gemelo, Jesse Garon, que nació muerto 35 minutos antes que él. En julio de 1954 grabó «That's All Right» en los estudios Sun Records, y en pocos años se convirtió en una estrella.\n\nSu forma de mover las caderas en el escenario escandalizó a parte de la sociedad de la época. De ahí nació una historia muy repetida: que la televisión, por pudor, solo lo filmaba de la cintura para arriba. La historia es cierta solo en parte.",
+   "deep": "Elvis actuó tres veces en el famoso programa de Ed Sullivan. En la primera, el 9 de septiembre de 1956, se le mostró de cuerpo entero, a pesar de lo que dice la leyenda. Fue en la tercera y última, el 6 de enero de 1957, cuando la cámara lo encuadró solo hasta la cintura. Poco después, en marzo de 1958, fue llamado al servicio militar y lo cumplió en Alemania Occidental hasta marzo de 1960. Elvis murió el 16 de agosto de 1977, a los 42 años, en su mansión de Graceland, en Memphis. Se calcula que vendió unos 500 millones de discos en todo el mundo, lo que lo sitúa entre los artistas más vendidos de la historia.",
+   "sources": [
+    {
+     "t": "Wikipedia — Elvis Presley",
+     "org": "Wikipedia en inglés",
+     "title": "Elvis Presley",
+     "u": "https://en.wikipedia.org/wiki/Elvis_Presley",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "leyenda",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-play-it-again-sam",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Cine",
+   "verdict": "falso",
+   "title": "«En Casablanca se dice la frase \"Tócala otra vez, Sam\"»",
+   "desc": "Es una de las citas más famosas del cine, pero nadie la pronuncia en la película. Lo que Ilsa dice es «Tócala, Sam».",
+   "body": "«Casablanca», dirigida por Michael Curtiz y protagonizada por Humphrey Bogart e Ingrid Bergman, se estrenó en Nueva York el 26 de noviembre de 1942. Es una de las películas más famosas de la historia, y muchas de sus frases se han hecho célebres. La más citada de todas es «Tócala otra vez, Sam» («Play it again, Sam»).\n\nPero esa frase no se dice en la película. En la escena, el personaje de Ingrid Bergman, Ilsa, le pide al pianista: «Tócala, Sam. Toca \"As Time Goes By\"». La versión con «otra vez» se popularizó después y se repite como si fuera la cita original.",
+   "deep": "La película esconde otras curiosidades. Aunque transcurre en Marruecos, se rodó casi por completo en los estudios Warner Bros., en Burbank, California; solo algunas escenas del aeropuerto se filmaron en el aeropuerto de Van Nuys, en Los Ángeles. Según el guionista Howard Koch, durante el rodaje no tenían un final cerrado, aunque el crítico Roger Ebert matizó esa idea, porque muchas escenas clave se rodaron cuando Bergman ya sabía cómo terminaba la historia. «Casablanca» recibió ocho nominaciones al Óscar y ganó tres, entre ellas la de mejor película. En 1998, el Instituto de Cine Americano la colocó en el segundo puesto de su lista de las cien mejores películas estadounidenses.",
+   "sources": [
+    {
+     "t": "Wikipedia — Casablanca (film)",
+     "org": "Wikipedia en inglés",
+     "title": "Casablanca (film)",
+     "u": "https://en.wikipedia.org/wiki/Casablanca_(film)",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "leyenda",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-gusano-tequila",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Gastronomía",
+   "verdict": "falso",
+   "title": "«El buen tequila lleva un gusano dentro de la botella»",
+   "desc": "El gusano se asocia con algunos mezcales, no con el tequila. Las normas del tequila lo prohíben, aunque el error persiste.",
+   "body": "Mucha gente cree que una botella de tequila auténtico debe llevar un gusano en el fondo. Es un error muy extendido. Los gusanos que a veces aparecen en las botellas se asocian con ciertos mezcales, otra bebida mexicana de agave, y no con el tequila. De hecho, los organismos que regulan el tequila prohíben ponerles gusanos.\n\nLa confusión se explica porque ambas bebidas se destilan a partir del agave. La diferencia es que el mezcal puede hacerse con distintos tipos de agave, mientras que el tequila solo puede elaborarse con agave azul, cuyo nombre científico es Agave tequilana.",
+   "deep": "El tequila tiene además reglas de origen muy estrictas. Toma su nombre del pueblo de Tequila, en el estado de Jalisco, y la ley mexicana solo permite producirlo en Jalisco y en algunos municipios de Guanajuato, Michoacán, Nayarit y Tamaulipas. Debe tener entre un 35 y un 55 % de alcohol. En 1974 se convirtió en la primera denominación de origen de México, y su nombre está protegido en más de 40 países y en la Unión Europea. El agave azul tarda varios años en madurar antes de poder cosecharse. En 2006, el paisaje agavero y las antiguas instalaciones industriales de la región fueron declarados Patrimonio de la Humanidad por la UNESCO.",
+   "sources": [
+    {
+     "t": "Wikipedia — Tequila",
+     "org": "Wikipedia en inglés",
+     "title": "Tequila",
+     "u": "https://en.wikipedia.org/wiki/Tequila",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "leyenda",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-palomitas",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Gastronomía",
+   "title": "Las palomitas de maíz se comían hace más de 6.000 años",
+   "desc": "En Perú se hallaron restos de maíz para hacer palomitas de hacia el año 4700 antes de Cristo. Estallan por el vapor que se acumula dentro del grano.",
+   "body": "Las palomitas son uno de los aperitivos más antiguos que existen. Los restos más antiguos de maíz para hacer palomitas se encontraron en Perú, en los yacimientos de Paredones y Huaca Prieta, y están fechados hacia el año 4700 antes de Cristo, hace más de 6.000 años. En Nuevo México, en Estados Unidos, se hallaron palomitas de hacia el 3600 antes de Cristo.\n\nSu forma de estallar tiene una explicación física. Cada grano de maíz guarda un poco de humedad dentro de una cáscara dura e impermeable. Al calentarse, esa agua se convierte en vapor y la presión aumenta hasta que la cáscara revienta, a unos 180 grados. Entonces el almidón se expande como una espuma, que al enfriarse queda crujiente.",
+   "deep": "Las palomitas se hicieron populares en tiempos modernos gracias a la tecnología. En 1885, Charles Cretors inventó en Chicago una máquina de palomitas que funcionaba con vapor, y la presentó en la Exposición Universal de 1893. Durante la Gran Depresión de los años treinta, cuando el dinero escaseaba, una bolsa de palomitas costaba entre cinco y diez centavos, y el negocio prosperó porque era un capricho barato. Más tarde llegaron las palomitas de microondas: en 1981, la empresa General Mills obtuvo la primera patente de una bolsa de palomitas para microondas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Popcorn",
+     "org": "Wikipedia en inglés",
+     "title": "Popcorn",
+     "u": "https://en.wikipedia.org/wiki/Popcorn",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-vladimir-guerrero",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Deporte",
+   "title": "Vladimir Guerrero bateaba sin guantes y le pegaba a lanzamientos fuera de la zona",
+   "desc": "El jugador de Nizao fue uno de los mejores bateadores de «bolas malas» de la historia. Entró al Salón de la Fama en 2018.",
+   "body": "Vladimir Guerrero nació el 9 de febrero de 1975 en Nizao, República Dominicana. Jugó en las Grandes Ligas con los Expos de Montreal, los Angelinos de Anaheim y Los Ángeles, los Rangers de Texas y los Orioles de Baltimore, entre 1996 y 2011.\n\nSu estilo era único. Está considerado uno de los mejores bateadores de «bolas malas» de la historia, es decir, capaz de golpear con éxito lanzamientos fuera de la zona de strike, que la mayoría de los bateadores dejarían pasar. El legendario Cal Ripken Jr. dijo que era el mejor bateador de bolas malas que había visto. Además, bateaba sin guantes.",
+   "deep": "Sus números lo avalan: terminó su carrera con un promedio de bateo de .318, 2.590 hits, 449 jonrones y 1.496 carreras impulsadas. En 2004 fue elegido el jugador más valioso de la Liga Americana, y fue nueve veces al Juego de Estrellas. En 2018 entró al Salón de la Fama del Béisbol con el 92,9 % de los votos, y se convirtió en el primer miembro representado con la gorra de los Angelinos. Su legado continúa en su familia: su hijo, Vladimir Guerrero Jr., también juega en las Grandes Ligas, con los Azulejos de Toronto. Padre e hijo forman una de las solo dos parejas de padre e hijo en la historia de las Grandes Ligas que han conectado cada uno 40 jonrones en una temporada.",
+   "sources": [
+    {
+     "t": "Wikipedia — Vladimir Guerrero",
+     "org": "Wikipedia en inglés",
+     "title": "Vladimir Guerrero",
+     "u": "https://en.wikipedia.org/wiki/Vladimir_Guerrero",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-monte-rushmore",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arquitectura",
+   "title": "El monte Rushmore iba a mostrar a los presidentes hasta la cintura, pero se acabó el dinero",
+   "desc": "Las caras de 18 metros se tallaron entre 1927 y 1941. Solo Washington tiene detalle por debajo de la barbilla, y la montaña es sagrada para los lakota.",
+   "body": "En el monte Rushmore, en las Colinas Negras de Dakota del Sur, Estados Unidos, se tallaron las cabezas de cuatro presidentes: George Washington, Thomas Jefferson, Theodore Roosevelt y Abraham Lincoln. Cada cabeza mide unos 18 metros de alto.\n\nLa obra la dirigió el escultor Gutzon Borglum entre 1927 y 1941. Los trabajadores usaron dinamita y luego taladros para quitar unas 400.000 toneladas de roca. A pesar de lo peligroso del trabajo, no murió ningún obrero. Cuando Borglum falleció, en marzo de 1941, su hijo Lincoln Borglum se hizo cargo de la obra.",
+   "deep": "El proyecto original era mucho más ambicioso: las figuras debían tallarse de la cabeza a la cintura. Pero el dinero se acabó, y los trabajos terminaron el 31 de octubre de 1941. Por eso, solo la escultura de Washington tiene algo de detalle por debajo de la barbilla. También se empezó a excavar una sala de archivos dentro de la montaña, a unos 20 metros de profundidad, que nunca se terminó. El monumento tiene además una historia polémica. La montaña es sagrada para el pueblo lakota, que la llama Tȟuŋkášila Šákpe Pahá, «los Seis Abuelos». Sus tierras les fueron arrebatadas a los sioux en la década de 1870, y los lakota siguen reclamando su devolución.",
+   "sources": [
+    {
+     "t": "Wikipedia — Mount Rushmore",
+     "org": "Wikipedia en inglés",
+     "title": "Mount Rushmore",
+     "u": "https://en.wikipedia.org/wiki/Mount_Rushmore",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-mariachi-frances",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Música",
+   "verdict": "falso",
+   "title": "«La palabra mariachi viene del francés \"mariage\", boda»",
+   "desc": "Fue una explicación popular, pero una carta de un sacerdote de 1852 demuestra que la palabra se usaba antes de la intervención francesa en México.",
+   "body": "El mariachi es una tradición musical mexicana nacida en el oeste del país. La mayoría de las fuentes sitúan su origen en Cocula, Jalisco, en el siglo XIX, a partir de una música más antigua, el son jalisciense, aunque los estados vecinos de Colima, Nayarit y Michoacán también lo reclaman. En 2011, la UNESCO lo declaró Patrimonio Cultural Inmaterial de la Humanidad.\n\nDurante mucho tiempo se repitió que la palabra «mariachi» venía del francés «mariage», boda, porque los músicos habrían tocado en las bodas durante la intervención francesa en México, en la década de 1860. Esa explicación está descartada: una carta escrita por un sacerdote en 1852 demuestra que la palabra ya se usaba antes de que llegaran los franceses.",
+   "deep": "El mariachi también ha cambiado con el tiempo. Los primeros grupos solo usaban instrumentos de cuerda, como guitarras y arpas. Hoy, un mariachi típico incluye violines, una vihuela, un guitarrón, que funciona como bajo, y trompetas. Las trompetas se añadieron en la década de 1920, cuando el jazz y la música cubana se hicieron populares. Los músicos adoptaron además el traje de charro, inspirado en la ropa de los vaqueros mexicanos, que se convirtió en un símbolo visual de la identidad del país. En la ciudad de México, la plaza Garibaldi es el centro tradicional del mariachi: allí los músicos buscan contratos y tocan para quienes pasan.",
+   "sources": [
+    {
+     "t": "Wikipedia — Mariachi",
+     "org": "Wikipedia en inglés",
+     "title": "Mariachi",
+     "u": "https://en.wikipedia.org/wiki/Mariachi",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "leyenda",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-capoeira",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Tradiciones",
+   "title": "La capoeira, mezcla de lucha y baile, estuvo prohibida en Brasil",
+   "desc": "Nació entre los africanos esclavizados en Brasil. El código penal de 1890 la convirtió en delito, y no se legalizó hasta 1937.",
+   "body": "La capoeira es un arte marcial afrobrasileño que combina lucha, baile, acrobacias y música. Su origen exacto es incierto: surgió entre los africanos llevados a Brasil durante la época colonial, y algunos estudiosos la relacionan con un arte marcial de Angola llamado engolo. La primera mención documentada es un expediente judicial de 1789 que la trataba como un delito grave.\n\nDurante buena parte del siglo XIX fue reprimida, y el código penal de Brasil de 1890 la incluyó oficialmente entre los delitos. Los capoeiristas podían ser castigados por practicarla.",
+   "deep": "Su recuperación llegó en el siglo XX. A principios de los años treinta, el maestro Bimba creó un estilo más estructurado, conocido como capoeira regional, y en 1937 el gobierno legalizó la capoeira y la promovió como deporte nacional. Se practica en una «roda», un círculo ceremonial en el que dos jugadores se enfrentan mientras los demás cantan, tocan palmas e instrumentos. El instrumento principal es el berimbau, un arco musical con una sola cuerda. Su movimiento fundamental es la «ginga», un balanceo rítmico de un lado a otro que mantiene al jugador siempre en movimiento. En 2014, la UNESCO incluyó la roda de capoeira en su lista del Patrimonio Cultural Inmaterial de la Humanidad.",
+   "sources": [
+    {
+     "t": "Wikipedia — Capoeira",
+     "org": "Wikipedia en inglés",
+     "title": "Capoeira",
+     "u": "https://en.wikipedia.org/wiki/Capoeira",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-origami-ciencia",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Arte",
+   "title": "El arte japonés de doblar papel se usa para desplegar paneles solares en el espacio",
+   "desc": "Un pliegue inventado para mapas, el pliegue Miura, sirve para abrir grandes paneles de satélites. El origami también ha inspirado airbags y stents.",
+   "body": "La palabra «origami» une dos palabras japonesas: «oru», doblar, y «kami», papel. Antes de que este término se hiciera común, el arte de doblar papel se conocía con otros nombres, como «orikata» u «orimono». El papel llegó a Japón desde China, a través de la península de Corea, hacia el siglo VII, aunque no se sabe con exactitud cuándo empezó la práctica de doblarlo.\n\nEn el siglo XX, el japonés Akira Yoshizawa renovó este arte. Desarrolló la técnica del plegado en húmedo y un sistema de diagramas, junto con Samuel Randlett, que permitió enseñar figuras en todo el mundo con los mismos símbolos.",
+   "deep": "Lo sorprendente es que el origami ha salido del mundo de las manualidades para llegar a la ciencia y la ingeniería. Las ideas del plegado de papel han ayudado a diseñar los stents, pequeños tubos que se despliegan dentro de las arterias, y las bolsas de aire de los coches. El llamado pliegue Miura, un pliegue rígido pensado para mapas, se ha usado para desplegar grandes paneles solares de satélites. El origami interesa también a los matemáticos: con pliegues de papel se pueden resolver problemas que no se pueden resolver con regla y compás, como dividir un ángulo en tres partes iguales o duplicar un cubo. Un simple trozo de papel esconde mucha más ciencia de lo que parece.",
+   "sources": [
+    {
+     "t": "Wikipedia — Origami",
+     "org": "Wikipedia en inglés",
+     "title": "Origami",
+     "u": "https://en.wikipedia.org/wiki/Origami",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-samba",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-03",
+   "level": 1,
+   "cat": "cultura",
+   "sub": "Música",
+   "title": "El samba fue perseguido por la policía antes de convertirse en símbolo de Brasil",
+   "desc": "Nació en comunidades afrobrasileñas de Bahía. Su primer gran hito como canción, «Pelo Telefone», se registró en 1916.",
+   "body": "El samba es un conjunto de ritmos que forman los géneros musicales más conocidos de Brasil. Nació en las comunidades afrobrasileñas de Bahía, a finales del siglo XIX y principios del XX, a partir de tradiciones musicales de África occidental y de danzas rurales como el samba de roda. Al principio, la palabra se refería a un baile popular, y más tarde a un baile en círculo y a un género musical.\n\nEn sus inicios, el samba fue perseguido, y sus músicos sufrían a menudo la vigilancia de la policía. Con el tiempo, sin embargo, pasó de ser una música marginada a convertirse en uno de los grandes símbolos de la identidad brasileña.",
+   "deep": "En Río de Janeiro, la canción «Pelo Telefone», registrada en 1916 y publicada en 1917, se considera el gran hito fundacional del samba como género de canción. La registró el músico Donga, aunque se discutió que fuera su único autor. A finales de los años veinte, en el barrio de Estácio, el samba adoptó un ritmo más sincopado, el que hoy se reconoce. Las escuelas de samba y la radio lo popularizaron en todo el país. Del samba nacieron después otros estilos, como la bossa nova y el pagode. En 2005, la UNESCO declaró el samba de roda Patrimonio Cultural Inmaterial de la Humanidad, y en 2007 Brasil reconoció el samba carioca como patrimonio cultural del país.",
+   "sources": [
+    {
+     "t": "Wikipedia — Samba",
+     "org": "Wikipedia en inglés",
+     "title": "Samba",
+     "u": "https://en.wikipedia.org/wiki/Samba",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-03",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-03",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
   }
  ],
  "questions": [
@@ -59636,6 +60975,582 @@ window.SQ_CONTENT = {
    ],
    "a": 0,
    "exp": "Merle Robbins lo creó en 1971 y lo vendía en su barbería de Ohio."
+  },
+  {
+   "id": "q931",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-burj-khalifa",
+   "q": "¿Cómo se llamaba el Burj Khalifa antes de su inauguración?",
+   "o": [
+    "Burj Dubái",
+    "Torre Emiratos",
+    "Burj Al Arab",
+    "Torre del Golfo"
+   ],
+   "a": 0,
+   "exp": "Se rebautizó en 2010 en honor al presidente de los Emiratos, Khalifa bin Zayed."
+  },
+  {
+   "id": "q932",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-opera-sidney",
+   "q": "¿Qué le pasó al arquitecto de la Ópera de Sídney?",
+   "o": [
+    "Abandonó la obra y nunca la vio terminada",
+    "Murió durante la construcción",
+    "La inauguró él mismo",
+    "Diseñó solo el interior"
+   ],
+   "a": 0,
+   "exp": "Jørn Utzon dimitió en 1966 y murió en 2008 sin volver a Australia."
+  },
+  {
+   "id": "q933",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-cristo-redentor",
+   "q": "¿Qué daño le causó un rayo al Cristo Redentor en 2014?",
+   "o": [
+    "Le arrancó un dedo de la mano derecha",
+    "Le partió la cabeza",
+    "Lo derribó",
+    "Le quemó el pedestal"
+   ],
+   "a": 0,
+   "exp": "La estatua, en lo alto del Corcovado, es un blanco frecuente de los rayos."
+  },
+  {
+   "id": "q934",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-golden-gate",
+   "q": "¿Por qué se eligió el color naranja para el puente Golden Gate?",
+   "o": [
+    "Porque armoniza con el paisaje y se ve mejor en la niebla",
+    "Porque era la pintura más barata",
+    "Por los colores de la ciudad",
+    "Por orden de la Marina"
+   ],
+   "a": 0,
+   "exp": "La Marina había propuesto rayas negras y amarillas."
+  },
+  {
+   "id": "q935",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-sagrada-familia",
+   "q": "¿En qué año obtuvo la Sagrada Familia su licencia de construcción?",
+   "o": [
+    "2019",
+    "1882",
+    "1926",
+    "2010"
+   ],
+   "a": 0,
+   "exp": "Las obras empezaron en 1882, pero el permiso municipal llegó en 2019."
+  },
+  {
+   "id": "q936",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-alhambra",
+   "q": "¿Qué significa el nombre «Alhambra»?",
+   "o": [
+    "La roja",
+    "La grande",
+    "La sagrada",
+    "La blanca"
+   ],
+   "a": 0,
+   "exp": "Se refiere al color rojizo de sus muros, por el óxido de hierro de la arcilla."
+  },
+  {
+   "id": "q937",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-altos-chavon",
+   "q": "¿Cuándo empezó a construirse Altos de Chavón?",
+   "o": [
+    "En 1976",
+    "En el siglo XVI",
+    "En 1844",
+    "En 1930"
+   ],
+   "a": 0,
+   "exp": "Es una recreación moderna de un pueblo mediterráneo del siglo XVI."
+  },
+  {
+   "id": "q938",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-ambar-dominicano",
+   "q": "¿Qué distingue al ámbar dominicano del ámbar del Báltico?",
+   "o": [
+    "Es casi siempre transparente y tiene más fósiles",
+    "Es más antiguo",
+    "Es siempre negro",
+    "Es de origen volcánico"
+   ],
+   "a": 0,
+   "exp": "Procede de la resina de un árbol extinto, Hymenaea protera."
+  },
+  {
+   "id": "q939",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-oscar-de-la-renta",
+   "q": "¿Con qué gran diseñador se formó Óscar de la Renta?",
+   "o": [
+    "Cristóbal Balenciaga",
+    "Coco Chanel",
+    "Christian Dior",
+    "Giorgio Armani"
+   ],
+   "a": 0,
+   "exp": "Lo consideraba su mentor; luego trabajó en Lanvin y Elizabeth Arden."
+  },
+  {
+   "id": "q940",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-juan-marichal",
+   "q": "¿Qué gesto hacía famoso a Juan Marichal al lanzar?",
+   "o": [
+    "Levantaba la pierna muy alto",
+    "Lanzaba con las dos manos",
+    "Giraba de espaldas",
+    "Lanzaba sin guante"
+   ],
+   "a": 0,
+   "exp": "Fue el primer dominicano en el Salón de la Fama, en 1983."
+  },
+  {
+   "id": "q941",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-taj-mahal",
+   "q": "¿Para quién mandó construir Shah Jahan el Taj Mahal?",
+   "o": [
+    "Para su esposa Mumtaz Mahal",
+    "Para su padre",
+    "Para sí mismo",
+    "Para su hijo Aurangzeb"
+   ],
+   "a": 0,
+   "exp": "Ella murió en 1631 al dar a luz; él fue enterrado a su lado en 1666."
+  },
+  {
+   "id": "q942",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-taj-mahal-manos",
+   "q": "¿Hay pruebas de que Shah Jahan cortara las manos a los obreros del Taj Mahal?",
+   "o": [
+    "No, no hay pruebas concretas",
+    "Sí, está documentado",
+    "Sí, lo confirmó la UNESCO",
+    "Solo a los arquitectos"
+   ],
+   "a": 0,
+   "exp": "Es una leyenda sin respaldo documental, igual que la del «Taj Mahal negro»."
+  },
+  {
+   "id": "q943",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-chichen-itza",
+   "q": "¿Cuántos escalones suma aproximadamente la pirámide de Kukulcán?",
+   "o": [
+    "Unos 365, como los días del año",
+    "100",
+    "52",
+    "1.000"
+   ],
+   "a": 0,
+   "exp": "Cada lado tiene unos 91 y la plataforma superior cuenta como el último."
+  },
+  {
+   "id": "q944",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-flamenco",
+   "q": "¿De dónde trajo Paco de Lucía el cajón que se usa en el flamenco?",
+   "o": [
+    "De Perú",
+    "De Cuba",
+    "De Marruecos",
+    "De la India"
+   ],
+   "a": 0,
+   "exp": "El flamenco es Patrimonio de la Humanidad desde 2010."
+  },
+  {
+   "id": "q945",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-juan-luis-guerra",
+   "q": "¿De dónde viene el nombre del grupo 4.40 de Juan Luis Guerra?",
+   "o": [
+    "De la afinación estándar de 440 hercios",
+    "De su dirección",
+    "Del año de su fundación",
+    "De una emisora de radio"
+   ],
+   "a": 0,
+   "exp": "La nota la vibra a 440 hercios en la afinación estándar."
+  },
+  {
+   "id": "q946",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-david-ortiz",
+   "q": "¿Con qué equipo ganó David Ortiz tres Series Mundiales?",
+   "o": [
+    "Los Medias Rojas de Boston",
+    "Los Yankees de Nueva York",
+    "Los Mellizos de Minnesota",
+    "Los Gigantes de San Francisco"
+   ],
+   "a": 0,
+   "exp": "Su primer título, en 2004, rompió la «maldición del Bambino»."
+  },
+  {
+   "id": "q947",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-torre-pisa",
+   "q": "¿Por qué se inclina la torre de Pisa?",
+   "o": [
+    "Porque se construyó sobre un suelo blando que cedió",
+    "Porque se diseñó así a propósito",
+    "Por un terremoto",
+    "Por una bomba de la guerra"
+   ],
+   "a": 0,
+   "exp": "Empezó a hundirse durante las obras; hoy se inclina unos 4 grados."
+  },
+  {
+   "id": "q948",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-neuschwanstein",
+   "q": "¿Cuántos días vivió Luis II de Baviera en el castillo de Neuschwanstein?",
+   "o": [
+    "Solo 172 días",
+    "Toda su vida",
+    "20 años",
+    "Ni un día"
+   ],
+   "a": 0,
+   "exp": "Murió en 1886, antes de terminarlo; seis semanas después ya se cobraba la entrada."
+  },
+  {
+   "id": "q949",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-chaplin",
+   "q": "¿Cuánto duró la ovación a Chaplin en los Óscar de 1972?",
+   "o": [
+    "Doce minutos",
+    "Un minuto",
+    "Una hora",
+    "Treinta segundos"
+   ],
+   "a": 0,
+   "exp": "Es la más larga de la historia de la Academia."
+  },
+  {
+   "id": "q950",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-pinata",
+   "q": "Según la tradición católica mexicana, ¿qué representan las siete puntas de la piñata?",
+   "o": [
+    "Los siete pecados capitales",
+    "Los siete días de la semana",
+    "Los siete continentes",
+    "Los siete colores del arcoíris"
+   ],
+   "a": 0,
+   "exp": "La venda simboliza la fe y los dulces, la recompensa."
+  },
+  {
+   "id": "q951",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-beatles-decca",
+   "q": "¿Qué discográfica rechazó a los Beatles en 1962?",
+   "o": [
+    "Decca Records",
+    "EMI",
+    "Apple Records",
+    "Columbia"
+   ],
+   "a": 0,
+   "exp": "Les dijo que los grupos de guitarras estaban pasados de moda."
+  },
+  {
+   "id": "q952",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-pedro-martinez",
+   "q": "¿Cuántos premios Cy Young ganó Pedro Martínez?",
+   "o": [
+    "Tres",
+    "Uno",
+    "Cinco",
+    "Ninguno"
+   ],
+   "a": 0,
+   "exp": "Los ganó en 1997, 1999 y 2000."
+  },
+  {
+   "id": "q953",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-johnny-ventura",
+   "q": "¿Qué cargo político ocupó Johnny Ventura?",
+   "o": [
+    "Alcalde de Santo Domingo",
+    "Presidente de la República",
+    "Ministro de Cultura",
+    "Senador"
+   ],
+   "a": 0,
+   "exp": "Fue alcalde entre 1998 y 2002."
+  },
+  {
+   "id": "q954",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-mangu-man-good",
+   "q": "¿Está confirmado que el nombre «mangú» viene de «Man, good!»?",
+   "o": [
+    "No, es una teoría popular sin documentos que la confirmen",
+    "Sí, está documentado",
+    "Sí, viene del francés",
+    "Sí, lo dijo un presidente"
+   ],
+   "a": 0,
+   "exp": "También hay una teoría de origen africano, igual de incierta."
+  },
+  {
+   "id": "q955",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-dali-chupa-chups",
+   "q": "¿Qué logotipo famoso diseñó Salvador Dalí?",
+   "o": [
+    "El de Chupa Chups",
+    "El de Coca-Cola",
+    "El de Zara",
+    "El de Seat"
+   ],
+   "a": 0,
+   "exp": "Lo diseñó en 1969."
+  },
+  {
+   "id": "q956",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-dom-perignon",
+   "q": "¿Qué le encargaron originalmente a Dom Pérignon sus superiores?",
+   "o": [
+    "Eliminar las burbujas del vino",
+    "Inventar el champán",
+    "Fabricar botellas",
+    "Plantar viñedos"
+   ],
+   "a": 0,
+   "exp": "Las burbujas se consideraban un defecto; un inglés describió el método en 1662."
+  },
+  {
+   "id": "q957",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-elvis-cintura",
+   "q": "¿En cuál de sus actuaciones en el programa de Ed Sullivan filmaron a Elvis solo hasta la cintura?",
+   "o": [
+    "En la tercera y última, en 1957",
+    "En todas",
+    "En la primera",
+    "En ninguna"
+   ],
+   "a": 0,
+   "exp": "En la primera, de 1956, se le vio de cuerpo entero."
+  },
+  {
+   "id": "q958",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-play-it-again-sam",
+   "q": "¿Qué dice realmente Ilsa al pianista en Casablanca?",
+   "o": [
+    "«Tócala, Sam»",
+    "«Tócala otra vez, Sam»",
+    "«Canta, Sam»",
+    "«Para, Sam»"
+   ],
+   "a": 0,
+   "exp": "La frase con «otra vez» no se pronuncia en la película."
+  },
+  {
+   "id": "q959",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-gusano-tequila",
+   "q": "¿A qué bebida se asocia el gusano que a veces aparece en las botellas?",
+   "o": [
+    "A algunos mezcales",
+    "Al tequila",
+    "Al ron",
+    "Al vino"
+   ],
+   "a": 0,
+   "exp": "Las normas del tequila prohíben ponerle gusanos."
+  },
+  {
+   "id": "q960",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-palomitas",
+   "q": "¿Por qué revientan los granos de maíz al hacer palomitas?",
+   "o": [
+    "Porque el agua de dentro se convierte en vapor y la presión rompe la cáscara",
+    "Porque se queman",
+    "Porque tienen aire dentro",
+    "Por el aceite"
+   ],
+   "a": 0,
+   "exp": "Revientan a unos 180 grados."
+  },
+  {
+   "id": "q961",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-vladimir-guerrero",
+   "q": "¿Qué tenía de particular la forma de batear de Vladimir Guerrero?",
+   "o": [
+    "Bateaba sin guantes y golpeaba bolas fuera de la zona",
+    "Bateaba con las dos manos separadas",
+    "Bateaba de rodillas",
+    "Nunca hizo un jonrón"
+   ],
+   "a": 0,
+   "exp": "Entró al Salón de la Fama en 2018 con el 92,9 % de los votos."
+  },
+  {
+   "id": "q962",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-monte-rushmore",
+   "q": "¿Por qué las figuras del monte Rushmore no llegan hasta la cintura?",
+   "o": [
+    "Porque se acabó el dinero",
+    "Porque la roca se rompió",
+    "Porque lo prohibió el Congreso",
+    "Porque así se diseñó desde el principio"
+   ],
+   "a": 0,
+   "exp": "Solo la de Washington tiene detalle por debajo de la barbilla."
+  },
+  {
+   "id": "q963",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-mariachi-frances",
+   "q": "¿Qué prueba que «mariachi» no viene del francés «mariage»?",
+   "o": [
+    "Una carta de 1852, anterior a la llegada de los franceses",
+    "Un diccionario francés",
+    "Una canción de 1900",
+    "Un decreto de la UNESCO"
+   ],
+   "a": 0,
+   "exp": "La intervención francesa en México fue en la década de 1860."
+  },
+  {
+   "id": "q964",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-capoeira",
+   "q": "¿En qué año se legalizó la capoeira en Brasil?",
+   "o": [
+    "En 1937",
+    "En 1789",
+    "En 1890",
+    "En 2014"
+   ],
+   "a": 0,
+   "exp": "El código penal de 1890 la había convertido en delito."
+  },
+  {
+   "id": "q965",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-origami-ciencia",
+   "q": "¿Qué significa la palabra japonesa «origami»?",
+   "o": [
+    "Doblar papel",
+    "Grulla de papel",
+    "Arte antiguo",
+    "Papel de colores"
+   ],
+   "a": 0,
+   "exp": "Une «oru», doblar, y «kami», papel."
+  },
+  {
+   "id": "q966",
+   "cat": "cultura",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-samba",
+   "q": "¿Qué canción se considera el hito fundacional del samba como género de canción?",
+   "o": [
+    "«Pelo Telefone»",
+    "«La garota de Ipanema»",
+    "«Aquarela do Brasil»",
+    "«Mas que nada»"
+   ],
+   "a": 0,
+   "exp": "Se registró en 1916 y se publicó en 1917."
   }
  ],
  "series": [

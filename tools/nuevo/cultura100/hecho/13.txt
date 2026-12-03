@@ -1,0 +1,71 @@
+@c-pedro-martinez
+cat: cultura
+type: curiosidad
+sub: Deporte
+level: 1
+claim: hecho
+title: Pedro Martínez era pequeño para ser lanzador, y aun así ganó tres premios Cy Young
+desc: El lanzador de Manoguayabo medía alrededor de 1,80 metros, poco para un lanzador de potencia. Entró al Salón de la Fama en 2015 con el 91 % de los votos.
+b: Pedro Martínez nació el 25 de octubre de 1971 en Manoguayabo, en las afueras de Santo Domingo. Su hermano mayor, Ramón Martínez, también lanzador de los Dodgers de Los Ángeles, fue de los primeros en ver su talento. Pedro debutó en las Grandes Ligas con ese mismo equipo en 1992.
+b: Oficialmente medía unos 1,80 metros y pesaba unos 77 kilos, y posiblemente menos. Era una estatura poco habitual para un lanzador de potencia, de los que dominan con lanzamientos muy rápidos. Aun así, se convirtió en uno de los mejores de su época.
+d: Jugó con los Dodgers, los Expos de Montreal, los Medias Rojas de Boston, los Mets de Nueva York y los Filis de Filadelfia. Ganó tres premios Cy Young al mejor lanzador, en 1997, 1999 y 2000. En 2000 terminó la temporada con una efectividad de 1,74, la más baja de la Liga Americana desde 1978. En 2004 ganó la Serie Mundial con los Medias Rojas, el título que puso fin a una sequía que el equipo arrastraba desde 1918. A lo largo de su carrera sumó 3.154 ponches. En 2015 fue elegido para el Salón de la Fama del Béisbol en su primer año como candidato, con el 91,1 % de los votos.
+src: https://en.wikipedia.org/wiki/Pedro_Mart%C3%ADnez | Wikipedia en inglés | Pedro Martínez
+q: ¿Cuántos premios Cy Young ganó Pedro Martínez? | Tres ; Uno ; Cinco ; Ninguno | 0 | Los ganó en 1997, 1999 y 2000.
+
+@c-johnny-ventura
+cat: cultura
+type: curiosidad
+sub: República Dominicana
+level: 1
+claim: hecho
+title: Johnny Ventura, «el Caballo Mayor» del merengue, también fue alcalde de Santo Domingo
+desc: Modernizó el merengue con su Combo Show, más pequeño y bailable que las grandes orquestas. Gobernó la capital entre 1998 y 2002.
+b: Johnny Ventura, cuyo nombre real era Juan de Dios Ventura Soriano, nació en Santo Domingo el 8 de marzo de 1940. Se le conoció con el apodo de «el Caballo Mayor» y fue una de las grandes figuras del merengue.
+b: En 1964 formó el Combo Show, un grupo de diez a doce músicos, mucho más pequeño que las grandes orquestas de la época. Con él modernizó el merengue: le dio ritmos más rápidos, coreografías en el escenario e influencias de la salsa. Esa nueva forma de presentar el merengue le dio enorme popularidad dentro y fuera del país.
+d: Su carrera fue larguísima: grabó decenas de discos a lo largo de varias décadas. En 2006 recibió el Grammy Latino a la excelencia musical, un premio a toda una carrera. Pero Johnny Ventura no solo se dedicó a la música. También entró en la política, y entre 1998 y 2002 fue alcalde de Santo Domingo, la capital del país. Murió el 28 de julio de 2021, a los 81 años, de un ataque al corazón, tras ser trasladado de urgencia a un hospital de Santiago de los Caballeros.
+src: https://en.wikipedia.org/wiki/Johnny_Ventura | Wikipedia en inglés | Johnny Ventura
+q: ¿Qué cargo político ocupó Johnny Ventura? | Alcalde de Santo Domingo ; Presidente de la República ; Ministro de Cultura ; Senador | 0 | Fue alcalde entre 1998 y 2002.
+
+@m-mangu-man-good
+cat: cultura
+type: mito
+verdict: matizado
+sub: Gastronomía
+level: 1
+claim: leyenda
+title: «El mangú se llama así porque un soldado estadounidense dijo "Man, good!"»
+desc: Es la explicación más popular del nombre, pero ningún documento oficial la confirma. Existe también una teoría de origen africano.
+b: El mangú es el desayuno nacional de la República Dominicana, aunque también se come en el almuerzo o la cena. Se hace con plátanos verdes hervidos, que se majan con un tenedor y un poco del agua de la cocción hasta que quedan suaves, y se sirve con cebolla roja encurtida por encima. Su acompañamiento clásico son «los tres golpes»: queso frito, huevos fritos y salami dominicano frito.
+b: Sobre el origen de su nombre circula una historia muy popular: durante la ocupación estadounidense de la República Dominicana, que comenzó en 1916, un soldado probó el plato y exclamó en inglés «Man, good!», es decir, «¡Hombre, qué bueno!». Los dominicanos habrían convertido esa frase en «mangú».
+d: Es una explicación simpática, pero ningún documento oficial la confirma. Otra teoría propone un origen africano: el nombre vendría de una palabra parecida a «mangusi», que se habría usado para referirse a raíces o tubérculos hervidos y machacados. Sin embargo, esta teoría tampoco tiene respaldo verificado en diccionarios de lenguas africanas. La fuente consultada señala que, aun sin confirmación, la historia del soldado encaja algo mejor con los datos históricos que la teoría africana. Por eso, lo más honesto es decir que el origen del nombre no se conoce con seguridad. Lo que nadie discute es que el mangú es uno de los platos más queridos de la cocina dominicana.
+src: https://en.wikipedia.org/wiki/Mang%C3%BA | Wikipedia en inglés | Mangú
+q: ¿Está confirmado que el nombre «mangú» viene de «Man, good!»? | No, es una teoría popular sin documentos que la confirmen ; Sí, está documentado ; Sí, viene del francés ; Sí, lo dijo un presidente | 0 | También hay una teoría de origen africano, igual de incierta.
+
+@c-dali-chupa-chups
+cat: cultura
+type: curiosidad
+sub: Arte
+level: 1
+claim: hecho
+title: Salvador Dalí diseñó el logotipo de los caramelos Chupa Chups
+desc: El pintor surrealista lo creó en 1969. También dijo que sus famosos relojes blandos se le ocurrieron mirando un queso camembert.
+b: Salvador Dalí nació en Figueres, Cataluña, el 11 de mayo de 1904, y se convirtió en uno de los pintores más famosos del surrealismo. Su imagen era tan conocida como su obra, sobre todo por su llamativo bigote con las puntas hacia arriba, inspirado en el del pintor Diego Velázquez.
+b: Dalí no solo pintó cuadros. En 1969 diseñó el logotipo de la marca de caramelos Chupa Chups, la famosa flor amarilla con el nombre en su interior.
+d: Su cuadro más famoso es «La persistencia de la memoria», de 1931, con sus relojes blandos que parecen derretirse. Suele interpretarse como un rechazo a la idea de un tiempo rígido y fijo. El propio Dalí contó más tarde que la idea se le ocurrió mientras contemplaba un queso camembert. Su esposa, Gala, fue su musa y la administradora de sus negocios. En 1960 empezó a crear el Teatro-Museo Dalí en Figueres, que se inauguró en 1974, y en su cripta está enterrado. Murió el 23 de enero de 1989. En 2017, un juez ordenó exhumar su cuerpo para una prueba de ADN por una demanda de paternidad, y la prueba demostró que no era el padre de la demandante.
+src: https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD | Wikipedia en inglés | Salvador Dalí
+q: ¿Qué logotipo famoso diseñó Salvador Dalí? | El de Chupa Chups ; El de Coca-Cola ; El de Zara ; El de Seat | 0 | Lo diseñó en 1969.
+
+@m-dom-perignon
+cat: cultura
+type: mito
+verdict: falso
+sub: Gastronomía
+level: 1
+claim: leyenda
+title: «El monje Dom Pérignon inventó el champán»
+desc: No lo inventó. De hecho, sus superiores le encargaron eliminar las burbujas del vino. Un inglés describió el método años antes.
+b: Según una leyenda muy extendida, el monje benedictino Dom Pérignon inventó el champán en la abadía de Hautvillers, en la región francesa de Champaña. Su nombre está asociado hoy a una de las marcas de champán más prestigiosas.
+b: Pero la historia no es cierta. Dom Pérignon no inventó el vino espumoso, aunque sí contribuyó a mejorar la calidad de los vinos de la región, tanto los tranquilos como los espumosos. Lo más curioso es que sus superiores le encargaron, en un principio, justo lo contrario: deshacerse de las burbujas, que se consideraban un defecto del vino.
+d: Los ingleses tuvieron un papel importante en la historia del champán. En 1662, el científico Christopher Merret presentó un trabajo ante la Royal Society de Londres en el que describía cómo añadir azúcar a un vino ya terminado para provocar una segunda fermentación, la que produce las burbujas. Lo hizo seis años antes de que Dom Pérignon llegara a la abadía de Hautvillers. Además, los vidrieros ingleses fabricaron botellas lo bastante resistentes como para aguantar la presión del gas. Esa presión es considerable: unos seis bares dentro de la botella. Hoy, solo los vinos que cumplen las normas de la región de Champaña pueden llamarse champán, un nombre protegido por la ley europea y por tratados internacionales.
+src: https://en.wikipedia.org/wiki/Champagne | Wikipedia en inglés | Champagne
+q: ¿Qué le encargaron originalmente a Dom Pérignon sus superiores? | Eliminar las burbujas del vino ; Inventar el champán ; Fabricar botellas ; Plantar viñedos | 0 | Las burbujas se consideraban un defecto; un inglés describió el método en 1662.
