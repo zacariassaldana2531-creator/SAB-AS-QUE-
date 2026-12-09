@@ -1,0 +1,41 @@
+@c-origen-especies-wallace
+cat: ciencia
+type: curiosidad
+sub: Biología
+level: 1
+claim: hecho
+title: Darwin publicó «El origen de las especies» con prisa porque otro científico había llegado a la misma idea
+desc: Alfred Russel Wallace desarrolló por su cuenta la teoría de la selección natural en 1858. El libro de Darwin salió en 1859 y agotó su primera tirada el primer día.
+b: El 24 de noviembre de 1859, el naturalista británico Charles Darwin publicó «El origen de las especies», uno de los libros más influyentes de la historia de la ciencia y el fundamento de la biología evolutiva. Su título completo hablaba del origen de las especies «por medio de la selección natural». La editorial John Murray, de Londres, imprimió 1.250 ejemplares, que se agotaron el primer día.
+b: Darwin llevaba unos veinte años reuniendo pruebas para su teoría, pero no se decidía a publicarla. Lo que aceleró la publicación fue una sorpresa: en 1858, el naturalista Alfred Russel Wallace, que trabajaba en el archipiélago malayo, llegó por su cuenta a una teoría muy parecida y se la envió por carta a Darwin.
+d: Las ideas de ambos se presentaron juntas en 1858 ante una sociedad científica de Londres, y al año siguiente Darwin publicó su libro. Muchos consideran que Wallace merece tanto mérito como Darwin por la teoría de la selección natural, aunque la obra de Darwin la presentaba con muchas más observaciones y una argumentación más sólida. La idea central es que los individuos de una especie varían entre sí, y que los que tienen rasgos que les ayudan a sobrevivir y reproducirse en su entorno dejan más descendientes, de modo que esos rasgos se van haciendo más frecuentes con el paso de las generaciones. Así, a lo largo de enormes periodos de tiempo, las especies cambian y surgen otras nuevas. La evolución es hoy uno de los pilares de la biología moderna.
+src: https://es.wikipedia.org/wiki/El_origen_de_las_especies | Wikipedia en español | El origen de las especies
+q: ¿Qué naturalista llegó por su cuenta a una teoría parecida a la de Darwin? | Alfred Russel Wallace ; Isaac Newton ; Gregor Mendel ; Louis Pasteur | 0 | Su carta de 1858 aceleró la publicación del libro de Darwin.
+
+@c-entropia
+cat: ciencia
+type: curiosidad
+sub: Física
+level: 2
+claim: hecho
+title: Tu habitación se desordena sola, pero no se ordena sola: la física tiene un nombre para eso
+desc: La entropía mide el desorden de un sistema, y en un sistema aislado siempre tiende a aumentar. Por eso muchos procesos naturales no tienen vuelta atrás.
+b: La termodinámica es la rama de la física que estudia el calor, la energía y cómo se transforman. Uno de sus conceptos más importantes es la entropía, una magnitud que, de forma simplificada, mide el grado de desorden de un sistema: cuántas formas distintas pueden organizarse sus partículas sin que cambie su aspecto general.
+b: La palabra viene del griego y significa transformación. Le dio nombre el físico alemán Rudolf Clausius, que desarrolló el concepto en la década de 1850. En 1877, el austriaco Ludwig Boltzmann encontró la forma de expresarlo matemáticamente a partir de la probabilidad.
+d: La propiedad más famosa de la entropía es que, en un sistema aislado, tiende siempre a aumentar con el tiempo en los procesos naturales. Es lo que se conoce como segunda ley de la termodinámica, y explica por qué muchos fenómenos son irreversibles. Un cubito de hielo se derrite en un vaso de agua tibia, pero nunca vemos que el agua tibia forme un cubito por sí sola. Un vaso que se rompe no se recompone, y el calor pasa siempre de lo caliente a lo frío, nunca al revés de forma espontánea. Hay muchas más formas de estar desordenado que ordenado, así que el desorden es mucho más probable. Para ordenar algo, como enfriar el interior de una nevera o recoger una habitación, hay que gastar energía. Algunos científicos relacionan la entropía con la «flecha del tiempo», la sensación de que el tiempo avanza en una sola dirección.
+src: https://es.wikipedia.org/wiki/Entrop%C3%ADa | Wikipedia en español | Entropía
+q: Según la segunda ley de la termodinámica, ¿qué le pasa a la entropía de un sistema aislado? | Tiende a aumentar ; Siempre disminuye ; Se mantiene en cero ; Desaparece | 0 | Por eso un vaso roto no se recompone solo.
+
+@c-astrofisica-espectros
+cat: universo
+type: curiosidad
+sub: Estrellas
+level: 1
+claim: hecho
+title: Sabemos de qué están hechas las estrellas sin haber ido nunca a ellas
+desc: En el siglo XIX, el análisis de la luz, la espectroscopía, reveló la composición de los astros. Así nació la astrofísica.
+b: La astrofísica es la ciencia que aplica la física al estudio de los astros. Investiga las estrellas, los planetas, las galaxias, los agujeros negros y otros objetos del universo: de qué están hechos, cómo son por dentro y cómo nacen, evolucionan y mueren.
+b: Su nacimiento se sitúa en el siglo XIX, gracias a un descubrimiento clave: al descomponer la luz de una estrella en sus colores, su espectro, aparecen unas líneas oscuras o brillantes que funcionan como huellas digitales de los elementos químicos. Analizando esas líneas, los científicos pudieron averiguar la composición de las estrellas sin necesidad de viajar hasta ellas.
+d: Aquello tuvo una consecuencia enorme: se comprobó que los cuerpos celestes están hechos de los mismos elementos que la Tierra, y que en ellos se cumplen las mismas leyes de la física y de la química. El universo dejó de ser un lugar misterioso regido por reglas distintas y pasó a estudiarse con los mismos métodos que un laboratorio. Desde entonces, la astrofísica ha logrado explicar por qué brillan las estrellas, gracias a la fusión nuclear en su interior; cómo los elementos químicos más pesados, como el hierro de nuestra sangre o el calcio de nuestros huesos, se fabricaron dentro de estrellas; o cómo se expande el universo. Hoy combina telescopios en tierra y en el espacio, satélites y potentes ordenadores para estudiar el cosmos.
+src: https://es.wikipedia.org/wiki/Astrof%C3%ADsica | Wikipedia en español | Astrofísica
+q: ¿Qué técnica permitió en el siglo XIX conocer la composición de las estrellas? | El análisis de su luz (espectroscopía) ; Viajar hasta ellas ; Los meteoritos ; Las fotografías en blanco y negro | 0 | Así nació la astrofísica.

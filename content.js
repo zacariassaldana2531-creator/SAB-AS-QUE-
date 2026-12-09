@@ -1,4 +1,4 @@
-/* Lumbrario — Base de contenido v6 (961 contenidos, 1043 preguntas).
+/* Lumbrario — Base de contenido v6 (994 contenidos, 1076 preguntas).
  * Cada contenido tiene fuentes verificadas automáticamente contra el texto de la fuente.
  * Tipos: "articulo" | "curiosidad" | "mito". Estado: "publicado" | "borrador". Nivel: 1-3.
  * Este archivo lo puede regenerar el panel admin (admin.html → Publicar → Descargar content.js).
@@ -48959,6 +48959,1228 @@ window.SQ_CONTENT = {
      "note": "Publicación, con datos verificados contra las fuentes"
     }
    ]
+  },
+  {
+   "id": "c-saussure-linguistica",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "lengua",
+   "sub": "Idioma",
+   "title": "El libro que fundó la lingüística moderna no lo escribió su autor, sino sus alumnos",
+   "desc": "El «Curso de lingüística general» de Ferdinand de Saussure se publicó a partir de sus lecciones. Su enfoque, el estructuralismo, marcó el siglo XX.",
+   "body": "La lingüística es la ciencia que estudia el lenguaje y las lenguas: cómo suenan, cómo se forman las palabras, cómo se construyen las frases, qué significan y cómo cambian con el tiempo. Aunque la reflexión sobre el lenguaje es muy antigua, la lingüística moderna tiene un punto de partida claro en el siglo XX.\n\nEse punto de arranque se sitúa en el estructuralismo, derivado de los trabajos del lingüista suizo Ferdinand de Saussure. Su obra más influyente, el «Curso de lingüística general», se publicó en 1916, después de su muerte, a partir de las lecciones que había impartido en la Universidad de Ginebra y de los apuntes de sus alumnos.",
+   "deep": "Saussure propuso ideas que siguen siendo básicas. Distinguió entre el estudio sincrónico de una lengua, cómo funciona en un momento dado, y el diacrónico, cómo cambia a lo largo del tiempo. Defendió que la lengua es un sistema de signos en el que cada elemento tiene valor por su relación con los demás. Y explicó que la relación entre una palabra y lo que significa es, en general, arbitraria: no hay nada en el sonido «árbol» que se parezca a un árbol, y por eso cada idioma usa una palabra distinta. A partir de esa época se generalizó también el uso de la palabra «lingüística». Hoy esta ciencia tiene muchas ramas, como la fonología, la morfología, la sintaxis, la semántica, la pragmática o la sociolingüística.",
+   "sources": [
+    {
+     "t": "Wikipedia — Lingüística",
+     "org": "Wikipedia en español",
+     "title": "Lingüística",
+     "u": "https://es.wikipedia.org/wiki/Ling%C3%BC%C3%ADstica",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-sociolinguistica",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "lengua",
+   "sub": "Variedades del español",
+   "title": "No hablas igual con tu jefe que con tus amigos, y eso lo estudia una ciencia",
+   "desc": "La sociolingüística investiga cómo la sociedad influye en la forma de hablar: la clase social, la edad, el lugar o la situación cambian nuestra lengua.",
+   "body": "La sociolingüística es la rama de la lingüística que estudia las relaciones entre el lenguaje y la sociedad. Se interesa por cómo influyen en nuestra forma de hablar las normas culturales, el contexto y las características de los hablantes, como su edad, su origen, su nivel de estudios o su clase social.\n\nA diferencia de otras ramas, que pueden estudiar la lengua de forma abstracta, la sociolingüística trabaja con el habla real de personas reales, en situaciones concretas. Por eso analiza conversaciones, entrevistas y grabaciones de la vida cotidiana.",
+   "deep": "Uno de sus grandes nombres es el lingüista estadounidense William Labov, que demostró que muchas variaciones en la pronunciación, que antes se consideraban aleatorias, siguen patrones relacionados con el grupo social de los hablantes. La sociolingüística explica fenómenos que todos conocemos. Hablamos de forma distinta según la situación: más formal en una entrevista de trabajo y más relajada con los amigos. Usamos palabras diferentes según el país o la región: lo que en la República Dominicana es una «guagua», en otros lugares es un «autobús» o un «camión». Y ciertas formas de hablar se asocian, con justicia o sin ella, a prestigio o a desprestigio social. Esta disciplina se relaciona con otras, como la dialectología, que estudia los dialectos, y la sociología del lenguaje, que analiza cómo conviven varias lenguas en una sociedad.",
+   "sources": [
+    {
+     "t": "Wikipedia — Sociolingüística",
+     "org": "Wikipedia en español",
+     "title": "Sociolingüística",
+     "u": "https://es.wikipedia.org/wiki/Socioling%C3%BC%C3%ADstica",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-shakespeare-tragedias",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "lengua",
+   "sub": "Literatura",
+   "title": "Shakespeare escribió sus cuatro grandes tragedias en solo siete años",
+   "desc": "«Hamlet», «Otelo», «El rey Lear» y «Macbeth» nacieron entre 1601 y 1608. Muchas de sus frases se usan hoy en inglés y en otros idiomas sin saber que son suyas.",
+   "body": "William Shakespeare nació en 1564 en Stratford-upon-Avon, Inglaterra, y murió allí en 1616. Fue dramaturgo, poeta y actor, y se le considera el escritor más importante en lengua inglesa y uno de los más célebres de la literatura universal. Se le conoce también como «el Bardo de Avon».\n\nEscribió comedias, dramas históricos y tragedias. Sus tragedias más aclamadas las compuso en un periodo de apenas siete años, entre 1601 y 1608: «Hamlet», «Otelo», «El rey Lear» y «Macbeth». Antes había escrito otras, como «Tito Andrónico» y la célebre «Romeo y Julieta».",
+   "deep": "En sus tragedias, los protagonistas caen a causa de sus propios errores, del destino o de la condición humana, y el final es necesariamente infeliz. Sus obras se han traducido a las principales lenguas del mundo y se siguen representando en todo tipo de contextos culturales y políticos. Muchas de sus frases y expresiones han pasado al uso cotidiano, tanto en inglés como en otros idiomas, como el famoso «Ser o no ser» de «Hamlet». Curiosamente, se conocen muy pocos hechos documentados de su vida, y eso ha alimentado especulaciones durante siglos, incluso sobre si fue él realmente el autor de sus obras, una teoría que la mayoría de los especialistas rechaza. Más de cuatro siglos después, sigue siendo uno de los autores más leídos, estudiados y adaptados al cine y al teatro.",
+   "sources": [
+    {
+     "t": "Wikipedia — William Shakespeare",
+     "org": "Wikipedia en español",
+     "title": "William Shakespeare",
+     "u": "https://es.wikipedia.org/wiki/William_Shakespeare",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-muerte-del-autor",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "lengua",
+   "sub": "Literatura",
+   "title": "Un filósofo francés proclamó «la muerte del autor»: el sentido de un texto lo decide el lector",
+   "desc": "Roland Barthes sostuvo que una obra no pertenece solo a quien la escribe. La idea revolucionó la crítica literaria del siglo XX.",
+   "body": "La crítica literaria es la disciplina que analiza, interpreta y valora las obras literarias. Durante mucho tiempo, interpretar un libro consistía sobre todo en averiguar qué quiso decir su autor, estudiando su vida, sus ideas y su época. En el siglo XX, varios pensadores pusieron en duda ese enfoque.\n\nEl más famoso fue el escritor, filósofo y semiólogo francés Roland Barthes, nacido en 1915 y muerto en 1980, que escribió un ensayo titulado «La muerte del autor». Su idea central es que un texto no pertenece solo a quien lo escribe, sino a la cultura en general y al lector.",
+   "deep": "Según este planteamiento, todo texto está hecho de citas, ecos e ideas que vienen de otros textos y del pasado cultural, así que el autor no es su único origen. Además, no existe un lector único: cada persona lee desde su propia experiencia, y por eso un mismo libro admite muchas interpretaciones. En ese sentido, para Barthes el autor «desaparece» o «muere», y el lector ocupa el centro. Otros pensadores, como Michel Foucault y Jacques Derrida, reflexionaron también sobre el papel del autor. La propuesta generó grandes debates. Sus críticos señalan que conocer al autor y su contexto sigue ayudando a entender una obra. Aun así, la idea cambió la forma de leer y animó a los lectores a construir sus propias interpretaciones, en lugar de buscar una única respuesta correcta.",
+   "sources": [
+    {
+     "t": "Wikipedia — La muerte del autor",
+     "org": "Wikipedia en español",
+     "title": "La muerte del autor",
+     "u": "https://es.wikipedia.org/wiki/La_muerte_del_autor",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "m-guerra-mundos-panico",
+   "type": "mito",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "lengua",
+   "sub": "Medios de comunicación",
+   "verdict": "matizado",
+   "title": "«La emisión de \"La guerra de los mundos\" provocó un pánico masivo en Estados Unidos»",
+   "desc": "El programa de Orson Welles de 1938 asustó a parte de los oyentes, pero estudios posteriores creen que el pánico fue exagerado, en parte por la prensa.",
+   "body": "El 30 de octubre de 1938, víspera de Halloween, el actor Orson Welles dirigió y narró en directo, en la radio estadounidense, una adaptación de «La guerra de los mundos», la novela de H. G. Wells de 1898. El programa simulaba boletines de noticias que informaban de una invasión marciana en Nueva Jersey.\n\nLa historia cuenta que miles de oyentes que no escucharon la introducción creyeron que era real, que hubo pánico en las calles de Nueva York y Nueva Jersey, y que las comisarías y las redacciones se colapsaron de llamadas. Al día siguiente hubo protestas, y Welles tuvo que pedir disculpas.",
+   "deep": "Pero la magnitud de aquel pánico está en duda. Un estudio de la Universidad de Princeton, dirigido por Hadley Cantril, calculó que 1,7 millones de estadounidenses creyeron en la invasión y 1,2 millones se asustaron o se inquietaron. Sin embargo, estudios posteriores consideran que el impacto real fue mucho menor, y que la idea de un pánico masivo fue en buena parte una creación de los periódicos de la época, que competían con la radio. Lo cierto es que el episodio es famoso por mostrar el poder de los medios de comunicación, ya sea por el susto que causó o por el mito que surgió después. Además, catapultó la carrera de Orson Welles, que pocos años más tarde dirigiría «Ciudadano Kane». La historia sigue usándose para hablar de desinformación y credibilidad de los medios.",
+   "sources": [
+    {
+     "t": "Wikipedia — La guerra de los mundos (radio)",
+     "org": "Wikipedia en español",
+     "title": "La guerra de los mundos (radio)",
+     "u": "https://es.wikipedia.org/wiki/La_guerra_de_los_mundos_(radio)",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "leyenda",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-vanguardias-poesia",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "lengua",
+   "sub": "Literatura",
+   "title": "A principios del siglo XX, los poetas rompieron las reglas: nacieron las vanguardias",
+   "desc": "Dadaísmo, surrealismo, ultraísmo o creacionismo buscaron una poesía nueva, con verso libre y metáforas audaces. El chileno Vicente Huidobro fue una de sus figuras.",
+   "body": "El vanguardismo es el conjunto de movimientos artísticos y literarios que surgieron a comienzos del siglo XX en Occidente y que rompieron con la tradición académica para buscar la innovación. La palabra viene del lenguaje militar: la vanguardia es la avanzadilla que va por delante del ejército, y así se veían estos artistas, abriendo caminos nuevos.\n\nEn poesía, las vanguardias abandonaron muchas normas clásicas. Popularizaron el verso libre, sin rima ni medida fija, renunciaron a contar historias y convirtieron la metáfora en el centro de la expresión. En el mundo hispano destacó el chileno Vicente Huidobro, considerado padre del creacionismo, que defendía que el poeta debía crear mundos nuevos en lugar de imitar la realidad.",
+   "deep": "Hubo muchos movimientos. El dadaísmo, surgido durante la Primera Guerra Mundial, proponía un rechazo total a lo establecido, incluso a sí mismo. De una escisión del dadaísmo nació el surrealismo, organizado en Francia en los años veinte en torno a André Breton, que buscaba expresar el mundo de los sueños y del inconsciente. En España y América surgió el ultraísmo, influido por Huidobro, por el poeta francés Guillaume Apollinaire y por un joven Jorge Luis Borges. La poesía moderna debe mucho a estas rupturas: hoy el verso libre es habitual, y la libertad de experimentar con la forma, el sonido y la imagen forma parte de la poesía actual. Las vanguardias también influyeron en la pintura, la escultura, el cine y el diseño.",
+   "sources": [
+    {
+     "t": "Wikipedia — Vanguardismo",
+     "org": "Wikipedia en español",
+     "title": "Vanguardismo",
+     "u": "https://es.wikipedia.org/wiki/Vanguardismo",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-origen-especies-wallace",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Biología",
+   "title": "Darwin publicó «El origen de las especies» con prisa porque otro científico había llegado a la misma idea",
+   "desc": "Alfred Russel Wallace desarrolló por su cuenta la teoría de la selección natural en 1858. El libro de Darwin salió en 1859 y agotó su primera tirada el primer día.",
+   "body": "El 24 de noviembre de 1859, el naturalista británico Charles Darwin publicó «El origen de las especies», uno de los libros más influyentes de la historia de la ciencia y el fundamento de la biología evolutiva. Su título completo hablaba del origen de las especies «por medio de la selección natural». La editorial John Murray, de Londres, imprimió 1.250 ejemplares, que se agotaron el primer día.\n\nDarwin llevaba unos veinte años reuniendo pruebas para su teoría, pero no se decidía a publicarla. Lo que aceleró la publicación fue una sorpresa: en 1858, el naturalista Alfred Russel Wallace, que trabajaba en el archipiélago malayo, llegó por su cuenta a una teoría muy parecida y se la envió por carta a Darwin.",
+   "deep": "Las ideas de ambos se presentaron juntas en 1858 ante una sociedad científica de Londres, y al año siguiente Darwin publicó su libro. Muchos consideran que Wallace merece tanto mérito como Darwin por la teoría de la selección natural, aunque la obra de Darwin la presentaba con muchas más observaciones y una argumentación más sólida. La idea central es que los individuos de una especie varían entre sí, y que los que tienen rasgos que les ayudan a sobrevivir y reproducirse en su entorno dejan más descendientes, de modo que esos rasgos se van haciendo más frecuentes con el paso de las generaciones. Así, a lo largo de enormes periodos de tiempo, las especies cambian y surgen otras nuevas. La evolución es hoy uno de los pilares de la biología moderna.",
+   "sources": [
+    {
+     "t": "Wikipedia — El origen de las especies",
+     "org": "Wikipedia en español",
+     "title": "El origen de las especies",
+     "u": "https://es.wikipedia.org/wiki/El_origen_de_las_especies",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-entropia",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "ciencia",
+   "sub": "Física",
+   "title": "Tu habitación se desordena sola, pero no se ordena sola: la física tiene un nombre para eso",
+   "desc": "La entropía mide el desorden de un sistema, y en un sistema aislado siempre tiende a aumentar. Por eso muchos procesos naturales no tienen vuelta atrás.",
+   "body": "La termodinámica es la rama de la física que estudia el calor, la energía y cómo se transforman. Uno de sus conceptos más importantes es la entropía, una magnitud que, de forma simplificada, mide el grado de desorden de un sistema: cuántas formas distintas pueden organizarse sus partículas sin que cambie su aspecto general.\n\nLa palabra viene del griego y significa transformación. Le dio nombre el físico alemán Rudolf Clausius, que desarrolló el concepto en la década de 1850. En 1877, el austriaco Ludwig Boltzmann encontró la forma de expresarlo matemáticamente a partir de la probabilidad.",
+   "deep": "La propiedad más famosa de la entropía es que, en un sistema aislado, tiende siempre a aumentar con el tiempo en los procesos naturales. Es lo que se conoce como segunda ley de la termodinámica, y explica por qué muchos fenómenos son irreversibles. Un cubito de hielo se derrite en un vaso de agua tibia, pero nunca vemos que el agua tibia forme un cubito por sí sola. Un vaso que se rompe no se recompone, y el calor pasa siempre de lo caliente a lo frío, nunca al revés de forma espontánea. Hay muchas más formas de estar desordenado que ordenado, así que el desorden es mucho más probable. Para ordenar algo, como enfriar el interior de una nevera o recoger una habitación, hay que gastar energía. Algunos científicos relacionan la entropía con la «flecha del tiempo», la sensación de que el tiempo avanza en una sola dirección.",
+   "sources": [
+    {
+     "t": "Wikipedia — Entropía",
+     "org": "Wikipedia en español",
+     "title": "Entropía",
+     "u": "https://es.wikipedia.org/wiki/Entrop%C3%ADa",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-astrofisica-espectros",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "universo",
+   "sub": "Estrellas",
+   "title": "Sabemos de qué están hechas las estrellas sin haber ido nunca a ellas",
+   "desc": "En el siglo XIX, el análisis de la luz, la espectroscopía, reveló la composición de los astros. Así nació la astrofísica.",
+   "body": "La astrofísica es la ciencia que aplica la física al estudio de los astros. Investiga las estrellas, los planetas, las galaxias, los agujeros negros y otros objetos del universo: de qué están hechos, cómo son por dentro y cómo nacen, evolucionan y mueren.\n\nSu nacimiento se sitúa en el siglo XIX, gracias a un descubrimiento clave: al descomponer la luz de una estrella en sus colores, su espectro, aparecen unas líneas oscuras o brillantes que funcionan como huellas digitales de los elementos químicos. Analizando esas líneas, los científicos pudieron averiguar la composición de las estrellas sin necesidad de viajar hasta ellas.",
+   "deep": "Aquello tuvo una consecuencia enorme: se comprobó que los cuerpos celestes están hechos de los mismos elementos que la Tierra, y que en ellos se cumplen las mismas leyes de la física y de la química. El universo dejó de ser un lugar misterioso regido por reglas distintas y pasó a estudiarse con los mismos métodos que un laboratorio. Desde entonces, la astrofísica ha logrado explicar por qué brillan las estrellas, gracias a la fusión nuclear en su interior; cómo los elementos químicos más pesados, como el hierro de nuestra sangre o el calcio de nuestros huesos, se fabricaron dentro de estrellas; o cómo se expande el universo. Hoy combina telescopios en tierra y en el espacio, satélites y potentes ordenadores para estudiar el cosmos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Astrofísica",
+     "org": "Wikipedia en español",
+     "title": "Astrofísica",
+     "u": "https://es.wikipedia.org/wiki/Astrof%C3%ADsica",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-maquina-turing",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "tecnologia",
+   "sub": "Historia de la informática",
+   "title": "Antes de que existieran los ordenadores, Alan Turing imaginó una máquina que podía calcularlo todo",
+   "desc": "En 1936 describió una máquina teórica que lee y escribe símbolos en una cinta. Sigue siendo la base para entender qué puede calcular un ordenador.",
+   "body": "En 1936, el matemático inglés Alan Turing publicó un artículo en el que describía una «máquina automática» muy sencilla. Hoy se conoce como máquina de Turing. No era un aparato real, sino un dispositivo imaginario: una cinta dividida en casillas, un cabezal que puede leer y escribir símbolos en ella, y una tabla de reglas que indica qué hacer en cada paso.\n\nA pesar de su sencillez, una máquina de Turing puede simular la lógica de cualquier algoritmo de ordenador. Por eso es tan importante: muestra que cualquier cálculo, por complejo que sea, puede reducirse a una serie de pasos elementales, como leer un símbolo, escribir otro y moverse a la izquierda o a la derecha.",
+   "deep": "Turing no pretendía construir un ordenador práctico. Su objetivo era teórico: entender los límites del cálculo mecánico, es decir, qué problemas puede resolver una máquina y cuáles no. Demostró que existen problemas que ninguna máquina podrá resolver nunca, por muy potente que sea. Su trabajo sentó las bases de la ciencia de la computación, la disciplina que estudia los fundamentos teóricos de la información y del cálculo, y ayuda a explicar cómo funciona la unidad central de procesamiento de un ordenador. Años después, Turing tuvo un papel clave en descifrar los códigos alemanes durante la Segunda Guerra Mundial y propuso una famosa prueba para saber si una máquina puede pensar. Hoy se le considera uno de los padres de la informática.",
+   "sources": [
+    {
+     "t": "Wikipedia — Máquina de Turing",
+     "org": "Wikipedia en español",
+     "title": "Máquina de Turing",
+     "u": "https://es.wikipedia.org/wiki/M%C3%A1quina_de_Turing",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-algebra-boole",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "tecnologia",
+   "sub": "Historia de la informática",
+   "title": "Todos los ordenadores funcionan con una lógica que un matemático publicó en el siglo XIX",
+   "desc": "George Boole creó en 1847 y 1854 un álgebra de «verdadero» y «falso». Casi un siglo después se convirtió en la base de los circuitos digitales.",
+   "body": "El álgebra de Boole es una forma de hacer matemáticas con la lógica. En lugar de números, trabaja con dos valores, verdadero y falso, que en informática se representan como 1 y 0. Y en lugar de sumas y multiplicaciones, usa operaciones lógicas como Y, O y NO.\n\nLa creó el matemático británico George Boole, que la presentó en su primer libro, de 1847, y la desarrolló en «Las leyes del pensamiento», de 1854. Boole buscaba expresar el razonamiento humano con símbolos matemáticos, sin imaginar que estaba creando la base de la tecnología del futuro.",
+   "deep": "Su gran aplicación llegó en el siglo XX. El ingeniero estadounidense Claude Shannon fue el primero en aplicar el álgebra de Boole al diseño de circuitos eléctricos de conmutación, que pueden estar encendidos o apagados, igual que un 1 o un 0. Desde entonces, el álgebra de Boole ha sido fundamental para el desarrollo de la electrónica digital, y está presente en todos los lenguajes de programación modernos. Cada vez que un programa decide algo con una condición, como «si la contraseña es correcta Y el usuario está activo, entonces entra», está usando lógica booleana. También la usamos al buscar en internet: combinar palabras con Y u O para afinar una búsqueda aplica las ideas de Boole. Es una de las bases de la lógica de programación, el modo de pensar paso a paso que necesitan los programadores.",
+   "sources": [
+    {
+     "t": "Wikipedia — Álgebra de Boole",
+     "org": "Wikipedia en español",
+     "title": "Álgebra de Boole",
+     "u": "https://es.wikipedia.org/wiki/%C3%81lgebra_de_Boole",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-notacion-o-grande",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 3,
+   "cat": "tecnologia",
+   "sub": "Software",
+   "title": "Los programadores miden lo rápido que es un algoritmo con una letra: la «O grande»",
+   "desc": "La notación de Landau describe cómo crece el trabajo de un algoritmo cuando aumentan los datos. Es clave para elegir la mejor solución a un problema.",
+   "body": "Un algoritmo es una serie de pasos para resolver un problema, como ordenar una lista o buscar un dato. Pero no todos los algoritmos son igual de eficientes. Para compararlos, los informáticos usan una herramienta matemática llamada notación de Landau, en honor al matemático Edmund Landau, más conocida como «O grande».\n\nLa notación O grande no mide los segundos exactos que tarda un programa, que dependen del ordenador, sino cómo crece el trabajo a medida que aumentan los datos. Por ejemplo, O(n) significa que, si los datos se duplican, el trabajo también se duplica más o menos.",
+   "deep": "Las diferencias son enormes. Buscar un nombre en una lista desordenada, mirando uno por uno, es O(n): con un millón de nombres, puede requerir un millón de pasos. En cambio, buscar en una lista ordenada partiéndola por la mitad una y otra vez, como cuando buscamos una palabra en un diccionario, es O(log n): con un millón de nombres bastan unos 20 pasos. Algunos algoritmos son mucho peores, O(n²), y se vuelven inservibles con muchos datos. Por eso los algoritmos van de la mano de las estructuras de datos, las formas de organizar la información, como listas, árboles o tablas: elegir la estructura adecuada puede hacer que un programa pase de tardar horas a tardar milisegundos. En matemáticas, la notación sirve para comparar el crecimiento de funciones.",
+   "sources": [
+    {
+     "t": "Wikipedia — Notación de Landau",
+     "org": "Wikipedia en español",
+     "title": "Notación de Landau",
+     "u": "https://es.wikipedia.org/wiki/Notaci%C3%B3n_de_Landau",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-prueba-turing",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Inteligencia artificial",
+   "title": "En 1950, Alan Turing propuso un juego para saber si una máquina puede pensar",
+   "desc": "Si un evaluador no distingue a una máquina de una persona en una conversación escrita, la máquina «pasa» la prueba. Es uno de los conceptos fundacionales de la inteligencia artificial.",
+   "body": "En 1950, mientras trabajaba en la Universidad de Mánchester, el matemático Alan Turing publicó un ensayo que empezaba con una pregunta audaz: «¿Pueden pensar las máquinas?». Como la palabra «pensar» es difícil de definir, Turing propuso sustituir la pregunta por un juego concreto.\n\nEn la prueba de Turing, un evaluador humano conversa por escrito, a través de un teclado y una pantalla, con dos participantes que no ve: una persona y una máquina. El evaluador sabe que uno de ellos es una máquina. Si no consigue distinguir cuál es cuál, se considera que la máquina ha superado la prueba.",
+   "deep": "La conversación es solo de texto para que no importe la voz ni el aspecto: lo único que cuenta es si las respuestas de la máquina parecen humanas. La prueba no evalúa si las respuestas son correctas, sino si son parecidas a las que daría una persona. Durante décadas fue un objetivo simbólico de la inteligencia artificial, la rama de la informática que busca crear sistemas capaces de realizar tareas que normalmente requieren inteligencia humana, como entender el lenguaje, reconocer imágenes o tomar decisiones. Con la llegada de los modelos de lenguaje modernos, capaces de mantener conversaciones muy naturales, la prueba ha vuelto al debate. Muchos expertos señalan que imitar una conversación no demuestra que una máquina piense o entienda, y proponen otras formas de evaluar la inteligencia artificial.",
+   "sources": [
+    {
+     "t": "Wikipedia — Prueba de Turing",
+     "org": "Wikipedia en español",
+     "title": "Prueba de Turing",
+     "u": "https://es.wikipedia.org/wiki/Prueba_de_Turing",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-aprendizaje-profundo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "tecnologia",
+   "sub": "Inteligencia artificial",
+   "title": "La inteligencia artificial que reconoce caras y traduce idiomas aprende en «capas», inspirada en el cerebro",
+   "desc": "El aprendizaje profundo usa redes neuronales con muchas capas que extraen información cada vez más abstracta de los datos.",
+   "body": "El aprendizaje automático es la rama de la inteligencia artificial que permite a los ordenadores aprender a partir de ejemplos, en lugar de seguir instrucciones escritas paso a paso. Dentro de él, el aprendizaje profundo, en inglés «deep learning», es la técnica responsable de muchos de los grandes avances recientes.\n\nSe basa en algoritmos inspirados en la estructura y el funcionamiento del cerebro humano: las redes neuronales artificiales. Estas redes tienen múltiples capas de procesamiento, y cada una transforma la información que recibe de la anterior. De ahí lo de «profundo»: el número de capas.",
+   "deep": "Un ejemplo ayuda a entenderlo. Una imagen, para un ordenador, es solo un conjunto de píxeles. Las primeras capas de una red pueden aprender a detectar bordes y colores; las siguientes, formas como ojos o ruedas; y las últimas, objetos completos, como una cara o un coche. Así, el sistema aprende por sí mismo representaciones cada vez más abstractas de los datos. Gracias a esto, el aprendizaje profundo ha logrado una gran precisión en tareas como el reconocimiento de imágenes y de voz, la traducción automática, la clasificación de información y la predicción. Está detrás de los asistentes de voz, de los filtros de las fotos y de los modelos de lenguaje que conversan. Su gran limitación es que necesita enormes cantidades de datos y de potencia de cálculo, y que a menudo es difícil explicar por qué toma una decisión concreta.",
+   "sources": [
+    {
+     "t": "Wikipedia — Aprendizaje profundo",
+     "org": "Wikipedia en español",
+     "title": "Aprendizaje profundo",
+     "u": "https://es.wikipedia.org/wiki/Aprendizaje_profundo",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ingenieria-social",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Ciberseguridad",
+   "title": "El punto débil de la seguridad informática suele ser la persona, no el ordenador",
+   "desc": "La ingeniería social engaña a la gente para que revele contraseñas o datos. Por eso las llamadas y mensajes falsos son tan peligrosos.",
+   "body": "La ciberseguridad protege los sistemas, las redes y los datos frente a ataques. Pero muchos ataques no empiezan rompiendo un programa, sino engañando a una persona. Es la ingeniería social: el conjunto de técnicas para obtener información confidencial, accesos o permisos manipulando a usuarios legítimos.\n\nSu principio es sencillo: en cualquier sistema, los usuarios son el «eslabón débil». Es más fácil convencer a alguien de que te dé su contraseña que descifrarla. Por eso se usa en muchas estafas y suplantaciones de identidad, y los expertos la consideran uno de los grandes desafíos de la seguridad.",
+   "deep": "Hay muchas variantes. El «phishing» usa correos o mensajes falsos que imitan a un banco o a una empresa para que la víctima entre en una página falsa y escriba sus datos. El «vishing» se hace por teléfono: el atacante llama haciéndose pasar por la compañía de teléfono, de electricidad o por el banco, a veces con la excusa de una encuesta, para sacar información personal. Uno de los ingenieros sociales más famosos fue el estadounidense Kevin Mitnick. La mejor defensa es la educación: desconfiar de mensajes urgentes o demasiado buenos para ser verdad, no dar nunca contraseñas ni códigos por teléfono, comprobar las direcciones de las páginas y, ante la duda, contactar directamente con la empresa por sus canales oficiales.",
+   "sources": [
+    {
+     "t": "Wikipedia — Ingeniería social (seguridad informática)",
+     "org": "Wikipedia en español",
+     "title": "Ingeniería social (seguridad informática)",
+     "u": "https://es.wikipedia.org/wiki/Ingenier%C3%ADa_social_(seguridad_inform%C3%A1tica)",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-clave-publica",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "tecnologia",
+   "sub": "Ciberseguridad",
+   "title": "Puedes publicar tu «candado» para que cualquiera te escriba en secreto, pero solo tú tienes la llave",
+   "desc": "Así funciona la criptografía de clave pública, que protege las compras en línea, los mensajes cifrados y las firmas digitales.",
+   "body": "La criptografía es el arte de proteger la información para que solo la lean quienes deben. Durante siglos, emisor y receptor necesitaban compartir una misma clave secreta, lo que planteaba un problema: ¿cómo enviar esa clave sin que nadie la intercepte? La criptografía asimétrica, o de clave pública, resolvió ese problema.\n\nEste sistema usa un par de claves relacionadas matemáticamente. La clave pública puede difundirse sin ningún riesgo, y sirve para cifrar mensajes o verificar firmas. La clave privada se guarda en secreto, y es la única capaz de descifrar lo que se cifró con la pública.",
+   "deep": "Una comparación ayuda a entenderlo: es como repartir candados abiertos por todo el mundo. Cualquiera puede meter un mensaje en una caja y cerrarla con tu candado, pero solo tú tienes la llave para abrirla. La clave pública es el candado; la privada, la llave. Funciona también al revés para las firmas digitales: si algo se firma con la clave privada, cualquiera puede comprobar con la pública que lo firmó su verdadero dueño. Algunos de los algoritmos más conocidos son Diffie-Hellman, RSA y la criptografía de curva elíptica. Gracias a esta tecnología son seguras las compras en internet, la banca en línea, el candado que aparece en la barra del navegador y el cifrado de extremo a extremo de muchas aplicaciones de mensajería.",
+   "sources": [
+    {
+     "t": "Wikipedia — Criptografía asimétrica",
+     "org": "Wikipedia en español",
+     "title": "Criptografía asimétrica",
+     "u": "https://es.wikipedia.org/wiki/Criptograf%C3%ADa_asim%C3%A9trica",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ciencia-datos",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Software",
+   "title": "La ciencia de datos convierte montañas de información desordenada en respuestas útiles",
+   "desc": "Combina estadística, matemáticas e informática para extraer conocimiento de los datos. Está detrás de las recomendaciones de series, los pronósticos y la detección de fraudes.",
+   "body": "Cada día generamos enormes cantidades de datos: compras, búsquedas, mensajes, sensores, fotos, transacciones. La ciencia de datos es el campo que se dedica a obtener, tratar, analizar y presentar esa información para sacar conclusiones útiles.\n\nEs una disciplina interdisciplinaria. Combina matemáticas, estadística, informática, el método científico y algoritmos. Trabaja con datos de todo tipo: estructurados, como una tabla de ventas, o no estructurados, como textos, imágenes o grabaciones, y a menudo con datos «ruidosos», es decir, incompletos o con errores.",
+   "deep": "Un proyecto de ciencia de datos suele seguir varias fases: recoger los datos, limpiarlos, explorarlos para encontrar patrones, construir modelos que expliquen o predigan algo y, por último, comunicar los resultados de forma clara, a menudo con gráficos. Sus aplicaciones están por todas partes: las recomendaciones de series y música, los pronósticos del tiempo, la detección de fraudes con tarjetas, la gestión del tráfico, la investigación médica o el diseño de campañas. Se relaciona estrechamente con el aprendizaje automático, que permite a los ordenadores aprender de los datos. Un buen científico de datos no solo sabe programar y hacer cálculos: también debe hacer las preguntas correctas y saber explicar qué dicen los datos y qué no.",
+   "sources": [
+    {
+     "t": "Wikipedia — Ciencia de datos",
+     "org": "Wikipedia en español",
+     "title": "Ciencia de datos",
+     "u": "https://es.wikipedia.org/wiki/Ciencia_de_datos",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-nube-mccarthy",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Internet",
+   "title": "En 1960 alguien ya predijo la «nube»: la informática como un servicio público, igual que la electricidad",
+   "desc": "El científico John McCarthy imaginó que la computación se podría organizar como un servicio. Hoy guardamos fotos y documentos en servidores remotos.",
+   "body": "La computación en la nube, o simplemente «la nube», es el uso de una red de servidores remotos conectados a internet para almacenar, administrar y procesar datos, programas y servicios. En lugar de guardar todo en tu propio ordenador o teléfono, la información se guarda en enormes centros de datos y se accede a ella por internet.\n\nLa idea es más antigua de lo que parece. Algunos expertos atribuyen el concepto al científico estadounidense John McCarthy, uno de los pioneros de la inteligencia artificial. En 1960 dijo que algún día la computación podría organizarse como un servicio público, igual que el agua o la electricidad.",
+   "deep": "Durante décadas, la idea no pudo hacerse realidad, porque internet no ofrecía la velocidad necesaria. Cuando llegó la conexión de banda ancha, la nube se extendió rápidamente. Hoy la usamos constantemente, a menudo sin darnos cuenta: cuando guardamos fotos en el móvil y aparecen en otro dispositivo, cuando vemos una serie en una plataforma, cuando usamos el correo electrónico o editamos un documento compartido. Las empresas también la usan para no tener que comprar y mantener sus propios servidores: pagan por lo que usan, como con la luz. La nube ofrece comodidad y acceso desde cualquier lugar, pero plantea preguntas sobre privacidad y seguridad, porque nuestros datos están en servidores de otras empresas, y además depende de una buena conexión a internet.",
+   "sources": [
+    {
+     "t": "Wikipedia — Computación en la nube",
+     "org": "Wikipedia en español",
+     "title": "Computación en la nube",
+     "u": "https://es.wikipedia.org/wiki/Computaci%C3%B3n_en_la_nube",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-blockchain-nyt",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "tecnologia",
+   "sub": "Internet",
+   "title": "Antes de Bitcoin, una «cadena de bloques» se publicaba cada semana en el New York Times",
+   "desc": "Desde 1995, unos códigos que certificaban documentos se imprimían en el periódico. En 2008, Satoshi Nakamoto creó la primera blockchain moderna.",
+   "body": "Una cadena de bloques, en inglés «blockchain», es una forma de guardar información en bloques encadenados entre sí mediante técnicas criptográficas. Cada bloque contiene datos y una referencia al bloque anterior. Gracias a eso, para modificar la información de un bloque habría que alterar también todos los bloques siguientes, lo que hace el registro muy difícil de falsificar.\n\nLa primera blockchain moderna la concibió en 2008 una persona o grupo de personas conocida como Satoshi Nakamoto, cuya identidad real sigue siendo un misterio. Al año siguiente, Nakamoto la puso en marcha como base del bitcoin, la primera criptomoneda.",
+   "deep": "Sin embargo, la idea de encadenar registros con criptografía era anterior. Desde 1995, unos códigos, llamados hashes, que certificaban documentos se publicaban cada semana en el periódico The New York Times. Al estar impresos en miles de ejemplares en papel, era prácticamente imposible alterarlos después, lo que servía para demostrar que un documento existía en una fecha concreta. Nakamoto mejoró el diseño con un sistema para sellar en el tiempo los bloques sin necesidad de una autoridad central de confianza. Ahí está la gran novedad: la cadena se guarda en muchos ordenadores a la vez, y nadie la controla por completo. Además de las criptomonedas, la tecnología se ha propuesto para registros de propiedad, contratos o el seguimiento de productos, aunque su utilidad en muchos casos sigue debatiéndose.",
+   "sources": [
+    {
+     "t": "Wikipedia — Cadena de bloques",
+     "org": "Wikipedia en español",
+     "title": "Cadena de bloques",
+     "u": "https://es.wikipedia.org/wiki/Cadena_de_bloques",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-estratigrafia-steno",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "tierra",
+   "sub": "Rocas y estratos",
+   "title": "Las capas de roca se leen como un libro: las de abajo son las más antiguas",
+   "desc": "Es el principio de superposición, propuesto por Nicolás Steno en el siglo XVII. Es la base de la estratigrafía, la ciencia que ordena la historia de la Tierra.",
+   "body": "La estratigrafía es la rama de la geología que estudia las rocas estratificadas, es decir, las que se forman en capas, como las rocas sedimentarias. Su nombre viene del latín «stratum», lecho, y del griego «graphé», escritura: literalmente, «escribir sobre las capas». Su objetivo es reconstruir el orden y el momento en que ocurrieron los sucesos que formaron esas rocas.\n\nSus principios fundamentales los propuso en el siglo XVII el científico danés Nicolás Steno. El más famoso es el principio de superposición: las capas de sedimentos se depositan unas sobre otras a lo largo del tiempo, de modo que las más antiguas quedan abajo y las más recientes, arriba.",
+   "deep": "Steno propuso también el principio de la horizontalidad original: las capas de sedimentos se depositan inicialmente en horizontal, por efecto de la gravedad. Así, si hoy vemos estratos inclinados o plegados en una montaña, sabemos que algo los movió después de formarse, como el choque de placas tectónicas. Estos principios permiten hacer una datación relativa: saber qué es más antiguo y qué más reciente, aunque no se conozca la edad exacta en años. Al comparar las capas de distintos lugares y los fósiles que contienen, los geólogos han construido la escala temporal geológica, que divide la historia de la Tierra en eras y periodos. Un corte de carretera o las paredes de un cañón, con sus franjas de colores, son páginas de ese libro de piedra.",
+   "sources": [
+    {
+     "t": "Wikipedia — Estratigrafía",
+     "org": "Wikipedia en español",
+     "title": "Estratigrafía",
+     "u": "https://es.wikipedia.org/wiki/Estratigraf%C3%ADa",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-edafologia-dokuchaev",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "tierra",
+   "sub": "Suelos",
+   "title": "El suelo no es solo tierra: es un cuerpo vivo que se forma y evoluciona",
+   "desc": "La ciencia del suelo, o edafología, nació en Rusia. Su fundador, Vasili Dokucháyev, publicó en 1883 un estudio sobre las fértiles tierras negras.",
+   "body": "La edafología es la ciencia que estudia la composición y la naturaleza del suelo y su relación con las plantas y el entorno. Su nombre viene del griego «édaphos», suelo. Se relaciona sobre todo con la física, la química y la biología, porque el suelo es una mezcla de minerales, materia orgánica, agua, aire y una enorme cantidad de seres vivos.\n\nEl estudio científico del suelo se originó en Rusia. El sabio ruso Mijaíl Lomonósov, en el siglo XVIII, ya enseñaba que el suelo era un cuerpo que evoluciona, no algo estático. Pero se considera fundador de la ciencia del suelo al geógrafo ruso Vasili Dokucháyev, que vivió entre 1846 y 1903.",
+   "deep": "En 1883, Dokucháyev publicó un informe sobre un estudio de campo en un tipo de suelo llamado chernozem, las famosas «tierras negras» de Rusia y Ucrania, que están entre las más fértiles del mundo. En él aplicó la observación detallada de las capas del suelo, describió sus principales grupos, propuso la primera clasificación científica de los suelos y desarrolló métodos para cartografiarlos. Su gran idea fue que el suelo se forma por la combinación de varios factores: la roca de origen, el clima, los seres vivos, el relieve y el tiempo. Un suelo fértil puede tardar siglos en formarse y perderse en pocos años por la erosión o el mal uso. Por eso la ciencia del suelo es clave para la agricultura, la construcción y la protección del medio ambiente.",
+   "sources": [
+    {
+     "t": "Wikipedia — Edafología",
+     "org": "Wikipedia en español",
+     "title": "Edafología",
+     "u": "https://es.wikipedia.org/wiki/Edafolog%C3%ADa",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-glaciares-agua-dulce",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "tierra",
+   "sub": "Glaciares",
+   "title": "Los glaciares guardan más del 75 % del agua dulce del planeta",
+   "desc": "Cubren alrededor del 10 % de la superficie terrestre, y casi todo su volumen está en la Antártida. En épocas recientes llegaron a cubrir el 30 %.",
+   "body": "Un glaciar es una gran masa de hielo que se forma por la acumulación y compactación de nieve a lo largo de muchos años y que se desplaza lentamente por su propio peso. Hay glaciares de muchos tipos: de valle, que bajan entre montañas como ríos de hielo; enormes casquetes que cubren continentes enteros; o glaciares tropicales en lo alto de las montañas.\n\nSu importancia es enorme. Alrededor del 10 % de la superficie terrestre está cubierta de glaciares, y en tiempos geológicos recientes, durante las glaciaciones, ese porcentaje llegó al 30 %. Además, los glaciares acumulan más del 75 % del agua dulce del planeta.",
+   "deep": "Casi todo ese hielo está en un solo lugar: según la fuente consultada, la Antártida concentra alrededor del 91 % del volumen y el 84 % de la superficie de los glaciares del mundo, y Groenlandia, otro 8 % del volumen. La glaciología es la ciencia que estudia los glaciares y el hielo. Sus investigaciones son clave para entender el clima, porque los glaciares reaccionan a los cambios de temperatura y almacenan en su interior información sobre climas del pasado. También son fundamentales para muchas poblaciones, que dependen del agua de deshielo de los glaciares de montaña para beber y regar. El retroceso de muchos glaciares en las últimas décadas es una de las señales más visibles del calentamiento del planeta, y su deshielo contribuye a la subida del nivel del mar.",
+   "sources": [
+    {
+     "t": "Wikipedia — Glaciar",
+     "org": "Wikipedia en español",
+     "title": "Glaciar",
+     "u": "https://es.wikipedia.org/wiki/Glaciar",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-atmosfera-capas",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "tierra",
+   "sub": "Atmósfera",
+   "title": "Tres cuartas partes del aire de la Tierra están en sus primeros 11 kilómetros",
+   "desc": "La atmósfera tiene varias capas, pero la mayor parte de su masa se concentra muy cerca del suelo. Está formada sobre todo por nitrógeno, no por oxígeno.",
+   "body": "La atmósfera es la capa de gases que rodea la Tierra, la más externa y menos densa del planeta. A esa mezcla de gases la llamamos aire. Aunque se extiende hasta cientos de kilómetros de altura, la mayor parte está muy cerca de nosotros: el 75 % de su masa se encuentra en los primeros 11 kilómetros desde el nivel del mar.\n\nMuchos creen que el aire es sobre todo oxígeno, pero no es así. El gas más abundante es el nitrógeno, con un 78 %. El oxígeno representa alrededor del 21 %, y el resto son pequeñas cantidades de otros gases, como el argón, el dióxido de carbono y el vapor de agua.",
+   "deep": "Las ciencias atmosféricas dividen la atmósfera en capas según cómo cambia la temperatura con la altura: troposfera, estratosfera, mesosfera, termosfera y exosfera. En la troposfera, la más baja, ocurren casi todos los fenómenos meteorológicos: nubes, lluvia y viento. La atmósfera protege la vida de varias maneras. En la capa de ozono absorbe gran parte de la radiación ultravioleta del Sol, que sería dañina. Funciona también como un escudo contra los meteoritos, que se desintegran por la fricción con el aire. Y actúa como una manta que evita que las noches sean heladas y los días abrasadores. Durante millones de años, los seres vivos han transformado su composición: buena parte del oxígeno que respiramos lo produjeron organismos que hacen la fotosíntesis.",
+   "sources": [
+    {
+     "t": "Wikipedia — Atmósfera terrestre",
+     "org": "Wikipedia en español",
+     "title": "Atmósfera terrestre",
+     "u": "https://es.wikipedia.org/wiki/Atm%C3%B3sfera_terrestre",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-testigos-hielo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "tierra",
+   "sub": "Clima del pasado",
+   "title": "El hielo de la Antártida guarda un registro del clima de cientos de miles de años",
+   "desc": "Los científicos perforan el hielo y extraen cilindros llamados testigos. En la base Vostok, uno de ellos permitió estudiar unos 420.000 años y cuatro glaciaciones.",
+   "body": "La paleoclimatología es la ciencia que estudia el clima del pasado. Una de sus herramientas más valiosas son los testigos de hielo: largos cilindros de hielo que se extraen perforando los casquetes polares y los glaciares a gran profundidad.\n\nSu valor está en que el hielo se forma capa a capa, año tras año, a partir de la nieve que se acumula. Cada capa conserva información de su época: burbujas de aire antiguo, polvo, cenizas de volcanes y la composición química del agua. Cuanto más profundo es el hielo, más antiguo es.",
+   "deep": "En la base rusa de Vostok, en la Antártida, una perforación que en 2003 era la más profunda hasta entonces alcanzó hielo de unos 420.000 años de antigüedad, y reveló cuatro periodos glaciares, con sus épocas cálidas intermedias. La perforación se detuvo justo encima del lago Vostok, un lago subterráneo enterrado bajo kilómetros de hielo. Analizando las burbujas de aire atrapadas, los científicos pueden medir cuánto dióxido de carbono y metano había en la atmósfera en cada época, y relacionarlo con la temperatura. Estos registros muestran que los niveles actuales de dióxido de carbono son excepcionalmente altos en comparación con los de esos cientos de miles de años. Los testigos de hielo se usan también en vulcanología y geología, por ejemplo para fechar grandes erupciones del pasado.",
+   "sources": [
+    {
+     "t": "Wikipedia — Testigo de hielo",
+     "org": "Wikipedia en español",
+     "title": "Testigo de hielo",
+     "u": "https://es.wikipedia.org/wiki/Testigo_de_hielo",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ciclo-carbono",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "tierra",
+   "sub": "Ciclos de la Tierra",
+   "title": "El carbono de tu cuerpo ha pasado por el aire, los océanos y las rocas",
+   "desc": "El ciclo del carbono mueve este elemento entre la atmósfera, los seres vivos, el mar y el interior de la Tierra. Quemar combustibles fósiles lo está desequilibrando.",
+   "body": "El carbono es el elemento básico de la vida: forma parte de todos los seres vivos. Pero no se queda quieto. Se mueve constantemente entre distintas partes del planeta en lo que se llama el ciclo del carbono, uno de los grandes ciclos biogeoquímicos, junto con el del agua y el del nitrógeno. La biogeoquímica es la ciencia que estudia estos intercambios de elementos entre los seres vivos y el entorno.\n\nLos científicos distinguen varios grandes almacenes de carbono conectados entre sí: la atmósfera, donde está sobre todo como dióxido de carbono; la biosfera terrestre, en plantas, animales y suelos; los océanos, que disuelven grandes cantidades; los sedimentos, incluidos los combustibles fósiles como el petróleo y el carbón; y el interior de la Tierra.",
+   "deep": "El carbono pasa de un almacén a otro por muchos caminos. Las plantas lo capturan del aire mediante la fotosíntesis y lo convierten en materia viva; los animales lo obtienen al comer, y lo devuelven al respirar; al morir, los seres vivos se descomponen y lo liberan, o quedan enterrados y, con millones de años, pueden formar carbón o petróleo. Los océanos absorben y liberan dióxido de carbono, y los volcanes expulsan carbono del interior de la Tierra. Durante millones de años, estos intercambios estuvieron más o menos equilibrados. Pero al quemar combustibles fósiles, los seres humanos liberamos en poco tiempo un carbono que había quedado enterrado durante eras, lo que aumenta el dióxido de carbono de la atmósfera y contribuye al calentamiento global.",
+   "sources": [
+    {
+     "t": "Wikipedia — Ciclo del carbono",
+     "org": "Wikipedia en español",
+     "title": "Ciclo del carbono",
+     "u": "https://es.wikipedia.org/wiki/Ciclo_del_carbono",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-erosion-costera",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "tierra",
+   "sub": "Costas",
+   "title": "Un rompeolas no dura para siempre: su vida media es de 50 a 100 años",
+   "desc": "Las olas, las corrientes y las mareas desgastan las costas de forma continua. Las obras para frenarlas ayudan, pero también tienen costes.",
+   "body": "La erosión costera es la pérdida de tierra, sedimentos y rocas a lo largo de la costa por la acción de las olas, las corrientes, las mareas, el viento y las tormentas. Es un proceso natural y constante: el mar golpea, arrastra arena y desgasta los acantilados día tras día.\n\nLa geomorfología costera es la ciencia que estudia cómo se forman y cambian las costas: playas, acantilados, dunas, deltas y arrecifes. El retroceso de la línea de costa puede medirse a escalas muy distintas, desde lo que cambia con cada marea o cada estación hasta lo que cambia a lo largo de siglos.",
+   "deep": "Para frenar la erosión, muchas costas se protegen con estructuras como rompeolas, espigones o muros. Pero estas obras no son eternas: según la fuente consultada, la vida media de un rompeolas es de entre 50 y 100 años, y la de un espigón, de 30 a 40 años, y después deben renovarse o reconstruirse. Además, tienen efectos secundarios: pueden alterar el movimiento natural de la arena, provocando que la erosión se traslade a playas vecinas, o limitar el acceso del público a la playa. Por eso cada vez se usan más soluciones que imitan a la naturaleza, como reponer arena o proteger los manglares y los arrecifes de coral, que frenan la fuerza de las olas. En islas como las del Caribe, la erosión de las playas es un problema importante para el turismo y para las comunidades costeras.",
+   "sources": [
+    {
+     "t": "Wikipedia — Erosión costera",
+     "org": "Wikipedia en español",
+     "title": "Erosión costera",
+     "u": "https://es.wikipedia.org/wiki/Erosi%C3%B3n_costera",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-landsat",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "tierra",
+   "sub": "Observación de la Tierra",
+   "title": "Desde 1972, unos satélites fotografían la Tierra sin parar y pasan siempre a la misma hora",
+   "desc": "Los satélites Landsat cruzan el ecuador entre las 10:00 y las 10:15 de la mañana, hora local. Su archivo muestra cómo ha cambiado el planeta durante medio siglo.",
+   "body": "La teledetección es la técnica de obtener información de la superficie terrestre a distancia, sobre todo desde satélites y aviones. Uno de sus programas más importantes es Landsat, una serie de satélites de Estados Unidos dedicados a observar la superficie de la Tierra con alta resolución.\n\nEl primero, llamado al principio ERTS-1, se lanzó el 23 de julio de 1972, y desde entonces se han sucedido varios satélites. El más reciente de la serie, Landsat 9, se puso en órbita el 27 de septiembre de 2021. Gracias a ellos existe un archivo continuo de imágenes de la superficie terrestre de más de cinco décadas.",
+   "deep": "Los Landsat giran alrededor de la Tierra a unos 705 kilómetros de altura y dan una vuelta completa cada 99 minutos. Su órbita está diseñada de forma que cada vez que cruzan el ecuador de norte a sur lo hacen entre las 10:00 y las 10:15 de la mañana, hora local. Así, las imágenes de distintas fechas tienen una iluminación parecida y pueden compararse mejor. Sus instrumentos captan no solo la luz visible, sino también otras longitudes de onda invisibles para el ojo humano, lo que se llama teledetección multiespectral. Con esas imágenes se estudia la deforestación, el crecimiento de las ciudades, la salud de los cultivos, el retroceso de los glaciares o los efectos de huracanes e incendios. Es una forma de ver cómo cambia el planeta con el paso del tiempo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Landsat",
+     "org": "Wikipedia en español",
+     "title": "Landsat",
+     "u": "https://es.wikipedia.org/wiki/Landsat",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-geologia-planetaria",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "tierra",
+   "sub": "Geología planetaria",
+   "title": "La geología no termina en la Tierra: también estudia las rocas de la Luna, Marte y los asteroides",
+   "desc": "La geología planetaria, o astrogeología, aplica las herramientas de la geología a otros cuerpos celestes. Ayuda a entender cómo se formó el sistema solar.",
+   "body": "La geología planetaria, también llamada astrogeología o exogeología, es la ciencia que estudia la geología de los cuerpos celestes: planetas y sus lunas, asteroides, cometas y meteoritos. Analiza sus rocas, su relieve, sus volcanes, sus cráteres y su historia.\n\nLos astrogeólogos usan el término «cuerpo planetario» para designar a los cuerpos que cumplen ciertos criterios: tener masa suficiente para que su propia gravedad les dé forma esférica, orbitar alrededor de una estrella o de lo que queda de ella, y haber limpiado la vecindad de su órbita, es decir, ser el cuerpo dominante en ella. Plutón solo cumple dos de estos tres criterios, y por eso se considera un planeta enano.",
+   "deep": "Esta ciencia trabaja con datos muy distintos a los de la geología tradicional. Usa imágenes de satélites y sondas, analiza muestras traídas de la Luna por las misiones espaciales, estudia meteoritos caídos en la Tierra y recibe datos de vehículos que recorren la superficie de Marte. Comparar otros mundos con el nuestro ayuda a entender la Tierra: los cráteres de la Luna, que no tiene erosión ni placas tectónicas, conservan la historia de los impactos que también sufrió nuestro planeta; los gigantescos volcanes de Marte muestran cómo funciona el vulcanismo en un mundo distinto. La geología planetaria es clave también en la búsqueda de agua y de posibles rastros de vida fuera de la Tierra.",
+   "sources": [
+    {
+     "t": "Wikipedia — Astrogeología",
+     "org": "Wikipedia en español",
+     "title": "Astrogeología",
+     "u": "https://es.wikipedia.org/wiki/Astrogeolog%C3%ADa",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-geologia-ambiental",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "tierra",
+   "sub": "Riesgos y medio ambiente",
+   "title": "Una rama de la geología se dedica a estudiar cómo los humanos alteramos el terreno, y cómo el terreno nos afecta",
+   "desc": "La geología ambiental se ocupa del agua subterránea, los minerales, los residuos y los peligros naturales. Es clave para construir y vivir de forma segura.",
+   "body": "La geología ambiental es un campo multidisciplinar que estudia la interacción entre los seres humanos y el entorno geológico: el suelo, las rocas, el agua, e incluso, hasta cierto punto, la atmósfera. Se relaciona con la hidrología, la ingeniería geológica y la geografía ambiental.\n\nSus tareas son muy variadas. Se ocupa de la gestión de recursos como los combustibles fósiles, los minerales y el agua, tanto la de superficie como la subterránea. Estudia los peligros naturales y cómo reducir sus efectos sobre las personas. Y trabaja en el control de los residuos domésticos e industriales y en la reducción de la contaminación.",
+   "deep": "En la práctica, la geología ambiental responde a preguntas muy concretas. ¿Es seguro construir una urbanización en esta ladera, o hay riesgo de deslizamientos? ¿Dónde se puede instalar un vertedero sin contaminar el agua subterránea? ¿Cuánta agua se puede extraer de un acuífero sin agotarlo? ¿Qué zonas de una ciudad se inundarían con una lluvia intensa? También participa en la limpieza de suelos contaminados por industrias o minas y en la evaluación del impacto ambiental de grandes obras, como presas o carreteras. Incluye además actividades de concienciación, para que la población conozca los riesgos de su entorno. En un mundo con más población y más presión sobre los recursos, esta disciplina es cada vez más importante.",
+   "sources": [
+    {
+     "t": "Wikipedia — Geología ambiental",
+     "org": "Wikipedia en español",
+     "title": "Geología ambiental",
+     "u": "https://es.wikipedia.org/wiki/Geolog%C3%ADa_ambiental",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-dorsal-mesoatlantica",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "tierra",
+   "sub": "Geología marina",
+   "title": "Bajo el Atlántico hay una cordillera que lo recorre de norte a sur y asoma en Islandia",
+   "desc": "La dorsal mesoatlántica separa las placas tectónicas de América de las de Europa y África. El océano se ensancha unos 2 centímetros al año.",
+   "body": "En el fondo del océano Atlántico hay una enorme cadena de montañas submarinas que lo recorre casi de polo a polo: la dorsal mesoatlántica. Se extiende desde el noreste de Groenlandia hasta el Atlántico sur. La mayor parte se encuentra entre 3.000 y 5.000 metros por debajo de la superficie.\n\nEs un límite entre placas tectónicas de tipo divergente, es decir, donde las placas se separan. En el Atlántico Norte separa la placa norteamericana de la euroasiática, y en el Atlántico Sur, la sudamericana de la africana. Por esa grieta asciende material caliente del interior de la Tierra, que al enfriarse forma nuevo fondo oceánico.",
+   "deep": "Por eso el Atlántico no deja de crecer: según la fuente consultada, el ritmo medio de expansión es de unos 2 centímetros al año, más o menos lo que crecen las uñas. Aunque es casi toda submarina, en algunos lugares la dorsal se eleva por encima del nivel del mar. El caso más famoso es Islandia, un país atravesado por la dorsal, con volcanes, géiseres y grietas en la superficie donde puede verse cómo se separan las placas. La geología marina, la ciencia que estudia el fondo de los océanos, descubrió estas cordilleras submarinas en el siglo XX, y su estudio fue clave para confirmar la teoría de la tectónica de placas. Las dorsales oceánicas forman la cadena montañosa más larga del planeta, aunque casi nadie las ve.",
+   "sources": [
+    {
+     "t": "Wikipedia — Dorsal mesoatlántica",
+     "org": "Wikipedia en español",
+     "title": "Dorsal mesoatlántica",
+     "u": "https://es.wikipedia.org/wiki/Dorsal_mesoatl%C3%A1ntica",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ciclo-agua-oceanos",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "tierra",
+   "sub": "Ciclos de la Tierra",
+   "title": "Alrededor del 97 % del agua de la Tierra está en los océanos",
+   "desc": "El ciclo del agua mueve constantemente el agua entre el mar, el aire y la tierra, pero la cantidad total en el planeta no cambia.",
+   "body": "El ciclo hidrológico, o ciclo del agua, es la circulación del agua entre las distintas partes del planeta. El agua de la superficie se evapora, se condensa en las nubes, cae como lluvia o nieve, se filtra en el suelo, corre por los ríos y vuelve al mar. A diferencia de otros ciclos, casi no hay reacciones químicas: el agua simplemente cambia de lugar o de estado, entre líquido, sólido y gas.\n\nLa mayor parte del agua de la Tierra está en los océanos. Se estima que, de unos 1.386 millones de kilómetros cúbicos de agua del planeta, unos 1.338 millones se almacenan en el mar, es decir, alrededor del 97 %. Los océanos aportan también alrededor del 90 % del agua que se evapora y entra en el ciclo.",
+   "deep": "El resto del agua se reparte entre el hielo de los casquetes polares y los glaciares, el agua subterránea, los lagos, los ríos, la humedad del suelo, la atmósfera y los seres vivos. Aunque el agua cambia constantemente de lugar, la cantidad total en el planeta no varía. Eso sí, su reparto cambia con el clima: en las épocas más frías, mucha más agua queda atrapada en forma de hielo, y el nivel del mar baja. La hidrometeorología estudia la parte del ciclo que ocurre entre la atmósfera y la superficie, como la lluvia, la evaporación y las inundaciones, y es clave para prevenir crecidas y gestionar el agua. Así, el agua que bebemos hoy pudo haber estado en un océano, en una nube o en un glaciar hace miles de años.",
+   "sources": [
+    {
+     "t": "Wikipedia — Ciclo hidrológico",
+     "org": "Wikipedia en español",
+     "title": "Ciclo hidrológico",
+     "u": "https://es.wikipedia.org/wiki/Ciclo_hidrol%C3%B3gico",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-sedimentologia",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "tierra",
+   "sub": "Rocas y estratos",
+   "title": "Los granos de arena cuentan dónde estuvo un río, una playa o un desierto hace millones de años",
+   "desc": "La sedimentología estudia cómo se forman, se transportan y se depositan los sedimentos. Gracias a ella se reconstruyen paisajes desaparecidos.",
+   "body": "La sedimentología es la rama de la geología que estudia los sedimentos: cómo se forman, cómo los transportan el agua, el viento o el hielo, y cómo se depositan en ríos, lagos, playas, desiertos o el fondo del mar. Con el tiempo, esos sedimentos se compactan y forman rocas sedimentarias, como la arenisca o la caliza.\n\nSu gran objetivo es interpretar y reconstruir los ambientes del pasado. Está muy ligada a la estratigrafía, pero mientras esta describe y ordena las capas de roca, la sedimentología se centra en explicar los procesos y ambientes en que se formaron.",
+   "deep": "Las pistas están en los detalles. El tamaño de los granos indica la energía del agua o del viento que los transportó: los ríos rápidos arrastran cantos grandes, y las aguas tranquilas solo depositan barro fino. Las marcas de las olas o de la corriente pueden quedar fosilizadas en la roca. La forma de las dunas antiguas revela la dirección de vientos que soplaron hace millones de años. Para interpretar estas pistas, la sedimentología se basa en un principio clave, el actualismo: los procesos que vemos hoy, como un río que deposita arena, funcionaban igual en el pasado. Esta ciencia tiene aplicaciones muy prácticas: ayuda a encontrar petróleo, gas y agua subterránea, que se acumulan en rocas sedimentarias, y a entender cómo cambian las costas y los ríos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Sedimentología",
+     "org": "Wikipedia en español",
+     "title": "Sedimentología",
+     "u": "https://es.wikipedia.org/wiki/Sedimentolog%C3%ADa",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-geoquimica-elementos",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "tierra",
+   "sub": "Rocas y estratos",
+   "title": "El elemento más abundante de la corteza terrestre es el oxígeno, no el hierro ni el silicio",
+   "desc": "La geoquímica estudia la química de la Tierra. Entre los elementos más abundantes de las rocas están el oxígeno, el silicio, el aluminio y el hierro.",
+   "body": "La geoquímica es la ciencia que estudia la composición química de la Tierra y de sus rocas, minerales, suelos y aguas, y las leyes que explican cómo se distribuyen los elementos químicos. El término lo usó por primera vez el químico suizo-alemán Christian Friedrich Schönbein en 1838.\n\nUno de sus resultados más sorprendentes es la lista de los elementos más abundantes de las rocas. De mayor a menor, los llamados elementos mayoritarios son el oxígeno, el silicio, el aluminio, el hierro, el calcio, el sodio, el potasio y el magnesio.",
+   "deep": "Que el oxígeno ocupe el primer lugar suele sorprender, porque lo asociamos al aire. Pero en las rocas no está como gas, sino combinado con otros elementos formando minerales. El ejemplo más claro es el cuarzo, un mineral muy común compuesto de silicio y oxígeno. La mayoría de los minerales de la corteza terrestre, los silicatos, combinan estos dos elementos con otros como el aluminio o el hierro. La geoquímica tiene muchas aplicaciones: ayuda a buscar yacimientos de minerales y petróleo, a detectar la contaminación de suelos y aguas, a datar rocas mediante elementos radiactivos y a reconstruir climas del pasado. También estudia los grandes ciclos de elementos, como el del carbono, que conectan las rocas, el agua, el aire y los seres vivos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Geoquímica",
+     "org": "Wikipedia en español",
+     "title": "Geoquímica",
+     "u": "https://es.wikipedia.org/wiki/Geoqu%C3%ADmica",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
   }
  ],
  "questions": [
@@ -65706,6 +66928,534 @@ window.SQ_CONTENT = {
    ],
    "a": 0,
    "exp": "Creó seguros de enfermedad, accidentes y vejez entre 1883 y 1889."
+  },
+  {
+   "id": "q1045",
+   "cat": "lengua",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-saussure-linguistica",
+   "q": "¿A quién se considera el punto de partida de la lingüística moderna?",
+   "o": [
+    "Ferdinand de Saussure",
+    "Antonio de Nebrija",
+    "Noam Chomsky",
+    "Miguel de Cervantes"
+   ],
+   "a": 0,
+   "exp": "Su «Curso de lingüística general» se publicó en 1916 a partir de sus lecciones."
+  },
+  {
+   "id": "q1046",
+   "cat": "lengua",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-sociolinguistica",
+   "q": "¿Qué estudia la sociolingüística?",
+   "o": [
+    "Las relaciones entre el lenguaje y la sociedad",
+    "Solo la gramática antigua",
+    "El lenguaje de los animales",
+    "Los idiomas inventados"
+   ],
+   "a": 0,
+   "exp": "Uno de sus grandes nombres es William Labov."
+  },
+  {
+   "id": "q1047",
+   "cat": "lengua",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-shakespeare-tragedias",
+   "q": "¿Cuál de estas obras es una de las grandes tragedias de Shakespeare?",
+   "o": [
+    "Macbeth",
+    "Don Quijote",
+    "La Divina Comedia",
+    "La Odisea"
+   ],
+   "a": 0,
+   "exp": "Las cuatro grandes tragedias son Hamlet, Otelo, El rey Lear y Macbeth."
+  },
+  {
+   "id": "q1048",
+   "cat": "lengua",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-muerte-del-autor",
+   "q": "Según Roland Barthes en «La muerte del autor», ¿quién tiene el papel central en el sentido de un texto?",
+   "o": [
+    "El lector",
+    "El editor",
+    "El autor",
+    "El crítico oficial"
+   ],
+   "a": 0,
+   "exp": "Para Barthes, un texto pertenece a la cultura y al lector."
+  },
+  {
+   "id": "q1049",
+   "cat": "lengua",
+   "level": 1,
+   "status": "publicado",
+   "ref": "m-guerra-mundos-panico",
+   "q": "¿Qué dicen los estudios posteriores sobre el pánico causado por «La guerra de los mundos»?",
+   "o": [
+    "Que pudo ser mucho menor de lo que se contó",
+    "Que no hubo ninguna emisión",
+    "Que causó una guerra",
+    "Que fue mayor de lo contado"
+   ],
+   "a": 0,
+   "exp": "La emisión de Orson Welles fue el 30 de octubre de 1938."
+  },
+  {
+   "id": "q1050",
+   "cat": "lengua",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-vanguardias-poesia",
+   "q": "¿Qué movimiento vanguardista se asocia al poeta chileno Vicente Huidobro?",
+   "o": [
+    "El creacionismo",
+    "El romanticismo",
+    "El barroco",
+    "El realismo"
+   ],
+   "a": 0,
+   "exp": "Las vanguardias popularizaron el verso libre y la metáfora audaz."
+  },
+  {
+   "id": "q1051",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-origen-especies-wallace",
+   "q": "¿Qué naturalista llegó por su cuenta a una teoría parecida a la de Darwin?",
+   "o": [
+    "Alfred Russel Wallace",
+    "Isaac Newton",
+    "Gregor Mendel",
+    "Louis Pasteur"
+   ],
+   "a": 0,
+   "exp": "Su carta de 1858 aceleró la publicación del libro de Darwin."
+  },
+  {
+   "id": "q1052",
+   "cat": "ciencia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-entropia",
+   "q": "Según la segunda ley de la termodinámica, ¿qué le pasa a la entropía de un sistema aislado?",
+   "o": [
+    "Tiende a aumentar",
+    "Siempre disminuye",
+    "Se mantiene en cero",
+    "Desaparece"
+   ],
+   "a": 0,
+   "exp": "Por eso un vaso roto no se recompone solo."
+  },
+  {
+   "id": "q1053",
+   "cat": "universo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-astrofisica-espectros",
+   "q": "¿Qué técnica permitió en el siglo XIX conocer la composición de las estrellas?",
+   "o": [
+    "El análisis de su luz (espectroscopía)",
+    "Viajar hasta ellas",
+    "Los meteoritos",
+    "Las fotografías en blanco y negro"
+   ],
+   "a": 0,
+   "exp": "Así nació la astrofísica."
+  },
+  {
+   "id": "q1054",
+   "cat": "tecnologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-maquina-turing",
+   "q": "¿Qué era la máquina de Turing de 1936?",
+   "o": [
+    "Un dispositivo teórico que manipula símbolos en una cinta",
+    "El primer teléfono móvil",
+    "Una calculadora de bolsillo",
+    "Un robot industrial"
+   ],
+   "a": 0,
+   "exp": "Sirve para entender los límites de lo que puede calcularse."
+  },
+  {
+   "id": "q1055",
+   "cat": "tecnologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-algebra-boole",
+   "q": "¿Con qué dos valores trabaja el álgebra de Boole?",
+   "o": [
+    "Verdadero y falso (1 y 0)",
+    "Positivo y negativo",
+    "Par e impar",
+    "Grande y pequeño"
+   ],
+   "a": 0,
+   "exp": "La creó George Boole en el siglo XIX."
+  },
+  {
+   "id": "q1056",
+   "cat": "tecnologia",
+   "level": 3,
+   "status": "publicado",
+   "ref": "c-notacion-o-grande",
+   "q": "¿Qué mide la notación «O grande» de un algoritmo?",
+   "o": [
+    "Cómo crece su trabajo cuando aumentan los datos",
+    "Su precio",
+    "El tamaño del ordenador",
+    "El número de programadores"
+   ],
+   "a": 0,
+   "exp": "Se llama también notación de Landau."
+  },
+  {
+   "id": "q1057",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-prueba-turing",
+   "q": "¿Cuándo supera una máquina la prueba de Turing?",
+   "o": [
+    "Cuando un evaluador no logra distinguirla de una persona en una conversación escrita",
+    "Cuando resuelve una ecuación",
+    "Cuando gana al ajedrez",
+    "Cuando habla en voz alta"
+   ],
+   "a": 0,
+   "exp": "Turing la propuso en 1950."
+  },
+  {
+   "id": "q1058",
+   "cat": "tecnologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-aprendizaje-profundo",
+   "q": "¿Por qué se llama «profundo» el aprendizaje profundo?",
+   "o": [
+    "Porque usa redes con muchas capas de procesamiento",
+    "Porque funciona bajo el agua",
+    "Porque es muy difícil",
+    "Porque piensa en secreto"
+   ],
+   "a": 0,
+   "exp": "Sus redes neuronales se inspiran en el cerebro."
+  },
+  {
+   "id": "q1059",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-ingenieria-social",
+   "q": "Según la ingeniería social, ¿cuál es el «eslabón débil» de un sistema?",
+   "o": [
+    "Los usuarios",
+    "Los cables",
+    "La pantalla",
+    "La electricidad"
+   ],
+   "a": 0,
+   "exp": "El phishing y el vishing son formas de ingeniería social."
+  },
+  {
+   "id": "q1060",
+   "cat": "tecnologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-clave-publica",
+   "q": "En la criptografía de clave pública, ¿qué clave se guarda en secreto?",
+   "o": [
+    "La clave privada",
+    "La clave pública",
+    "Ninguna",
+    "Las dos"
+   ],
+   "a": 0,
+   "exp": "La pública puede difundirse sin riesgo y sirve para cifrar."
+  },
+  {
+   "id": "q1061",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-ciencia-datos",
+   "q": "¿Qué disciplinas combina la ciencia de datos?",
+   "o": [
+    "Matemáticas, estadística e informática",
+    "Solo dibujo",
+    "Solo historia",
+    "Música y deporte"
+   ],
+   "a": 0,
+   "exp": "Sirve para extraer conocimiento útil de grandes cantidades de datos."
+  },
+  {
+   "id": "q1062",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-nube-mccarthy",
+   "q": "¿Qué predijo John McCarthy en 1960?",
+   "o": [
+    "Que la computación se organizaría como un servicio público",
+    "Que llegaríamos a Marte",
+    "Que desaparecerían los libros",
+    "Que los teléfonos serían de bolsillo"
+   ],
+   "a": 0,
+   "exp": "Hoy esa idea se llama computación en la nube."
+  },
+  {
+   "id": "q1063",
+   "cat": "tecnologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-blockchain-nyt",
+   "q": "¿Quién concibió la primera blockchain moderna en 2008?",
+   "o": [
+    "Satoshi Nakamoto",
+    "Bill Gates",
+    "Alan Turing",
+    "Steve Jobs"
+   ],
+   "a": 0,
+   "exp": "Su identidad real sigue siendo un misterio."
+  },
+  {
+   "id": "q1064",
+   "cat": "tierra",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-estratigrafia-steno",
+   "q": "Según el principio de superposición, ¿qué capas de roca son las más antiguas?",
+   "o": [
+    "Las de abajo",
+    "Las de arriba",
+    "Las del medio",
+    "Las más coloridas"
+   ],
+   "a": 0,
+   "exp": "Lo propuso Nicolás Steno en el siglo XVII."
+  },
+  {
+   "id": "q1065",
+   "cat": "tierra",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-edafologia-dokuchaev",
+   "q": "¿Quién se considera el fundador de la ciencia del suelo?",
+   "o": [
+    "Vasili Dokucháyev",
+    "Charles Darwin",
+    "Isaac Newton",
+    "Alfred Wegener"
+   ],
+   "a": 0,
+   "exp": "Estudió el chernozem, las tierras negras de Rusia, en 1883."
+  },
+  {
+   "id": "q1066",
+   "cat": "tierra",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-glaciares-agua-dulce",
+   "q": "¿Qué parte del agua dulce del planeta guardan los glaciares?",
+   "o": [
+    "Más del 75 %",
+    "Menos del 5 %",
+    "Un 20 %",
+    "Toda"
+   ],
+   "a": 0,
+   "exp": "Casi todo el hielo glaciar está en la Antártida."
+  },
+  {
+   "id": "q1067",
+   "cat": "tierra",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-atmosfera-capas",
+   "q": "¿Cuál es el gas más abundante en la atmósfera terrestre?",
+   "o": [
+    "El nitrógeno",
+    "El oxígeno",
+    "El dióxido de carbono",
+    "El hidrógeno"
+   ],
+   "a": 0,
+   "exp": "El nitrógeno forma el 78 % del aire, y el oxígeno, el 21 %."
+  },
+  {
+   "id": "q1068",
+   "cat": "tierra",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-testigos-hielo",
+   "q": "¿Qué guardan las burbujas de aire atrapadas en los testigos de hielo?",
+   "o": [
+    "Muestras de la atmósfera del pasado",
+    "Agua de mar",
+    "Restos de dinosaurios",
+    "Oro"
+   ],
+   "a": 0,
+   "exp": "En Vostok se estudiaron unos 420.000 años de clima."
+  },
+  {
+   "id": "q1069",
+   "cat": "tierra",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-ciclo-carbono",
+   "q": "¿Cómo capturan las plantas el carbono del aire?",
+   "o": [
+    "Mediante la fotosíntesis",
+    "Por las raíces",
+    "Con el viento",
+    "No lo capturan"
+   ],
+   "a": 0,
+   "exp": "Los combustibles fósiles son carbono enterrado durante millones de años."
+  },
+  {
+   "id": "q1070",
+   "cat": "tierra",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-erosion-costera",
+   "q": "Según la fuente, ¿cuánto dura de media un rompeolas?",
+   "o": [
+    "Entre 50 y 100 años",
+    "Para siempre",
+    "Un año",
+    "1.000 años"
+   ],
+   "a": 0,
+   "exp": "Un espigón dura de 30 a 40 años."
+  },
+  {
+   "id": "q1071",
+   "cat": "tierra",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-landsat",
+   "q": "¿En qué año se lanzó el primer satélite Landsat?",
+   "o": [
+    "En 1972",
+    "En 1957",
+    "En 1990",
+    "En 2021"
+   ],
+   "a": 0,
+   "exp": "Cruzan el ecuador siempre entre las 10:00 y las 10:15 hora local."
+  },
+  {
+   "id": "q1072",
+   "cat": "tierra",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-geologia-planetaria",
+   "q": "¿Qué estudia la geología planetaria?",
+   "o": [
+    "La geología de planetas, lunas, asteroides y otros cuerpos celestes",
+    "Solo los mapas de la Tierra",
+    "Las plantas de otros planetas",
+    "La astrología"
+   ],
+   "a": 0,
+   "exp": "También se llama astrogeología o exogeología."
+  },
+  {
+   "id": "q1073",
+   "cat": "tierra",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-geologia-ambiental",
+   "q": "¿Qué estudia la geología ambiental?",
+   "o": [
+    "La interacción entre los humanos y el entorno geológico",
+    "Solo los volcanes de otros planetas",
+    "La historia de los minerales preciosos",
+    "El clima de hace millones de años"
+   ],
+   "a": 0,
+   "exp": "Incluye agua subterránea, residuos y peligros naturales."
+  },
+  {
+   "id": "q1074",
+   "cat": "tierra",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-dorsal-mesoatlantica",
+   "q": "¿Qué país se encuentra sobre la dorsal mesoatlántica, por encima del nivel del mar?",
+   "o": [
+    "Islandia",
+    "Cuba",
+    "Portugal",
+    "Brasil"
+   ],
+   "a": 0,
+   "exp": "El Atlántico se ensancha unos 2 cm al año."
+  },
+  {
+   "id": "q1075",
+   "cat": "tierra",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-ciclo-agua-oceanos",
+   "q": "¿Qué parte del agua de la Tierra está en los océanos?",
+   "o": [
+    "Alrededor del 97 %",
+    "Un 50 %",
+    "Un 10 %",
+    "Un 70 %"
+   ],
+   "a": 0,
+   "exp": "La cantidad total de agua del planeta no cambia."
+  },
+  {
+   "id": "q1076",
+   "cat": "tierra",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-sedimentologia",
+   "q": "¿Qué estudia la sedimentología?",
+   "o": [
+    "Cómo se forman, transportan y depositan los sedimentos",
+    "Los terremotos",
+    "Las estrellas",
+    "Los fósiles de dinosaurios únicamente"
+   ],
+   "a": 0,
+   "exp": "Ayuda a reconstruir ambientes del pasado."
+  },
+  {
+   "id": "q1077",
+   "cat": "tierra",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-geoquimica-elementos",
+   "q": "¿Cuál es el elemento más abundante en las rocas de la corteza terrestre?",
+   "o": [
+    "El oxígeno",
+    "El hierro",
+    "El oro",
+    "El carbono"
+   ],
+   "a": 0,
+   "exp": "Le siguen el silicio, el aluminio y el hierro."
   }
  ],
  "series": [

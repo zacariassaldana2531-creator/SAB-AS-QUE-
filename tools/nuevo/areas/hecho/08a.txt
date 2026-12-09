@@ -1,0 +1,139 @@
+@c-maquina-turing
+cat: tecnologia
+type: curiosidad
+sub: Historia de la informática
+level: 2
+claim: hecho
+title: Antes de que existieran los ordenadores, Alan Turing imaginó una máquina que podía calcularlo todo
+desc: En 1936 describió una máquina teórica que lee y escribe símbolos en una cinta. Sigue siendo la base para entender qué puede calcular un ordenador.
+b: En 1936, el matemático inglés Alan Turing publicó un artículo en el que describía una «máquina automática» muy sencilla. Hoy se conoce como máquina de Turing. No era un aparato real, sino un dispositivo imaginario: una cinta dividida en casillas, un cabezal que puede leer y escribir símbolos en ella, y una tabla de reglas que indica qué hacer en cada paso.
+b: A pesar de su sencillez, una máquina de Turing puede simular la lógica de cualquier algoritmo de ordenador. Por eso es tan importante: muestra que cualquier cálculo, por complejo que sea, puede reducirse a una serie de pasos elementales, como leer un símbolo, escribir otro y moverse a la izquierda o a la derecha.
+d: Turing no pretendía construir un ordenador práctico. Su objetivo era teórico: entender los límites del cálculo mecánico, es decir, qué problemas puede resolver una máquina y cuáles no. Demostró que existen problemas que ninguna máquina podrá resolver nunca, por muy potente que sea. Su trabajo sentó las bases de la ciencia de la computación, la disciplina que estudia los fundamentos teóricos de la información y del cálculo, y ayuda a explicar cómo funciona la unidad central de procesamiento de un ordenador. Años después, Turing tuvo un papel clave en descifrar los códigos alemanes durante la Segunda Guerra Mundial y propuso una famosa prueba para saber si una máquina puede pensar. Hoy se le considera uno de los padres de la informática.
+src: https://es.wikipedia.org/wiki/M%C3%A1quina_de_Turing | Wikipedia en español | Máquina de Turing
+q: ¿Qué era la máquina de Turing de 1936? | Un dispositivo teórico que manipula símbolos en una cinta ; El primer teléfono móvil ; Una calculadora de bolsillo ; Un robot industrial | 0 | Sirve para entender los límites de lo que puede calcularse.
+
+@c-algebra-boole
+cat: tecnologia
+type: curiosidad
+sub: Historia de la informática
+level: 2
+claim: hecho
+title: Todos los ordenadores funcionan con una lógica que un matemático publicó en el siglo XIX
+desc: George Boole creó en 1847 y 1854 un álgebra de «verdadero» y «falso». Casi un siglo después se convirtió en la base de los circuitos digitales.
+b: El álgebra de Boole es una forma de hacer matemáticas con la lógica. En lugar de números, trabaja con dos valores, verdadero y falso, que en informática se representan como 1 y 0. Y en lugar de sumas y multiplicaciones, usa operaciones lógicas como Y, O y NO.
+b: La creó el matemático británico George Boole, que la presentó en su primer libro, de 1847, y la desarrolló en «Las leyes del pensamiento», de 1854. Boole buscaba expresar el razonamiento humano con símbolos matemáticos, sin imaginar que estaba creando la base de la tecnología del futuro.
+d: Su gran aplicación llegó en el siglo XX. El ingeniero estadounidense Claude Shannon fue el primero en aplicar el álgebra de Boole al diseño de circuitos eléctricos de conmutación, que pueden estar encendidos o apagados, igual que un 1 o un 0. Desde entonces, el álgebra de Boole ha sido fundamental para el desarrollo de la electrónica digital, y está presente en todos los lenguajes de programación modernos. Cada vez que un programa decide algo con una condición, como «si la contraseña es correcta Y el usuario está activo, entonces entra», está usando lógica booleana. También la usamos al buscar en internet: combinar palabras con Y u O para afinar una búsqueda aplica las ideas de Boole. Es una de las bases de la lógica de programación, el modo de pensar paso a paso que necesitan los programadores.
+src: https://es.wikipedia.org/wiki/%C3%81lgebra_de_Boole | Wikipedia en español | Álgebra de Boole
+q: ¿Con qué dos valores trabaja el álgebra de Boole? | Verdadero y falso (1 y 0) ; Positivo y negativo ; Par e impar ; Grande y pequeño | 0 | La creó George Boole en el siglo XIX.
+
+@c-notacion-o-grande
+cat: tecnologia
+type: curiosidad
+sub: Software
+level: 3
+claim: hecho
+title: Los programadores miden lo rápido que es un algoritmo con una letra: la «O grande»
+desc: La notación de Landau describe cómo crece el trabajo de un algoritmo cuando aumentan los datos. Es clave para elegir la mejor solución a un problema.
+b: Un algoritmo es una serie de pasos para resolver un problema, como ordenar una lista o buscar un dato. Pero no todos los algoritmos son igual de eficientes. Para compararlos, los informáticos usan una herramienta matemática llamada notación de Landau, en honor al matemático Edmund Landau, más conocida como «O grande».
+b: La notación O grande no mide los segundos exactos que tarda un programa, que dependen del ordenador, sino cómo crece el trabajo a medida que aumentan los datos. Por ejemplo, O(n) significa que, si los datos se duplican, el trabajo también se duplica más o menos.
+d: Las diferencias son enormes. Buscar un nombre en una lista desordenada, mirando uno por uno, es O(n): con un millón de nombres, puede requerir un millón de pasos. En cambio, buscar en una lista ordenada partiéndola por la mitad una y otra vez, como cuando buscamos una palabra en un diccionario, es O(log n): con un millón de nombres bastan unos 20 pasos. Algunos algoritmos son mucho peores, O(n²), y se vuelven inservibles con muchos datos. Por eso los algoritmos van de la mano de las estructuras de datos, las formas de organizar la información, como listas, árboles o tablas: elegir la estructura adecuada puede hacer que un programa pase de tardar horas a tardar milisegundos. En matemáticas, la notación sirve para comparar el crecimiento de funciones.
+src: https://es.wikipedia.org/wiki/Notaci%C3%B3n_de_Landau | Wikipedia en español | Notación de Landau
+q: ¿Qué mide la notación «O grande» de un algoritmo? | Cómo crece su trabajo cuando aumentan los datos ; Su precio ; El tamaño del ordenador ; El número de programadores | 0 | Se llama también notación de Landau.
+
+@c-prueba-turing
+cat: tecnologia
+type: curiosidad
+sub: Inteligencia artificial
+level: 1
+claim: hecho
+title: En 1950, Alan Turing propuso un juego para saber si una máquina puede pensar
+desc: Si un evaluador no distingue a una máquina de una persona en una conversación escrita, la máquina «pasa» la prueba. Es uno de los conceptos fundacionales de la inteligencia artificial.
+b: En 1950, mientras trabajaba en la Universidad de Mánchester, el matemático Alan Turing publicó un ensayo que empezaba con una pregunta audaz: «¿Pueden pensar las máquinas?». Como la palabra «pensar» es difícil de definir, Turing propuso sustituir la pregunta por un juego concreto.
+b: En la prueba de Turing, un evaluador humano conversa por escrito, a través de un teclado y una pantalla, con dos participantes que no ve: una persona y una máquina. El evaluador sabe que uno de ellos es una máquina. Si no consigue distinguir cuál es cuál, se considera que la máquina ha superado la prueba.
+d: La conversación es solo de texto para que no importe la voz ni el aspecto: lo único que cuenta es si las respuestas de la máquina parecen humanas. La prueba no evalúa si las respuestas son correctas, sino si son parecidas a las que daría una persona. Durante décadas fue un objetivo simbólico de la inteligencia artificial, la rama de la informática que busca crear sistemas capaces de realizar tareas que normalmente requieren inteligencia humana, como entender el lenguaje, reconocer imágenes o tomar decisiones. Con la llegada de los modelos de lenguaje modernos, capaces de mantener conversaciones muy naturales, la prueba ha vuelto al debate. Muchos expertos señalan que imitar una conversación no demuestra que una máquina piense o entienda, y proponen otras formas de evaluar la inteligencia artificial.
+src: https://es.wikipedia.org/wiki/Prueba_de_Turing | Wikipedia en español | Prueba de Turing
+q: ¿Cuándo supera una máquina la prueba de Turing? | Cuando un evaluador no logra distinguirla de una persona en una conversación escrita ; Cuando resuelve una ecuación ; Cuando gana al ajedrez ; Cuando habla en voz alta | 0 | Turing la propuso en 1950.
+
+@c-aprendizaje-profundo
+cat: tecnologia
+type: curiosidad
+sub: Inteligencia artificial
+level: 2
+claim: hecho
+title: La inteligencia artificial que reconoce caras y traduce idiomas aprende en «capas», inspirada en el cerebro
+desc: El aprendizaje profundo usa redes neuronales con muchas capas que extraen información cada vez más abstracta de los datos.
+b: El aprendizaje automático es la rama de la inteligencia artificial que permite a los ordenadores aprender a partir de ejemplos, en lugar de seguir instrucciones escritas paso a paso. Dentro de él, el aprendizaje profundo, en inglés «deep learning», es la técnica responsable de muchos de los grandes avances recientes.
+b: Se basa en algoritmos inspirados en la estructura y el funcionamiento del cerebro humano: las redes neuronales artificiales. Estas redes tienen múltiples capas de procesamiento, y cada una transforma la información que recibe de la anterior. De ahí lo de «profundo»: el número de capas.
+d: Un ejemplo ayuda a entenderlo. Una imagen, para un ordenador, es solo un conjunto de píxeles. Las primeras capas de una red pueden aprender a detectar bordes y colores; las siguientes, formas como ojos o ruedas; y las últimas, objetos completos, como una cara o un coche. Así, el sistema aprende por sí mismo representaciones cada vez más abstractas de los datos. Gracias a esto, el aprendizaje profundo ha logrado una gran precisión en tareas como el reconocimiento de imágenes y de voz, la traducción automática, la clasificación de información y la predicción. Está detrás de los asistentes de voz, de los filtros de las fotos y de los modelos de lenguaje que conversan. Su gran limitación es que necesita enormes cantidades de datos y de potencia de cálculo, y que a menudo es difícil explicar por qué toma una decisión concreta.
+src: https://es.wikipedia.org/wiki/Aprendizaje_profundo | Wikipedia en español | Aprendizaje profundo
+q: ¿Por qué se llama «profundo» el aprendizaje profundo? | Porque usa redes con muchas capas de procesamiento ; Porque funciona bajo el agua ; Porque es muy difícil ; Porque piensa en secreto | 0 | Sus redes neuronales se inspiran en el cerebro.
+
+@c-ingenieria-social
+cat: tecnologia
+type: curiosidad
+sub: Ciberseguridad
+level: 1
+claim: hecho
+title: El punto débil de la seguridad informática suele ser la persona, no el ordenador
+desc: La ingeniería social engaña a la gente para que revele contraseñas o datos. Por eso las llamadas y mensajes falsos son tan peligrosos.
+b: La ciberseguridad protege los sistemas, las redes y los datos frente a ataques. Pero muchos ataques no empiezan rompiendo un programa, sino engañando a una persona. Es la ingeniería social: el conjunto de técnicas para obtener información confidencial, accesos o permisos manipulando a usuarios legítimos.
+b: Su principio es sencillo: en cualquier sistema, los usuarios son el «eslabón débil». Es más fácil convencer a alguien de que te dé su contraseña que descifrarla. Por eso se usa en muchas estafas y suplantaciones de identidad, y los expertos la consideran uno de los grandes desafíos de la seguridad.
+d: Hay muchas variantes. El «phishing» usa correos o mensajes falsos que imitan a un banco o a una empresa para que la víctima entre en una página falsa y escriba sus datos. El «vishing» se hace por teléfono: el atacante llama haciéndose pasar por la compañía de teléfono, de electricidad o por el banco, a veces con la excusa de una encuesta, para sacar información personal. Uno de los ingenieros sociales más famosos fue el estadounidense Kevin Mitnick. La mejor defensa es la educación: desconfiar de mensajes urgentes o demasiado buenos para ser verdad, no dar nunca contraseñas ni códigos por teléfono, comprobar las direcciones de las páginas y, ante la duda, contactar directamente con la empresa por sus canales oficiales.
+src: https://es.wikipedia.org/wiki/Ingenier%C3%ADa_social_(seguridad_inform%C3%A1tica) | Wikipedia en español | Ingeniería social (seguridad informática)
+q: Según la ingeniería social, ¿cuál es el «eslabón débil» de un sistema? | Los usuarios ; Los cables ; La pantalla ; La electricidad | 0 | El phishing y el vishing son formas de ingeniería social.
+
+@c-clave-publica
+cat: tecnologia
+type: curiosidad
+sub: Ciberseguridad
+level: 2
+claim: hecho
+title: Puedes publicar tu «candado» para que cualquiera te escriba en secreto, pero solo tú tienes la llave
+desc: Así funciona la criptografía de clave pública, que protege las compras en línea, los mensajes cifrados y las firmas digitales.
+b: La criptografía es el arte de proteger la información para que solo la lean quienes deben. Durante siglos, emisor y receptor necesitaban compartir una misma clave secreta, lo que planteaba un problema: ¿cómo enviar esa clave sin que nadie la intercepte? La criptografía asimétrica, o de clave pública, resolvió ese problema.
+b: Este sistema usa un par de claves relacionadas matemáticamente. La clave pública puede difundirse sin ningún riesgo, y sirve para cifrar mensajes o verificar firmas. La clave privada se guarda en secreto, y es la única capaz de descifrar lo que se cifró con la pública.
+d: Una comparación ayuda a entenderlo: es como repartir candados abiertos por todo el mundo. Cualquiera puede meter un mensaje en una caja y cerrarla con tu candado, pero solo tú tienes la llave para abrirla. La clave pública es el candado; la privada, la llave. Funciona también al revés para las firmas digitales: si algo se firma con la clave privada, cualquiera puede comprobar con la pública que lo firmó su verdadero dueño. Algunos de los algoritmos más conocidos son Diffie-Hellman, RSA y la criptografía de curva elíptica. Gracias a esta tecnología son seguras las compras en internet, la banca en línea, el candado que aparece en la barra del navegador y el cifrado de extremo a extremo de muchas aplicaciones de mensajería.
+src: https://es.wikipedia.org/wiki/Criptograf%C3%ADa_asim%C3%A9trica | Wikipedia en español | Criptografía asimétrica
+q: En la criptografía de clave pública, ¿qué clave se guarda en secreto? | La clave privada ; La clave pública ; Ninguna ; Las dos | 0 | La pública puede difundirse sin riesgo y sirve para cifrar.
+
+@c-ciencia-datos
+cat: tecnologia
+type: curiosidad
+sub: Software
+level: 1
+claim: hecho
+title: La ciencia de datos convierte montañas de información desordenada en respuestas útiles
+desc: Combina estadística, matemáticas e informática para extraer conocimiento de los datos. Está detrás de las recomendaciones de series, los pronósticos y la detección de fraudes.
+b: Cada día generamos enormes cantidades de datos: compras, búsquedas, mensajes, sensores, fotos, transacciones. La ciencia de datos es el campo que se dedica a obtener, tratar, analizar y presentar esa información para sacar conclusiones útiles.
+b: Es una disciplina interdisciplinaria. Combina matemáticas, estadística, informática, el método científico y algoritmos. Trabaja con datos de todo tipo: estructurados, como una tabla de ventas, o no estructurados, como textos, imágenes o grabaciones, y a menudo con datos «ruidosos», es decir, incompletos o con errores.
+d: Un proyecto de ciencia de datos suele seguir varias fases: recoger los datos, limpiarlos, explorarlos para encontrar patrones, construir modelos que expliquen o predigan algo y, por último, comunicar los resultados de forma clara, a menudo con gráficos. Sus aplicaciones están por todas partes: las recomendaciones de series y música, los pronósticos del tiempo, la detección de fraudes con tarjetas, la gestión del tráfico, la investigación médica o el diseño de campañas. Se relaciona estrechamente con el aprendizaje automático, que permite a los ordenadores aprender de los datos. Un buen científico de datos no solo sabe programar y hacer cálculos: también debe hacer las preguntas correctas y saber explicar qué dicen los datos y qué no.
+src: https://es.wikipedia.org/wiki/Ciencia_de_datos | Wikipedia en español | Ciencia de datos
+q: ¿Qué disciplinas combina la ciencia de datos? | Matemáticas, estadística e informática ; Solo dibujo ; Solo historia ; Música y deporte | 0 | Sirve para extraer conocimiento útil de grandes cantidades de datos.
+
+@c-nube-mccarthy
+cat: tecnologia
+type: curiosidad
+sub: Internet
+level: 1
+claim: hecho
+title: En 1960 alguien ya predijo la «nube»: la informática como un servicio público, igual que la electricidad
+desc: El científico John McCarthy imaginó que la computación se podría organizar como un servicio. Hoy guardamos fotos y documentos en servidores remotos.
+b: La computación en la nube, o simplemente «la nube», es el uso de una red de servidores remotos conectados a internet para almacenar, administrar y procesar datos, programas y servicios. En lugar de guardar todo en tu propio ordenador o teléfono, la información se guarda en enormes centros de datos y se accede a ella por internet.
+b: La idea es más antigua de lo que parece. Algunos expertos atribuyen el concepto al científico estadounidense John McCarthy, uno de los pioneros de la inteligencia artificial. En 1960 dijo que algún día la computación podría organizarse como un servicio público, igual que el agua o la electricidad.
+d: Durante décadas, la idea no pudo hacerse realidad, porque internet no ofrecía la velocidad necesaria. Cuando llegó la conexión de banda ancha, la nube se extendió rápidamente. Hoy la usamos constantemente, a menudo sin darnos cuenta: cuando guardamos fotos en el móvil y aparecen en otro dispositivo, cuando vemos una serie en una plataforma, cuando usamos el correo electrónico o editamos un documento compartido. Las empresas también la usan para no tener que comprar y mantener sus propios servidores: pagan por lo que usan, como con la luz. La nube ofrece comodidad y acceso desde cualquier lugar, pero plantea preguntas sobre privacidad y seguridad, porque nuestros datos están en servidores de otras empresas, y además depende de una buena conexión a internet.
+src: https://es.wikipedia.org/wiki/Computaci%C3%B3n_en_la_nube | Wikipedia en español | Computación en la nube
+q: ¿Qué predijo John McCarthy en 1960? | Que la computación se organizaría como un servicio público ; Que llegaríamos a Marte ; Que desaparecerían los libros ; Que los teléfonos serían de bolsillo | 0 | Hoy esa idea se llama computación en la nube.
+
+@c-blockchain-nyt
+cat: tecnologia
+type: curiosidad
+sub: Internet
+level: 2
+claim: hecho
+title: Antes de Bitcoin, una «cadena de bloques» se publicaba cada semana en el New York Times
+desc: Desde 1995, unos códigos que certificaban documentos se imprimían en el periódico. En 2008, Satoshi Nakamoto creó la primera blockchain moderna.
+b: Una cadena de bloques, en inglés «blockchain», es una forma de guardar información en bloques encadenados entre sí mediante técnicas criptográficas. Cada bloque contiene datos y una referencia al bloque anterior. Gracias a eso, para modificar la información de un bloque habría que alterar también todos los bloques siguientes, lo que hace el registro muy difícil de falsificar.
+b: La primera blockchain moderna la concibió en 2008 una persona o grupo de personas conocida como Satoshi Nakamoto, cuya identidad real sigue siendo un misterio. Al año siguiente, Nakamoto la puso en marcha como base del bitcoin, la primera criptomoneda.
+d: Sin embargo, la idea de encadenar registros con criptografía era anterior. Desde 1995, unos códigos, llamados hashes, que certificaban documentos se publicaban cada semana en el periódico The New York Times. Al estar impresos en miles de ejemplares en papel, era prácticamente imposible alterarlos después, lo que servía para demostrar que un documento existía en una fecha concreta. Nakamoto mejoró el diseño con un sistema para sellar en el tiempo los bloques sin necesidad de una autoridad central de confianza. Ahí está la gran novedad: la cadena se guarda en muchos ordenadores a la vez, y nadie la controla por completo. Además de las criptomonedas, la tecnología se ha propuesto para registros de propiedad, contratos o el seguimiento de productos, aunque su utilidad en muchos casos sigue debatiéndose.
+src: https://es.wikipedia.org/wiki/Cadena_de_bloques | Wikipedia en español | Cadena de bloques
+q: ¿Quién concibió la primera blockchain moderna en 2008? | Satoshi Nakamoto ; Bill Gates ; Alan Turing ; Steve Jobs | 0 | Su identidad real sigue siendo un misterio.
