@@ -1,0 +1,97 @@
+@c-automaticidad
+cat: psicologia
+type: curiosidad
+sub: Pensamiento
+level: 1
+claim: hecho
+title: Puedes conducir y planear un discurso a la vez porque tu cerebro automatiza tareas
+desc: La práctica convierte acciones complejas en procesos automáticos que casi no gastan atención. Así liberamos la mente para otras cosas.
+b: En psicología, la automaticidad es la capacidad de hacer algo sin ocupar la mente con todos los detalles que requiere. Suele ser el resultado del aprendizaje, la repetición y la práctica, hasta que la tarea se convierte en una respuesta automática o un hábito.
+b: Los ejemplos están por todas partes: caminar, hablar, montar en bicicleta, trabajar en una cadena de montaje o conducir. Cuando una actividad está lo bastante practicada, podemos concentrarnos en otra cosa mientras la hacemos. Por eso es posible mantener una conversación, o incluso planear un discurso, mientras se conduce.
+d: El psicólogo John Bargh, tras más de una década de investigación, propuso en 1994 cuatro características que suelen acompañar a la conducta automática. La primera es la falta de conciencia: podemos no darnos cuenta del proceso mental que ocurre. La segunda, la falta de intención: el proceso puede ponerse en marcha sin que lo decidamos. La tercera, la eficiencia: los procesos automáticos consumen pocos recursos mentales. Y la cuarta, la dificultad de control: una vez iniciados, puede costar detenerlos o cambiarlos. Bargh aclaró que no hacen falta las cuatro para considerar un proceso automático. Al conducir, a veces se habla de «hipnosis de la carretera» cuando alguien recorre un trayecto conocido casi sin recordarlo. La automaticidad es una gran ventaja, porque nos libera la mente, pero también explica por qué es tan difícil cambiar una costumbre muy arraigada.
+src: https://en.wikipedia.org/wiki/Automaticity | Wikipedia en inglés | Automaticity
+q: ¿Qué permite que una tarea compleja se vuelva automática? | La práctica y la repetición ; El cansancio ; El miedo ; La suerte | 0 | Por eso se puede conducir mientras se piensa en otra cosa.
+
+@c-procesos-duales
+cat: psicologia
+type: curiosidad
+sub: Pensamiento
+level: 2
+claim: hecho
+title: Tu mente procesa la información por dos vías: una rápida y automática, y otra lenta y deliberada
+desc: Las teorías del doble proceso explican por qué a veces actuamos por intuición y otras razonando. La idea ya la intuyeron Spinoza y William James.
+b: ¿Cómo procesamos la información que nos llega? Las llamadas teorías del doble proceso proponen que el pensamiento puede surgir de dos maneras distintas. Una es implícita: automática, rápida e inconsciente. La otra es explícita: controlada, más lenta y consciente.
+b: La idea tiene raíces antiguas. El filósofo Baruch Spinoza, en el siglo XVII, distinguió entre las pasiones y la razón. A finales del XIX, el psicólogo William James habló de dos clases de pensamiento: el asociativo, que se basa en experiencias pasadas, y el razonamiento verdadero, que permite resolver situaciones nuevas, como un mapa que ayuda a sortear obstáculos desconocidos.
+d: Hoy las teorías del doble proceso aparecen en muchas ramas de la psicología: social, cognitiva, clínica y de la personalidad, y también en la economía del comportamiento, a través de la teoría prospectiva de Kahneman y Tversky. Kahneman popularizó esta distinción con los nombres de «sistema 1», el rápido e intuitivo, y «sistema 2», el lento y reflexivo. Un detalle importante de estas teorías es la diferencia en cómo cambian ambos procesos: las actitudes explícitas pueden modificarse con argumentos o educación, mientras que las implícitas suelen tardar mucho más, porque dependen de formar nuevos hábitos. Por eso podemos estar convencidos racionalmente de algo y, aun así, reaccionar de forma automática en sentido contrario.
+src: https://en.wikipedia.org/wiki/Dual_process_theory | Wikipedia en inglés | Dual process theory
+q: Según las teorías del doble proceso, ¿cuáles son las dos vías del pensamiento? | Una automática y rápida, y otra controlada y lenta ; Una diurna y otra nocturna ; Una visual y otra auditiva ; Una infantil y otra adulta | 0 | La idea tiene precedentes en Spinoza y William James.
+
+@c-marcador-somatico
+cat: psicologia
+type: curiosidad
+sub: Decisiones
+level: 2
+claim: hecho
+title: Sin emociones, tomar decisiones se vuelve mucho más difícil
+desc: La hipótesis del marcador somático, de Antonio Damasio, propone que las sensaciones del cuerpo guían nuestras elecciones. Pacientes con daño cerebral lo sugirieron.
+b: La teoría económica clásica imaginaba a las personas decidiendo como calculadoras frías, sopesando costes y beneficios sin emociones. El neurocientífico Antonio Damasio y su equipo propusieron lo contrario: las emociones desempeñan un papel decisivo para tomar decisiones rápidas y sensatas en situaciones complejas e inciertas.
+b: Su propuesta se llama hipótesis del marcador somático. Los «marcadores somáticos» son sensaciones del cuerpo asociadas a emociones, como el corazón acelerado con la ansiedad o las náuseas con el asco. Según la hipótesis, esas señales influyen con fuerza en las decisiones que tomamos después.
+d: Las primeras pistas vinieron de pacientes con daños en el lóbulo frontal, como el famoso caso de Phineas Gage. Las personas con lesiones en una zona llamada corteza prefrontal ventromedial conservan su inteligencia, su memoria de trabajo, su atención y su lenguaje, pero tienen grandes dificultades para organizar y planificar su conducta y para aprender de sus errores. También les cuesta experimentar y expresar emociones adecuadas. Damasio dedujo que sus problemas para decidir se debían a que no podían usar las emociones para guiarse por experiencias pasadas. En el cerebro, estos marcadores se procesarían en la corteza prefrontal ventromedial y en la amígdala. La hipótesis se ha puesto a prueba con un juego de cartas llamado tarea de apuestas de Iowa. Emoción y razón, según esta idea, no son rivales, sino aliadas.
+src: https://en.wikipedia.org/wiki/Somatic_marker_hypothesis | Wikipedia en inglés | Somatic marker hypothesis
+q: ¿Qué propone la hipótesis del marcador somático? | Que las sensaciones corporales ligadas a emociones guían nuestras decisiones ; Que las emociones impiden decidir bien ; Que el cuerpo no influye en la mente ; Que solo decidimos por lógica | 0 | La formuló Antonio Damasio a partir de pacientes con lesiones frontales.
+
+@c-neuroplasticidad-taxistas
+cat: psicologia
+type: curiosidad
+sub: Cerebro
+level: 1
+claim: hecho
+title: Aprender el mapa de Londres cambió el cerebro de sus taxistas
+desc: El cerebro no es fijo: se reorganiza con la experiencia. Es la neuroplasticidad, y los taxistas de Londres son uno de sus ejemplos más famosos.
+b: Durante mucho tiempo se creyó que el cerebro adulto apenas cambiaba. Hoy se sabe que no es así: el cerebro puede reorganizar sus conexiones y su estructura en respuesta a la experiencia. Esa capacidad se llama neuroplasticidad. En 1964, la investigadora Marian Diamond, de la Universidad de California en Berkeley, publicó la primera prueba científica de plasticidad anatómica del cerebro.
+b: Uno de los estudios más conocidos lo hizo la neurocientífica Eleanor Maguire con taxistas de Londres, que deben memorizar el complicadísimo trazado de las calles de la ciudad. Maguire documentó cambios en la estructura del hipocampo, una zona clave para la memoria espacial, asociados a ese aprendizaje.
+d: Los taxistas mostraban una redistribución de la materia gris en comparación con otras personas. El trabajo despertó un enorme interés, no solo entre científicos, sino también en los medios de comunicación de todo el mundo. Hay otras pruebas de neuroplasticidad. En personas que se recuperan de un ictus, regiones sanas del cerebro pueden asumir, al menos en parte, funciones de las zonas dañadas. Y el fenómeno del miembro fantasma, en el que una persona amputada sigue sintiendo dolor o sensaciones en la parte del cuerpo que ya no tiene, se explica en parte por la plasticidad: el área del cerebro que controlaba ese miembro acaba conectada con zonas vecinas. Esta sensación aparece en entre el 60 y el 80 % de las personas amputadas.
+src: https://en.wikipedia.org/wiki/Neuroplasticity | Wikipedia en inglés | Neuroplasticity
+q: ¿Qué zona del cerebro cambió en los taxistas de Londres estudiados por Eleanor Maguire? | El hipocampo ; El cerebelo ; La médula espinal ; El nervio óptico | 0 | Es un ejemplo de neuroplasticidad, la capacidad del cerebro de reorganizarse.
+
+@c-prueba-social
+cat: psicologia
+type: curiosidad
+sub: Conformidad social
+level: 1
+claim: hecho
+title: Cuando no sabemos qué hacer, copiamos lo que hacen los demás
+desc: Se llama «prueba social». Por eso las risas grabadas de las series nos hacen reír más y las reseñas influyen tanto en lo que compramos.
+b: La prueba social es un fenómeno psicológico por el que copiamos lo que hacen otras personas para decidir cómo comportarnos. El término lo acuñó el psicólogo Robert Cialdini en 1984, en su libro «Influencia: ciencia y práctica».
+b: Aparece sobre todo en situaciones ambiguas, cuando no sabemos cuál es la conducta adecuada. Entonces suponemos que quienes nos rodean saben más que nosotros sobre lo que está pasando. Es una forma de conformidad, y en grandes grupos da lugar a lo que se llama comportamiento de manada.
+d: La semejanza la refuerza: cuando nos sentimos parecidos a quienes observamos, tendemos más a imitarlos. Se ha visto, por ejemplo, con las risas grabadas de los programas de televisión: la gente ríe más y durante más tiempo cuando percibe que quienes se ríen son como ella. Cialdini incluyó la prueba social entre sus seis principios de la persuasión, junto con la reciprocidad, el compromiso y la coherencia, la autoridad, la simpatía y la escasez. Aunque fijarse en los demás tiene una lógica racional, también tiene riesgos. Los análisis muestran que puede llevar a la gente a converger demasiado deprisa en una misma elección, de modo que decisiones de grupos muy grandes acaben basándose en muy poca información. Por eso las reseñas, los «más vendidos» o las filas largas en un restaurante influyen tanto en nuestras elecciones.
+src: https://en.wikipedia.org/wiki/Social_proof | Wikipedia en inglés | Social proof
+q: ¿En qué situaciones recurrimos más a la prueba social? | Cuando no sabemos cuál es la conducta adecuada ; Cuando estamos solos ; Cuando dormimos ; Cuando tenemos prisa | 0 | El término lo acuñó Robert Cialdini en 1984.
+
+@c-pie-en-la-puerta
+cat: psicologia
+type: curiosidad
+sub: Comportamiento social
+level: 2
+claim: hecho
+title: Si aceptas un favor pequeño, es más probable que luego aceptes uno grande
+desc: Es la técnica del «pie en la puerta». En un experimento, quienes respondieron unas pocas preguntas aceptaron después más del doble una inspección de dos horas en su casa.
+b: La técnica del pie en la puerta es una estrategia de persuasión: consiste en conseguir que alguien acepte una petición grande pidiéndole primero una pequeña. Quien acepta lo pequeño siente que debe seguir siendo coherente y acaba aceptando lo grande. El nombre viene de los vendedores a domicilio que ponían el pie para que el cliente no cerrara la puerta.
+b: En uno de los primeros estudios, unos psicólogos llamaron por teléfono a amas de casa de California y les preguntaron si responderían unas pocas preguntas sobre los productos que usaban en el hogar. Tres días después volvieron a llamar con una petición mucho mayor: enviar a cinco o seis hombres a su casa para revisar armarios y despensas durante dos horas.
+d: El resultado fue llamativo: las mujeres que habían aceptado la primera petición tuvieron más del doble de probabilidades de aceptar la inspección de dos horas que las que recibieron directamente la petición grande. Otro estudio llegó a una conclusión parecida con un objetivo más útil. A un grupo de personas se le pidió que llamaran a un taxi si alguna vez estaban bajo los efectos del alcohol. A la mitad, además, se le había pedido antes firmar una petición contra la conducción en estado de ebriedad, y todos firmaron. Quienes habían firmado fueron mucho más propensos a cumplir después la petición mayor. La técnica se usa en ventas, en campañas sociales y en la vida diaria, y conviene conocerla para detectarla.
+src: https://en.wikipedia.org/wiki/Foot-in-the-door_technique | Wikipedia en inglés | Foot-in-the-door technique
+q: ¿En qué consiste la técnica del «pie en la puerta»? | En pedir algo pequeño antes de pedir algo grande ; En pedir algo grande y luego rebajarlo ; En no pedir nada ; En pedir dinero por adelantado | 0 | Quien acepta lo pequeño tiende a mantenerse coherente y aceptar lo grande.
+
+@c-teoria-apego
+cat: psicologia
+type: curiosidad
+sub: Relaciones sociales
+level: 2
+claim: hecho
+title: Los vínculos que formamos de bebés influyen en nuestras relaciones adultas
+desc: La teoría del apego de John Bowlby explica que el niño usa a su cuidador como «base segura» para explorar el mundo. Mary Ainsworth describió varios tipos de apego.
+b: La teoría del apego, desarrollada por el psiquiatra británico John Bowlby, sostiene que los bebés necesitan formar una relación estrecha con al menos un cuidador principal, tanto para sobrevivir como para desarrollarse de forma sana en lo social y lo emocional. Los bebés buscan la cercanía de esa figura, sobre todo cuando se sienten en peligro o estresados.
+b: El apego seguro se forma cuando los cuidadores son sensibles, responden a las necesidades del niño y están presentes de forma constante, en especial entre los seis meses y los dos años. A medida que crecen, los niños usan a esas figuras como una «base segura» desde la que explorar el mundo y a la que volver en busca de consuelo.
+d: En los años sesenta y setenta, la psicóloga Mary Ainsworth amplió el trabajo de Bowlby. Estudió la importancia de que la madre respondiera al malestar del bebé y describió distintos patrones de apego en la infancia: seguro, evitativo, ansioso y, más tarde, con aportes de su colega Mary Main, desorganizado. Para observarlos ideó un procedimiento llamado «situación extraña», en el que se registra cómo reacciona el bebé cuando su cuidador se va y vuelve. Según la teoría, estas primeras interacciones crean modelos internos que influyen en las relaciones futuras. En los años ochenta, la teoría se extendió a las relaciones entre adultos. La teoría también subraya que la ansiedad ante la separación o el duelo por la pérdida de una figura de apego son respuestas normales.
+src: https://en.wikipedia.org/wiki/Attachment_theory | Wikipedia en inglés | Attachment theory
+q: Según la teoría del apego, ¿para qué usa el niño a su cuidador? | Como base segura para explorar el mundo ; Como juguete ; Como profesor de idiomas ; Para nada importante | 0 | La desarrolló John Bowlby; Mary Ainsworth describió los tipos de apego.

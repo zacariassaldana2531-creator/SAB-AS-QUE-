@@ -1,0 +1,139 @@
+@c-keynesianismo
+cat: economia
+type: curiosidad
+sub: Teoría económica
+level: 2
+claim: hecho
+title: Keynes defendió que, en una crisis, el Estado debe gastar para reanimar la economía
+desc: Su libro de 1936 fue una respuesta a la Gran Depresión y rompió con la economía clásica. Todavía hoy se discute cómo interpretarlo.
+b: Antes de la Gran Depresión, la economía clásica confiaba en que los mercados se ajustaban solos: si había desempleo, los salarios bajarían hasta que todos encontraran trabajo. La crisis que empezó en 1929, con años de paro masivo, puso esa idea en duda. En 1936, el economista británico John Maynard Keynes publicó su «Teoría general del empleo, el interés y el dinero», que proponía una explicación diferente.
+b: Para Keynes, lo decisivo es la demanda agregada, es decir, el gasto total de la economía. Esa demanda no siempre coincide con lo que la economía es capaz de producir, y puede comportarse de forma inestable. Cuando cae demasiado, llegan las recesiones y el desempleo; cuando sube demasiado, la inflación.
+d: De ahí su propuesta más famosa: durante una recesión, el Estado debe intervenir activamente, por ejemplo aumentando el gasto público, para compensar la caída del gasto privado y reanimar la producción y el empleo. Los economistas keynesianos defienden una economía en la que predomine el sector privado, pero con un papel activo del gobierno en las crisis. Su enfoque contrastaba con el de la economía clásica, centrada en la oferta. Las ideas de Keynes dominaron la política económica de muchos países tras la Segunda Guerra Mundial y han vuelto al primer plano en crisis más recientes. Aun así, la interpretación de su obra es objeto de intensos debates, y varias escuelas de pensamiento económico reclaman su herencia.
+src: https://es.wikipedia.org/wiki/Keynesianismo | Wikipedia en español | Keynesianismo
+q: Según Keynes, ¿qué debía hacer el Estado durante una recesión? | Intervenir, por ejemplo aumentando el gasto público ; No hacer nada ; Subir todos los impuestos ; Cerrar los bancos | 0 | Publicó su «Teoría general» en 1936, como respuesta a la Gran Depresión.
+
+@c-economia-conductual
+cat: economia
+type: curiosidad
+sub: Comportamiento económico
+level: 2
+claim: hecho
+title: La economía descubrió que no somos tan racionales como suponía
+desc: La economía del comportamiento estudia cómo las emociones, los atajos mentales y las limitaciones de la mente influyen en nuestras decisiones con el dinero.
+b: Durante mucho tiempo, la teoría económica supuso que las personas deciden como un ordenador perfecto: con toda la información, sin errores y buscando siempre lo que más les conviene. La economía del comportamiento, o economía conductual, estudia los fundamentos psicológicos, emocionales y sociales de nuestras decisiones, y muestra que la realidad es distinta.
+b: Esta disciplina analiza las desviaciones sistemáticas del modelo clásico: tenemos preferencias sociales, como el sentido de la justicia; nuestra capacidad de cálculo es limitada; y usamos atajos mentales que a veces nos llevan a equivocarnos. Uno de sus principios más conocidos es la aversión a la pérdida: el dolor de perder dinero es mayor que el placer de ganar la misma cantidad.
+d: Curiosamente, la economía y la psicología no siempre estuvieron separadas. Adam Smith, considerado el padre de la economía moderna, escribió también «La teoría de los sentimientos morales», sobre los principios psicológicos de la conducta, y Jeremy Bentham escribió extensamente sobre la utilidad y la psicología. Entre los grandes nombres de la economía conductual están Herbert Simon, Daniel Kahneman, Amos Tversky, Vernon Smith, Richard Thaler y Dan Ariely. Varios de ellos han recibido el Premio de Ciencias Económicas en memoria de Alfred Nobel. Sus ideas se aplican hoy en el diseño de políticas públicas, en el marketing y en las finanzas personales, por ejemplo para animar a la gente a ahorrar para la jubilación o a pagar sus impuestos a tiempo.
+src: https://es.wikipedia.org/wiki/Econom%C3%ADa_conductual | Wikipedia en español | Economía conductual
+q: ¿Qué estudia la economía del comportamiento? | Cómo influyen la psicología y las emociones en las decisiones económicas ; Solo la bolsa de valores ; El comportamiento de los animales ; Las leyes de impuestos | 0 | Muestra que no decidimos de forma perfectamente racional.
+
+@c-oligopolio-cartel
+cat: economia
+type: curiosidad
+sub: Teoría económica
+level: 2
+claim: hecho
+title: Cuando unas pocas empresas dominan un mercado, pueden ponerse de acuerdo para subir los precios
+desc: Es el riesgo de los oligopolios. Si el acuerdo es formal se llama cártel, y la OPEP es el ejemplo clásico.
+b: Un oligopolio es un mercado dominado por un pequeño número de grandes vendedores. La palabra viene del griego: «olígos», pocos, y «poleín», vender. Se diferencia del monopolio, en el que hay un solo vendedor, y de la competencia perfecta, en la que hay muchísimos.
+b: En un oligopolio, cada empresa está muy pendiente de lo que hacen las demás, porque sus decisiones se influyen mutuamente. Si una baja precios, las otras pueden responder, y todas pierden. Por eso las empresas tienen la tentación de coludir, es decir, de ponerse de acuerdo para subir los precios y limitar la producción, como si fueran un monopolio. El resultado son precios más altos para los consumidores.
+d: Cuando ese acuerdo es formal, se llama cártel. Un ejemplo clásico es la Organización de Países Exportadores de Petróleo, la OPEP, que tiene una gran influencia en el precio internacional del petróleo. En la mayoría de los países existen leyes que prohíben estos acuerdos entre empresas privadas, aunque a veces la coordinación se produce de manera tácita, sin un pacto explícito. Para nuevas empresas es difícil entrar en un oligopolio: necesitan una gran inversión, deben competir con la lealtad de los clientes a las marcas existentes y enfrentarse a rivales que producen a gran escala con costes más bajos. Las telecomunicaciones, la aviación o los refrescos son sectores en los que unas pocas empresas suelen controlar la mayor parte del mercado.
+src: https://es.wikipedia.org/wiki/Oligopolio | Wikipedia en español | Oligopolio
+q: ¿Cómo se llama un acuerdo formal entre empresas de un oligopolio para fijar precios? | Cártel ; Monopsonio ; Franquicia ; Subasta | 0 | La OPEP es un ejemplo clásico de cártel.
+
+@c-salario-minimo
+cat: economia
+type: curiosidad
+sub: Teoría económica
+level: 2
+claim: hecho
+title: Un famoso estudio con restaurantes de comida rápida puso en duda que subir el salario mínimo destruya empleo
+desc: Card y Krueger compararon restaurantes en 1994 y no encontraron la caída de empleo que predecía la teoría. El salario mínimo nació en Oceanía en el siglo XIX.
+b: El salario mínimo es la cantidad más baja que la ley permite pagar a un trabajador por su trabajo. Existe en más del 90 % de los países miembros de la Organización Internacional del Trabajo. Se estableció por primera vez en Australia y Nueva Zelanda, en el siglo XIX, y cada país fija sus propias reglas para calcularlo y actualizarlo, normalmente cada año.
+b: Durante décadas, muchos economistas sostuvieron que subir el salario mínimo provoca desempleo: si contratar cuesta más, las empresas contratan menos. Pero un estudio de 1994 de los economistas David Card y Alan Krueger desafió esa idea.
+d: Card y Krueger analizaron restaurantes de comida rápida, que suelen contratar a trabajadores poco cualificados, comparando lugares donde el salario mínimo había subido con otros donde no. No encontraron la caída del empleo que predecía la teoría; según su estudio, esos restaurantes incluso aumentaron el número de trabajadores. El trabajo abrió un gran debate que sigue hasta hoy, y Card recibió en 2021 el Premio de Ciencias Económicas en memoria de Alfred Nobel por sus contribuciones a la economía laboral. Hoy se acepta que los efectos dependen mucho del contexto: del nivel del salario mínimo respecto a los sueldos habituales, de la productividad o de cuánto poder tienen las empresas en el mercado laboral. Los efectos sobre la desigualdad también son ambiguos, porque mejora los sueldos pero puede afectar al empleo de forma desigual.
+src: https://es.wikipedia.org/wiki/Salario_m%C3%ADnimo | Wikipedia en español | Salario mínimo
+q: ¿Dónde se estableció por primera vez el salario mínimo? | En Australia y Nueva Zelanda ; En Estados Unidos ; En Francia ; En Japón | 0 | Fue en el siglo XIX; hoy existe en más del 90 % de los países de la OIT.
+
+@c-indice-desarrollo-humano
+cat: economia
+type: curiosidad
+sub: Indicadores
+level: 1
+claim: hecho
+title: Para medir el progreso de un país no basta el dinero: el IDH suma salud y educación
+desc: El índice de desarrollo humano de la ONU combina esperanza de vida, educación e ingresos. Se calcula desde 1990 y se inspira en las ideas de Amartya Sen.
+b: El índice de desarrollo humano, o IDH, es un indicador del Programa de las Naciones Unidas para el Desarrollo que clasifica a los países según su nivel de desarrollo humano. A diferencia del PIB, que solo mide la producción económica, el IDH combina tres dimensiones: la esperanza de vida, la educación y el ingreso por habitante.
+b: Un país obtiene un IDH más alto cuando su población vive más años, tiene más educación y dispone de mayores ingresos. Cada componente se expresa con un valor entre 0 y 1, y el índice final también va de 0 a 1. Se calcula desde 1990, a partir del trabajo del economista paquistaní Mahbub ul Haq.
+d: El índice se basa en gran parte en las ideas del economista indio Amartya Sen, premio Nobel de Economía, que propuso medir el desarrollo según lo que las personas pueden «ser» y «hacer» en su vida: estar bien alimentadas, sanas y protegidas, trabajar, educarse, votar y participar en su comunidad. Para este enfoque, la libertad de elección es fundamental. Sen ponía un ejemplo claro: no es lo mismo alguien que elige pasar hambre, como durante un ayuno religioso, que alguien que pasa hambre porque no tiene qué comer. En 2010, el informe del PNUD añadió un IDH ajustado por la desigualdad, porque un promedio alto puede esconder grandes diferencias dentro de un país. Según el PNUD, ese índice ajustado refleja el nivel real de desarrollo humano.
+src: https://es.wikipedia.org/wiki/%C3%8Dndice_de_desarrollo_humano | Wikipedia en español | Índice de desarrollo humano
+q: ¿Qué tres dimensiones combina el índice de desarrollo humano? | Esperanza de vida, educación e ingresos ; Ejército, territorio y población ; Exportaciones, turismo y petróleo ; Clima, idioma y religión | 0 | Lo calcula el PNUD desde 1990.
+
+@c-bretton-woods
+cat: economia
+type: curiosidad
+sub: Historia del dinero
+level: 2
+claim: hecho
+title: En un hotel de montaña de Estados Unidos, 44 países diseñaron la economía de la posguerra
+desc: En julio de 1944, la conferencia de Bretton Woods creó el FMI y el Banco Mundial. El dólar se convirtió en el centro del sistema monetario internacional.
+b: Del 1 al 22 de julio de 1944, mientras la Segunda Guerra Mundial seguía en marcha, delegados de 44 países aliados se reunieron en el hotel Mount Washington, en Bretton Woods, Nuevo Hampshire, Estados Unidos. Su objetivo era diseñar el sistema monetario y financiero que regiría el mundo cuando terminara la guerra.
+b: De aquella reunión nacieron dos instituciones que todavía existen: el Fondo Monetario Internacional, el FMI, y el Banco Internacional de Reconstrucción y Fomento, hoy parte del Grupo del Banco Mundial. La conferencia enfrentó dos visiones: la estadounidense, representada por Harry Dexter White, y la británica, encabezada por el famoso economista John Maynard Keynes.
+d: El sistema acordado se basaba en tipos de cambio fijos. Las monedas de los países se vinculaban al dólar estadounidense, y el dólar era convertible en oro a un precio fijo de 35 dólares la onza. Así, el dólar se convirtió en la moneda central del comercio mundial. Algunos de los acuerdos no empezaron a funcionar plenamente hasta diciembre de 1958. El sistema duró hasta 1971, cuando el presidente estadounidense Richard Nixon suspendió la convertibilidad del dólar en oro. Desde entonces, la mayoría de las grandes monedas tienen tipos de cambio que flotan según el mercado. Aun así, el FMI y el Banco Mundial siguen siendo piezas clave de la economía internacional.
+src: https://es.wikipedia.org/wiki/Conferencia_de_Bretton_Woods | Wikipedia en español | Conferencia de Bretton Woods
+q: ¿Qué instituciones nacieron de la conferencia de Bretton Woods? | El FMI y el Banco Mundial ; La ONU y la OTAN ; La Unión Europea y el euro ; La OMC y la OPEP | 0 | Se celebró en julio de 1944 con 44 países aliados.
+
+@c-economia-informal
+cat: economia
+type: curiosidad
+sub: Teoría económica
+level: 1
+claim: hecho
+title: Más de la mitad de los trabajadores del mundo trabajan en la economía informal
+desc: Según la OIT, más del 60 % de las personas ocupadas lo hacen sin cobertura legal ni seguridad social. El concepto nació de un estudio sobre Ghana.
+b: La economía informal reúne las actividades económicas que quedan fuera de la regulación del Estado: trabajos sin contrato, sin seguridad social ni acceso a protección legal. Incluye desde vendedores ambulantes y trabajadores domésticos hasta pequeños negocios que no están registrados.
+b: El concepto lo introdujo en la década de 1970 el economista británico Keith Hart, en sus estudios sobre Ghana. Después lo adoptó la Organización Internacional del Trabajo, la OIT, para describir el empleo sin cobertura legal ni seguridad social.
+d: Su tamaño es enorme. Según estimaciones de la OIT, más del 60 % de la población ocupada del mundo trabaja en condiciones de informalidad, y en algunas regiones en desarrollo la cifra supera el 85 %. Por eso se considera un componente estructural de muchas economías, no algo marginal. La informalidad tiene dos caras. Por un lado, es una alternativa de subsistencia para muchas personas frente al desempleo y la exclusión: permite ganarse la vida cuando no hay empleos formales suficientes. Por otro, se asocia a la precariedad laboral, a la baja productividad y a la falta de protección ante enfermedades, accidentes o la vejez. Además, reduce la capacidad del Estado para recaudar impuestos y financiar servicios públicos. Reducir la informalidad sin dejar a la gente sin ingresos es uno de los grandes retos de las economías en desarrollo.
+src: https://es.wikipedia.org/wiki/Econom%C3%ADa_informal | Wikipedia en español | Economía informal
+q: Según la OIT, ¿qué parte de los trabajadores del mundo está en la informalidad? | Más del 60 % ; Menos del 5 % ; Exactamente la mitad ; Un 20 % | 0 | En algunas regiones en desarrollo supera el 85 %.
+
+@c-efecto-senuelo
+cat: economia
+type: curiosidad
+sub: Comportamiento económico
+level: 2
+claim: hecho
+title: Una opción que nadie elige puede cambiar lo que compras
+desc: Es el «efecto señuelo»: añadir una tercera opción peor hace que una de las otras parezca mucho mejor. Se usa a menudo en los precios.
+b: En marketing, el efecto señuelo es el fenómeno por el que las preferencias de los consumidores entre dos opciones cambian cuando se añade una tercera, pensada para no ser elegida. También se llama efecto de dominio asimétrico.
+b: El truco está en cómo se diseña esa tercera opción, el señuelo. Es claramente peor en todo que una de las opciones, pero frente a la otra es mejor en algunos aspectos y peor en otros. Al compararla, la opción que la supera en todo parece de repente mucho más atractiva, y más gente la elige.
+d: Un ejemplo hipotético ayuda a entenderlo. Un cine ofrece palomitas pequeñas por 3 dólares y grandes por 7. Muchos eligen las pequeñas. Ahora añade unas medianas por 6,50. Casi nadie las compra, pero hacen que las grandes parezcan una ganga: por solo 50 centavos más se recibe mucho más. Resultado: más personas eligen las grandes. El señuelo ha cumplido su función sin venderse apenas. Este efecto muestra que no valoramos las cosas de forma aislada, sino comparándolas con lo que tenemos al lado. Por eso es habitual encontrar planes de suscripción, menús o paquetes con una opción intermedia poco lógica. La próxima vez que dudes entre varias opciones, pregúntate si alguna está ahí solo para empujarte hacia otra.
+src: https://es.wikipedia.org/wiki/Efecto_se%C3%B1uelo | Wikipedia en español | Efecto señuelo
+q: ¿Para qué sirve la opción «señuelo» en el efecto señuelo? | Para que otra opción parezca más atractiva ; Para venderse más que las demás ; Para bajar todos los precios ; Para confundir al vendedor | 0 | El señuelo es peor en todo que la opción que se quiere promover.
+
+@c-externalidades
+cat: economia
+type: curiosidad
+sub: Teoría económica
+level: 2
+claim: hecho
+title: Cuando una fábrica contamina un río, otros pagan un coste que no aparece en su precio
+desc: Es una «externalidad negativa». El economista Arthur Pigou propuso en 1920 corregirlas con impuestos y subvenciones.
+b: Una externalidad es un efecto de una actividad económica sobre otras personas que no participan en ella y que no queda reflejado en el precio. Puede ser negativa, como el ruido de una discoteca que molesta a los vecinos, o positiva, como las abejas de un apicultor que polinizan los árboles del huerto de al lado.
+b: El ejemplo clásico de externalidad negativa es la contaminación del aire o del agua. Una fábrica que vierte residuos a un río ahorra dinero, pero los pescadores, los agricultores o los vecinos que viven río abajo sufren las consecuencias sin recibir compensación. Como ese coste no forma parte del precio del producto, el mercado produce más contaminación de la que sería socialmente deseable.
+d: Se considera que el economista británico Arthur Pigou inició el análisis moderno de los efectos externos en su obra «La economía del bienestar», de 1920. Pigou se fijó en la diferencia entre el beneficio privado de una actividad y su efecto sobre la sociedad. Su propuesta para corregirla fueron impuestos a las actividades que generan daños y subvenciones a las que generan beneficios; por eso hoy se habla de «impuestos pigouvianos», como los que gravan las emisiones contaminantes. En la práctica, las soluciones combinan impuestos, subvenciones y regulación. Las externalidades son frecuentes en el medio ambiente, sobre todo cuando no está claro de quién es un recurso. La asignación de derechos de emisión de gases de efecto invernadero del Protocolo de Kioto es un ejemplo de esta lógica.
+src: https://es.wikipedia.org/wiki/Externalidad | Wikipedia en español | Externalidad
+q: ¿Qué es una externalidad negativa? | Un daño a terceros que no se refleja en el precio ; Un descuento en una tienda ; Un impuesto a la importación ; Un beneficio para el vendedor | 0 | Arthur Pigou propuso corregirlas con impuestos en 1920.
+
+@c-escasez
+cat: economia
+type: curiosidad
+sub: Teoría económica
+level: 1
+claim: hecho
+title: La economía existe porque los recursos son limitados y los deseos no
+desc: La escasez es el problema básico de la economía: no hay de todo para todos, así que hay que elegir. Por eso existen el comercio y los precios.
+b: La escasez es la falta de recursos para satisfacer todas las necesidades. Puede referirse a recursos básicos, como el agua, los alimentos, la energía o la vivienda, o a cualquier otro bien que la gente desee. En economía, la escasez es el punto de partida de todo: los recursos son limitados, mientras que las necesidades y deseos humanos parecen ilimitados.
+b: Escaso, en sentido económico, no significa que haya poco de algo, sino que las posibilidades de usarlo son limitadas. Producir cualquier cosa requiere tiempo, esfuerzo, organización y capital. Incluso el tiempo de una persona rica es escaso: tiene solo 24 horas al día.
+d: Como no se puede tener todo, hay que elegir, y cada elección supone renunciar a algo, lo que los economistas llaman coste de oportunidad. La escasez también explica por qué existen el intercambio y el comercio: normalmente, una sola sociedad no tiene los recursos suficientes para cubrir todas las necesidades de su población, así que intercambia lo que le sobra por lo que le falta. Los precios, a su vez, funcionan como señales de la escasez: cuanto más escaso y deseado es algo, más caro suele ser. El diamante es un ejemplo clásico: es mucho menos útil que el agua, pero mucho más escaso, y por eso cuesta muchísimo más. Cuando la escasez afecta a bienes básicos, como los alimentos, obliga a las sociedades a priorizar sus necesidades.
+src: https://es.wikipedia.org/wiki/Escasez | Wikipedia en español | Escasez
+q: ¿Cuál es el problema básico que estudia la economía? | La escasez: recursos limitados frente a deseos ilimitados ; El exceso de dinero ; La falta de bancos ; El clima | 0 | La escasez obliga a elegir y explica el comercio y los precios.

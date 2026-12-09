@@ -1,11 +1,11 @@
-/* Lumbrario — Base de contenido v6 (883 contenidos, 965 preguntas).
+/* Lumbrario — Base de contenido v6 (919 contenidos, 1001 preguntas).
  * Cada contenido tiene fuentes verificadas automáticamente contra el texto de la fuente.
  * Tipos: "articulo" | "curiosidad" | "mito". Estado: "publicado" | "borrador". Nivel: 1-3.
  * Este archivo lo puede regenerar el panel admin (admin.html → Publicar → Descargar content.js).
  */
 window.SQ_CONTENT = {
  "version": 6,
- "updated": "2026-12-03",
+ "updated": "2026-12-09",
  "categories": [
   {
    "id": "ciencia",
@@ -43,6 +43,20 @@ window.SQ_CONTENT = {
    "icon": "🕊️",
    "color": "#c75b5b",
    "desc": "Guerras del pasado y conflictos actuales: causas, consecuencias y datos verificados."
+  },
+  {
+   "id": "politica",
+   "name": "Política y gobierno",
+   "icon": "🗳️",
+   "color": "#3b6fd8",
+   "desc": "Democracia, instituciones, elecciones, derechos y cómo se gobierna un país."
+  },
+  {
+   "id": "geopolitica",
+   "name": "Geopolítica",
+   "icon": "🌐",
+   "color": "#0f9d8a",
+   "desc": "Relaciones internacionales, poder, alianzas, comercio y fronteras entre países."
   },
   {
    "id": "espionaje",
@@ -140,6 +154,13 @@ window.SQ_CONTENT = {
     "page": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg",
     "file": "The_Blue_Marble,_AS17-148-22727.jpg"
    }
+  },
+  {
+   "id": "tierra",
+   "name": "Ciencias de la Tierra",
+   "icon": "🪨",
+   "color": "#a0672b",
+   "desc": "Rocas, suelos, glaciares, atmósfera, sedimentos y riesgos naturales del planeta."
   },
   {
    "id": "animales",
@@ -46052,6 +46073,1338 @@ window.SQ_CONTENT = {
      "note": "Publicación, con datos verificados contra las fuentes"
     }
    ]
+  },
+  {
+   "id": "c-memoria-de-trabajo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "psicologia",
+   "sub": "Memoria",
+   "title": "Tu memoria no es un cajón: la «memoria de trabajo» manipula la información mientras la guarda",
+   "desc": "Es el sistema que te permite hacer cuentas mentales o seguir una conversación. Se propuso en 1974 y explica por qué a veces se nos «escapa» lo que estábamos pensando.",
+   "body": "Durante mucho tiempo se pensó en la memoria como un almacén de recuerdos. En 1974, los psicólogos Alan Baddeley y Graham Hitch propusieron un concepto que cambió esa idea: la memoria de trabajo. Es el sistema que guarda información durante unos segundos y, al mismo tiempo, permite trabajar con ella.\n\nLa diferencia con la simple memoria a corto plazo es importante. La memoria a corto plazo solo almacena de forma temporal, como cuando repites un número de teléfono para no olvidarlo. La memoria de trabajo, en cambio, combina el almacenamiento con la manipulación: es la que usas para hacer una cuenta mental, comparar dos precios o entender una frase larga mientras la lees.",
+   "deep": "Según Baddeley, este sistema es necesario para tareas tan complejas como comprender el lenguaje, aprender y razonar, porque todas exigen guardar y procesar información a la vez. Su capacidad es limitada, y por eso se relaciona tan estrechamente con la atención: cuando intentamos atender a demasiadas cosas a la vez, la memoria de trabajo se satura y la información se pierde. Cuando una persona tiene una memoria de trabajo pobre, le cuesta retener mucha información o mantenerla durante el tiempo necesario para usarla. Esto ayuda a entender experiencias cotidianas, como entrar en una habitación y olvidar a qué íbamos, o perder el hilo de una conversación cuando alguien nos interrumpe. El modelo original se reformuló en parte en 1986 y sigue siendo uno de los más influyentes de la psicología cognitiva.",
+   "sources": [
+    {
+     "t": "Wikipedia — Memoria de trabajo",
+     "org": "Wikipedia en español",
+     "title": "Memoria de trabajo",
+     "u": "https://es.wikipedia.org/wiki/Memoria_de_trabajo",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-sesgos-cognitivos",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "psicologia",
+   "sub": "Sesgos cognitivos",
+   "title": "Los sesgos cognitivos pudieron ayudarnos a sobrevivir, aunque hoy nos hagan equivocarnos",
+   "desc": "Son atajos mentales que distorsionan el juicio. Una hipótesis es que surgieron porque, ante un peligro, decidir rápido valía más que pensar con calma.",
+   "body": "Un sesgo cognitivo es una desviación en la forma en que procesamos la información, que nos lleva a juicios inexactos o a interpretaciones poco lógicas. No es un error ocasional: es una tendencia sistemática, que se repite de forma predecible en muchas personas. La psicología cognitiva los estudia junto con otras estrategias que usamos para procesar la información.\n\nUna idea extendida es que los sesgos son un rasgo adaptativo surgido durante la evolución humana. Ante estímulos potencialmente peligrosos, una respuesta inmediata podía ser más valiosa para sobrevivir que un análisis detallado. Si algo se movía entre los arbustos, era mejor huir primero y preguntar después.",
+   "deep": "Esa rapidez tiene un precio: los mismos atajos que nos permiten decidir deprisa pueden llevarnos a decisiones erróneas, a veces con consecuencias graves. Los sesgos simplifican la realidad para que podamos manejarla, convirtiendo tareas mentales difíciles en otras más sencillas. Existen muchos sesgos descritos. Por ejemplo, el sesgo de confirmación nos lleva a fijarnos más en la información que confirma lo que ya creemos; el efecto de anclaje hace que la primera cifra que oímos influya en nuestras estimaciones; y los sesgos de atribución afectan a cómo explicamos la conducta de los demás en nuestras interacciones diarias. Conocerlos no nos libra de ellos, pero sí ayuda a detectarlos y a tomar decisiones con más cuidado cuando hay mucho en juego.",
+   "sources": [
+    {
+     "t": "Wikipedia — Sesgo cognitivo",
+     "org": "Wikipedia en español",
+     "title": "Sesgo cognitivo",
+     "u": "https://es.wikipedia.org/wiki/Sesgo_cognitivo",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-pensamiento-de-grupo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "psicologia",
+   "sub": "Conformidad social",
+   "title": "Un grupo de personas inteligentes puede tomar una decisión que casi todos sus miembros creen equivocada",
+   "desc": "Se llama «pensamiento de grupo». El psicólogo Irving Janis lo estudió analizando fracasos como la invasión de Bahía de Cochinos.",
+   "body": "En 1972, el psicólogo Irving Janis acuñó la expresión «pensamiento de grupo» para describir cómo un grupo puede tomar decisiones malas o irracionales. En esa situación, cada miembro intenta ajustar su opinión a lo que cree que es el consenso del grupo. El resultado puede ser paradójico: el grupo acaba aprobando una acción que cada miembro, por separado, considera desaconsejable.\n\nJanis eligió el nombre a propósito: lo inventó por analogía con el «doblepensar» de la novela «1984», de George Orwell, para subrayar sus efectos negativos sobre el juicio, la valoración de la realidad y las decisiones morales.",
+   "deep": "Para estudiar el fenómeno, Janis analizó decisiones históricas desastrosas, como la falta de preparación ante el ataque a Pearl Harbor, la escalada de la guerra de Vietnam y la fallida invasión de Bahía de Cochinos, en Cuba. Identificó varias condiciones que favorecen el pensamiento de grupo: un grupo aislado y muy unido, un liderazgo fuerte que marca la dirección, la falta de normas que obliguen a analizar las alternativas con método, y miembros con ideas y orígenes muy parecidos. El fenómeno suele aparecer en comités y grandes organizaciones. Para evitarlo, se recomiendan medidas como invitar a expertos de fuera, pedir a alguien que haga de «abogado del diablo» o que el líder no revele su opinión al principio.",
+   "sources": [
+    {
+     "t": "Wikipedia — Pensamiento de grupo",
+     "org": "Wikipedia en español",
+     "title": "Pensamiento de grupo",
+     "u": "https://es.wikipedia.org/wiki/Pensamiento_de_grupo",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-condicionamiento-operante",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "psicologia",
+   "sub": "Comportamiento social",
+   "title": "Muchas de nuestras conductas se moldean con premios y castigos, como en la «caja de Skinner»",
+   "desc": "El condicionamiento operante explica que repetimos lo que nos trae buenas consecuencias. Skinner lo estudió con palomas desde finales de los años veinte.",
+   "body": "El condicionamiento operante, también llamado instrumental, es una forma de aprendizaje: un ser vivo tiende a repetir las conductas que tienen consecuencias positivas y a abandonar las que no las tienen o las tienen negativas. A diferencia del condicionamiento clásico, que asocia estímulos, aquí lo importante son las consecuencias de lo que hacemos.\n\nUno de los pioneros fue el psicólogo Edward Thorndike. Construyó «cajas de solución de problemas» de las que un animal podía escapar con una acción sencilla, como tirar de un cordón o pisar una plataforma, para alcanzar la comida que veía fuera. Al principio lo lograba por casualidad; con la práctica, cada vez más rápido.",
+   "deep": "El autor más importante en este campo fue B. F. Skinner, quien a finales de los años veinte empezó a trabajar con palomas en un ambiente libre de distracciones, la famosa «caja de Skinner», donde podía controlar cuándo recibían alimento. Se distinguen varios procedimientos: el refuerzo positivo, que añade algo agradable tras una conducta y es el más eficaz para aprender; el refuerzo negativo, que retira algo desagradable; y el castigo, que reduce la conducta. Estas ideas están en la vida diaria más de lo que parece: los elogios al estudiar, las multas de tráfico, los puntos de fidelidad de una tienda o las notificaciones de las aplicaciones funcionan según estos principios. La investigación dio lugar a técnicas de enseñanza conocidas como modificación de conducta.",
+   "sources": [
+    {
+     "t": "Wikipedia — Condicionamiento operante",
+     "org": "Wikipedia en español",
+     "title": "Condicionamiento operante",
+     "u": "https://es.wikipedia.org/wiki/Condicionamiento_operante",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-cinco-grandes-personalidad",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "psicologia",
+   "sub": "Comportamiento social",
+   "title": "La personalidad se puede describir con cinco grandes rasgos que forman la palabra OCEAN",
+   "desc": "Apertura, responsabilidad, extraversión, amabilidad y neuroticismo. El modelo de los «cinco grandes» nació analizando las palabras que usamos para describir a la gente.",
+   "body": "El modelo de los cinco grandes es la forma más extendida de estudiar la personalidad en psicología. Propone que nuestros rasgos se pueden agrupar en cinco grandes dimensiones, cuyas iniciales en inglés forman la palabra OCEAN: apertura a la experiencia, responsabilidad, extraversión, amabilidad y neuroticismo.\n\nSu origen es curioso. Varios grupos de investigadores, de forma independiente, analizaron las palabras que la gente usa para describir el comportamiento de los demás. Vieron que algunas palabras suelen aplicarse a la misma persona: a quien se describe como concienzudo se le suele describir como «siempre preparado», y no como «desordenado». Agrupando esas asociaciones con técnicas estadísticas, surgieron cinco grandes factores.",
+   "deep": "La apertura refleja curiosidad, creatividad y gusto por la novedad. La responsabilidad, la tendencia a la autodisciplina, el orden y la planificación. La extraversión, la sociabilidad, la energía y la búsqueda de compañía. La amabilidad, la tendencia a cooperar y confiar en los demás. Y el neuroticismo, la vulnerabilidad a emociones desagradables como la ansiedad o la ira. Ninguno de estos rasgos es blanco o negro: cada persona se sitúa en algún punto de un continuo. Los rasgos de personalidad son relativamente estables con el tiempo, en parte porque están influidos por factores genéticos y por las experiencias tempranas. Aunque existen otros sistemas, el de los cinco grandes se ha convertido en el marco dominante en la investigación sobre personalidad.",
+   "sources": [
+    {
+     "t": "Wikipedia — Modelo de los cinco grandes",
+     "org": "Wikipedia en español",
+     "title": "Modelo de los cinco grandes",
+     "u": "https://es.wikipedia.org/wiki/Modelo_de_los_cinco_grandes",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-aversion-perdida",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "psicologia",
+   "sub": "Decisiones",
+   "title": "Perder duele más de lo que alegra ganar la misma cantidad",
+   "desc": "Es la «aversión a la pérdida», una idea central de la teoría prospectiva de Kahneman y Tversky, que le valió a Kahneman el Nobel de Economía.",
+   "body": "En 1979, los psicólogos Daniel Kahneman y Amos Tversky publicaron la teoría prospectiva, que describe cómo tomamos decisiones cuando hay riesgo de por medio, por ejemplo con dinero. Frente a la economía clásica, que suponía personas perfectamente racionales, ellos partieron de cómo deciden las personas en realidad.\n\nUna de sus ideas clave es que no valoramos los resultados en absoluto, sino en relación con un punto de referencia, normalmente lo que ya tenemos. Lo que queda por encima se vive como ganancia, y lo que queda por debajo, como pérdida. Y aquí aparece la asimetría: ante una misma cantidad, las pérdidas pesan más que las ganancias. Es la llamada aversión a la pérdida.",
+   "deep": "Para entender la idea del punto de referencia, la teoría propone un experimento sencillo. Se meten una mano en agua fría y la otra en agua caliente durante un minuto; después, ambas en un cuenco de agua a temperatura ambiente. La misma agua se siente caliente en una mano y fría en la otra, porque cada mano la compara con lo que sentía antes. La aversión a la pérdida ayuda a explicar muchas conductas: por qué nos cuesta vender una acción que ha bajado, por qué una oferta presentada como «evita perder» funciona mejor que «gana», o por qué nos aferramos a lo que ya tenemos. Por este trabajo, Kahneman recibió en 2002 el Premio de Ciencias Económicas en memoria de Alfred Nobel. Tversky había muerto en 1996.",
+   "sources": [
+    {
+     "t": "Wikipedia — Teoría prospectiva",
+     "org": "Wikipedia en español",
+     "title": "Teoría prospectiva",
+     "u": "https://es.wikipedia.org/wiki/Teor%C3%ADa_prospectiva",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-indefension-aprendida",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "psicologia",
+   "sub": "Experimentos famosos",
+   "title": "Se puede «aprender» a no intentarlo, aunque la salida esté a la vista",
+   "desc": "Martin Seligman llamó a esto indefensión aprendida. Lo observó en 1967 en experimentos con perros que hoy se consideran éticamente polémicos.",
+   "body": "La indefensión aprendida es la condición de una persona o un animal que ha aprendido a comportarse de forma pasiva. Tiene la sensación de que no puede hacer nada y no reacciona, aunque existan oportunidades reales de cambiar una situación desagradable. El concepto lo formalizó en 1967 el psicólogo estadounidense Martin Seligman, en la Universidad de Pensilvania.\n\nUno de los primeros experimentos, de Seligman y Steven Maier, usó tres grupos de perros. Un grupo solo estaba sujeto con arneses. Otro recibía pequeñas descargas eléctricas, pero podía detenerlas presionando una palanca. El tercero recibía las mismas descargas, pero su palanca no hacía nada: para esos perros, el dolor era inevitable.",
+   "deep": "Después, los perros pasaron a un lugar donde podían escapar de las descargas con solo saltar una pequeña barrera. Los dos primeros grupos aprendieron enseguida a hacerlo. Muchos de los perros del tercer grupo, en cambio, no lo intentaban: se quedaban quietos, como si hubieran aprendido que nada de lo que hicieran serviría. Estos experimentos, que hoy resultarían muy polémicos por el trato a los animales, abrieron un campo de estudio enorme. La teoría se ha relacionado con la depresión y con la percepción de falta de control, aunque los especialistas advierten que no son situaciones idénticas. La lección más esperanzadora es que lo que se aprende también se puede desaprender: recuperar la sensación de control sobre las pequeñas cosas puede ayudar a romper el círculo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Indefensión aprendida",
+     "org": "Wikipedia en español",
+     "title": "Indefensión aprendida",
+     "u": "https://es.wikipedia.org/wiki/Indefensi%C3%B3n_aprendida",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-motivacion-intrinseca",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "psicologia",
+   "sub": "Educación",
+   "title": "Hacer algo porque te gusta motiva distinto que hacerlo por un premio",
+   "desc": "La teoría de la autodeterminación distingue la motivación intrínseca, la que nace de la propia actividad, de la extrínseca, que busca una recompensa externa.",
+   "body": "¿Por qué hacemos lo que hacemos? La teoría de la autodeterminación es una de las grandes teorías de la psicología sobre la motivación. Se centra en hasta qué punto nuestra conducta nace de nosotros mismos, sin presiones externas. Surgió en los años setenta a partir de estudios que comparaban dos tipos de motivación, y a mediados de los ochenta ya se aceptaba como una teoría con sólido respaldo empírico.\n\nLa motivación intrínseca consiste en hacer una actividad por sí misma, porque resulta interesante o satisfactoria, como leer una novela que te atrapa o tocar un instrumento por placer. La motivación extrínseca, en cambio, consiste en hacer algo para conseguir una meta externa: una nota, un sueldo, un premio o evitar un castigo.",
+   "deep": "La teoría no considera que la motivación extrínseca sea mala. Explica que puede «internalizarse», es decir, que una persona puede llegar a hacer suya una actividad que empezó por obligación, hasta sentirla propia. Por ejemplo, alguien que empieza a hacer ejercicio por recomendación médica puede acabar disfrutándolo. Según esta teoría, la motivación propia se alimenta de tres necesidades psicológicas básicas: la autonomía, sentir que uno elige; la competencia, sentirse capaz; y la relación, sentirse conectado con los demás. Cuando un entorno, como una escuela o un trabajo, satisface estas necesidades, las personas tienden a implicarse más. Desde el año 2000, la investigación que aplica esta teoría ha crecido muchísimo en educación, deporte, salud y trabajo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Teoría de la autodeterminación",
+     "org": "Wikipedia en español",
+     "title": "Teoría de la autodeterminación",
+     "u": "https://es.wikipedia.org/wiki/Teor%C3%ADa_de_la_autodeterminaci%C3%B3n",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-automaticidad",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "psicologia",
+   "sub": "Pensamiento",
+   "title": "Puedes conducir y planear un discurso a la vez porque tu cerebro automatiza tareas",
+   "desc": "La práctica convierte acciones complejas en procesos automáticos que casi no gastan atención. Así liberamos la mente para otras cosas.",
+   "body": "En psicología, la automaticidad es la capacidad de hacer algo sin ocupar la mente con todos los detalles que requiere. Suele ser el resultado del aprendizaje, la repetición y la práctica, hasta que la tarea se convierte en una respuesta automática o un hábito.\n\nLos ejemplos están por todas partes: caminar, hablar, montar en bicicleta, trabajar en una cadena de montaje o conducir. Cuando una actividad está lo bastante practicada, podemos concentrarnos en otra cosa mientras la hacemos. Por eso es posible mantener una conversación, o incluso planear un discurso, mientras se conduce.",
+   "deep": "El psicólogo John Bargh, tras más de una década de investigación, propuso en 1994 cuatro características que suelen acompañar a la conducta automática. La primera es la falta de conciencia: podemos no darnos cuenta del proceso mental que ocurre. La segunda, la falta de intención: el proceso puede ponerse en marcha sin que lo decidamos. La tercera, la eficiencia: los procesos automáticos consumen pocos recursos mentales. Y la cuarta, la dificultad de control: una vez iniciados, puede costar detenerlos o cambiarlos. Bargh aclaró que no hacen falta las cuatro para considerar un proceso automático. Al conducir, a veces se habla de «hipnosis de la carretera» cuando alguien recorre un trayecto conocido casi sin recordarlo. La automaticidad es una gran ventaja, porque nos libera la mente, pero también explica por qué es tan difícil cambiar una costumbre muy arraigada.",
+   "sources": [
+    {
+     "t": "Wikipedia — Automaticity",
+     "org": "Wikipedia en inglés",
+     "title": "Automaticity",
+     "u": "https://en.wikipedia.org/wiki/Automaticity",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-procesos-duales",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "psicologia",
+   "sub": "Pensamiento",
+   "title": "Tu mente procesa la información por dos vías: una rápida y automática, y otra lenta y deliberada",
+   "desc": "Las teorías del doble proceso explican por qué a veces actuamos por intuición y otras razonando. La idea ya la intuyeron Spinoza y William James.",
+   "body": "¿Cómo procesamos la información que nos llega? Las llamadas teorías del doble proceso proponen que el pensamiento puede surgir de dos maneras distintas. Una es implícita: automática, rápida e inconsciente. La otra es explícita: controlada, más lenta y consciente.\n\nLa idea tiene raíces antiguas. El filósofo Baruch Spinoza, en el siglo XVII, distinguió entre las pasiones y la razón. A finales del XIX, el psicólogo William James habló de dos clases de pensamiento: el asociativo, que se basa en experiencias pasadas, y el razonamiento verdadero, que permite resolver situaciones nuevas, como un mapa que ayuda a sortear obstáculos desconocidos.",
+   "deep": "Hoy las teorías del doble proceso aparecen en muchas ramas de la psicología: social, cognitiva, clínica y de la personalidad, y también en la economía del comportamiento, a través de la teoría prospectiva de Kahneman y Tversky. Kahneman popularizó esta distinción con los nombres de «sistema 1», el rápido e intuitivo, y «sistema 2», el lento y reflexivo. Un detalle importante de estas teorías es la diferencia en cómo cambian ambos procesos: las actitudes explícitas pueden modificarse con argumentos o educación, mientras que las implícitas suelen tardar mucho más, porque dependen de formar nuevos hábitos. Por eso podemos estar convencidos racionalmente de algo y, aun así, reaccionar de forma automática en sentido contrario.",
+   "sources": [
+    {
+     "t": "Wikipedia — Dual process theory",
+     "org": "Wikipedia en inglés",
+     "title": "Dual process theory",
+     "u": "https://en.wikipedia.org/wiki/Dual_process_theory",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-marcador-somatico",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "psicologia",
+   "sub": "Decisiones",
+   "title": "Sin emociones, tomar decisiones se vuelve mucho más difícil",
+   "desc": "La hipótesis del marcador somático, de Antonio Damasio, propone que las sensaciones del cuerpo guían nuestras elecciones. Pacientes con daño cerebral lo sugirieron.",
+   "body": "La teoría económica clásica imaginaba a las personas decidiendo como calculadoras frías, sopesando costes y beneficios sin emociones. El neurocientífico Antonio Damasio y su equipo propusieron lo contrario: las emociones desempeñan un papel decisivo para tomar decisiones rápidas y sensatas en situaciones complejas e inciertas.\n\nSu propuesta se llama hipótesis del marcador somático. Los «marcadores somáticos» son sensaciones del cuerpo asociadas a emociones, como el corazón acelerado con la ansiedad o las náuseas con el asco. Según la hipótesis, esas señales influyen con fuerza en las decisiones que tomamos después.",
+   "deep": "Las primeras pistas vinieron de pacientes con daños en el lóbulo frontal, como el famoso caso de Phineas Gage. Las personas con lesiones en una zona llamada corteza prefrontal ventromedial conservan su inteligencia, su memoria de trabajo, su atención y su lenguaje, pero tienen grandes dificultades para organizar y planificar su conducta y para aprender de sus errores. También les cuesta experimentar y expresar emociones adecuadas. Damasio dedujo que sus problemas para decidir se debían a que no podían usar las emociones para guiarse por experiencias pasadas. En el cerebro, estos marcadores se procesarían en la corteza prefrontal ventromedial y en la amígdala. La hipótesis se ha puesto a prueba con un juego de cartas llamado tarea de apuestas de Iowa. Emoción y razón, según esta idea, no son rivales, sino aliadas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Somatic marker hypothesis",
+     "org": "Wikipedia en inglés",
+     "title": "Somatic marker hypothesis",
+     "u": "https://en.wikipedia.org/wiki/Somatic_marker_hypothesis",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-neuroplasticidad-taxistas",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "psicologia",
+   "sub": "Cerebro",
+   "title": "Aprender el mapa de Londres cambió el cerebro de sus taxistas",
+   "desc": "El cerebro no es fijo: se reorganiza con la experiencia. Es la neuroplasticidad, y los taxistas de Londres son uno de sus ejemplos más famosos.",
+   "body": "Durante mucho tiempo se creyó que el cerebro adulto apenas cambiaba. Hoy se sabe que no es así: el cerebro puede reorganizar sus conexiones y su estructura en respuesta a la experiencia. Esa capacidad se llama neuroplasticidad. En 1964, la investigadora Marian Diamond, de la Universidad de California en Berkeley, publicó la primera prueba científica de plasticidad anatómica del cerebro.\n\nUno de los estudios más conocidos lo hizo la neurocientífica Eleanor Maguire con taxistas de Londres, que deben memorizar el complicadísimo trazado de las calles de la ciudad. Maguire documentó cambios en la estructura del hipocampo, una zona clave para la memoria espacial, asociados a ese aprendizaje.",
+   "deep": "Los taxistas mostraban una redistribución de la materia gris en comparación con otras personas. El trabajo despertó un enorme interés, no solo entre científicos, sino también en los medios de comunicación de todo el mundo. Hay otras pruebas de neuroplasticidad. En personas que se recuperan de un ictus, regiones sanas del cerebro pueden asumir, al menos en parte, funciones de las zonas dañadas. Y el fenómeno del miembro fantasma, en el que una persona amputada sigue sintiendo dolor o sensaciones en la parte del cuerpo que ya no tiene, se explica en parte por la plasticidad: el área del cerebro que controlaba ese miembro acaba conectada con zonas vecinas. Esta sensación aparece en entre el 60 y el 80 % de las personas amputadas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Neuroplasticity",
+     "org": "Wikipedia en inglés",
+     "title": "Neuroplasticity",
+     "u": "https://en.wikipedia.org/wiki/Neuroplasticity",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-prueba-social",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "psicologia",
+   "sub": "Conformidad social",
+   "title": "Cuando no sabemos qué hacer, copiamos lo que hacen los demás",
+   "desc": "Se llama «prueba social». Por eso las risas grabadas de las series nos hacen reír más y las reseñas influyen tanto en lo que compramos.",
+   "body": "La prueba social es un fenómeno psicológico por el que copiamos lo que hacen otras personas para decidir cómo comportarnos. El término lo acuñó el psicólogo Robert Cialdini en 1984, en su libro «Influencia: ciencia y práctica».\n\nAparece sobre todo en situaciones ambiguas, cuando no sabemos cuál es la conducta adecuada. Entonces suponemos que quienes nos rodean saben más que nosotros sobre lo que está pasando. Es una forma de conformidad, y en grandes grupos da lugar a lo que se llama comportamiento de manada.",
+   "deep": "La semejanza la refuerza: cuando nos sentimos parecidos a quienes observamos, tendemos más a imitarlos. Se ha visto, por ejemplo, con las risas grabadas de los programas de televisión: la gente ríe más y durante más tiempo cuando percibe que quienes se ríen son como ella. Cialdini incluyó la prueba social entre sus seis principios de la persuasión, junto con la reciprocidad, el compromiso y la coherencia, la autoridad, la simpatía y la escasez. Aunque fijarse en los demás tiene una lógica racional, también tiene riesgos. Los análisis muestran que puede llevar a la gente a converger demasiado deprisa en una misma elección, de modo que decisiones de grupos muy grandes acaben basándose en muy poca información. Por eso las reseñas, los «más vendidos» o las filas largas en un restaurante influyen tanto en nuestras elecciones.",
+   "sources": [
+    {
+     "t": "Wikipedia — Social proof",
+     "org": "Wikipedia en inglés",
+     "title": "Social proof",
+     "u": "https://en.wikipedia.org/wiki/Social_proof",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-pie-en-la-puerta",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "psicologia",
+   "sub": "Comportamiento social",
+   "title": "Si aceptas un favor pequeño, es más probable que luego aceptes uno grande",
+   "desc": "Es la técnica del «pie en la puerta». En un experimento, quienes respondieron unas pocas preguntas aceptaron después más del doble una inspección de dos horas en su casa.",
+   "body": "La técnica del pie en la puerta es una estrategia de persuasión: consiste en conseguir que alguien acepte una petición grande pidiéndole primero una pequeña. Quien acepta lo pequeño siente que debe seguir siendo coherente y acaba aceptando lo grande. El nombre viene de los vendedores a domicilio que ponían el pie para que el cliente no cerrara la puerta.\n\nEn uno de los primeros estudios, unos psicólogos llamaron por teléfono a amas de casa de California y les preguntaron si responderían unas pocas preguntas sobre los productos que usaban en el hogar. Tres días después volvieron a llamar con una petición mucho mayor: enviar a cinco o seis hombres a su casa para revisar armarios y despensas durante dos horas.",
+   "deep": "El resultado fue llamativo: las mujeres que habían aceptado la primera petición tuvieron más del doble de probabilidades de aceptar la inspección de dos horas que las que recibieron directamente la petición grande. Otro estudio llegó a una conclusión parecida con un objetivo más útil. A un grupo de personas se le pidió que llamaran a un taxi si alguna vez estaban bajo los efectos del alcohol. A la mitad, además, se le había pedido antes firmar una petición contra la conducción en estado de ebriedad, y todos firmaron. Quienes habían firmado fueron mucho más propensos a cumplir después la petición mayor. La técnica se usa en ventas, en campañas sociales y en la vida diaria, y conviene conocerla para detectarla.",
+   "sources": [
+    {
+     "t": "Wikipedia — Foot-in-the-door technique",
+     "org": "Wikipedia en inglés",
+     "title": "Foot-in-the-door technique",
+     "u": "https://en.wikipedia.org/wiki/Foot-in-the-door_technique",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-teoria-apego",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "psicologia",
+   "sub": "Relaciones sociales",
+   "title": "Los vínculos que formamos de bebés influyen en nuestras relaciones adultas",
+   "desc": "La teoría del apego de John Bowlby explica que el niño usa a su cuidador como «base segura» para explorar el mundo. Mary Ainsworth describió varios tipos de apego.",
+   "body": "La teoría del apego, desarrollada por el psiquiatra británico John Bowlby, sostiene que los bebés necesitan formar una relación estrecha con al menos un cuidador principal, tanto para sobrevivir como para desarrollarse de forma sana en lo social y lo emocional. Los bebés buscan la cercanía de esa figura, sobre todo cuando se sienten en peligro o estresados.\n\nEl apego seguro se forma cuando los cuidadores son sensibles, responden a las necesidades del niño y están presentes de forma constante, en especial entre los seis meses y los dos años. A medida que crecen, los niños usan a esas figuras como una «base segura» desde la que explorar el mundo y a la que volver en busca de consuelo.",
+   "deep": "En los años sesenta y setenta, la psicóloga Mary Ainsworth amplió el trabajo de Bowlby. Estudió la importancia de que la madre respondiera al malestar del bebé y describió distintos patrones de apego en la infancia: seguro, evitativo, ansioso y, más tarde, con aportes de su colega Mary Main, desorganizado. Para observarlos ideó un procedimiento llamado «situación extraña», en el que se registra cómo reacciona el bebé cuando su cuidador se va y vuelve. Según la teoría, estas primeras interacciones crean modelos internos que influyen en las relaciones futuras. En los años ochenta, la teoría se extendió a las relaciones entre adultos. La teoría también subraya que la ansiedad ante la separación o el duelo por la pérdida de una figura de apego son respuestas normales.",
+   "sources": [
+    {
+     "t": "Wikipedia — Attachment theory",
+     "org": "Wikipedia en inglés",
+     "title": "Attachment theory",
+     "u": "https://en.wikipedia.org/wiki/Attachment_theory",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-formacion-habitos",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "psicologia",
+   "sub": "Comportamiento social",
+   "title": "Formar un hábito no lleva 21 días: en un estudio, la media fue de 66",
+   "desc": "Según una investigación de Phillippa Lally y su equipo, el tiempo varió entre 18 y 254 días. Y casi la mitad de lo que hacemos a diario es por hábito.",
+   "body": "Un hábito es una rutina que repetimos con regularidad y que tiende a hacerse de forma casi inconsciente. La psicología moderna lo describe como una conducta aprendida que se vuelve una respuesta automática ante ciertas señales en un contexto estable, como lavarse los dientes al levantarse o mirar el móvil al sentarse en el sofá.\n\n¿Cuánto se tarda en crear uno? Se repite a menudo que basta con 21 días, pero la investigación no respalda esa cifra exacta. En un estudio de la psicóloga Phillippa Lally y su equipo, los participantes tardaron una media de 66 días en que una nueva conducta se volviera todo lo automática que iba a llegar a ser. Y las diferencias entre personas fueron enormes: entre 18 y 254 días.",
+   "deep": "Los hábitos pesan mucho en nuestra vida. Un estudio de 2002 de la psicóloga Wendy Wood y sus colegas estimó que alrededor del 43 % de nuestras conductas diarias se realizan por hábito. El periodista Charles Duhigg popularizó la idea del «bucle del hábito», formado por una señal, una rutina y una recompensa: por ejemplo, termina un programa de televisión, que es la señal; vamos a la nevera, la rutina; y comemos algo, la recompensa. Para cambiar un hábito, se suele recomendar identificar la señal y modificar la rutina y la recompensa. En el cerebro, los ganglios basales desempeñan un papel central en la formación y el mantenimiento de los hábitos. Parecen recordar el contexto que los desencadena, y por eso un viejo hábito puede reaparecer cuando vuelven las mismas señales.",
+   "sources": [
+    {
+     "t": "Wikipedia — Habit",
+     "org": "Wikipedia en inglés",
+     "title": "Habit",
+     "u": "https://en.wikipedia.org/wiki/Habit",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-micro-macro",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "economia",
+   "sub": "Teoría económica",
+   "title": "La economía se divide en «micro» y «macro», y esa división tiene menos de cien años",
+   "desc": "La microeconomía estudia a personas y empresas; la macroeconomía, a países enteros. La distinción la introdujo el noruego Ragnar Frisch en 1933.",
+   "body": "La economía estudia cómo usamos recursos limitados, y se suele dividir en dos grandes ramas. La microeconomía se ocupa de los agentes individuales: consumidores, empresas, trabajadores e inversores, y de cómo se relacionan en los mercados. Analiza, por ejemplo, cómo decide una familia qué comprar o cómo fija una empresa sus precios.\n\nLa macroeconomía, en cambio, mira la economía en su conjunto. Estudia variables agregadas como la producción total de un país, el nivel de empleo, la balanza de pagos, el tipo de cambio y la evolución general de los precios. Es la rama que responde a preguntas como por qué un país entra en recesión o por qué sube la inflación.",
+   "deep": "Aunque hoy parezca obvia, esta división es relativamente reciente. La introdujo en 1933 el economista noruego Ragnar Frisch, que en 1969 compartió el primer Premio Nobel de Ciencias Económicas de la historia. Las dos ramas están muy conectadas: las decisiones de millones de consumidores y empresas, que estudia la microeconomía, se suman para formar los grandes números que analiza la macroeconomía. Un ejemplo sencillo: si muchas familias deciden ahorrar más a la vez por miedo a perder el empleo, cada una actúa con prudencia, pero el conjunto puede reducir el consumo del país y frenar la economía. Entender ambas perspectivas ayuda a leer mejor las noticias económicas, desde el precio del pan hasta las decisiones de un banco central.",
+   "sources": [
+    {
+     "t": "Wikipedia — Microeconomía",
+     "org": "Wikipedia en español",
+     "title": "Microeconomía",
+     "u": "https://es.wikipedia.org/wiki/Microeconom%C3%ADa",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-oferta-demanda",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "economia",
+   "sub": "Teoría económica",
+   "title": "Cuando algo escasea y mucha gente lo quiere, su precio sube: así funciona la oferta y la demanda",
+   "desc": "Es el modelo más básico de la economía para explicar cómo se forman los precios. Su punto de equilibrio es donde se vende todo lo que se produce.",
+   "body": "La ley de la oferta y la demanda es un modelo económico básico que explica cómo se forman los precios en un mercado. La oferta es la cantidad de un bien que los vendedores están dispuestos a vender a cada precio, y la demanda, la cantidad que los compradores quieren comprar a cada precio.\n\nEl modelo resume la relación en tres ideas. Primera: si, al precio actual, la demanda supera a la oferta, el precio sube; y si la oferta supera a la demanda, baja. Segunda: una subida del precio tiende a reducir la demanda y a aumentar la oferta, y una bajada hace lo contrario. Tercera: el precio tiende a moverse hacia el punto en que la oferta y la demanda se igualan.",
+   "deep": "Ese punto se llama equilibrio. En él, todo lo que se produce se vende y no queda demanda sin satisfacer. Lo vemos en la vida diaria: cuando una mala cosecha reduce la oferta de un producto, su precio en el mercado sube; cuando hay sobreproducción, baja. También explica por qué los pasajes de avión cuestan más en temporada alta o por qué las entradas de un concierto muy esperado se revenden caras. El modelo, nacido de la escuela neoclásica, funciona mejor en mercados con mucha competencia, y es la base de muchas otras teorías económicas. En la realidad intervienen más factores, como la publicidad, las expectativas o las regulaciones, pero la lógica de fondo sigue siendo una herramienta muy útil para entender los precios.",
+   "sources": [
+    {
+     "t": "Wikipedia — Oferta y demanda",
+     "org": "Wikipedia en español",
+     "title": "Oferta y demanda",
+     "u": "https://es.wikipedia.org/wiki/Oferta_y_demanda",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-deflacion",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "economia",
+   "sub": "Inflación",
+   "title": "Que bajen los precios puede ser una mala noticia para la economía",
+   "desc": "La deflación, una caída generalizada y sostenida de los precios, puede crear un círculo vicioso de menos ventas, menos empleo y menos consumo.",
+   "body": "Todos conocemos la inflación, la subida generalizada de los precios. Su contrario es la deflación: una disminución generalizada y sostenida de los precios de los bienes y servicios. El Fondo Monetario Internacional considera que hay deflación cuando esa caída se prolonga durante al menos dos semestres seguidos.\n\nPodría parecer una buena noticia, pero los economistas la temen. La deflación suele estar ligada a una demanda débil: la gente compra poco y las empresas tienen capacidad de producir más de lo que venden. El peligro es que es muy difícil salir de ella, porque crea un círculo vicioso.",
+   "deep": "El mecanismo es este: al caer la demanda, las empresas tienen que bajar precios para vender, lo que reduce sus beneficios; para ahorrar costes, recortan empleos; con más desempleo, la gente gasta todavía menos, y la demanda vuelve a caer. Además, si los consumidores esperan que los precios sigan bajando, tienden a aplazar sus compras, lo que agrava el problema. Entre sus efectos están la caída de la actividad económica, el aumento del desempleo y de la incertidumbre. Durante la Gran Depresión, a finales de los años veinte y en los treinta, el hundimiento de la bolsa y del sistema financiero en Estados Unidos desembocó en este tipo de espiral. Japón sufrió también un largo periodo de deflación desde mediados de los años noventa, tras el estallido de su burbuja bursátil e inmobiliaria.",
+   "sources": [
+    {
+     "t": "Wikipedia — Deflación",
+     "org": "Wikipedia en español",
+     "title": "Deflación",
+     "u": "https://es.wikipedia.org/wiki/Deflaci%C3%B3n",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-coste-oportunidad",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "economia",
+   "sub": "Teoría económica",
+   "title": "Todo lo que eliges tiene un coste oculto: lo que dejaste de elegir",
+   "desc": "Se llama coste de oportunidad. El término lo acuñó el economista Friedrich von Wieser en 1914.",
+   "body": "Cada vez que tomamos una decisión, renunciamos a algo. Si dedicas la tarde a ver una película, no puedes dedicarla a estudiar o a trabajar. En economía, el valor de la mejor alternativa a la que renunciamos se llama coste de oportunidad. El término lo acuñó el economista austriaco Friedrich von Wieser en 1914.\n\nEl coste de oportunidad no siempre es dinero. A menudo es tiempo, esfuerzo o experiencias. Por ejemplo, el coste de estudiar una carrera no es solo la matrícula: también incluye el sueldo que se podría haber ganado trabajando durante esos años.",
+   "deep": "En las finanzas, el concepto es fundamental. El coste de oportunidad de una inversión es el rendimiento que se deja de obtener al no elegir la mejor alternativa disponible. Si guardas tus ahorros debajo del colchón, aparentemente no pierdes nada, pero renuncias a los intereses que podrías haber ganado en una cuenta de ahorro o en otra inversión. Lo mismo ocurre con las tasas de interés: cuando suben, tener dinero parado o pedir prestado resulta más caro, porque la alternativa de ahorrar o invertir se vuelve más atractiva. El concepto ayuda también a usar mejor el tiempo, que es un recurso limitado. Pensar en el coste de oportunidad obliga a preguntarse no solo cuánto cuesta algo, sino a qué estamos renunciando para obtenerlo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Coste de oportunidad",
+     "org": "Wikipedia en español",
+     "title": "Coste de oportunidad",
+     "u": "https://es.wikipedia.org/wiki/Coste_de_oportunidad",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-competencia-perfecta",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "economia",
+   "sub": "Teoría económica",
+   "title": "La «competencia perfecta» que estudian los economistas casi no existe en la realidad",
+   "desc": "Es un mercado ideal con tantos compradores y vendedores que nadie puede fijar el precio. Sirve como modelo para comparar los mercados reales.",
+   "body": "Los economistas clasifican los mercados según cuántas empresas compiten y cuánto poder tienen sobre los precios. Es lo que se llama estructura de mercado. En un extremo está la competencia perfecta: un mercado con tantísimos compradores y vendedores que ninguno, por sí solo, puede influir en el precio. Las empresas son «precio-aceptantes»: venden al precio que marca el mercado.\n\nEn el otro extremo está el monopolio, en el que una sola empresa domina el mercado. Entre ambos se sitúan el oligopolio, con unas pocas grandes empresas, y la competencia monopolística, con muchas empresas que venden productos parecidos pero diferenciados, como las marcas de ropa o los restaurantes.",
+   "deep": "La competencia perfecta es, en la práctica, un modelo teórico. Para que existiera, harían falta productos idénticos, información completa para todos y libertad total para entrar y salir del mercado, condiciones que casi nunca se cumplen. Algunos mercados agrícolas se acercan, porque muchos productores venden un producto muy parecido. Aun así, el modelo es muy útil: los economistas neoclásicos lo convirtieron en la referencia para comparar los mercados reales y medir cuánto se alejan del ideal. El economista francés León Walras destacaba que en un mercado competitivo cada persona es libre de buscar su propio beneficio, sin poder beneficiarse a costa de los demás. Cuanto más se aleja un mercado de la competencia perfecta, más poder tienen las empresas para subir precios.",
+   "sources": [
+    {
+     "t": "Wikipedia — Competencia perfecta",
+     "org": "Wikipedia en español",
+     "title": "Competencia perfecta",
+     "u": "https://es.wikipedia.org/wiki/Competencia_perfecta",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-politica-monetaria",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "economia",
+   "sub": "Teoría económica",
+   "title": "Los bancos centrales pueden «enfriar» o «calentar» la economía cambiando los tipos de interés",
+   "desc": "Es la política monetaria. Junto con la política fiscal, que maneja impuestos y gasto público, es una de las grandes herramientas de un país.",
+   "body": "Un país tiene dos grandes herramientas para influir en su economía. La política fiscal la decide el gobierno y consiste en manejar los impuestos y el gasto público. La política monetaria la suele dirigir el banco central y usa la cantidad de dinero y los tipos de interés para mantener la estabilidad económica.\n\nCuando el banco central busca aumentar la cantidad de dinero, por ejemplo bajando los tipos de interés, se habla de política monetaria expansiva: el crédito se abarata, las familias y empresas piden más préstamos, gastan e invierten más, y la economía se anima. Cuando la reduce, por ejemplo subiendo los tipos, es una política restrictiva: el crédito se encarece y la economía se enfría.",
+   "deep": "Las autoridades monetarias suelen tener cuatro grandes objetivos: mantener estable el valor del dinero, es decir, contener la inflación; lograr el mayor crecimiento económico posible; alcanzar el pleno empleo, o el mayor nivel de empleo posible; y evitar desequilibrios permanentes en la balanza de pagos, manteniendo un tipo de cambio estable. El problema es que estos objetivos a veces chocan entre sí. Por ejemplo, subir los tipos de interés ayuda a frenar la inflación, pero puede frenar también el crecimiento y el empleo. Por eso las decisiones de los bancos centrales son seguidas con tanta atención: un cambio en los tipos de interés afecta a las hipotecas, a los préstamos para comprar un coche y a los intereses que reciben los ahorradores.",
+   "sources": [
+    {
+     "t": "Wikipedia — Política monetaria",
+     "org": "Wikipedia en español",
+     "title": "Política monetaria",
+     "u": "https://es.wikipedia.org/wiki/Pol%C3%ADtica_monetaria",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-pib-kuznets",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "economia",
+   "sub": "Indicadores",
+   "title": "El inventor del PIB advirtió que no servía para medir el bienestar de un país",
+   "desc": "Simon Kuznets creó la base de esta medida en los años treinta, pero ya entonces alertó de sus límites ante el Congreso de Estados Unidos.",
+   "body": "El producto interior bruto, o PIB, es la medida económica más famosa del mundo. Expresa el valor monetario de todos los bienes y servicios finales producidos en un territorio durante un periodo, normalmente un año o un trimestre. Se usa para comparar el tamaño de las economías y para saber si un país crece o entra en recesión.\n\nSu origen está ligado al economista Simon Kuznets, creador del sistema unificado de contabilidad nacional de Estados Unidos, que trabajó además en la relación entre el crecimiento económico y la distribución de los ingresos. Curiosamente, Kuznets fue siempre muy crítico con la idea de medir el bienestar de un país solo con el ingreso por habitante derivado del PIB.",
+   "deep": "Ante el Congreso estadounidense, en 1934, Kuznets advirtió de esos límites. Sus advertencias, sin embargo, no impidieron que el PIB se convirtiera en el gran indicador de la economía. Sus críticos señalan varios problemas. El PIB no distingue entre actividades que mejoran la vida y otras que no: una catástrofe que obliga a reconstruir puede aumentar el PIB. Tampoco mide el trabajo doméstico no pagado, la desigualdad en el reparto de la riqueza ni el daño al medio ambiente. Por eso se han desarrollado otros indicadores complementarios, como el índice de desarrollo humano, que combina ingresos con salud y educación. El PIB sigue siendo muy útil para medir la actividad económica, pero no dice, por sí solo, si la gente vive mejor.",
+   "sources": [
+    {
+     "t": "Wikipedia — Producto interno bruto",
+     "org": "Wikipedia en español",
+     "title": "Producto interno bruto",
+     "u": "https://es.wikipedia.org/wiki/Producto_interno_bruto",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-coeficiente-gini",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "economia",
+   "sub": "Indicadores",
+   "title": "La desigualdad de un país se puede resumir en un número entre 0 y 1",
+   "desc": "Es el coeficiente de Gini, ideado por el estadístico italiano Corrado Gini. Cero es igualdad total; uno, que una sola persona lo tiene todo.",
+   "body": "¿Cómo se mide la desigualdad? La herramienta más usada es el coeficiente de Gini, ideado por el estadístico italiano Corrado Gini. Es un número entre 0 y 1. El 0 corresponde a la igualdad perfecta: todos tienen los mismos ingresos. El 1 corresponde a la desigualdad perfecta: una sola persona tiene todos los ingresos y los demás, nada.\n\nCuando se expresa sobre 100 en lugar de sobre 1, se llama índice de Gini. Así, un coeficiente de 0,45 equivale a un índice de 45. Cuanto más alto es el número, más desigual es el reparto de los ingresos en un país.",
+   "deep": "Aunque se usa sobre todo para medir la desigualdad de ingresos dentro de un país, el coeficiente puede aplicarse a cualquier distribución desigual, como la riqueza o la tierra. Pequeños cambios en el número esconden grandes movimientos: según la fuente consultada, una variación de dos centésimas en el coeficiente equivale a trasladar alrededor de un 7 % de la riqueza de la mitad más pobre de la población a la mitad más rica. El coeficiente tiene sus límites. Es un único número, por lo que dos países pueden tener el mismo Gini con repartos muy distintos. Tampoco dice nada por sí solo del nivel de riqueza: un país pobre puede ser muy igualitario, y uno rico, muy desigual. Por eso se suele combinar con otros indicadores para entender cómo se reparte el bienestar en una sociedad.",
+   "sources": [
+    {
+     "t": "Wikipedia — Coeficiente de Gini",
+     "org": "Wikipedia en español",
+     "title": "Coeficiente de Gini",
+     "u": "https://es.wikipedia.org/wiki/Coeficiente_de_Gini",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-globalizacion",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "economia",
+   "sub": "Historia económica",
+   "title": "En español, algunos autores prefieren decir «mundialización» en lugar de «globalización»",
+   "desc": "La globalización conecta mercados, empresas y personas de todo el planeta. Su nombre viene del inglés, y su avance en las últimas décadas ha generado tanto apoyo como rechazo.",
+   "body": "La globalización es el proceso por el que las economías, los mercados, las empresas y las culturas de todo el mundo se conectan cada vez más. El Diccionario de la lengua española la define como la tendencia de los mercados y las empresas a extenderse hasta alcanzar una dimensión mundial que sobrepasa las fronteras nacionales.\n\nLa palabra tiene un debate propio. Algunos autores, como el sociólogo Guy Rocher, consideran más adecuado en español el término «mundialización», derivado del francés, porque en nuestro idioma «global» no significa exactamente «mundial», como sí ocurre en inglés. Aun así, «globalización» es la palabra más usada.",
+   "deep": "El proceso se aceleró en las últimas décadas del siglo XX. Gobiernos como el de Margaret Thatcher en el Reino Unido, entre 1979 y 1990, y el de Ronald Reagan en Estados Unidos, entre 1981 y 1989, aplicaron en parte las ideas de economistas como Friedrich Hayek y Milton Friedman, favorables a la apertura de los mercados. Eso creó nuevas relaciones entre consumidores, trabajadores, recursos e inversiones de todo el mundo. Hoy, un teléfono puede diseñarse en un país, fabricarse con piezas de varios continentes y venderse en todo el planeta. La globalización ha despertado entusiasmo en algunos sectores y un rechazo profundo en otros, el llamado movimiento antiglobalización, además de posturas intermedias. Sus defensores destacan el crecimiento del comercio; sus críticos, la desigualdad y la pérdida de empleos en algunas regiones.",
+   "sources": [
+    {
+     "t": "Wikipedia — Globalización",
+     "org": "Wikipedia en español",
+     "title": "Globalización",
+     "u": "https://es.wikipedia.org/wiki/Globalizaci%C3%B3n",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-economia-planificada",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "economia",
+   "sub": "Teoría económica",
+   "title": "En una economía planificada, el Estado decide qué se produce, no el mercado",
+   "desc": "Es lo contrario de la economía de mercado. La Unión Soviética la aplicó a gran escala desde los años treinta, con un crecimiento rápido de la industria a costa del consumo.",
+   "body": "Los sistemas económicos se diferencian en quién decide qué se produce, cómo y para quién. En una economía de mercado, esas decisiones surgen de la oferta y la demanda, es decir, de millones de compradores y vendedores. En una economía planificada, el mercado desaparece o queda en segundo plano, y los recursos se asignan según un plan.\n\nExisten distintos modelos de planificación. En un extremo está la planificación centralizada, en la que una autoridad central coordina toda la economía. En el otro, modelos descentralizados en los que productores y ciudadanos participan en las decisiones. La mayoría de los países actuales tienen economías mixtas, que combinan el mercado con la intervención del Estado.",
+   "deep": "El ejemplo más conocido de planificación centralizada es la Unión Soviética. En los años treinta, el gobierno decidió construir una industria pesada en una economía poco desarrollada, sin esperar a acumular capital de forma gradual ni depender de financiación extranjera. Para ello, redujo la parte del PIB dedicada al consumo de las familias de alrededor del 80 % al 50 %. El resultado fue un crecimiento industrial espectacular, pero a costa de postergar el nivel de vida de la población. Sus defensores señalan que la planificación permite grandes proyectos coordinados, como el transporte de una ciudad diseñada desde cero. Sus críticos destacan los problemas para fijar precios, la escasez de bienes de consumo y la falta de incentivos. El debate entre mercado y planificación marcó gran parte de la historia del siglo XX.",
+   "sources": [
+    {
+     "t": "Wikipedia — Economía planificada",
+     "org": "Wikipedia en español",
+     "title": "Economía planificada",
+     "u": "https://es.wikipedia.org/wiki/Econom%C3%ADa_planificada",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-keynesianismo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "economia",
+   "sub": "Teoría económica",
+   "title": "Keynes defendió que, en una crisis, el Estado debe gastar para reanimar la economía",
+   "desc": "Su libro de 1936 fue una respuesta a la Gran Depresión y rompió con la economía clásica. Todavía hoy se discute cómo interpretarlo.",
+   "body": "Antes de la Gran Depresión, la economía clásica confiaba en que los mercados se ajustaban solos: si había desempleo, los salarios bajarían hasta que todos encontraran trabajo. La crisis que empezó en 1929, con años de paro masivo, puso esa idea en duda. En 1936, el economista británico John Maynard Keynes publicó su «Teoría general del empleo, el interés y el dinero», que proponía una explicación diferente.\n\nPara Keynes, lo decisivo es la demanda agregada, es decir, el gasto total de la economía. Esa demanda no siempre coincide con lo que la economía es capaz de producir, y puede comportarse de forma inestable. Cuando cae demasiado, llegan las recesiones y el desempleo; cuando sube demasiado, la inflación.",
+   "deep": "De ahí su propuesta más famosa: durante una recesión, el Estado debe intervenir activamente, por ejemplo aumentando el gasto público, para compensar la caída del gasto privado y reanimar la producción y el empleo. Los economistas keynesianos defienden una economía en la que predomine el sector privado, pero con un papel activo del gobierno en las crisis. Su enfoque contrastaba con el de la economía clásica, centrada en la oferta. Las ideas de Keynes dominaron la política económica de muchos países tras la Segunda Guerra Mundial y han vuelto al primer plano en crisis más recientes. Aun así, la interpretación de su obra es objeto de intensos debates, y varias escuelas de pensamiento económico reclaman su herencia.",
+   "sources": [
+    {
+     "t": "Wikipedia — Keynesianismo",
+     "org": "Wikipedia en español",
+     "title": "Keynesianismo",
+     "u": "https://es.wikipedia.org/wiki/Keynesianismo",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-economia-conductual",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "economia",
+   "sub": "Comportamiento económico",
+   "title": "La economía descubrió que no somos tan racionales como suponía",
+   "desc": "La economía del comportamiento estudia cómo las emociones, los atajos mentales y las limitaciones de la mente influyen en nuestras decisiones con el dinero.",
+   "body": "Durante mucho tiempo, la teoría económica supuso que las personas deciden como un ordenador perfecto: con toda la información, sin errores y buscando siempre lo que más les conviene. La economía del comportamiento, o economía conductual, estudia los fundamentos psicológicos, emocionales y sociales de nuestras decisiones, y muestra que la realidad es distinta.\n\nEsta disciplina analiza las desviaciones sistemáticas del modelo clásico: tenemos preferencias sociales, como el sentido de la justicia; nuestra capacidad de cálculo es limitada; y usamos atajos mentales que a veces nos llevan a equivocarnos. Uno de sus principios más conocidos es la aversión a la pérdida: el dolor de perder dinero es mayor que el placer de ganar la misma cantidad.",
+   "deep": "Curiosamente, la economía y la psicología no siempre estuvieron separadas. Adam Smith, considerado el padre de la economía moderna, escribió también «La teoría de los sentimientos morales», sobre los principios psicológicos de la conducta, y Jeremy Bentham escribió extensamente sobre la utilidad y la psicología. Entre los grandes nombres de la economía conductual están Herbert Simon, Daniel Kahneman, Amos Tversky, Vernon Smith, Richard Thaler y Dan Ariely. Varios de ellos han recibido el Premio de Ciencias Económicas en memoria de Alfred Nobel. Sus ideas se aplican hoy en el diseño de políticas públicas, en el marketing y en las finanzas personales, por ejemplo para animar a la gente a ahorrar para la jubilación o a pagar sus impuestos a tiempo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Economía conductual",
+     "org": "Wikipedia en español",
+     "title": "Economía conductual",
+     "u": "https://es.wikipedia.org/wiki/Econom%C3%ADa_conductual",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-oligopolio-cartel",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "economia",
+   "sub": "Teoría económica",
+   "title": "Cuando unas pocas empresas dominan un mercado, pueden ponerse de acuerdo para subir los precios",
+   "desc": "Es el riesgo de los oligopolios. Si el acuerdo es formal se llama cártel, y la OPEP es el ejemplo clásico.",
+   "body": "Un oligopolio es un mercado dominado por un pequeño número de grandes vendedores. La palabra viene del griego: «olígos», pocos, y «poleín», vender. Se diferencia del monopolio, en el que hay un solo vendedor, y de la competencia perfecta, en la que hay muchísimos.\n\nEn un oligopolio, cada empresa está muy pendiente de lo que hacen las demás, porque sus decisiones se influyen mutuamente. Si una baja precios, las otras pueden responder, y todas pierden. Por eso las empresas tienen la tentación de coludir, es decir, de ponerse de acuerdo para subir los precios y limitar la producción, como si fueran un monopolio. El resultado son precios más altos para los consumidores.",
+   "deep": "Cuando ese acuerdo es formal, se llama cártel. Un ejemplo clásico es la Organización de Países Exportadores de Petróleo, la OPEP, que tiene una gran influencia en el precio internacional del petróleo. En la mayoría de los países existen leyes que prohíben estos acuerdos entre empresas privadas, aunque a veces la coordinación se produce de manera tácita, sin un pacto explícito. Para nuevas empresas es difícil entrar en un oligopolio: necesitan una gran inversión, deben competir con la lealtad de los clientes a las marcas existentes y enfrentarse a rivales que producen a gran escala con costes más bajos. Las telecomunicaciones, la aviación o los refrescos son sectores en los que unas pocas empresas suelen controlar la mayor parte del mercado.",
+   "sources": [
+    {
+     "t": "Wikipedia — Oligopolio",
+     "org": "Wikipedia en español",
+     "title": "Oligopolio",
+     "u": "https://es.wikipedia.org/wiki/Oligopolio",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-salario-minimo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "economia",
+   "sub": "Teoría económica",
+   "title": "Un famoso estudio con restaurantes de comida rápida puso en duda que subir el salario mínimo destruya empleo",
+   "desc": "Card y Krueger compararon restaurantes en 1994 y no encontraron la caída de empleo que predecía la teoría. El salario mínimo nació en Oceanía en el siglo XIX.",
+   "body": "El salario mínimo es la cantidad más baja que la ley permite pagar a un trabajador por su trabajo. Existe en más del 90 % de los países miembros de la Organización Internacional del Trabajo. Se estableció por primera vez en Australia y Nueva Zelanda, en el siglo XIX, y cada país fija sus propias reglas para calcularlo y actualizarlo, normalmente cada año.\n\nDurante décadas, muchos economistas sostuvieron que subir el salario mínimo provoca desempleo: si contratar cuesta más, las empresas contratan menos. Pero un estudio de 1994 de los economistas David Card y Alan Krueger desafió esa idea.",
+   "deep": "Card y Krueger analizaron restaurantes de comida rápida, que suelen contratar a trabajadores poco cualificados, comparando lugares donde el salario mínimo había subido con otros donde no. No encontraron la caída del empleo que predecía la teoría; según su estudio, esos restaurantes incluso aumentaron el número de trabajadores. El trabajo abrió un gran debate que sigue hasta hoy, y Card recibió en 2021 el Premio de Ciencias Económicas en memoria de Alfred Nobel por sus contribuciones a la economía laboral. Hoy se acepta que los efectos dependen mucho del contexto: del nivel del salario mínimo respecto a los sueldos habituales, de la productividad o de cuánto poder tienen las empresas en el mercado laboral. Los efectos sobre la desigualdad también son ambiguos, porque mejora los sueldos pero puede afectar al empleo de forma desigual.",
+   "sources": [
+    {
+     "t": "Wikipedia — Salario mínimo",
+     "org": "Wikipedia en español",
+     "title": "Salario mínimo",
+     "u": "https://es.wikipedia.org/wiki/Salario_m%C3%ADnimo",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-indice-desarrollo-humano",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "economia",
+   "sub": "Indicadores",
+   "title": "Para medir el progreso de un país no basta el dinero: el IDH suma salud y educación",
+   "desc": "El índice de desarrollo humano de la ONU combina esperanza de vida, educación e ingresos. Se calcula desde 1990 y se inspira en las ideas de Amartya Sen.",
+   "body": "El índice de desarrollo humano, o IDH, es un indicador del Programa de las Naciones Unidas para el Desarrollo que clasifica a los países según su nivel de desarrollo humano. A diferencia del PIB, que solo mide la producción económica, el IDH combina tres dimensiones: la esperanza de vida, la educación y el ingreso por habitante.\n\nUn país obtiene un IDH más alto cuando su población vive más años, tiene más educación y dispone de mayores ingresos. Cada componente se expresa con un valor entre 0 y 1, y el índice final también va de 0 a 1. Se calcula desde 1990, a partir del trabajo del economista paquistaní Mahbub ul Haq.",
+   "deep": "El índice se basa en gran parte en las ideas del economista indio Amartya Sen, premio Nobel de Economía, que propuso medir el desarrollo según lo que las personas pueden «ser» y «hacer» en su vida: estar bien alimentadas, sanas y protegidas, trabajar, educarse, votar y participar en su comunidad. Para este enfoque, la libertad de elección es fundamental. Sen ponía un ejemplo claro: no es lo mismo alguien que elige pasar hambre, como durante un ayuno religioso, que alguien que pasa hambre porque no tiene qué comer. En 2010, el informe del PNUD añadió un IDH ajustado por la desigualdad, porque un promedio alto puede esconder grandes diferencias dentro de un país. Según el PNUD, ese índice ajustado refleja el nivel real de desarrollo humano.",
+   "sources": [
+    {
+     "t": "Wikipedia — Índice de desarrollo humano",
+     "org": "Wikipedia en español",
+     "title": "Índice de desarrollo humano",
+     "u": "https://es.wikipedia.org/wiki/%C3%8Dndice_de_desarrollo_humano",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-bretton-woods",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "economia",
+   "sub": "Historia del dinero",
+   "title": "En un hotel de montaña de Estados Unidos, 44 países diseñaron la economía de la posguerra",
+   "desc": "En julio de 1944, la conferencia de Bretton Woods creó el FMI y el Banco Mundial. El dólar se convirtió en el centro del sistema monetario internacional.",
+   "body": "Del 1 al 22 de julio de 1944, mientras la Segunda Guerra Mundial seguía en marcha, delegados de 44 países aliados se reunieron en el hotel Mount Washington, en Bretton Woods, Nuevo Hampshire, Estados Unidos. Su objetivo era diseñar el sistema monetario y financiero que regiría el mundo cuando terminara la guerra.\n\nDe aquella reunión nacieron dos instituciones que todavía existen: el Fondo Monetario Internacional, el FMI, y el Banco Internacional de Reconstrucción y Fomento, hoy parte del Grupo del Banco Mundial. La conferencia enfrentó dos visiones: la estadounidense, representada por Harry Dexter White, y la británica, encabezada por el famoso economista John Maynard Keynes.",
+   "deep": "El sistema acordado se basaba en tipos de cambio fijos. Las monedas de los países se vinculaban al dólar estadounidense, y el dólar era convertible en oro a un precio fijo de 35 dólares la onza. Así, el dólar se convirtió en la moneda central del comercio mundial. Algunos de los acuerdos no empezaron a funcionar plenamente hasta diciembre de 1958. El sistema duró hasta 1971, cuando el presidente estadounidense Richard Nixon suspendió la convertibilidad del dólar en oro. Desde entonces, la mayoría de las grandes monedas tienen tipos de cambio que flotan según el mercado. Aun así, el FMI y el Banco Mundial siguen siendo piezas clave de la economía internacional.",
+   "sources": [
+    {
+     "t": "Wikipedia — Conferencia de Bretton Woods",
+     "org": "Wikipedia en español",
+     "title": "Conferencia de Bretton Woods",
+     "u": "https://es.wikipedia.org/wiki/Conferencia_de_Bretton_Woods",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-economia-informal",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "economia",
+   "sub": "Teoría económica",
+   "title": "Más de la mitad de los trabajadores del mundo trabajan en la economía informal",
+   "desc": "Según la OIT, más del 60 % de las personas ocupadas lo hacen sin cobertura legal ni seguridad social. El concepto nació de un estudio sobre Ghana.",
+   "body": "La economía informal reúne las actividades económicas que quedan fuera de la regulación del Estado: trabajos sin contrato, sin seguridad social ni acceso a protección legal. Incluye desde vendedores ambulantes y trabajadores domésticos hasta pequeños negocios que no están registrados.\n\nEl concepto lo introdujo en la década de 1970 el economista británico Keith Hart, en sus estudios sobre Ghana. Después lo adoptó la Organización Internacional del Trabajo, la OIT, para describir el empleo sin cobertura legal ni seguridad social.",
+   "deep": "Su tamaño es enorme. Según estimaciones de la OIT, más del 60 % de la población ocupada del mundo trabaja en condiciones de informalidad, y en algunas regiones en desarrollo la cifra supera el 85 %. Por eso se considera un componente estructural de muchas economías, no algo marginal. La informalidad tiene dos caras. Por un lado, es una alternativa de subsistencia para muchas personas frente al desempleo y la exclusión: permite ganarse la vida cuando no hay empleos formales suficientes. Por otro, se asocia a la precariedad laboral, a la baja productividad y a la falta de protección ante enfermedades, accidentes o la vejez. Además, reduce la capacidad del Estado para recaudar impuestos y financiar servicios públicos. Reducir la informalidad sin dejar a la gente sin ingresos es uno de los grandes retos de las economías en desarrollo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Economía informal",
+     "org": "Wikipedia en español",
+     "title": "Economía informal",
+     "u": "https://es.wikipedia.org/wiki/Econom%C3%ADa_informal",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-efecto-senuelo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "economia",
+   "sub": "Comportamiento económico",
+   "title": "Una opción que nadie elige puede cambiar lo que compras",
+   "desc": "Es el «efecto señuelo»: añadir una tercera opción peor hace que una de las otras parezca mucho mejor. Se usa a menudo en los precios.",
+   "body": "En marketing, el efecto señuelo es el fenómeno por el que las preferencias de los consumidores entre dos opciones cambian cuando se añade una tercera, pensada para no ser elegida. También se llama efecto de dominio asimétrico.\n\nEl truco está en cómo se diseña esa tercera opción, el señuelo. Es claramente peor en todo que una de las opciones, pero frente a la otra es mejor en algunos aspectos y peor en otros. Al compararla, la opción que la supera en todo parece de repente mucho más atractiva, y más gente la elige.",
+   "deep": "Un ejemplo hipotético ayuda a entenderlo. Un cine ofrece palomitas pequeñas por 3 dólares y grandes por 7. Muchos eligen las pequeñas. Ahora añade unas medianas por 6,50. Casi nadie las compra, pero hacen que las grandes parezcan una ganga: por solo 50 centavos más se recibe mucho más. Resultado: más personas eligen las grandes. El señuelo ha cumplido su función sin venderse apenas. Este efecto muestra que no valoramos las cosas de forma aislada, sino comparándolas con lo que tenemos al lado. Por eso es habitual encontrar planes de suscripción, menús o paquetes con una opción intermedia poco lógica. La próxima vez que dudes entre varias opciones, pregúntate si alguna está ahí solo para empujarte hacia otra.",
+   "sources": [
+    {
+     "t": "Wikipedia — Efecto señuelo",
+     "org": "Wikipedia en español",
+     "title": "Efecto señuelo",
+     "u": "https://es.wikipedia.org/wiki/Efecto_se%C3%B1uelo",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-externalidades",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "economia",
+   "sub": "Teoría económica",
+   "title": "Cuando una fábrica contamina un río, otros pagan un coste que no aparece en su precio",
+   "desc": "Es una «externalidad negativa». El economista Arthur Pigou propuso en 1920 corregirlas con impuestos y subvenciones.",
+   "body": "Una externalidad es un efecto de una actividad económica sobre otras personas que no participan en ella y que no queda reflejado en el precio. Puede ser negativa, como el ruido de una discoteca que molesta a los vecinos, o positiva, como las abejas de un apicultor que polinizan los árboles del huerto de al lado.\n\nEl ejemplo clásico de externalidad negativa es la contaminación del aire o del agua. Una fábrica que vierte residuos a un río ahorra dinero, pero los pescadores, los agricultores o los vecinos que viven río abajo sufren las consecuencias sin recibir compensación. Como ese coste no forma parte del precio del producto, el mercado produce más contaminación de la que sería socialmente deseable.",
+   "deep": "Se considera que el economista británico Arthur Pigou inició el análisis moderno de los efectos externos en su obra «La economía del bienestar», de 1920. Pigou se fijó en la diferencia entre el beneficio privado de una actividad y su efecto sobre la sociedad. Su propuesta para corregirla fueron impuestos a las actividades que generan daños y subvenciones a las que generan beneficios; por eso hoy se habla de «impuestos pigouvianos», como los que gravan las emisiones contaminantes. En la práctica, las soluciones combinan impuestos, subvenciones y regulación. Las externalidades son frecuentes en el medio ambiente, sobre todo cuando no está claro de quién es un recurso. La asignación de derechos de emisión de gases de efecto invernadero del Protocolo de Kioto es un ejemplo de esta lógica.",
+   "sources": [
+    {
+     "t": "Wikipedia — Externalidad",
+     "org": "Wikipedia en español",
+     "title": "Externalidad",
+     "u": "https://es.wikipedia.org/wiki/Externalidad",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-escasez",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "economia",
+   "sub": "Teoría económica",
+   "title": "La economía existe porque los recursos son limitados y los deseos no",
+   "desc": "La escasez es el problema básico de la economía: no hay de todo para todos, así que hay que elegir. Por eso existen el comercio y los precios.",
+   "body": "La escasez es la falta de recursos para satisfacer todas las necesidades. Puede referirse a recursos básicos, como el agua, los alimentos, la energía o la vivienda, o a cualquier otro bien que la gente desee. En economía, la escasez es el punto de partida de todo: los recursos son limitados, mientras que las necesidades y deseos humanos parecen ilimitados.\n\nEscaso, en sentido económico, no significa que haya poco de algo, sino que las posibilidades de usarlo son limitadas. Producir cualquier cosa requiere tiempo, esfuerzo, organización y capital. Incluso el tiempo de una persona rica es escaso: tiene solo 24 horas al día.",
+   "deep": "Como no se puede tener todo, hay que elegir, y cada elección supone renunciar a algo, lo que los economistas llaman coste de oportunidad. La escasez también explica por qué existen el intercambio y el comercio: normalmente, una sola sociedad no tiene los recursos suficientes para cubrir todas las necesidades de su población, así que intercambia lo que le sobra por lo que le falta. Los precios, a su vez, funcionan como señales de la escasez: cuanto más escaso y deseado es algo, más caro suele ser. El diamante es un ejemplo clásico: es mucho menos útil que el agua, pero mucho más escaso, y por eso cuesta muchísimo más. Cuando la escasez afecta a bienes básicos, como los alimentos, obliga a las sociedades a priorizar sus necesidades.",
+   "sources": [
+    {
+     "t": "Wikipedia — Escasez",
+     "org": "Wikipedia en español",
+     "title": "Escasez",
+     "u": "https://es.wikipedia.org/wiki/Escasez",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
   }
  ],
  "questions": [
@@ -61551,6 +62904,582 @@ window.SQ_CONTENT = {
    ],
    "a": 0,
    "exp": "Se registró en 1916 y se publicó en 1917."
+  },
+  {
+   "id": "q967",
+   "cat": "psicologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-memoria-de-trabajo",
+   "q": "¿Qué distingue a la memoria de trabajo de la simple memoria a corto plazo?",
+   "o": [
+    "Que además de guardar la información permite manipularla",
+    "Que dura toda la vida",
+    "Que solo guarda imágenes",
+    "Que no tiene límite"
+   ],
+   "a": 0,
+   "exp": "Baddeley y Hitch propusieron el concepto en 1974."
+  },
+  {
+   "id": "q968",
+   "cat": "psicologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-sesgos-cognitivos",
+   "q": "Según una hipótesis extendida, ¿por qué existen los sesgos cognitivos?",
+   "o": [
+    "Porque decidir rápido ante un peligro ayudaba a sobrevivir",
+    "Porque son una enfermedad",
+    "Porque los enseña la escuela",
+    "Porque solo afectan a los niños"
+   ],
+   "a": 0,
+   "exp": "Son atajos que simplifican la realidad, a costa de cometer errores."
+  },
+  {
+   "id": "q969",
+   "cat": "psicologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-pensamiento-de-grupo",
+   "q": "¿Qué es el «pensamiento de grupo»?",
+   "o": [
+    "Cuando un grupo decide mal porque sus miembros se ajustan al consenso",
+    "Cuando todos piensan lo mismo por casualidad",
+    "Un método para estudiar en grupo",
+    "Una forma de telepatía"
+   ],
+   "a": 0,
+   "exp": "Lo describió Irving Janis en 1972."
+  },
+  {
+   "id": "q970",
+   "cat": "psicologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-condicionamiento-operante",
+   "q": "Según el condicionamiento operante, ¿qué conductas tendemos a repetir?",
+   "o": [
+    "Las que traen consecuencias positivas",
+    "Las más difíciles",
+    "Las que vemos en televisión",
+    "Las que hacemos de noche"
+   ],
+   "a": 0,
+   "exp": "B. F. Skinner lo estudió con palomas en la «caja de Skinner»."
+  },
+  {
+   "id": "q971",
+   "cat": "psicologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-cinco-grandes-personalidad",
+   "q": "¿Qué palabra forman en inglés las iniciales de los cinco grandes rasgos de personalidad?",
+   "o": [
+    "OCEAN",
+    "SMART",
+    "BRAIN",
+    "HEART"
+   ],
+   "a": 0,
+   "exp": "Apertura, responsabilidad, extraversión, amabilidad y neuroticismo."
+  },
+  {
+   "id": "q972",
+   "cat": "psicologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-aversion-perdida",
+   "q": "Según la teoría prospectiva, ¿qué pesa más ante la misma cantidad?",
+   "o": [
+    "Las pérdidas",
+    "Las ganancias",
+    "Ambas pesan igual",
+    "Depende del clima"
+   ],
+   "a": 0,
+   "exp": "Se llama aversión a la pérdida; Kahneman recibió el Nobel de Economía en 2002."
+  },
+  {
+   "id": "q973",
+   "cat": "psicologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-indefension-aprendida",
+   "q": "¿Quién formalizó el concepto de indefensión aprendida?",
+   "o": [
+    "Martin Seligman",
+    "Sigmund Freud",
+    "B. F. Skinner",
+    "Iván Pávlov"
+   ],
+   "a": 0,
+   "exp": "Lo hizo en 1967, en la Universidad de Pensilvania."
+  },
+  {
+   "id": "q974",
+   "cat": "psicologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-motivacion-intrinseca",
+   "q": "¿Qué es la motivación intrínseca?",
+   "o": [
+    "Hacer una actividad porque resulta interesante o satisfactoria en sí misma",
+    "Hacerlo por dinero",
+    "Hacerlo por miedo al castigo",
+    "Hacerlo porque lo manda otro"
+   ],
+   "a": 0,
+   "exp": "La extrínseca busca una meta externa, como un premio."
+  },
+  {
+   "id": "q975",
+   "cat": "psicologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-automaticidad",
+   "q": "¿Qué permite que una tarea compleja se vuelva automática?",
+   "o": [
+    "La práctica y la repetición",
+    "El cansancio",
+    "El miedo",
+    "La suerte"
+   ],
+   "a": 0,
+   "exp": "Por eso se puede conducir mientras se piensa en otra cosa."
+  },
+  {
+   "id": "q976",
+   "cat": "psicologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-procesos-duales",
+   "q": "Según las teorías del doble proceso, ¿cuáles son las dos vías del pensamiento?",
+   "o": [
+    "Una automática y rápida, y otra controlada y lenta",
+    "Una diurna y otra nocturna",
+    "Una visual y otra auditiva",
+    "Una infantil y otra adulta"
+   ],
+   "a": 0,
+   "exp": "La idea tiene precedentes en Spinoza y William James."
+  },
+  {
+   "id": "q977",
+   "cat": "psicologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-marcador-somatico",
+   "q": "¿Qué propone la hipótesis del marcador somático?",
+   "o": [
+    "Que las sensaciones corporales ligadas a emociones guían nuestras decisiones",
+    "Que las emociones impiden decidir bien",
+    "Que el cuerpo no influye en la mente",
+    "Que solo decidimos por lógica"
+   ],
+   "a": 0,
+   "exp": "La formuló Antonio Damasio a partir de pacientes con lesiones frontales."
+  },
+  {
+   "id": "q978",
+   "cat": "psicologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-neuroplasticidad-taxistas",
+   "q": "¿Qué zona del cerebro cambió en los taxistas de Londres estudiados por Eleanor Maguire?",
+   "o": [
+    "El hipocampo",
+    "El cerebelo",
+    "La médula espinal",
+    "El nervio óptico"
+   ],
+   "a": 0,
+   "exp": "Es un ejemplo de neuroplasticidad, la capacidad del cerebro de reorganizarse."
+  },
+  {
+   "id": "q979",
+   "cat": "psicologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-prueba-social",
+   "q": "¿En qué situaciones recurrimos más a la prueba social?",
+   "o": [
+    "Cuando no sabemos cuál es la conducta adecuada",
+    "Cuando estamos solos",
+    "Cuando dormimos",
+    "Cuando tenemos prisa"
+   ],
+   "a": 0,
+   "exp": "El término lo acuñó Robert Cialdini en 1984."
+  },
+  {
+   "id": "q980",
+   "cat": "psicologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-pie-en-la-puerta",
+   "q": "¿En qué consiste la técnica del «pie en la puerta»?",
+   "o": [
+    "En pedir algo pequeño antes de pedir algo grande",
+    "En pedir algo grande y luego rebajarlo",
+    "En no pedir nada",
+    "En pedir dinero por adelantado"
+   ],
+   "a": 0,
+   "exp": "Quien acepta lo pequeño tiende a mantenerse coherente y aceptar lo grande."
+  },
+  {
+   "id": "q981",
+   "cat": "psicologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-teoria-apego",
+   "q": "Según la teoría del apego, ¿para qué usa el niño a su cuidador?",
+   "o": [
+    "Como base segura para explorar el mundo",
+    "Como juguete",
+    "Como profesor de idiomas",
+    "Para nada importante"
+   ],
+   "a": 0,
+   "exp": "La desarrolló John Bowlby; Mary Ainsworth describió los tipos de apego."
+  },
+  {
+   "id": "q982",
+   "cat": "psicologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-formacion-habitos",
+   "q": "En el estudio de Lally, ¿cuánto se tardó de media en formar un hábito?",
+   "o": [
+    "66 días",
+    "7 días",
+    "21 días",
+    "Un año"
+   ],
+   "a": 0,
+   "exp": "El rango fue de 18 a 254 días según la persona."
+  },
+  {
+   "id": "q983",
+   "cat": "economia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-micro-macro",
+   "q": "¿Qué estudia la macroeconomía?",
+   "o": [
+    "La economía en su conjunto, como la producción total o el empleo de un país",
+    "Solo las decisiones de una familia",
+    "Solo los precios de una tienda",
+    "Los microbios del dinero"
+   ],
+   "a": 0,
+   "exp": "La distinción la introdujo Ragnar Frisch en 1933."
+  },
+  {
+   "id": "q984",
+   "cat": "economia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-oferta-demanda",
+   "q": "Según la ley de la oferta y la demanda, ¿qué pasa si la demanda supera a la oferta?",
+   "o": [
+    "El precio sube",
+    "El precio baja",
+    "El precio no cambia",
+    "Se deja de vender"
+   ],
+   "a": 0,
+   "exp": "El precio tiende al punto de equilibrio entre ambas."
+  },
+  {
+   "id": "q985",
+   "cat": "economia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-deflacion",
+   "q": "¿Por qué preocupa la deflación a los economistas?",
+   "o": [
+    "Porque puede crear un círculo vicioso de menos ventas, empleo y consumo",
+    "Porque sube los precios",
+    "Porque solo afecta a los ricos",
+    "Porque no tiene efectos"
+   ],
+   "a": 0,
+   "exp": "Es una caída generalizada y sostenida de los precios."
+  },
+  {
+   "id": "q986",
+   "cat": "economia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-coste-oportunidad",
+   "q": "¿Qué es el coste de oportunidad?",
+   "o": [
+    "El valor de la mejor alternativa a la que renuncias al elegir",
+    "El precio de una oferta",
+    "Un impuesto",
+    "El coste de un billete de lotería"
+   ],
+   "a": 0,
+   "exp": "El término lo acuñó Friedrich von Wieser en 1914."
+  },
+  {
+   "id": "q987",
+   "cat": "economia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-competencia-perfecta",
+   "q": "En competencia perfecta, ¿qué poder tiene cada empresa sobre el precio?",
+   "o": [
+    "Ninguno: acepta el precio del mercado",
+    "Todo el poder",
+    "Lo fija el gobierno siempre",
+    "Depende del tamaño del logo"
+   ],
+   "a": 0,
+   "exp": "Es un modelo ideal, casi inexistente en la realidad."
+  },
+  {
+   "id": "q988",
+   "cat": "economia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-politica-monetaria",
+   "q": "¿Qué suele ocurrir cuando un banco central sube los tipos de interés?",
+   "o": [
+    "El crédito se encarece y la economía se enfría",
+    "Los precios suben más rápido",
+    "Los préstamos se abaratan",
+    "Desaparece el dinero"
+   ],
+   "a": 0,
+   "exp": "Es una política monetaria restrictiva."
+  },
+  {
+   "id": "q989",
+   "cat": "economia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-pib-kuznets",
+   "q": "¿Qué advirtió Simon Kuznets sobre el PIB?",
+   "o": [
+    "Que no basta para medir el bienestar de un país",
+    "Que era perfecto",
+    "Que solo sirve para Europa",
+    "Que debía prohibirse"
+   ],
+   "a": 0,
+   "exp": "Lo advirtió ante el Congreso de EE. UU. en 1934."
+  },
+  {
+   "id": "q990",
+   "cat": "economia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-coeficiente-gini",
+   "q": "En el coeficiente de Gini, ¿qué significa un valor de 0?",
+   "o": [
+    "Igualdad perfecta",
+    "Desigualdad total",
+    "Que el país no tiene datos",
+    "Que no hay economía"
+   ],
+   "a": 0,
+   "exp": "Un valor de 1 significa que una sola persona tiene todos los ingresos."
+  },
+  {
+   "id": "q991",
+   "cat": "economia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-globalizacion",
+   "q": "¿Qué término prefieren algunos autores en lugar de «globalización»?",
+   "o": [
+    "Mundialización",
+    "Planetarización",
+    "Internacionalismo",
+    "Universalización"
+   ],
+   "a": 0,
+   "exp": "El término viene del francés; «global» no equivale exactamente a «mundial» en español."
+  },
+  {
+   "id": "q992",
+   "cat": "economia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-economia-planificada",
+   "q": "En una economía planificada, ¿quién decide principalmente qué se produce?",
+   "o": [
+    "El Estado o una autoridad que planifica",
+    "Los consumidores con sus compras",
+    "Las empresas extranjeras",
+    "Nadie"
+   ],
+   "a": 0,
+   "exp": "La Unión Soviética la aplicó a gran escala desde los años treinta."
+  },
+  {
+   "id": "q993",
+   "cat": "economia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-keynesianismo",
+   "q": "Según Keynes, ¿qué debía hacer el Estado durante una recesión?",
+   "o": [
+    "Intervenir, por ejemplo aumentando el gasto público",
+    "No hacer nada",
+    "Subir todos los impuestos",
+    "Cerrar los bancos"
+   ],
+   "a": 0,
+   "exp": "Publicó su «Teoría general» en 1936, como respuesta a la Gran Depresión."
+  },
+  {
+   "id": "q994",
+   "cat": "economia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-economia-conductual",
+   "q": "¿Qué estudia la economía del comportamiento?",
+   "o": [
+    "Cómo influyen la psicología y las emociones en las decisiones económicas",
+    "Solo la bolsa de valores",
+    "El comportamiento de los animales",
+    "Las leyes de impuestos"
+   ],
+   "a": 0,
+   "exp": "Muestra que no decidimos de forma perfectamente racional."
+  },
+  {
+   "id": "q995",
+   "cat": "economia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-oligopolio-cartel",
+   "q": "¿Cómo se llama un acuerdo formal entre empresas de un oligopolio para fijar precios?",
+   "o": [
+    "Cártel",
+    "Monopsonio",
+    "Franquicia",
+    "Subasta"
+   ],
+   "a": 0,
+   "exp": "La OPEP es un ejemplo clásico de cártel."
+  },
+  {
+   "id": "q996",
+   "cat": "economia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-salario-minimo",
+   "q": "¿Dónde se estableció por primera vez el salario mínimo?",
+   "o": [
+    "En Australia y Nueva Zelanda",
+    "En Estados Unidos",
+    "En Francia",
+    "En Japón"
+   ],
+   "a": 0,
+   "exp": "Fue en el siglo XIX; hoy existe en más del 90 % de los países de la OIT."
+  },
+  {
+   "id": "q997",
+   "cat": "economia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-indice-desarrollo-humano",
+   "q": "¿Qué tres dimensiones combina el índice de desarrollo humano?",
+   "o": [
+    "Esperanza de vida, educación e ingresos",
+    "Ejército, territorio y población",
+    "Exportaciones, turismo y petróleo",
+    "Clima, idioma y religión"
+   ],
+   "a": 0,
+   "exp": "Lo calcula el PNUD desde 1990."
+  },
+  {
+   "id": "q998",
+   "cat": "economia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-bretton-woods",
+   "q": "¿Qué instituciones nacieron de la conferencia de Bretton Woods?",
+   "o": [
+    "El FMI y el Banco Mundial",
+    "La ONU y la OTAN",
+    "La Unión Europea y el euro",
+    "La OMC y la OPEP"
+   ],
+   "a": 0,
+   "exp": "Se celebró en julio de 1944 con 44 países aliados."
+  },
+  {
+   "id": "q999",
+   "cat": "economia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-economia-informal",
+   "q": "Según la OIT, ¿qué parte de los trabajadores del mundo está en la informalidad?",
+   "o": [
+    "Más del 60 %",
+    "Menos del 5 %",
+    "Exactamente la mitad",
+    "Un 20 %"
+   ],
+   "a": 0,
+   "exp": "En algunas regiones en desarrollo supera el 85 %."
+  },
+  {
+   "id": "q1000",
+   "cat": "economia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-efecto-senuelo",
+   "q": "¿Para qué sirve la opción «señuelo» en el efecto señuelo?",
+   "o": [
+    "Para que otra opción parezca más atractiva",
+    "Para venderse más que las demás",
+    "Para bajar todos los precios",
+    "Para confundir al vendedor"
+   ],
+   "a": 0,
+   "exp": "El señuelo es peor en todo que la opción que se quiere promover."
+  },
+  {
+   "id": "q1001",
+   "cat": "economia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-externalidades",
+   "q": "¿Qué es una externalidad negativa?",
+   "o": [
+    "Un daño a terceros que no se refleja en el precio",
+    "Un descuento en una tienda",
+    "Un impuesto a la importación",
+    "Un beneficio para el vendedor"
+   ],
+   "a": 0,
+   "exp": "Arthur Pigou propuso corregirlas con impuestos en 1920."
+  },
+  {
+   "id": "q1002",
+   "cat": "economia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-escasez",
+   "q": "¿Cuál es el problema básico que estudia la economía?",
+   "o": [
+    "La escasez: recursos limitados frente a deseos ilimitados",
+    "El exceso de dinero",
+    "La falta de bancos",
+    "El clima"
+   ],
+   "a": 0,
+   "exp": "La escasez obliga a elegir y explica el comercio y los precios."
   }
  ],
  "series": [

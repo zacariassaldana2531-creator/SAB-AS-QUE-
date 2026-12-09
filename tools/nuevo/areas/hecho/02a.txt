@@ -1,0 +1,139 @@
+@c-micro-macro
+cat: economia
+type: curiosidad
+sub: Teoría económica
+level: 1
+claim: hecho
+title: La economía se divide en «micro» y «macro», y esa división tiene menos de cien años
+desc: La microeconomía estudia a personas y empresas; la macroeconomía, a países enteros. La distinción la introdujo el noruego Ragnar Frisch en 1933.
+b: La economía estudia cómo usamos recursos limitados, y se suele dividir en dos grandes ramas. La microeconomía se ocupa de los agentes individuales: consumidores, empresas, trabajadores e inversores, y de cómo se relacionan en los mercados. Analiza, por ejemplo, cómo decide una familia qué comprar o cómo fija una empresa sus precios.
+b: La macroeconomía, en cambio, mira la economía en su conjunto. Estudia variables agregadas como la producción total de un país, el nivel de empleo, la balanza de pagos, el tipo de cambio y la evolución general de los precios. Es la rama que responde a preguntas como por qué un país entra en recesión o por qué sube la inflación.
+d: Aunque hoy parezca obvia, esta división es relativamente reciente. La introdujo en 1933 el economista noruego Ragnar Frisch, que en 1969 compartió el primer Premio Nobel de Ciencias Económicas de la historia. Las dos ramas están muy conectadas: las decisiones de millones de consumidores y empresas, que estudia la microeconomía, se suman para formar los grandes números que analiza la macroeconomía. Un ejemplo sencillo: si muchas familias deciden ahorrar más a la vez por miedo a perder el empleo, cada una actúa con prudencia, pero el conjunto puede reducir el consumo del país y frenar la economía. Entender ambas perspectivas ayuda a leer mejor las noticias económicas, desde el precio del pan hasta las decisiones de un banco central.
+src: https://es.wikipedia.org/wiki/Microeconom%C3%ADa | Wikipedia en español | Microeconomía
+q: ¿Qué estudia la macroeconomía? | La economía en su conjunto, como la producción total o el empleo de un país ; Solo las decisiones de una familia ; Solo los precios de una tienda ; Los microbios del dinero | 0 | La distinción la introdujo Ragnar Frisch en 1933.
+
+@c-oferta-demanda
+cat: economia
+type: curiosidad
+sub: Teoría económica
+level: 1
+claim: hecho
+title: Cuando algo escasea y mucha gente lo quiere, su precio sube: así funciona la oferta y la demanda
+desc: Es el modelo más básico de la economía para explicar cómo se forman los precios. Su punto de equilibrio es donde se vende todo lo que se produce.
+b: La ley de la oferta y la demanda es un modelo económico básico que explica cómo se forman los precios en un mercado. La oferta es la cantidad de un bien que los vendedores están dispuestos a vender a cada precio, y la demanda, la cantidad que los compradores quieren comprar a cada precio.
+b: El modelo resume la relación en tres ideas. Primera: si, al precio actual, la demanda supera a la oferta, el precio sube; y si la oferta supera a la demanda, baja. Segunda: una subida del precio tiende a reducir la demanda y a aumentar la oferta, y una bajada hace lo contrario. Tercera: el precio tiende a moverse hacia el punto en que la oferta y la demanda se igualan.
+d: Ese punto se llama equilibrio. En él, todo lo que se produce se vende y no queda demanda sin satisfacer. Lo vemos en la vida diaria: cuando una mala cosecha reduce la oferta de un producto, su precio en el mercado sube; cuando hay sobreproducción, baja. También explica por qué los pasajes de avión cuestan más en temporada alta o por qué las entradas de un concierto muy esperado se revenden caras. El modelo, nacido de la escuela neoclásica, funciona mejor en mercados con mucha competencia, y es la base de muchas otras teorías económicas. En la realidad intervienen más factores, como la publicidad, las expectativas o las regulaciones, pero la lógica de fondo sigue siendo una herramienta muy útil para entender los precios.
+src: https://es.wikipedia.org/wiki/Oferta_y_demanda | Wikipedia en español | Oferta y demanda
+q: Según la ley de la oferta y la demanda, ¿qué pasa si la demanda supera a la oferta? | El precio sube ; El precio baja ; El precio no cambia ; Se deja de vender | 0 | El precio tiende al punto de equilibrio entre ambas.
+
+@c-deflacion
+cat: economia
+type: curiosidad
+sub: Inflación
+level: 2
+claim: hecho
+title: Que bajen los precios puede ser una mala noticia para la economía
+desc: La deflación, una caída generalizada y sostenida de los precios, puede crear un círculo vicioso de menos ventas, menos empleo y menos consumo.
+b: Todos conocemos la inflación, la subida generalizada de los precios. Su contrario es la deflación: una disminución generalizada y sostenida de los precios de los bienes y servicios. El Fondo Monetario Internacional considera que hay deflación cuando esa caída se prolonga durante al menos dos semestres seguidos.
+b: Podría parecer una buena noticia, pero los economistas la temen. La deflación suele estar ligada a una demanda débil: la gente compra poco y las empresas tienen capacidad de producir más de lo que venden. El peligro es que es muy difícil salir de ella, porque crea un círculo vicioso.
+d: El mecanismo es este: al caer la demanda, las empresas tienen que bajar precios para vender, lo que reduce sus beneficios; para ahorrar costes, recortan empleos; con más desempleo, la gente gasta todavía menos, y la demanda vuelve a caer. Además, si los consumidores esperan que los precios sigan bajando, tienden a aplazar sus compras, lo que agrava el problema. Entre sus efectos están la caída de la actividad económica, el aumento del desempleo y de la incertidumbre. Durante la Gran Depresión, a finales de los años veinte y en los treinta, el hundimiento de la bolsa y del sistema financiero en Estados Unidos desembocó en este tipo de espiral. Japón sufrió también un largo periodo de deflación desde mediados de los años noventa, tras el estallido de su burbuja bursátil e inmobiliaria.
+src: https://es.wikipedia.org/wiki/Deflaci%C3%B3n | Wikipedia en español | Deflación
+q: ¿Por qué preocupa la deflación a los economistas? | Porque puede crear un círculo vicioso de menos ventas, empleo y consumo ; Porque sube los precios ; Porque solo afecta a los ricos ; Porque no tiene efectos | 0 | Es una caída generalizada y sostenida de los precios.
+
+@c-coste-oportunidad
+cat: economia
+type: curiosidad
+sub: Teoría económica
+level: 1
+claim: hecho
+title: Todo lo que eliges tiene un coste oculto: lo que dejaste de elegir
+desc: Se llama coste de oportunidad. El término lo acuñó el economista Friedrich von Wieser en 1914.
+b: Cada vez que tomamos una decisión, renunciamos a algo. Si dedicas la tarde a ver una película, no puedes dedicarla a estudiar o a trabajar. En economía, el valor de la mejor alternativa a la que renunciamos se llama coste de oportunidad. El término lo acuñó el economista austriaco Friedrich von Wieser en 1914.
+b: El coste de oportunidad no siempre es dinero. A menudo es tiempo, esfuerzo o experiencias. Por ejemplo, el coste de estudiar una carrera no es solo la matrícula: también incluye el sueldo que se podría haber ganado trabajando durante esos años.
+d: En las finanzas, el concepto es fundamental. El coste de oportunidad de una inversión es el rendimiento que se deja de obtener al no elegir la mejor alternativa disponible. Si guardas tus ahorros debajo del colchón, aparentemente no pierdes nada, pero renuncias a los intereses que podrías haber ganado en una cuenta de ahorro o en otra inversión. Lo mismo ocurre con las tasas de interés: cuando suben, tener dinero parado o pedir prestado resulta más caro, porque la alternativa de ahorrar o invertir se vuelve más atractiva. El concepto ayuda también a usar mejor el tiempo, que es un recurso limitado. Pensar en el coste de oportunidad obliga a preguntarse no solo cuánto cuesta algo, sino a qué estamos renunciando para obtenerlo.
+src: https://es.wikipedia.org/wiki/Coste_de_oportunidad | Wikipedia en español | Coste de oportunidad
+q: ¿Qué es el coste de oportunidad? | El valor de la mejor alternativa a la que renuncias al elegir ; El precio de una oferta ; Un impuesto ; El coste de un billete de lotería | 0 | El término lo acuñó Friedrich von Wieser en 1914.
+
+@c-competencia-perfecta
+cat: economia
+type: curiosidad
+sub: Teoría económica
+level: 2
+claim: hecho
+title: La «competencia perfecta» que estudian los economistas casi no existe en la realidad
+desc: Es un mercado ideal con tantos compradores y vendedores que nadie puede fijar el precio. Sirve como modelo para comparar los mercados reales.
+b: Los economistas clasifican los mercados según cuántas empresas compiten y cuánto poder tienen sobre los precios. Es lo que se llama estructura de mercado. En un extremo está la competencia perfecta: un mercado con tantísimos compradores y vendedores que ninguno, por sí solo, puede influir en el precio. Las empresas son «precio-aceptantes»: venden al precio que marca el mercado.
+b: En el otro extremo está el monopolio, en el que una sola empresa domina el mercado. Entre ambos se sitúan el oligopolio, con unas pocas grandes empresas, y la competencia monopolística, con muchas empresas que venden productos parecidos pero diferenciados, como las marcas de ropa o los restaurantes.
+d: La competencia perfecta es, en la práctica, un modelo teórico. Para que existiera, harían falta productos idénticos, información completa para todos y libertad total para entrar y salir del mercado, condiciones que casi nunca se cumplen. Algunos mercados agrícolas se acercan, porque muchos productores venden un producto muy parecido. Aun así, el modelo es muy útil: los economistas neoclásicos lo convirtieron en la referencia para comparar los mercados reales y medir cuánto se alejan del ideal. El economista francés León Walras destacaba que en un mercado competitivo cada persona es libre de buscar su propio beneficio, sin poder beneficiarse a costa de los demás. Cuanto más se aleja un mercado de la competencia perfecta, más poder tienen las empresas para subir precios.
+src: https://es.wikipedia.org/wiki/Competencia_perfecta | Wikipedia en español | Competencia perfecta
+q: En competencia perfecta, ¿qué poder tiene cada empresa sobre el precio? | Ninguno: acepta el precio del mercado ; Todo el poder ; Lo fija el gobierno siempre ; Depende del tamaño del logo | 0 | Es un modelo ideal, casi inexistente en la realidad.
+
+@c-politica-monetaria
+cat: economia
+type: curiosidad
+sub: Teoría económica
+level: 2
+claim: hecho
+title: Los bancos centrales pueden «enfriar» o «calentar» la economía cambiando los tipos de interés
+desc: Es la política monetaria. Junto con la política fiscal, que maneja impuestos y gasto público, es una de las grandes herramientas de un país.
+b: Un país tiene dos grandes herramientas para influir en su economía. La política fiscal la decide el gobierno y consiste en manejar los impuestos y el gasto público. La política monetaria la suele dirigir el banco central y usa la cantidad de dinero y los tipos de interés para mantener la estabilidad económica.
+b: Cuando el banco central busca aumentar la cantidad de dinero, por ejemplo bajando los tipos de interés, se habla de política monetaria expansiva: el crédito se abarata, las familias y empresas piden más préstamos, gastan e invierten más, y la economía se anima. Cuando la reduce, por ejemplo subiendo los tipos, es una política restrictiva: el crédito se encarece y la economía se enfría.
+d: Las autoridades monetarias suelen tener cuatro grandes objetivos: mantener estable el valor del dinero, es decir, contener la inflación; lograr el mayor crecimiento económico posible; alcanzar el pleno empleo, o el mayor nivel de empleo posible; y evitar desequilibrios permanentes en la balanza de pagos, manteniendo un tipo de cambio estable. El problema es que estos objetivos a veces chocan entre sí. Por ejemplo, subir los tipos de interés ayuda a frenar la inflación, pero puede frenar también el crecimiento y el empleo. Por eso las decisiones de los bancos centrales son seguidas con tanta atención: un cambio en los tipos de interés afecta a las hipotecas, a los préstamos para comprar un coche y a los intereses que reciben los ahorradores.
+src: https://es.wikipedia.org/wiki/Pol%C3%ADtica_monetaria | Wikipedia en español | Política monetaria
+q: ¿Qué suele ocurrir cuando un banco central sube los tipos de interés? | El crédito se encarece y la economía se enfría ; Los precios suben más rápido ; Los préstamos se abaratan ; Desaparece el dinero | 0 | Es una política monetaria restrictiva.
+
+@c-pib-kuznets
+cat: economia
+type: curiosidad
+sub: Indicadores
+level: 1
+claim: hecho
+title: El inventor del PIB advirtió que no servía para medir el bienestar de un país
+desc: Simon Kuznets creó la base de esta medida en los años treinta, pero ya entonces alertó de sus límites ante el Congreso de Estados Unidos.
+b: El producto interior bruto, o PIB, es la medida económica más famosa del mundo. Expresa el valor monetario de todos los bienes y servicios finales producidos en un territorio durante un periodo, normalmente un año o un trimestre. Se usa para comparar el tamaño de las economías y para saber si un país crece o entra en recesión.
+b: Su origen está ligado al economista Simon Kuznets, creador del sistema unificado de contabilidad nacional de Estados Unidos, que trabajó además en la relación entre el crecimiento económico y la distribución de los ingresos. Curiosamente, Kuznets fue siempre muy crítico con la idea de medir el bienestar de un país solo con el ingreso por habitante derivado del PIB.
+d: Ante el Congreso estadounidense, en 1934, Kuznets advirtió de esos límites. Sus advertencias, sin embargo, no impidieron que el PIB se convirtiera en el gran indicador de la economía. Sus críticos señalan varios problemas. El PIB no distingue entre actividades que mejoran la vida y otras que no: una catástrofe que obliga a reconstruir puede aumentar el PIB. Tampoco mide el trabajo doméstico no pagado, la desigualdad en el reparto de la riqueza ni el daño al medio ambiente. Por eso se han desarrollado otros indicadores complementarios, como el índice de desarrollo humano, que combina ingresos con salud y educación. El PIB sigue siendo muy útil para medir la actividad económica, pero no dice, por sí solo, si la gente vive mejor.
+src: https://es.wikipedia.org/wiki/Producto_interno_bruto | Wikipedia en español | Producto interno bruto
+q: ¿Qué advirtió Simon Kuznets sobre el PIB? | Que no basta para medir el bienestar de un país ; Que era perfecto ; Que solo sirve para Europa ; Que debía prohibirse | 0 | Lo advirtió ante el Congreso de EE. UU. en 1934.
+
+@c-coeficiente-gini
+cat: economia
+type: curiosidad
+sub: Indicadores
+level: 2
+claim: hecho
+title: La desigualdad de un país se puede resumir en un número entre 0 y 1
+desc: Es el coeficiente de Gini, ideado por el estadístico italiano Corrado Gini. Cero es igualdad total; uno, que una sola persona lo tiene todo.
+b: ¿Cómo se mide la desigualdad? La herramienta más usada es el coeficiente de Gini, ideado por el estadístico italiano Corrado Gini. Es un número entre 0 y 1. El 0 corresponde a la igualdad perfecta: todos tienen los mismos ingresos. El 1 corresponde a la desigualdad perfecta: una sola persona tiene todos los ingresos y los demás, nada.
+b: Cuando se expresa sobre 100 en lugar de sobre 1, se llama índice de Gini. Así, un coeficiente de 0,45 equivale a un índice de 45. Cuanto más alto es el número, más desigual es el reparto de los ingresos en un país.
+d: Aunque se usa sobre todo para medir la desigualdad de ingresos dentro de un país, el coeficiente puede aplicarse a cualquier distribución desigual, como la riqueza o la tierra. Pequeños cambios en el número esconden grandes movimientos: según la fuente consultada, una variación de dos centésimas en el coeficiente equivale a trasladar alrededor de un 7 % de la riqueza de la mitad más pobre de la población a la mitad más rica. El coeficiente tiene sus límites. Es un único número, por lo que dos países pueden tener el mismo Gini con repartos muy distintos. Tampoco dice nada por sí solo del nivel de riqueza: un país pobre puede ser muy igualitario, y uno rico, muy desigual. Por eso se suele combinar con otros indicadores para entender cómo se reparte el bienestar en una sociedad.
+src: https://es.wikipedia.org/wiki/Coeficiente_de_Gini | Wikipedia en español | Coeficiente de Gini
+q: En el coeficiente de Gini, ¿qué significa un valor de 0? | Igualdad perfecta ; Desigualdad total ; Que el país no tiene datos ; Que no hay economía | 0 | Un valor de 1 significa que una sola persona tiene todos los ingresos.
+
+@c-globalizacion
+cat: economia
+type: curiosidad
+sub: Historia económica
+level: 1
+claim: hecho
+title: En español, algunos autores prefieren decir «mundialización» en lugar de «globalización»
+desc: La globalización conecta mercados, empresas y personas de todo el planeta. Su nombre viene del inglés, y su avance en las últimas décadas ha generado tanto apoyo como rechazo.
+b: La globalización es el proceso por el que las economías, los mercados, las empresas y las culturas de todo el mundo se conectan cada vez más. El Diccionario de la lengua española la define como la tendencia de los mercados y las empresas a extenderse hasta alcanzar una dimensión mundial que sobrepasa las fronteras nacionales.
+b: La palabra tiene un debate propio. Algunos autores, como el sociólogo Guy Rocher, consideran más adecuado en español el término «mundialización», derivado del francés, porque en nuestro idioma «global» no significa exactamente «mundial», como sí ocurre en inglés. Aun así, «globalización» es la palabra más usada.
+d: El proceso se aceleró en las últimas décadas del siglo XX. Gobiernos como el de Margaret Thatcher en el Reino Unido, entre 1979 y 1990, y el de Ronald Reagan en Estados Unidos, entre 1981 y 1989, aplicaron en parte las ideas de economistas como Friedrich Hayek y Milton Friedman, favorables a la apertura de los mercados. Eso creó nuevas relaciones entre consumidores, trabajadores, recursos e inversiones de todo el mundo. Hoy, un teléfono puede diseñarse en un país, fabricarse con piezas de varios continentes y venderse en todo el planeta. La globalización ha despertado entusiasmo en algunos sectores y un rechazo profundo en otros, el llamado movimiento antiglobalización, además de posturas intermedias. Sus defensores destacan el crecimiento del comercio; sus críticos, la desigualdad y la pérdida de empleos en algunas regiones.
+src: https://es.wikipedia.org/wiki/Globalizaci%C3%B3n | Wikipedia en español | Globalización
+q: ¿Qué término prefieren algunos autores en lugar de «globalización»? | Mundialización ; Planetarización ; Internacionalismo ; Universalización | 0 | El término viene del francés; «global» no equivale exactamente a «mundial» en español.
+
+@c-economia-planificada
+cat: economia
+type: curiosidad
+sub: Teoría económica
+level: 2
+claim: hecho
+title: En una economía planificada, el Estado decide qué se produce, no el mercado
+desc: Es lo contrario de la economía de mercado. La Unión Soviética la aplicó a gran escala desde los años treinta, con un crecimiento rápido de la industria a costa del consumo.
+b: Los sistemas económicos se diferencian en quién decide qué se produce, cómo y para quién. En una economía de mercado, esas decisiones surgen de la oferta y la demanda, es decir, de millones de compradores y vendedores. En una economía planificada, el mercado desaparece o queda en segundo plano, y los recursos se asignan según un plan.
+b: Existen distintos modelos de planificación. En un extremo está la planificación centralizada, en la que una autoridad central coordina toda la economía. En el otro, modelos descentralizados en los que productores y ciudadanos participan en las decisiones. La mayoría de los países actuales tienen economías mixtas, que combinan el mercado con la intervención del Estado.
+d: El ejemplo más conocido de planificación centralizada es la Unión Soviética. En los años treinta, el gobierno decidió construir una industria pesada en una economía poco desarrollada, sin esperar a acumular capital de forma gradual ni depender de financiación extranjera. Para ello, redujo la parte del PIB dedicada al consumo de las familias de alrededor del 80 % al 50 %. El resultado fue un crecimiento industrial espectacular, pero a costa de postergar el nivel de vida de la población. Sus defensores señalan que la planificación permite grandes proyectos coordinados, como el transporte de una ciudad diseñada desde cero. Sus críticos destacan los problemas para fijar precios, la escasez de bienes de consumo y la falta de incentivos. El debate entre mercado y planificación marcó gran parte de la historia del siglo XX.
+src: https://es.wikipedia.org/wiki/Econom%C3%ADa_planificada | Wikipedia en español | Economía planificada
+q: En una economía planificada, ¿quién decide principalmente qué se produce? | El Estado o una autoridad que planifica ; Los consumidores con sus compras ; Las empresas extranjeras ; Nadie | 0 | La Unión Soviética la aplicó a gran escala desde los años treinta.

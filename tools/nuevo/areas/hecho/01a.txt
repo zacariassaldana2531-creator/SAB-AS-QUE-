@@ -1,0 +1,111 @@
+@c-memoria-de-trabajo
+cat: psicologia
+type: curiosidad
+sub: Memoria
+level: 2
+claim: hecho
+title: Tu memoria no es un cajón: la «memoria de trabajo» manipula la información mientras la guarda
+desc: Es el sistema que te permite hacer cuentas mentales o seguir una conversación. Se propuso en 1974 y explica por qué a veces se nos «escapa» lo que estábamos pensando.
+b: Durante mucho tiempo se pensó en la memoria como un almacén de recuerdos. En 1974, los psicólogos Alan Baddeley y Graham Hitch propusieron un concepto que cambió esa idea: la memoria de trabajo. Es el sistema que guarda información durante unos segundos y, al mismo tiempo, permite trabajar con ella.
+b: La diferencia con la simple memoria a corto plazo es importante. La memoria a corto plazo solo almacena de forma temporal, como cuando repites un número de teléfono para no olvidarlo. La memoria de trabajo, en cambio, combina el almacenamiento con la manipulación: es la que usas para hacer una cuenta mental, comparar dos precios o entender una frase larga mientras la lees.
+d: Según Baddeley, este sistema es necesario para tareas tan complejas como comprender el lenguaje, aprender y razonar, porque todas exigen guardar y procesar información a la vez. Su capacidad es limitada, y por eso se relaciona tan estrechamente con la atención: cuando intentamos atender a demasiadas cosas a la vez, la memoria de trabajo se satura y la información se pierde. Cuando una persona tiene una memoria de trabajo pobre, le cuesta retener mucha información o mantenerla durante el tiempo necesario para usarla. Esto ayuda a entender experiencias cotidianas, como entrar en una habitación y olvidar a qué íbamos, o perder el hilo de una conversación cuando alguien nos interrumpe. El modelo original se reformuló en parte en 1986 y sigue siendo uno de los más influyentes de la psicología cognitiva.
+src: https://es.wikipedia.org/wiki/Memoria_de_trabajo | Wikipedia en español | Memoria de trabajo
+q: ¿Qué distingue a la memoria de trabajo de la simple memoria a corto plazo? | Que además de guardar la información permite manipularla ; Que dura toda la vida ; Que solo guarda imágenes ; Que no tiene límite | 0 | Baddeley y Hitch propusieron el concepto en 1974.
+
+@c-sesgos-cognitivos
+cat: psicologia
+type: curiosidad
+sub: Sesgos cognitivos
+level: 1
+claim: hecho
+title: Los sesgos cognitivos pudieron ayudarnos a sobrevivir, aunque hoy nos hagan equivocarnos
+desc: Son atajos mentales que distorsionan el juicio. Una hipótesis es que surgieron porque, ante un peligro, decidir rápido valía más que pensar con calma.
+b: Un sesgo cognitivo es una desviación en la forma en que procesamos la información, que nos lleva a juicios inexactos o a interpretaciones poco lógicas. No es un error ocasional: es una tendencia sistemática, que se repite de forma predecible en muchas personas. La psicología cognitiva los estudia junto con otras estrategias que usamos para procesar la información.
+b: Una idea extendida es que los sesgos son un rasgo adaptativo surgido durante la evolución humana. Ante estímulos potencialmente peligrosos, una respuesta inmediata podía ser más valiosa para sobrevivir que un análisis detallado. Si algo se movía entre los arbustos, era mejor huir primero y preguntar después.
+d: Esa rapidez tiene un precio: los mismos atajos que nos permiten decidir deprisa pueden llevarnos a decisiones erróneas, a veces con consecuencias graves. Los sesgos simplifican la realidad para que podamos manejarla, convirtiendo tareas mentales difíciles en otras más sencillas. Existen muchos sesgos descritos. Por ejemplo, el sesgo de confirmación nos lleva a fijarnos más en la información que confirma lo que ya creemos; el efecto de anclaje hace que la primera cifra que oímos influya en nuestras estimaciones; y los sesgos de atribución afectan a cómo explicamos la conducta de los demás en nuestras interacciones diarias. Conocerlos no nos libra de ellos, pero sí ayuda a detectarlos y a tomar decisiones con más cuidado cuando hay mucho en juego.
+src: https://es.wikipedia.org/wiki/Sesgo_cognitivo | Wikipedia en español | Sesgo cognitivo
+q: Según una hipótesis extendida, ¿por qué existen los sesgos cognitivos? | Porque decidir rápido ante un peligro ayudaba a sobrevivir ; Porque son una enfermedad ; Porque los enseña la escuela ; Porque solo afectan a los niños | 0 | Son atajos que simplifican la realidad, a costa de cometer errores.
+
+@c-pensamiento-de-grupo
+cat: psicologia
+type: curiosidad
+sub: Conformidad social
+level: 2
+claim: hecho
+title: Un grupo de personas inteligentes puede tomar una decisión que casi todos sus miembros creen equivocada
+desc: Se llama «pensamiento de grupo». El psicólogo Irving Janis lo estudió analizando fracasos como la invasión de Bahía de Cochinos.
+b: En 1972, el psicólogo Irving Janis acuñó la expresión «pensamiento de grupo» para describir cómo un grupo puede tomar decisiones malas o irracionales. En esa situación, cada miembro intenta ajustar su opinión a lo que cree que es el consenso del grupo. El resultado puede ser paradójico: el grupo acaba aprobando una acción que cada miembro, por separado, considera desaconsejable.
+b: Janis eligió el nombre a propósito: lo inventó por analogía con el «doblepensar» de la novela «1984», de George Orwell, para subrayar sus efectos negativos sobre el juicio, la valoración de la realidad y las decisiones morales.
+d: Para estudiar el fenómeno, Janis analizó decisiones históricas desastrosas, como la falta de preparación ante el ataque a Pearl Harbor, la escalada de la guerra de Vietnam y la fallida invasión de Bahía de Cochinos, en Cuba. Identificó varias condiciones que favorecen el pensamiento de grupo: un grupo aislado y muy unido, un liderazgo fuerte que marca la dirección, la falta de normas que obliguen a analizar las alternativas con método, y miembros con ideas y orígenes muy parecidos. El fenómeno suele aparecer en comités y grandes organizaciones. Para evitarlo, se recomiendan medidas como invitar a expertos de fuera, pedir a alguien que haga de «abogado del diablo» o que el líder no revele su opinión al principio.
+src: https://es.wikipedia.org/wiki/Pensamiento_de_grupo | Wikipedia en español | Pensamiento de grupo
+q: ¿Qué es el «pensamiento de grupo»? | Cuando un grupo decide mal porque sus miembros se ajustan al consenso ; Cuando todos piensan lo mismo por casualidad ; Un método para estudiar en grupo ; Una forma de telepatía | 0 | Lo describió Irving Janis en 1972.
+
+@c-condicionamiento-operante
+cat: psicologia
+type: curiosidad
+sub: Comportamiento social
+level: 2
+claim: hecho
+title: Muchas de nuestras conductas se moldean con premios y castigos, como en la «caja de Skinner»
+desc: El condicionamiento operante explica que repetimos lo que nos trae buenas consecuencias. Skinner lo estudió con palomas desde finales de los años veinte.
+b: El condicionamiento operante, también llamado instrumental, es una forma de aprendizaje: un ser vivo tiende a repetir las conductas que tienen consecuencias positivas y a abandonar las que no las tienen o las tienen negativas. A diferencia del condicionamiento clásico, que asocia estímulos, aquí lo importante son las consecuencias de lo que hacemos.
+b: Uno de los pioneros fue el psicólogo Edward Thorndike. Construyó «cajas de solución de problemas» de las que un animal podía escapar con una acción sencilla, como tirar de un cordón o pisar una plataforma, para alcanzar la comida que veía fuera. Al principio lo lograba por casualidad; con la práctica, cada vez más rápido.
+d: El autor más importante en este campo fue B. F. Skinner, quien a finales de los años veinte empezó a trabajar con palomas en un ambiente libre de distracciones, la famosa «caja de Skinner», donde podía controlar cuándo recibían alimento. Se distinguen varios procedimientos: el refuerzo positivo, que añade algo agradable tras una conducta y es el más eficaz para aprender; el refuerzo negativo, que retira algo desagradable; y el castigo, que reduce la conducta. Estas ideas están en la vida diaria más de lo que parece: los elogios al estudiar, las multas de tráfico, los puntos de fidelidad de una tienda o las notificaciones de las aplicaciones funcionan según estos principios. La investigación dio lugar a técnicas de enseñanza conocidas como modificación de conducta.
+src: https://es.wikipedia.org/wiki/Condicionamiento_operante | Wikipedia en español | Condicionamiento operante
+q: Según el condicionamiento operante, ¿qué conductas tendemos a repetir? | Las que traen consecuencias positivas ; Las más difíciles ; Las que vemos en televisión ; Las que hacemos de noche | 0 | B. F. Skinner lo estudió con palomas en la «caja de Skinner».
+
+@c-cinco-grandes-personalidad
+cat: psicologia
+type: curiosidad
+sub: Comportamiento social
+level: 2
+claim: hecho
+title: La personalidad se puede describir con cinco grandes rasgos que forman la palabra OCEAN
+desc: Apertura, responsabilidad, extraversión, amabilidad y neuroticismo. El modelo de los «cinco grandes» nació analizando las palabras que usamos para describir a la gente.
+b: El modelo de los cinco grandes es la forma más extendida de estudiar la personalidad en psicología. Propone que nuestros rasgos se pueden agrupar en cinco grandes dimensiones, cuyas iniciales en inglés forman la palabra OCEAN: apertura a la experiencia, responsabilidad, extraversión, amabilidad y neuroticismo.
+b: Su origen es curioso. Varios grupos de investigadores, de forma independiente, analizaron las palabras que la gente usa para describir el comportamiento de los demás. Vieron que algunas palabras suelen aplicarse a la misma persona: a quien se describe como concienzudo se le suele describir como «siempre preparado», y no como «desordenado». Agrupando esas asociaciones con técnicas estadísticas, surgieron cinco grandes factores.
+d: La apertura refleja curiosidad, creatividad y gusto por la novedad. La responsabilidad, la tendencia a la autodisciplina, el orden y la planificación. La extraversión, la sociabilidad, la energía y la búsqueda de compañía. La amabilidad, la tendencia a cooperar y confiar en los demás. Y el neuroticismo, la vulnerabilidad a emociones desagradables como la ansiedad o la ira. Ninguno de estos rasgos es blanco o negro: cada persona se sitúa en algún punto de un continuo. Los rasgos de personalidad son relativamente estables con el tiempo, en parte porque están influidos por factores genéticos y por las experiencias tempranas. Aunque existen otros sistemas, el de los cinco grandes se ha convertido en el marco dominante en la investigación sobre personalidad.
+src: https://es.wikipedia.org/wiki/Modelo_de_los_cinco_grandes | Wikipedia en español | Modelo de los cinco grandes
+q: ¿Qué palabra forman en inglés las iniciales de los cinco grandes rasgos de personalidad? | OCEAN ; SMART ; BRAIN ; HEART | 0 | Apertura, responsabilidad, extraversión, amabilidad y neuroticismo.
+
+@c-aversion-perdida
+cat: psicologia
+type: curiosidad
+sub: Decisiones
+level: 2
+claim: hecho
+title: Perder duele más de lo que alegra ganar la misma cantidad
+desc: Es la «aversión a la pérdida», una idea central de la teoría prospectiva de Kahneman y Tversky, que le valió a Kahneman el Nobel de Economía.
+b: En 1979, los psicólogos Daniel Kahneman y Amos Tversky publicaron la teoría prospectiva, que describe cómo tomamos decisiones cuando hay riesgo de por medio, por ejemplo con dinero. Frente a la economía clásica, que suponía personas perfectamente racionales, ellos partieron de cómo deciden las personas en realidad.
+b: Una de sus ideas clave es que no valoramos los resultados en absoluto, sino en relación con un punto de referencia, normalmente lo que ya tenemos. Lo que queda por encima se vive como ganancia, y lo que queda por debajo, como pérdida. Y aquí aparece la asimetría: ante una misma cantidad, las pérdidas pesan más que las ganancias. Es la llamada aversión a la pérdida.
+d: Para entender la idea del punto de referencia, la teoría propone un experimento sencillo. Se meten una mano en agua fría y la otra en agua caliente durante un minuto; después, ambas en un cuenco de agua a temperatura ambiente. La misma agua se siente caliente en una mano y fría en la otra, porque cada mano la compara con lo que sentía antes. La aversión a la pérdida ayuda a explicar muchas conductas: por qué nos cuesta vender una acción que ha bajado, por qué una oferta presentada como «evita perder» funciona mejor que «gana», o por qué nos aferramos a lo que ya tenemos. Por este trabajo, Kahneman recibió en 2002 el Premio de Ciencias Económicas en memoria de Alfred Nobel. Tversky había muerto en 1996.
+src: https://es.wikipedia.org/wiki/Teor%C3%ADa_prospectiva | Wikipedia en español | Teoría prospectiva
+q: Según la teoría prospectiva, ¿qué pesa más ante la misma cantidad? | Las pérdidas ; Las ganancias ; Ambas pesan igual ; Depende del clima | 0 | Se llama aversión a la pérdida; Kahneman recibió el Nobel de Economía en 2002.
+
+@c-indefension-aprendida
+cat: psicologia
+type: curiosidad
+sub: Experimentos famosos
+level: 2
+claim: hecho
+title: Se puede «aprender» a no intentarlo, aunque la salida esté a la vista
+desc: Martin Seligman llamó a esto indefensión aprendida. Lo observó en 1967 en experimentos con perros que hoy se consideran éticamente polémicos.
+b: La indefensión aprendida es la condición de una persona o un animal que ha aprendido a comportarse de forma pasiva. Tiene la sensación de que no puede hacer nada y no reacciona, aunque existan oportunidades reales de cambiar una situación desagradable. El concepto lo formalizó en 1967 el psicólogo estadounidense Martin Seligman, en la Universidad de Pensilvania.
+b: Uno de los primeros experimentos, de Seligman y Steven Maier, usó tres grupos de perros. Un grupo solo estaba sujeto con arneses. Otro recibía pequeñas descargas eléctricas, pero podía detenerlas presionando una palanca. El tercero recibía las mismas descargas, pero su palanca no hacía nada: para esos perros, el dolor era inevitable.
+d: Después, los perros pasaron a un lugar donde podían escapar de las descargas con solo saltar una pequeña barrera. Los dos primeros grupos aprendieron enseguida a hacerlo. Muchos de los perros del tercer grupo, en cambio, no lo intentaban: se quedaban quietos, como si hubieran aprendido que nada de lo que hicieran serviría. Estos experimentos, que hoy resultarían muy polémicos por el trato a los animales, abrieron un campo de estudio enorme. La teoría se ha relacionado con la depresión y con la percepción de falta de control, aunque los especialistas advierten que no son situaciones idénticas. La lección más esperanzadora es que lo que se aprende también se puede desaprender: recuperar la sensación de control sobre las pequeñas cosas puede ayudar a romper el círculo.
+src: https://es.wikipedia.org/wiki/Indefensi%C3%B3n_aprendida | Wikipedia en español | Indefensión aprendida
+q: ¿Quién formalizó el concepto de indefensión aprendida? | Martin Seligman ; Sigmund Freud ; B. F. Skinner ; Iván Pávlov | 0 | Lo hizo en 1967, en la Universidad de Pensilvania.
+
+@c-motivacion-intrinseca
+cat: psicologia
+type: curiosidad
+sub: Educación
+level: 2
+claim: hecho
+title: Hacer algo porque te gusta motiva distinto que hacerlo por un premio
+desc: La teoría de la autodeterminación distingue la motivación intrínseca, la que nace de la propia actividad, de la extrínseca, que busca una recompensa externa.
+b: ¿Por qué hacemos lo que hacemos? La teoría de la autodeterminación es una de las grandes teorías de la psicología sobre la motivación. Se centra en hasta qué punto nuestra conducta nace de nosotros mismos, sin presiones externas. Surgió en los años setenta a partir de estudios que comparaban dos tipos de motivación, y a mediados de los ochenta ya se aceptaba como una teoría con sólido respaldo empírico.
+b: La motivación intrínseca consiste en hacer una actividad por sí misma, porque resulta interesante o satisfactoria, como leer una novela que te atrapa o tocar un instrumento por placer. La motivación extrínseca, en cambio, consiste en hacer algo para conseguir una meta externa: una nota, un sueldo, un premio o evitar un castigo.
+d: La teoría no considera que la motivación extrínseca sea mala. Explica que puede «internalizarse», es decir, que una persona puede llegar a hacer suya una actividad que empezó por obligación, hasta sentirla propia. Por ejemplo, alguien que empieza a hacer ejercicio por recomendación médica puede acabar disfrutándolo. Según esta teoría, la motivación propia se alimenta de tres necesidades psicológicas básicas: la autonomía, sentir que uno elige; la competencia, sentirse capaz; y la relación, sentirse conectado con los demás. Cuando un entorno, como una escuela o un trabajo, satisface estas necesidades, las personas tienden a implicarse más. Desde el año 2000, la investigación que aplica esta teoría ha crecido muchísimo en educación, deporte, salud y trabajo.
+src: https://es.wikipedia.org/wiki/Teor%C3%ADa_de_la_autodeterminaci%C3%B3n | Wikipedia en español | Teoría de la autodeterminación
+q: ¿Qué es la motivación intrínseca? | Hacer una actividad porque resulta interesante o satisfactoria en sí misma ; Hacerlo por dinero ; Hacerlo por miedo al castigo ; Hacerlo porque lo manda otro | 0 | La extrínseca busca una meta externa, como un premio.

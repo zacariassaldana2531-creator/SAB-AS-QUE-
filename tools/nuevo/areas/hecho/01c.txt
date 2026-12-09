@@ -1,0 +1,13 @@
+@c-formacion-habitos
+cat: psicologia
+type: curiosidad
+sub: Comportamiento social
+level: 1
+claim: hecho
+title: Formar un hábito no lleva 21 días: en un estudio, la media fue de 66
+desc: Según una investigación de Phillippa Lally y su equipo, el tiempo varió entre 18 y 254 días. Y casi la mitad de lo que hacemos a diario es por hábito.
+b: Un hábito es una rutina que repetimos con regularidad y que tiende a hacerse de forma casi inconsciente. La psicología moderna lo describe como una conducta aprendida que se vuelve una respuesta automática ante ciertas señales en un contexto estable, como lavarse los dientes al levantarse o mirar el móvil al sentarse en el sofá.
+b: ¿Cuánto se tarda en crear uno? Se repite a menudo que basta con 21 días, pero la investigación no respalda esa cifra exacta. En un estudio de la psicóloga Phillippa Lally y su equipo, los participantes tardaron una media de 66 días en que una nueva conducta se volviera todo lo automática que iba a llegar a ser. Y las diferencias entre personas fueron enormes: entre 18 y 254 días.
+d: Los hábitos pesan mucho en nuestra vida. Un estudio de 2002 de la psicóloga Wendy Wood y sus colegas estimó que alrededor del 43 % de nuestras conductas diarias se realizan por hábito. El periodista Charles Duhigg popularizó la idea del «bucle del hábito», formado por una señal, una rutina y una recompensa: por ejemplo, termina un programa de televisión, que es la señal; vamos a la nevera, la rutina; y comemos algo, la recompensa. Para cambiar un hábito, se suele recomendar identificar la señal y modificar la rutina y la recompensa. En el cerebro, los ganglios basales desempeñan un papel central en la formación y el mantenimiento de los hábitos. Parecen recordar el contexto que los desencadena, y por eso un viejo hábito puede reaparecer cuando vuelven las mismas señales.
+src: https://en.wikipedia.org/wiki/Habit | Wikipedia en inglés | Habit
+q: En el estudio de Lally, ¿cuánto se tardó de media en formar un hábito? | 66 días ; 7 días ; 21 días ; Un año | 0 | El rango fue de 18 a 254 días según la persona.
