@@ -1,0 +1,223 @@
+@c-paz-westfalia
+cat: geopolitica
+type: curiosidad
+sub: Estados y soberanía
+level: 2
+claim: hecho
+title: La idea moderna de Estado soberano nació con una paz firmada en 1648
+desc: La Paz de Westfalia terminó con la guerra de los Treinta Años y estableció que cada Estado manda dentro de sus fronteras. Fue el primer congreso diplomático moderno.
+b: El 24 de octubre de 1648 se firmaron en las ciudades de Osnabrück y Münster, en la región alemana de Westfalia, los tratados que pusieron fin a dos largas guerras: la de los Treinta Años, en Alemania, y la de los Ochenta Años, entre España y los Países Bajos. Participaron el emperador del Sacro Imperio, la Monarquía Hispánica, Francia, Suecia, las Provincias Unidas y numerosos príncipes alemanes.
+b: Aquella paz dio lugar al primer congreso diplomático moderno y a un nuevo orden en Europa basado en la soberanía nacional. Muchos historiadores le dan una importancia capital, porque estableció que la integridad territorial es la base de la existencia de los Estados.
+d: Antes de Westfalia predominaba una concepción feudal, en la que los territorios y sus habitantes eran un patrimonio hereditario de las familias gobernantes. A partir de entonces se fue imponiendo la idea de que cada Estado tiene autoridad suprema dentro de sus fronteras y que los demás no deben intervenir en sus asuntos internos. Por eso, en relaciones internacionales se habla del «sistema westfaliano» para referirse al mundo organizado en Estados soberanos e iguales en derechos. Ese principio sigue siendo la base del derecho internacional y de organizaciones como la ONU. Algunos especialistas discuten si los tratados de 1648 crearon realmente ese sistema o si su importancia se ha exagerado con el tiempo, pero Westfalia sigue siendo el símbolo de su nacimiento.
+src: https://es.wikipedia.org/wiki/Paz_de_Westfalia | Wikipedia en español | Paz de Westfalia
+q: ¿Qué principio se asocia a la Paz de Westfalia de 1648? | La soberanía de los Estados dentro de sus fronteras ; La unión de toda Europa en un solo país ; El fin de la monarquía ; La creación de la ONU | 0 | Puso fin a la guerra de los Treinta Años.
+
+@c-teoria-heartland
+cat: geopolitica
+type: curiosidad
+sub: Poder mundial
+level: 2
+claim: hecho
+title: Un geógrafo británico afirmó que quien controlara el centro de Eurasia controlaría el mundo
+desc: Es la teoría del Heartland, de Halford Mackinder. En 1919 la resumió en una frase que se convirtió en una de las más citadas de la geopolítica.
+b: A comienzos del siglo XX, el geógrafo y político inglés Halford Mackinder propuso una de las teorías más influyentes de la geopolítica: la teoría del Heartland, o «corazón continental». Según ella, el dominio de una región concreta del planeta permitiría dominar el mundo entero.
+b: Esa región pivote estaba formada por Europa del Este y Asia Central, una enorme zona interior de difícil acceso por mar. Mackinder pensaba que allí el poder terrestre tendría ventaja sobre el poder naval, gracias a su inaccesibilidad, a los nuevos medios de transporte por tierra, como el ferrocarril, y a sus abundantes recursos.
+d: Mackinder dividía la superficie terrestre en varias zonas. La principal era la «Isla Mundial», formada por Europa, Asia y África, el conjunto de tierras más grande, poblado y rico del planeta. En 1919 resumió su teoría en una frase famosa: «Quien gobierne en Europa del Este dominará el Heartland; quien gobierne el Heartland dominará la Isla Mundial; quien gobierne la Isla Mundial controlará el mundo». Según su razonamiento, quien controlara esa Isla Mundial dispondría de más de la mitad de los recursos del planeta. La teoría influyó en la estrategia de las grandes potencias durante el siglo XX, incluida la Guerra Fría, cuando la Unión Soviética ocupaba buena parte de ese corazón continental. Hoy se considera una teoría discutida, pero sigue siendo un clásico para entender cómo la geografía influye en el poder.
+src: https://es.wikipedia.org/wiki/Teor%C3%ADa_del_Heartland | Wikipedia en español | Teoría del Heartland
+q: Según la teoría del Heartland, ¿qué región era la clave para dominar el mundo? | Europa del Este y Asia Central ; Sudamérica ; Las islas del Pacífico ; El norte de África | 0 | La formuló Halford Mackinder; la resumió en una frase en 1919.
+
+@c-consejo-seguridad-veto
+cat: geopolitica
+type: curiosidad
+sub: Organismos internacionales
+level: 1
+claim: hecho
+title: Cinco países pueden bloquear cualquier decisión importante del Consejo de Seguridad de la ONU
+desc: Estados Unidos, Rusia, China, Francia y el Reino Unido tienen derecho de veto. El Consejo es el único órgano de la ONU cuyas decisiones son obligatorias.
+b: La Organización de las Naciones Unidas tiene varios órganos, pero el más poderoso es el Consejo de Seguridad, encargado de mantener la paz y la seguridad en el mundo. A diferencia de otras instituciones de la ONU, que solo pueden hacer recomendaciones, el Consejo puede adoptar decisiones vinculantes, llamadas resoluciones, que los países miembros están obligados a cumplir según la Carta de las Naciones Unidas.
+b: El Consejo tiene 15 miembros. Cinco son permanentes y tienen derecho de veto: Estados Unidos, Rusia, China, Francia y el Reino Unido. Los otros diez no son permanentes: la Asamblea General elige cinco cada año para un periodo de dos años. La presidencia del Consejo rota cada mes, por orden alfabético.
+d: Cada miembro tiene un voto, y las decisiones necesitan en general al menos nueve votos a favor. Pero en los asuntos importantes, basta con que uno de los cinco miembros permanentes vote en contra para bloquear la decisión, aunque los otros catorce estén a favor. Ese es el famoso veto. Los cinco permanentes son las principales potencias vencedoras de la Segunda Guerra Mundial, cuando se creó la ONU, en 1945. Junto con el Consejo, otros organismos internacionales marcan la economía mundial, como el Fondo Monetario Internacional, que ayuda a países con problemas financieros, y la Organización Mundial del Comercio, que regula el comercio entre países. El veto es muy criticado, porque permite a una potencia bloquear acciones que la afectan a ella o a sus aliados, y desde hace años se debate una reforma del Consejo.
+src: https://es.wikipedia.org/wiki/Consejo_de_Seguridad_de_las_Naciones_Unidas | Wikipedia en español | Consejo de Seguridad de las Naciones Unidas
+q: ¿Cuántos miembros permanentes con derecho de veto tiene el Consejo de Seguridad de la ONU? | Cinco ; Quince ; Diez ; Uno | 0 | Estados Unidos, Rusia, China, Francia y el Reino Unido.
+
+@c-inmunidad-diplomatica
+cat: geopolitica
+type: curiosidad
+sub: Diplomacia
+level: 1
+claim: hecho
+title: Un diplomático extranjero no puede ser juzgado por los tribunales del país donde trabaja
+desc: Es la inmunidad diplomática, regulada por la Convención de Viena de 1961. No existe para proteger a la persona, sino para que pueda hacer su trabajo.
+b: La inmunidad diplomática protege a los diplomáticos que trabajan en otro país. Gozan de inviolabilidad personal, están exentos de ciertos impuestos y no pueden ser juzgados por los tribunales civiles ni penales del país donde residen. El derecho se extiende también a sus familias.
+b: Esta protección no se concede en beneficio de la persona, sino para que pueda ejercer correctamente sus funciones. Se acordó históricamente porque el diplomático representa a otro Estado soberano, y se buscaba que nadie pudiera entorpecer su trabajo, por ejemplo presionándolo con detenciones o juicios.
+d: La inmunidad diplomática está regulada por la Convención de Viena sobre Relaciones Diplomáticas, de 1961, y la de los cónsules por otra Convención de Viena, de 1963. Un detalle importante: solo el gobierno del país que representa el diplomático puede renunciar a su inmunidad. Si un diplomático comete un delito grave, el país anfitrión no puede juzgarlo, pero sí puede declararlo «persona non grata» y obligarlo a abandonar el país, o pedir a su gobierno que retire la inmunidad. Las embajadas, además, son inviolables: las autoridades locales no pueden entrar sin permiso. Este sistema, que a veces se critica por los abusos que permite, es una de las bases de la diplomacia: garantiza que los países puedan comunicarse incluso en los momentos de mayor tensión.
+src: https://es.wikipedia.org/wiki/Inmunidad_diplom%C3%A1tica | Wikipedia en español | Inmunidad diplomática
+q: ¿Quién puede renunciar a la inmunidad de un diplomático? | Solo el gobierno del país que representa ; El propio diplomático ; El juez del país anfitrión ; La policía local | 0 | Está regulada por la Convención de Viena de 1961.
+
+@c-ventaja-comparativa
+cat: geopolitica
+type: curiosidad
+sub: Comercio internacional
+level: 2
+claim: hecho
+title: A un país le conviene comerciar aunque lo produzca todo más caro que los demás
+desc: Es la idea de la ventaja comparativa, de David Ricardo. Cada país gana especializándose en aquello en que es relativamente menos ineficiente.
+b: ¿Por qué comercian los países? A principios del siglo XIX, el economista británico David Ricardo dio una respuesta que sigue siendo la base de la teoría del comercio internacional: la ventaja comparativa. Según ella, los países tienden a especializarse en producir y exportar los bienes que fabrican con un coste relativamente más bajo, y a importar aquellos que producen de forma relativamente más cara.
+b: La parte sorprendente es esta: aunque un país fabrique todos sus productos de forma más cara que el resto del mundo, le sigue conviniendo comerciar. Le basta con especializarse en aquello en lo que su desventaja es menor, e intercambiarlo por lo demás.
+d: La idea de Ricardo supuso un avance respecto a la de Adam Smith, que hablaba de ventaja absoluta: producir algo más barato que nadie. Para Ricardo, lo decisivo no son los costes absolutos, sino los relativos. Un ejemplo cotidiano ayuda a entenderlo: una abogada que escribe a máquina más rápido que su secretario hace bien en dedicarse a los juicios y dejarle a él la mecanografía, porque así ambos producen más en conjunto. Con los países pasa lo mismo: si cada uno se concentra en lo que hace comparativamente mejor y luego intercambia, todos pueden salir ganando. El modelo original partía de supuestos simplificados, como solo dos países, comercio libre y sin costes de transporte. Aun así, sigue siendo uno de los argumentos centrales a favor del comercio internacional.
+src: https://es.wikipedia.org/wiki/Ventaja_comparativa | Wikipedia en español | Ventaja comparativa
+q: Según la ventaja comparativa, ¿en qué debe especializarse un país? | En lo que produce con un coste relativamente menor ; Solo en lo que nadie más produce ; En todo a la vez ; En lo más caro | 0 | La formuló David Ricardo a principios del siglo XIX.
+
+@c-poder-blando
+cat: geopolitica
+type: curiosidad
+sub: Poder mundial
+level: 1
+claim: hecho
+title: Las películas, la música y las universidades también son una forma de poder
+desc: Se llama «poder blando»: influir en otros países con la cultura y las ideas en lugar de la fuerza. El término lo acuñó Joseph Nye en 1990.
+b: Un país puede influir en otros de dos maneras. Una es el poder duro: la fuerza militar o la presión económica, como las amenazas, las sanciones o la guerra. La otra es el poder blando: la capacidad de atraer y persuadir mediante la cultura, las ideas y la diplomacia.
+b: El término lo acuñó el profesor de la Universidad de Harvard Joseph Nye en su libro de 1990 sobre la naturaleza cambiante del poder estadounidense, y lo desarrolló en 2004 en otro libro titulado precisamente «Poder blando». Para Nye, el poder es la capacidad de influir en el comportamiento de otros para obtener los resultados que uno desea.
+d: El poder blando funciona por atracción: cuando otros países admiran tu cultura, comparten tus valores o quieren parecerse a ti, es más fácil que sigan tu liderazgo sin necesidad de obligarlos. Son ejemplos de poder blando el cine de Hollywood, la música, las grandes universidades que atraen a estudiantes de todo el mundo, la gastronomía, el deporte o los programas de ayuda internacional. Países como Corea del Sur han ganado mucha influencia internacional gracias a su música, sus series y su cultura popular. El concepto ha sido muy usado, aunque también discutido: algunos críticos señalan que es difícil de medir y que no siempre se traduce en influencia real. Con los años, se ha hablado también de «poder inteligente», que combina el poder blando y el duro según la situación.
+src: https://es.wikipedia.org/wiki/Poder_blando | Wikipedia en español | Poder blando
+q: ¿Qué es el «poder blando»? | Influir en otros países con la cultura, las ideas y la diplomacia ; La fuerza militar ; Las sanciones económicas ; El control de internet | 0 | El término lo acuñó Joseph Nye en 1990.
+
+@c-sanciones-embargo
+cat: geopolitica
+type: curiosidad
+sub: Comercio internacional
+level: 1
+claim: hecho
+title: Un embargo comercial es legal, pero un bloqueo puede considerarse un acto de guerra
+desc: Las sanciones económicas son castigos comerciales y financieros que un país impone a otro. El embargo es su forma más severa.
+b: Una sanción económica es una penalización comercial y financiera que uno o varios países imponen a un Estado, a un grupo o a una persona. Puede incluir aranceles, barreras al comercio o restricciones a las operaciones financieras, como congelar cuentas o prohibir transferencias.
+b: Las sanciones no se imponen necesariamente por motivos económicos. A menudo responden a razones políticas, militares o sociales: presionar a un gobierno para que cambie su conducta, castigar violaciones de derechos humanos o frenar un programa de armas. Son una herramienta intermedia entre la diplomacia y la fuerza militar.
+d: Su forma más severa es el embargo: la prohibición parcial o total del comercio y las transacciones con un país o un grupo de países, impuesta para conseguir un resultado concreto. Los embargos se consideran barreras legales al comercio y no deben confundirse con los bloqueos. La diferencia es importante: un bloqueo impide físicamente, por ejemplo con barcos de guerra, que entren o salgan mercancías de un país, y suele considerarse un acto de guerra. Las sanciones son muy debatidas. Sus defensores las ven como una alternativa a la guerra; sus críticos señalan que a menudo no cambian la conducta de los gobiernos y que sus efectos los sufre sobre todo la población, con escasez de productos y empeoramiento de la economía.
+src: https://es.wikipedia.org/wiki/Sanci%C3%B3n_econ%C3%B3mica | Wikipedia en español | Sanción económica
+q: ¿Qué diferencia a un bloqueo de un embargo? | El bloqueo impide físicamente el comercio y suele considerarse un acto de guerra ; No hay ninguna diferencia ; El embargo es militar ; El bloqueo solo afecta a la comida | 0 | El embargo es una prohibición legal del comercio.
+
+@c-polaridad-mundial
+cat: geopolitica
+type: curiosidad
+sub: Poder mundial
+level: 2
+claim: hecho
+title: El mundo puede tener uno, dos o varios centros de poder, y eso cambia las reglas del juego
+desc: Los expertos hablan de mundo unipolar, bipolar o multipolar. La Guerra Fría fue el gran ejemplo de mundo bipolar.
+b: En relaciones internacionales, la polaridad describe cómo se reparte el poder en el mundo en un momento determinado. Depende de cuántas potencias tienen capacidad real de influir en el sistema internacional, según factores como su fuerza militar, su capacidad nuclear, su peso en los organismos internacionales o su influencia cultural.
+b: Hay tres grandes modelos. En un mundo unipolar, una sola potencia domina. En un mundo bipolar, dos grandes potencias se reparten la influencia. Y en un mundo multipolar, varias potencias compiten entre sí.
+d: El ejemplo clásico de mundo bipolar es la Guerra Fría, entre el final de la Segunda Guerra Mundial y 1991, cuando Estados Unidos y la Unión Soviética lideraban dos bloques enfrentados. Tras la disolución de la Unión Soviética, muchos analistas describieron un momento unipolar, con Estados Unidos como única superpotencia. Hoy se debate si el mundo avanza hacia un sistema multipolar, con el ascenso de China y el peso creciente de otras potencias regionales. Cada modelo tiene sus riesgos. Algunos teóricos sostienen que el mundo bipolar era más estable, porque las reglas estaban claras; otros creen que un mundo con varias potencias equilibradas reduce el riesgo de que una sola imponga su voluntad. Comprender la polaridad ayuda a interpretar los grandes cambios del poder global.
+src: https://es.wikipedia.org/wiki/Polaridad_(relaciones_internacionales) | Wikipedia en español | Polaridad (relaciones internacionales)
+q: ¿Qué tipo de mundo fue la Guerra Fría, según la polaridad? | Bipolar ; Unipolar ; Multipolar ; Apolar | 0 | Estados Unidos y la Unión Soviética lideraban dos bloques enfrentados.
+
+@c-zona-economica-exclusiva
+cat: geopolitica
+type: curiosidad
+sub: Fronteras
+level: 1
+claim: hecho
+title: Los países controlan los recursos del mar hasta 370 kilómetros de su costa
+desc: Es la zona económica exclusiva, de 200 millas náuticas. No da soberanía plena sobre el agua, pero sí sobre la pesca, el petróleo o la energía del viento.
+b: Los mares también tienen fronteras. La Convención de las Naciones Unidas sobre el Derecho del Mar, de 1982, establece varias franjas. La más cercana a la costa es el mar territorial, de hasta 12 millas náuticas, sobre el que el país tiene plena soberanía, casi como si fuera tierra firme.
+b: Más allá está la zona económica exclusiva, que se extiende hasta las 200 millas náuticas, unos 370 kilómetros, desde la costa. En ella, el país tiene derechos especiales para explorar y explotar los recursos marinos: pesca, petróleo, gas, minerales e incluso la producción de energía a partir del agua y el viento.
+d: La diferencia entre ambas franjas es importante. En el mar territorial, el Estado tiene soberanía plena sobre las aguas. En la zona económica exclusiva, en cambio, solo tiene derechos sobre los recursos: los barcos de otros países pueden navegar libremente por ella. Además, en algunos casos un país puede reclamar derechos sobre la plataforma continental más allá de las 200 millas, hasta un máximo de 350. Estas reglas explican por qué las pequeñas islas tienen tanto valor estratégico: una isla diminuta en medio del océano puede dar a su país una enorme zona económica exclusiva a su alrededor. Por eso muchas disputas territoriales actuales giran en torno a islas, islotes y arrecifes, sobre todo en zonas ricas en pesca o hidrocarburos.
+src: https://es.wikipedia.org/wiki/Zona_econ%C3%B3mica_exclusiva | Wikipedia en español | Zona económica exclusiva
+q: ¿Hasta qué distancia de la costa llega la zona económica exclusiva? | 200 millas náuticas, unos 370 km ; 12 millas náuticas ; 1.000 km ; 5 km | 0 | El mar territorial, con soberanía plena, llega solo a 12 millas.
+
+@c-trampa-tucidides
+cat: geopolitica
+type: curiosidad
+sub: Poder mundial
+level: 2
+claim: hecho
+title: Una frase escrita hace 2.400 años se usa hoy para analizar la rivalidad entre Estados Unidos y China
+desc: Es la «trampa de Tucídides»: el riesgo de guerra cuando una potencia emergente desafía a la dominante. La popularizó el politólogo Graham Allison.
+b: El historiador griego Tucídides escribió sobre la guerra del Peloponeso entre Atenas y Esparta, en el siglo V antes de Cristo. En su obra explicó la causa de fondo del conflicto con una idea que se ha hecho famosa: fue el ascenso de Atenas y el temor que eso provocó en Esparta lo que hizo inevitable la guerra.
+b: Inspirándose en esa frase, el politólogo estadounidense Graham Allison acuñó en 2012, en un artículo para el Financial Times, la expresión «trampa de Tucídides». La popularizó en 2015 y la desarrolló en su libro de 2017 «Destinados a la guerra». Describe el riesgo de conflicto que surge cuando una potencia en ascenso rivaliza con una potencia dominante.
+d: Allison creó el concepto pensando en la relación entre Estados Unidos y China en el siglo XXI. Para respaldarlo, analizó dieciséis casos históricos de potencias emergentes que desafiaban a otras dominantes, como Alemania frente al Reino Unido antes de la Primera Guerra Mundial, y concluyó que la mayoría terminaron en guerra. Pero su mensaje no es fatalista: también estudió los casos en que se evitó el conflicto, y señaló que para lograrlo hicieron falta enormes y dolorosos ajustes tanto del país en ascenso como del dominante. El concepto ha sido muy influyente y también criticado. Algunos historiadores cuestionan la selección de casos o la interpretación de Tucídides, y recuerdan que la guerra nunca es inevitable.
+src: https://es.wikipedia.org/wiki/Trampa_de_Tuc%C3%ADdides | Wikipedia en español | Trampa de Tucídides
+q: ¿Qué describe la «trampa de Tucídides»? | El riesgo de guerra cuando una potencia emergente desafía a la dominante ; Un truco de los espías griegos ; Una estrategia naval ; Un tipo de tratado de paz | 0 | La popularizó Graham Allison inspirándose en la guerra entre Atenas y Esparta.
+
+@c-estrecho-ormuz
+cat: geopolitica
+type: curiosidad
+sub: Puntos estratégicos
+level: 1
+claim: hecho
+title: Por un estrecho de unos 39 kilómetros en su parte más angosta pasa cerca del 20 % del petróleo del mundo
+desc: El estrecho de Ormuz es la única salida marítima del golfo Pérsico. Por eso es uno de los puntos más vigilados del planeta.
+b: El estrecho de Ormuz une el golfo Pérsico con el golfo de Omán y, a través de él, con el océano Índico. En su costa norte está Irán, y en la sur, la península de Musandam, compartida por los Emiratos Árabes Unidos y un enclave de Omán. Tiene unos 167 kilómetros de largo, y su anchura varía entre unos 97 y 39 kilómetros.
+b: Su importancia es enorme porque es la salida al mar del golfo Pérsico, una de las regiones más ricas en petróleo del mundo. Según la fuente consultada, casi el 20 % del petróleo mundial y alrededor del 35 % del que se comercia por mar atraviesan este estrecho.
+d: Por allí sale buena parte del petróleo y el gas de países como Arabia Saudita, los Emiratos Árabes Unidos, Irak, Kuwait, Catar e Irán. Entre 2023 y 2025, alrededor del 20 % del gas natural licuado y el 25 % del comercio marítimo de petróleo del mundo pasaron cada año por Ormuz. Los expertos llaman a estos lugares «puntos de estrangulamiento»: pasos estrechos por los que circula una parte enorme del comercio mundial y que, si se cierran o se vuelven peligrosos, pueden disparar los precios en todo el planeta. Otros puntos de este tipo son el canal de Suez, el canal de Panamá, el estrecho de Malaca, entre Indonesia y Malasia, y el de Bab el-Mandeb, a la entrada del mar Rojo. Cualquier tensión en Ormuz se nota de inmediato en el precio del petróleo.
+src: https://es.wikipedia.org/wiki/Estrecho_de_Ormuz | Wikipedia en español | Estrecho de Ormuz
+q: ¿Por qué es tan importante el estrecho de Ormuz? | Porque por él sale buena parte del petróleo del golfo Pérsico ; Porque es el más largo del mundo ; Porque une dos continentes americanos ; Porque es un destino turístico | 0 | Casi el 20 % del petróleo mundial pasa por él.
+
+@c-destruccion-mutua-asegurada
+cat: geopolitica
+type: curiosidad
+sub: Seguridad
+level: 2
+claim: hecho
+title: Durante la Guerra Fría, la paz dependió de que una guerra nuclear destruyera a ambos bandos
+desc: Es la doctrina de la «destrucción mutua asegurada», cuyas siglas en inglés forman la palabra MAD, «loco». También se resume como «1 + 1 = 0».
+b: La destrucción mutua asegurada es una doctrina militar según la cual cualquier uso de armas nucleares por uno de dos bandos enfrentados provocaría la destrucción completa de ambos: del atacante y del atacado. Sus siglas en inglés, MAD, forman una palabra que significa «loco», y también se resume con la fórmula «1 + 1 = 0». Se atribuye su concepción al matemático John von Neumann.
+b: La idea se basa en la disuasión. Si los dos bandos tienen suficientes armas nucleares para sobrevivir a un primer ataque y responder con un contraataque devastador, ninguno tiene interés en atacar primero, porque sabe que eso significaría su propia aniquilación.
+d: Paradójicamente, durante toda la Guerra Fría, esta amenaza de destrucción total entre Estados Unidos y la Unión Soviética mantuvo una especie de «paz helada». Cuando la única consecuencia posible de un conflicto es la propia desaparición, el impulso de iniciar una guerra se reduce hasta casi desaparecer. Por eso las superpotencias se enfrentaron indirectamente, en conflictos de otros países, pero nunca de forma directa. La doctrina tiene críticos, que señalan que la paz basada en la amenaza de una catástrofe es muy frágil: un error, una falsa alarma o un malentendido podrían desencadenar una guerra nuclear. Durante la Guerra Fría hubo varios momentos de enorme tensión, como la crisis de los misiles de Cuba de 1962. La disuasión nuclear sigue siendo hoy un pilar de la estrategia de las potencias que tienen estas armas.
+src: https://es.wikipedia.org/wiki/Destrucci%C3%B3n_mutua_asegurada | Wikipedia en español | Destrucción mutua asegurada
+q: ¿En qué se basa la «destrucción mutua asegurada»? | En que un ataque nuclear destruiría a ambos bandos, lo que disuade de atacar ; En que solo un país tiene armas nucleares ; En el desarme total ; En una alianza militar | 0 | Sus siglas en inglés forman MAD, «loco».
+
+@c-sur-global
+cat: geopolitica
+type: curiosidad
+sub: Poder mundial
+level: 1
+claim: hecho
+title: El «Sur Global» no es un lugar del mapa: también incluye países del hemisferio norte
+desc: El término agrupa a los países en desarrollo con una historia de colonialismo y grandes desigualdades. Ha sustituido en parte a la expresión «tercer mundo».
+b: El Sur Global es un término usado para referirse al conjunto de países en desarrollo, lo que antes se llamaba a menudo «tercer mundo». A pesar de su nombre, no es una categoría estrictamente geográfica: incluye países del hemisferio norte, como la India o buena parte de África y Asia, e incluso puede referirse a las regiones más pobres dentro de países ricos.
+b: Lo que tienen en común los países del Sur Global es, habitualmente, una historia de colonialismo y neocolonialismo, y estructuras sociales y económicas con grandes desigualdades en el nivel de vida, la esperanza de vida o el acceso a los recursos.
+d: La mayoría de estos países se asocian con ingresos bajos, altos niveles de pobreza, un crecimiento rápido de la población, problemas de vivienda, oportunidades educativas limitadas y sistemas de salud con carencias. El término se usa en los estudios poscoloniales y en el análisis de las relaciones internacionales, en parte porque evita expresiones jerárquicas como «tercer mundo» o «países subdesarrollados». En los últimos años, el Sur Global ha ganado peso político: varios de sus países, como la India o Brasil, buscan una mayor voz en las instituciones internacionales y en la economía mundial, y a menudo mantienen posiciones propias frente a las grandes potencias. El concepto también es criticado, porque agrupa a países muy distintos entre sí, desde potencias emergentes hasta naciones muy pobres.
+src: https://es.wikipedia.org/wiki/Sur_global | Wikipedia en español | Sur global
+q: ¿Qué tienen en común, por lo general, los países del Sur Global? | Una historia de colonialismo y grandes desigualdades ; Que todos están en el hemisferio sur ; Que todos son ricos ; Que hablan el mismo idioma | 0 | El término ha sustituido en parte a «tercer mundo».
+
+@c-corte-internacional-justicia
+cat: geopolitica
+type: curiosidad
+sub: Organismos internacionales
+level: 1
+claim: hecho
+title: Los países también pueden llevarse a juicio entre ellos, en un tribunal de La Haya
+desc: La Corte Internacional de Justicia es el principal tribunal de la ONU. Resuelve disputas entre Estados, no juzga a personas.
+b: La Corte Internacional de Justicia es el principal órgano judicial de las Naciones Unidas. Se estableció en 1945 en La Haya, en los Países Bajos, y desde 1946 continúa la labor de la antigua Corte Permanente de Justicia Internacional. Su estatuto forma parte de la Carta de las Naciones Unidas.
+b: Tiene dos funciones principales. La primera es resolver, mediante sentencias, las disputas que le presentan los Estados, por ejemplo sobre fronteras, recursos o la interpretación de un tratado. La segunda es emitir opiniones consultivas sobre cuestiones jurídicas que le plantean la Asamblea General, el Consejo de Seguridad u otros organismos autorizados de la ONU.
+d: Un detalle que a menudo se confunde: la Corte Internacional de Justicia juzga disputas entre Estados, no a personas. Los individuos acusados de crímenes de guerra, genocidio o crímenes de lesa humanidad pueden ser juzgados por otro tribunal distinto, la Corte Penal Internacional, que también tiene su sede en La Haya. Otra particularidad es que, en general, la Corte solo puede resolver un caso si los Estados implicados aceptan su jurisdicción. Y aunque sus sentencias son obligatorias, no tiene policía propia para hacerlas cumplir. Aun así, ha resuelto numerosas disputas territoriales y marítimas de forma pacífica, también entre países de América Latina, y es uno de los pilares del derecho internacional.
+src: https://es.wikipedia.org/wiki/Corte_Internacional_de_Justicia | Wikipedia en español | Corte Internacional de Justicia
+q: ¿A quién juzga la Corte Internacional de Justicia? | A los Estados en sus disputas entre ellos ; A personas acusadas de crímenes ; A empresas privadas ; A los diplomáticos | 0 | Las personas son juzgadas por la Corte Penal Internacional.
+
+@c-convencion-refugiados
+cat: geopolitica
+type: curiosidad
+sub: Derecho internacional
+level: 1
+claim: hecho
+title: Un refugiado no puede ser devuelto a un país donde su vida corre peligro
+desc: Es el principio de no devolución, recogido en la Convención sobre el Estatuto de los Refugiados de 1951. Al principio solo protegía a refugiados europeos.
+b: La Convención sobre el Estatuto de los Refugiados es un tratado internacional que define quién es un refugiado, cuáles son sus derechos y qué responsabilidades tienen los países que les conceden asilo. También establece quiénes no pueden considerarse refugiados, como los criminales de guerra.
+b: Se aprobó el 28 de julio de 1951 en una conferencia especial de las Naciones Unidas celebrada en Ginebra. Al principio estaba limitada a proteger a los refugiados europeos de la Segunda Guerra Mundial, pero un protocolo de 1967 eliminó esas restricciones de lugar y de tiempo, y la convención pasó a aplicarse a refugiados de todo el mundo.
+d: Uno de sus principios más importantes es el de no devolución: un país no puede expulsar a un refugiado a un territorio donde su vida o su libertad estén en peligro. La convención prevé también documentos de viaje para los refugiados. Un refugiado no es lo mismo que un migrante: el refugiado huye de persecución, guerra o violencia y no puede volver a su país con seguridad, mientras que un migrante suele trasladarse por otros motivos, como buscar trabajo. Aunque a veces se la llama «convención de Ginebra», no forma parte de los Convenios de Ginebra sobre el derecho de la guerra. Hoy hay decenas de millones de personas desplazadas por la fuerza en el mundo, y esta convención sigue siendo la base de su protección.
+src: https://es.wikipedia.org/wiki/Convenci%C3%B3n_sobre_el_Estatuto_de_los_Refugiados | Wikipedia en español | Convención sobre el Estatuto de los Refugiados
+q: ¿Qué establece el principio de no devolución? | Que no se puede devolver a un refugiado a un lugar donde corre peligro ; Que los refugiados deben volver a su país ; Que no pueden viajar ; Que pierden su nacionalidad | 0 | La convención se aprobó en 1951 y se amplió en 1967.
+
+@c-dilema-seguridad
+cat: geopolitica
+type: curiosidad
+sub: Seguridad
+level: 2
+claim: hecho
+title: Cuando un país se arma para sentirse más seguro, puede acabar haciendo el mundo más peligroso
+desc: Es el «dilema de seguridad»: las medidas defensivas de un Estado son vistas como amenazas por otros, que responden igual. Así empiezan las carreras armamentistas.
+b: El dilema de seguridad es un concepto de las relaciones internacionales que explica una paradoja. Un Estado, para sentirse más seguro, aumenta su fuerza militar o firma alianzas. Pero otros Estados pueden interpretar esas medidas como una amenaza y responder haciendo lo mismo.
+b: El resultado es una espiral: cada país se arma porque los demás se arman, y todos terminan menos seguros que al principio. Por eso este fenómeno también se conoce como modelo espiral. La clave está en que es muy difícil distinguir si las armas de otro país son defensivas u ofensivas, y en la duda, se suele suponer lo peor.
+d: El dilema tiene otra cara: no solo la fuerza puede ser peligrosa, también la debilidad. Si una nación es demasiado fuerte, otros pueden verla como una provocación. Pero si es demasiado débil, un posible agresor puede pensar que no será capaz de defenderse. Así, tanto la fuerza como la debilidad pueden alterar el equilibrio. El dilema de seguridad ayuda a explicar las carreras armamentistas, como la competencia nuclear entre Estados Unidos y la Unión Soviética durante la Guerra Fría, o la escalada de tensiones antes de la Primera Guerra Mundial. Para romper la espiral, los Estados recurren a herramientas como los tratados de control de armas, la transparencia militar, las inspecciones mutuas o las medidas de confianza, que buscan reducir la incertidumbre sobre las intenciones del otro.
+src: https://es.wikipedia.org/wiki/Dilema_de_seguridad | Wikipedia en español | Dilema de seguridad
+q: ¿Qué explica el «dilema de seguridad»? | Que armarse para estar seguro puede provocar que otros se armen y aumente el peligro ; Que la paz es imposible ; Que solo los países pequeños se arman ; Que las alianzas siempre fallan | 0 | También se conoce como modelo espiral.

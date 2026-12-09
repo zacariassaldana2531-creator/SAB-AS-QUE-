@@ -1,0 +1,111 @@
+@c-fuego-griego
+cat: historia
+type: curiosidad
+sub: Edad Media
+level: 1
+claim: hecho
+title: El «fuego griego» de Bizancio ardía sobre el agua, y su fórmula se perdió para siempre
+desc: Esta arma incendiaria salvó Constantinopla en dos asedios. Era un secreto de Estado tan bien guardado que hoy nadie sabe con certeza cómo se fabricaba.
+b: El Imperio bizantino, heredero del Imperio romano en Oriente, tenía un arma temida por todos sus enemigos: el fuego griego. Era una sustancia incendiaria que se lanzaba como un chorro de líquido ardiente y que tenía una propiedad aterradora: seguía ardiendo incluso después de caer al agua. Por eso se usaba sobre todo en las batallas navales.
+b: Según la tradición, la inventó un refugiado cristiano de Siria llamado Calínico, originario de Heliópolis. Algunos autores creen que pudo aprender el secreto de los alquimistas de Alejandría. Los bizantinos la lanzaban mediante sifones presurizados, un sistema que los distinguía de otros pueblos que usaban mezclas incendiarias.
+d: El fuego griego dio a Bizancio una enorme ventaja tecnológica y fue responsable de importantes victorias, en especial la salvación de Constantinopla en dos asedios musulmanes, lo que aseguró la continuidad del imperio. Su fórmula era un secreto de Estado guardado con enorme celo, hasta el punto de que se ha perdido. Sus ingredientes siguen siendo objeto de debate, y se han propuesto, entre otros, petróleo crudo, cal viva, azufre y salitre. La impresión que causó en los cruzados fue tan grande que el nombre «fuego griego» acabó usándose para cualquier arma incendiaria, incluidas las de árabes, chinos y mongoles, aunque sus fórmulas eran distintas. Es uno de los grandes secretos tecnológicos perdidos de la historia.
+src: https://es.wikipedia.org/wiki/Fuego_griego | Wikipedia en español | Fuego griego
+q: ¿Qué propiedad hacía tan temido al fuego griego? | Seguía ardiendo incluso sobre el agua ; Era invisible ; Explotaba al tocar el aire frío ; Solo funcionaba de noche | 0 | Su fórmula, secreto de Estado bizantino, se ha perdido.
+
+@c-caida-constantinopla
+cat: historia
+type: curiosidad
+sub: Edad Media
+level: 1
+claim: hecho
+title: La caída de Constantinopla en 1453 puso fin a un imperio que había durado casi 1.500 años
+desc: El sultán otomano Mehmed II tomó la ciudad tras 53 días de asedio, con cañones que disparaban balas de 500 kilos. Muchos historiadores sitúan ahí el fin de la Edad Media.
+b: El 29 de mayo de 1453, el ejército del Imperio otomano, dirigido por el joven sultán Mehmed II, tomó Constantinopla, la capital del Imperio bizantino. Fue el final de un asedio de 53 días que había empezado el 6 de abril. La ciudad la defendía el emperador Constantino XI Paleólogo, con fuerzas muy inferiores en número.
+b: Con su caída terminó, de hecho, el Imperio romano, un Estado que había comenzado hacia el año 27 antes de Cristo y que había sobrevivido en Oriente casi 1.500 años. Mehmed II, apodado desde entonces «el Conquistador», convirtió la ciudad en la nueva capital otomana. Hoy se llama Estambul.
+d: El asedio marcó también un punto de inflexión en la historia militar. Constantinopla estaba protegida por las famosas Murallas Teodosianas, que habían resistido durante siglos, y por una gran cadena de hierro que cerraba la entrada del puerto del Cuerno de Oro a los barcos enemigos. Pero los otomanos usaron la pólvora a gran escala: sus enormes cañones disparaban balas de unos 500 kilos a distancias de 1,5 kilómetros y abrieron brechas en las murallas. Era el anuncio de que las fortificaciones medievales ya no bastaban. Para muchos historiadores, la caída de Constantinopla marca el final de la Edad Media y el comienzo de la Edad Moderna. Además, abrió el camino a la expansión otomana por Europa oriental.
+src: https://es.wikipedia.org/wiki/Ca%C3%ADda_de_Constantinopla | Wikipedia en español | Caída de Constantinopla
+q: ¿En qué año cayó Constantinopla en manos otomanas? | En 1453 ; En 1492 ; En 1066 ; En 1789 | 0 | La tomó el sultán Mehmed II tras 53 días de asedio.
+
+@c-imperio-gupta
+cat: historia
+type: curiosidad
+sub: Antigüedad
+level: 2
+claim: hecho
+title: El ajedrez y la numeración que usamos hoy tienen raíces en la India del Imperio gupta
+desc: Entre los años 320 y 550, la dinastía Gupta gobernó el norte de la India en una época de esplendor científico y cultural. De ahí proceden avances que todavía usamos.
+b: El Imperio gupta fue uno de los grandes imperios de la historia de la India. Gobernado por la dinastía Gupta entre los años 320 y 550, ocupó la mayor parte del norte de la India y de los actuales Pakistán oriental y Bangladés. Fue una época de paz y prosperidad que impulsó el arte, la literatura y la ciencia, y en la que el hinduismo adquirió muchas de sus características principales.
+b: En matemáticas y astronomía destacaron estudiosos como Aryabhata y Varahamihira. La numeración india de este periodo es el primer sistema de numeración con notación posicional en base diez, el antecedente de las cifras que usamos hoy, que llegaron a Europa a través del mundo árabe. Se cree que Aryabhata estuvo entre los primeros matemáticos en usar el concepto del cero.
+d: Los astrónomos de la época estudiaron los eclipses de Sol y de Luna y los explicaron como sombras proyectadas sobre la Tierra o la Luna. También se cree que en este periodo se originó el ajedrez. Su forma primitiva, del siglo VI, se llamaba chaturanga, que significa «cuatro divisiones militares»: infantería, caballería, elefantes y carros. Esas piezas evolucionaron hasta convertirse en los actuales peones, caballos, alfiles y torres. En la literatura brilló el poeta y dramaturgo Kalidasa, una de las grandes figuras del sánscrito clásico. El comercio con el exterior fue tan intenso que la mitología y la arquitectura hinduista y budista se extendieron hasta Camboya, Tailandia, Indonesia y Borneo.
+src: https://es.wikipedia.org/wiki/Imperio_gupta | Wikipedia en español | Imperio gupta
+q: ¿Qué juego se cree que se originó en la época del Imperio gupta? | El ajedrez ; El dominó ; Los naipes ; El go | 0 | Su forma primitiva se llamaba chaturanga.
+
+@c-numeracion-maya
+cat: historia
+type: curiosidad
+sub: América antigua
+level: 1
+claim: hecho
+title: Los mayas contaban de 20 en 20 y usaban el cero hace más de 1.600 años
+desc: Con solo puntos, rayas y un símbolo para el cero podían escribir cualquier número. El primer cero explícito aparece en monumentos del año 357.
+b: Los mayas usaban un sistema de numeración vigesimal, es decir, en base 20, en lugar de la base 10 que usamos nosotros. Era un sistema muy sencillo: un punto valía 1, y una raya horizontal valía 5. Combinando puntos y rayas podían escribir cualquier número del 0 al 19.
+b: Su gran aportación fue el cero. El sistema de puntos y rayas se usaba en Mesoamérica desde alrededor del año 1000 antes de Cristo, y los mayas le añadieron un símbolo para el cero. Su primer uso explícito aparece grabado en monumentos del año 357. Puede que sea una de las apariciones más tempranas del concepto del cero en el mundo, aunque es posible que el sistema babilónico se adelantara.
+d: Para los números mayores, los mayas usaban la posición, como nosotros, pero en vertical. El símbolo de abajo indicaba las unidades; el de la segunda posición se multiplicaba por 20; el de la tercera, por 400; y así sucesivamente. En el periodo Posclásico, el cero se representaba con una concha o caracol. Al principio servía para indicar que una posición estaba vacía en los cálculos del calendario, y con el tiempo se convirtió en un número para hacer operaciones. Los mayas lo usaron en sus textos durante más de mil años, hasta que los españoles acabaron con su uso. Este sistema les permitió hacer complejos cálculos astronómicos y llevar con precisión sus famosos calendarios.
+src: https://es.wikipedia.org/wiki/Numeraci%C3%B3n_maya | Wikipedia en español | Numeración maya
+q: ¿En qué base contaban los mayas? | En base 20 ; En base 10 ; En base 2 ; En base 60 | 0 | Usaban puntos, rayas y un símbolo para el cero.
+
+@c-95-tesis
+cat: historia
+type: curiosidad
+sub: Edad Moderna
+level: 1
+claim: hecho
+title: Lutero escribió sus 95 tesis para un debate académico, y acabaron dividiendo la Iglesia
+desc: En 1517 criticó la venta de indulgencias. Es posible que clavara sus tesis en una puerta de Wittenberg, pero lo decisivo fue que se imprimieron y difundieron por toda Europa.
+b: En 1517, Martín Lutero, profesor de Teología en la Universidad de Wittenberg, en Alemania, escribió una lista de 95 proposiciones para un debate académico. Su título oficial era «Cuestionamiento al poder y eficacia de las indulgencias», aunque se conocen como las 95 tesis. Con ellas empezó la Reforma protestante, un cisma en la Iglesia católica que cambió para siempre la historia de Europa.
+b: Lutero criticaba la venta de indulgencias, unos certificados que, según la creencia católica de la época, reducían el castigo en el purgatorio por los pecados. Para él, el verdadero arrepentimiento era interior, y comprar indulgencias llevaba a los cristianos a evitarlo y a dar menos a los pobres.
+d: La imagen de Lutero clavando sus tesis en la puerta de una iglesia es famosa, pero no es segura. Es posible que lo hiciera, ese mismo día o a mediados de noviembre, siguiendo la costumbre de la universidad. Lo realmente decisivo fue otra cosa: las tesis se reimprimieron rápidamente, se tradujeron y se difundieron por todo el Sacro Imperio y el resto de Europa, gracias a la imprenta. Se inició así una guerra de panfletos con el predicador de indulgencias Johann Tetzel, que hizo todavía más famoso a Lutero. Sus superiores lo juzgaron por herejía, y en 1521 fue excomulgado. Curiosamente, no se conserva ninguna copia de la primera edición de Wittenberg, quizá porque Lutero no era famoso y nadie imaginaba la importancia del documento.
+src: https://es.wikipedia.org/wiki/Las_noventa_y_cinco_tesis | Wikipedia en español | Las noventa y cinco tesis
+q: ¿Qué criticaba Lutero en sus 95 tesis? | La venta de indulgencias ; El uso del latín ; Los impuestos del rey ; La imprenta | 0 | Las escribió en 1517 e iniciaron la Reforma protestante.
+
+@c-trata-atlantica
+cat: historia
+type: curiosidad
+sub: África
+level: 2
+claim: hecho
+title: Unos 12 millones de africanos fueron llevados a la fuerza a través del Atlántico
+desc: La trata transatlántica duró unos 400 años. Entre 1,2 y 2,4 millones de personas murieron solo durante la travesía.
+b: La trata transatlántica fue el transporte forzado de personas africanas esclavizadas hacia América y Europa. Los portugueses fueron los primeros en llevar esclavos a través del Atlántico en el siglo XVI: en 1526 completaron el primer viaje de este tipo a Brasil. Otros europeos los siguieron pronto, y el comercio se prolongó hasta el siglo XIX.
+b: Las estimaciones actuales indican que entre 12 y 12,8 millones de africanos fueron transportados a través del océano en un periodo de unos 400 años. La mayoría procedía de África Central y Occidental. Los barcos negreros seguían la ruta del llamado comercio triangular, y su travesía por el Atlántico se conocía como el «paso medio».
+d: Las condiciones eran atroces. Los traficantes trataban a las personas como carga que debía transportarse lo más rápido y barato posible. Entre 1,2 y 2,4 millones murieron durante la travesía, y millones más perecieron tras su llegada a América. Antes del embarque, las personas eran encerradas en fortalezas costeras llamadas factorías. En América se las obligaba a trabajar en plantaciones de azúcar, café, tabaco, cacao y algodón, en minas de oro y plata y en muchos otros oficios. El Caribe, incluida La Española, fue uno de los grandes destinos de la trata. En 1807, el Parlamento británico aprobó la abolición del comercio de esclavos, y en las décadas siguientes otros países lo prohibieron. Las consecuencias de la trata siguen marcando las sociedades de América y África.
+src: https://es.wikipedia.org/wiki/Comercio_atl%C3%A1ntico_de_esclavos | Wikipedia en español | Comercio atlántico de esclavos
+q: ¿Cuántos africanos, aproximadamente, fueron transportados en la trata transatlántica? | Unos 12 millones ; Unos 100.000 ; Unos 500 millones ; Unos 50.000 | 0 | Durante unos 400 años; entre 1,2 y 2,4 millones murieron en la travesía.
+
+@c-restauracion-meiji
+cat: historia
+type: curiosidad
+sub: Edad contemporánea
+level: 2
+claim: hecho
+title: Hasta la era Meiji, la mayoría de los japoneses no tenían apellido
+desc: A partir de 1868, Japón abolió los privilegios de los samuráis, permitió los apellidos a la población e impuso el servicio militar obligatorio para modernizarse.
+b: La Restauración Meiji fue una cadena de cambios que transformó la política y la sociedad de Japón a partir de 1868. Durante siglos, el país había estado gobernado de hecho por los shogunes, jefes militares de la familia Tokugawa, mientras el emperador tenía un papel simbólico. En 1866, los dominios de Satsuma y Choshu se aliaron para acabar con el shogunato, que terminó en 1867.
+b: En enero de 1868, en la guerra Boshin, derrotaron al ejército del antiguo shogun. Comenzó así la era Meiji. En la práctica, el poder no pasó al emperador, sino a una oligarquía de líderes. Pero el país cambió de forma radical: se abolieron los privilegios especiales de los samuráis y se permitió a la gente común tener apellido, algo que hasta entonces era un privilegio de la aristocracia.
+d: Japón emprendió una modernización acelerada siguiendo modelos occidentales. El 10 de enero de 1873, el gobierno impuso el servicio militar obligatorio: todos los hombres de 20 años debían servir en el ejército, sin importar su clase social, lo que puso fin al monopolio militar de los samuráis. El país construyó un sistema nacional de ferrocarriles y comunicaciones modernas, y sus zonas industriales crecieron muchísimo, provocando grandes migraciones del campo a la ciudad. También se legalizó el cristianismo y se reforzó el sintoísmo como religión ligada a la familia imperial. Los cambios provocaron inestabilidad y rebeliones, pero en pocas décadas Japón pasó de ser un país aislado a convertirse en una potencia industrial y militar.
+src: https://es.wikipedia.org/wiki/Restauraci%C3%B3n_Meiji | Wikipedia en español | Restauración Meiji
+q: ¿Qué derecho obtuvo la gente común en Japón durante la era Meiji? | Tener apellido ; Elegir al emperador ; Ser samurái ; No pagar impuestos | 0 | Hasta entonces, el apellido era un privilegio de la aristocracia.
+
+@c-unificacion-alemana
+cat: historia
+type: curiosidad
+sub: Edad contemporánea
+level: 1
+claim: hecho
+title: El Imperio alemán se proclamó en Francia, en el Salón de los Espejos de Versalles
+desc: Hasta 1871, Alemania estaba dividida en decenas de Estados. Bismarck la unificó en torno a Prusia y el rey Guillermo I fue proclamado káiser en territorio francés.
+b: Hasta la segunda mitad del siglo XIX, Alemania no existía como país unificado. Su territorio era un mosaico político de 39 Estados independientes, entre los que destacaban el Imperio austriaco y el Reino de Prusia. Tras las guerras napoleónicas, la idea de unirlos en un solo Estado fue ganando fuerza.
+b: Un primer paso fue económico: en 1834 se creó una unión aduanera, el Zollverein, que formó un mercado común entre Prusia y otros Estados alemanes. La unidad política llegó después, de la mano de Otto von Bismarck, primer ministro de Prusia desde 1862 y conocido como «el Canciller de Hierro». Bismarck quería una Alemania unida bajo la dirección de Prusia y sin Austria.
+d: Para lograrlo, Prusia libró varias guerras. La última fue la guerra franco-prusiana, que terminó con una victoria prusiana sobre Francia. Como gesto de triunfo, el rey de Prusia, Guillermo I, fue proclamado káiser, es decir, emperador, de Alemania el 18 de enero de 1871 en la Galería de los Espejos del palacio de Versalles, cerca de París. Nació así el Imperio alemán, que reunía Estados hasta entonces independientes como Prusia, Baviera o Sajonia. Francia perdió además Alsacia y Lorena, que serían territorio alemán hasta 1919. La humillación de aquella ceremonia no se olvidó: casi medio siglo después, en 1919, Alemania tuvo que firmar el tratado que puso fin a la Primera Guerra Mundial en ese mismo salón.
+src: https://es.wikipedia.org/wiki/Unificaci%C3%B3n_alemana | Wikipedia en español | Unificación alemana
+q: ¿Dónde fue proclamado el Imperio alemán en 1871? | En el palacio de Versalles, en Francia ; En Berlín ; En Viena ; En Múnich | 0 | Guillermo I fue proclamado káiser en la Galería de los Espejos.

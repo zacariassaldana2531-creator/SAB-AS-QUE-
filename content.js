@@ -1,4 +1,4 @@
-/* Lumbrario — Base de contenido v6 (919 contenidos, 1001 preguntas).
+/* Lumbrario — Base de contenido v6 (943 contenidos, 1025 preguntas).
  * Cada contenido tiene fuentes verificadas automáticamente contra el texto de la fuente.
  * Tipos: "articulo" | "curiosidad" | "mito". Estado: "publicado" | "borrador". Nivel: 1-3.
  * Este archivo lo puede regenerar el panel admin (admin.html → Publicar → Descargar content.js).
@@ -47405,6 +47405,894 @@ window.SQ_CONTENT = {
      "note": "Publicación, con datos verificados contra las fuentes"
     }
    ]
+  },
+  {
+   "id": "c-fuego-griego",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Edad Media",
+   "title": "El «fuego griego» de Bizancio ardía sobre el agua, y su fórmula se perdió para siempre",
+   "desc": "Esta arma incendiaria salvó Constantinopla en dos asedios. Era un secreto de Estado tan bien guardado que hoy nadie sabe con certeza cómo se fabricaba.",
+   "body": "El Imperio bizantino, heredero del Imperio romano en Oriente, tenía un arma temida por todos sus enemigos: el fuego griego. Era una sustancia incendiaria que se lanzaba como un chorro de líquido ardiente y que tenía una propiedad aterradora: seguía ardiendo incluso después de caer al agua. Por eso se usaba sobre todo en las batallas navales.\n\nSegún la tradición, la inventó un refugiado cristiano de Siria llamado Calínico, originario de Heliópolis. Algunos autores creen que pudo aprender el secreto de los alquimistas de Alejandría. Los bizantinos la lanzaban mediante sifones presurizados, un sistema que los distinguía de otros pueblos que usaban mezclas incendiarias.",
+   "deep": "El fuego griego dio a Bizancio una enorme ventaja tecnológica y fue responsable de importantes victorias, en especial la salvación de Constantinopla en dos asedios musulmanes, lo que aseguró la continuidad del imperio. Su fórmula era un secreto de Estado guardado con enorme celo, hasta el punto de que se ha perdido. Sus ingredientes siguen siendo objeto de debate, y se han propuesto, entre otros, petróleo crudo, cal viva, azufre y salitre. La impresión que causó en los cruzados fue tan grande que el nombre «fuego griego» acabó usándose para cualquier arma incendiaria, incluidas las de árabes, chinos y mongoles, aunque sus fórmulas eran distintas. Es uno de los grandes secretos tecnológicos perdidos de la historia.",
+   "sources": [
+    {
+     "t": "Wikipedia — Fuego griego",
+     "org": "Wikipedia en español",
+     "title": "Fuego griego",
+     "u": "https://es.wikipedia.org/wiki/Fuego_griego",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-caida-constantinopla",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Edad Media",
+   "title": "La caída de Constantinopla en 1453 puso fin a un imperio que había durado casi 1.500 años",
+   "desc": "El sultán otomano Mehmed II tomó la ciudad tras 53 días de asedio, con cañones que disparaban balas de 500 kilos. Muchos historiadores sitúan ahí el fin de la Edad Media.",
+   "body": "El 29 de mayo de 1453, el ejército del Imperio otomano, dirigido por el joven sultán Mehmed II, tomó Constantinopla, la capital del Imperio bizantino. Fue el final de un asedio de 53 días que había empezado el 6 de abril. La ciudad la defendía el emperador Constantino XI Paleólogo, con fuerzas muy inferiores en número.\n\nCon su caída terminó, de hecho, el Imperio romano, un Estado que había comenzado hacia el año 27 antes de Cristo y que había sobrevivido en Oriente casi 1.500 años. Mehmed II, apodado desde entonces «el Conquistador», convirtió la ciudad en la nueva capital otomana. Hoy se llama Estambul.",
+   "deep": "El asedio marcó también un punto de inflexión en la historia militar. Constantinopla estaba protegida por las famosas Murallas Teodosianas, que habían resistido durante siglos, y por una gran cadena de hierro que cerraba la entrada del puerto del Cuerno de Oro a los barcos enemigos. Pero los otomanos usaron la pólvora a gran escala: sus enormes cañones disparaban balas de unos 500 kilos a distancias de 1,5 kilómetros y abrieron brechas en las murallas. Era el anuncio de que las fortificaciones medievales ya no bastaban. Para muchos historiadores, la caída de Constantinopla marca el final de la Edad Media y el comienzo de la Edad Moderna. Además, abrió el camino a la expansión otomana por Europa oriental.",
+   "sources": [
+    {
+     "t": "Wikipedia — Caída de Constantinopla",
+     "org": "Wikipedia en español",
+     "title": "Caída de Constantinopla",
+     "u": "https://es.wikipedia.org/wiki/Ca%C3%ADda_de_Constantinopla",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-imperio-gupta",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "historia",
+   "sub": "Antigüedad",
+   "title": "El ajedrez y la numeración que usamos hoy tienen raíces en la India del Imperio gupta",
+   "desc": "Entre los años 320 y 550, la dinastía Gupta gobernó el norte de la India en una época de esplendor científico y cultural. De ahí proceden avances que todavía usamos.",
+   "body": "El Imperio gupta fue uno de los grandes imperios de la historia de la India. Gobernado por la dinastía Gupta entre los años 320 y 550, ocupó la mayor parte del norte de la India y de los actuales Pakistán oriental y Bangladés. Fue una época de paz y prosperidad que impulsó el arte, la literatura y la ciencia, y en la que el hinduismo adquirió muchas de sus características principales.\n\nEn matemáticas y astronomía destacaron estudiosos como Aryabhata y Varahamihira. La numeración india de este periodo es el primer sistema de numeración con notación posicional en base diez, el antecedente de las cifras que usamos hoy, que llegaron a Europa a través del mundo árabe. Se cree que Aryabhata estuvo entre los primeros matemáticos en usar el concepto del cero.",
+   "deep": "Los astrónomos de la época estudiaron los eclipses de Sol y de Luna y los explicaron como sombras proyectadas sobre la Tierra o la Luna. También se cree que en este periodo se originó el ajedrez. Su forma primitiva, del siglo VI, se llamaba chaturanga, que significa «cuatro divisiones militares»: infantería, caballería, elefantes y carros. Esas piezas evolucionaron hasta convertirse en los actuales peones, caballos, alfiles y torres. En la literatura brilló el poeta y dramaturgo Kalidasa, una de las grandes figuras del sánscrito clásico. El comercio con el exterior fue tan intenso que la mitología y la arquitectura hinduista y budista se extendieron hasta Camboya, Tailandia, Indonesia y Borneo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Imperio gupta",
+     "org": "Wikipedia en español",
+     "title": "Imperio gupta",
+     "u": "https://es.wikipedia.org/wiki/Imperio_gupta",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-numeracion-maya",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "historia",
+   "sub": "América antigua",
+   "title": "Los mayas contaban de 20 en 20 y usaban el cero hace más de 1.600 años",
+   "desc": "Con solo puntos, rayas y un símbolo para el cero podían escribir cualquier número. El primer cero explícito aparece en monumentos del año 357.",
+   "body": "Los mayas usaban un sistema de numeración vigesimal, es decir, en base 20, en lugar de la base 10 que usamos nosotros. Era un sistema muy sencillo: un punto valía 1, y una raya horizontal valía 5. Combinando puntos y rayas podían escribir cualquier número del 0 al 19.\n\nSu gran aportación fue el cero. El sistema de puntos y rayas se usaba en Mesoamérica desde alrededor del año 1000 antes de Cristo, y los mayas le añadieron un símbolo para el cero. Su primer uso explícito aparece grabado en monumentos del año 357. Puede que sea una de las apariciones más tempranas del concepto del cero en el mundo, aunque es posible que el sistema babilónico se adelantara.",
+   "deep": "Para los números mayores, los mayas usaban la posición, como nosotros, pero en vertical. El símbolo de abajo indicaba las unidades; el de la segunda posición se multiplicaba por 20; el de la tercera, por 400; y así sucesivamente. En el periodo Posclásico, el cero se representaba con una concha o caracol. Al principio servía para indicar que una posición estaba vacía en los cálculos del calendario, y con el tiempo se convirtió en un número para hacer operaciones. Los mayas lo usaron en sus textos durante más de mil años, hasta que los españoles acabaron con su uso. Este sistema les permitió hacer complejos cálculos astronómicos y llevar con precisión sus famosos calendarios.",
+   "sources": [
+    {
+     "t": "Wikipedia — Numeración maya",
+     "org": "Wikipedia en español",
+     "title": "Numeración maya",
+     "u": "https://es.wikipedia.org/wiki/Numeraci%C3%B3n_maya",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-95-tesis",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Edad Moderna",
+   "title": "Lutero escribió sus 95 tesis para un debate académico, y acabaron dividiendo la Iglesia",
+   "desc": "En 1517 criticó la venta de indulgencias. Es posible que clavara sus tesis en una puerta de Wittenberg, pero lo decisivo fue que se imprimieron y difundieron por toda Europa.",
+   "body": "En 1517, Martín Lutero, profesor de Teología en la Universidad de Wittenberg, en Alemania, escribió una lista de 95 proposiciones para un debate académico. Su título oficial era «Cuestionamiento al poder y eficacia de las indulgencias», aunque se conocen como las 95 tesis. Con ellas empezó la Reforma protestante, un cisma en la Iglesia católica que cambió para siempre la historia de Europa.\n\nLutero criticaba la venta de indulgencias, unos certificados que, según la creencia católica de la época, reducían el castigo en el purgatorio por los pecados. Para él, el verdadero arrepentimiento era interior, y comprar indulgencias llevaba a los cristianos a evitarlo y a dar menos a los pobres.",
+   "deep": "La imagen de Lutero clavando sus tesis en la puerta de una iglesia es famosa, pero no es segura. Es posible que lo hiciera, ese mismo día o a mediados de noviembre, siguiendo la costumbre de la universidad. Lo realmente decisivo fue otra cosa: las tesis se reimprimieron rápidamente, se tradujeron y se difundieron por todo el Sacro Imperio y el resto de Europa, gracias a la imprenta. Se inició así una guerra de panfletos con el predicador de indulgencias Johann Tetzel, que hizo todavía más famoso a Lutero. Sus superiores lo juzgaron por herejía, y en 1521 fue excomulgado. Curiosamente, no se conserva ninguna copia de la primera edición de Wittenberg, quizá porque Lutero no era famoso y nadie imaginaba la importancia del documento.",
+   "sources": [
+    {
+     "t": "Wikipedia — Las noventa y cinco tesis",
+     "org": "Wikipedia en español",
+     "title": "Las noventa y cinco tesis",
+     "u": "https://es.wikipedia.org/wiki/Las_noventa_y_cinco_tesis",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-trata-atlantica",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "historia",
+   "sub": "África",
+   "title": "Unos 12 millones de africanos fueron llevados a la fuerza a través del Atlántico",
+   "desc": "La trata transatlántica duró unos 400 años. Entre 1,2 y 2,4 millones de personas murieron solo durante la travesía.",
+   "body": "La trata transatlántica fue el transporte forzado de personas africanas esclavizadas hacia América y Europa. Los portugueses fueron los primeros en llevar esclavos a través del Atlántico en el siglo XVI: en 1526 completaron el primer viaje de este tipo a Brasil. Otros europeos los siguieron pronto, y el comercio se prolongó hasta el siglo XIX.\n\nLas estimaciones actuales indican que entre 12 y 12,8 millones de africanos fueron transportados a través del océano en un periodo de unos 400 años. La mayoría procedía de África Central y Occidental. Los barcos negreros seguían la ruta del llamado comercio triangular, y su travesía por el Atlántico se conocía como el «paso medio».",
+   "deep": "Las condiciones eran atroces. Los traficantes trataban a las personas como carga que debía transportarse lo más rápido y barato posible. Entre 1,2 y 2,4 millones murieron durante la travesía, y millones más perecieron tras su llegada a América. Antes del embarque, las personas eran encerradas en fortalezas costeras llamadas factorías. En América se las obligaba a trabajar en plantaciones de azúcar, café, tabaco, cacao y algodón, en minas de oro y plata y en muchos otros oficios. El Caribe, incluida La Española, fue uno de los grandes destinos de la trata. En 1807, el Parlamento británico aprobó la abolición del comercio de esclavos, y en las décadas siguientes otros países lo prohibieron. Las consecuencias de la trata siguen marcando las sociedades de América y África.",
+   "sources": [
+    {
+     "t": "Wikipedia — Comercio atlántico de esclavos",
+     "org": "Wikipedia en español",
+     "title": "Comercio atlántico de esclavos",
+     "u": "https://es.wikipedia.org/wiki/Comercio_atl%C3%A1ntico_de_esclavos",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-restauracion-meiji",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "historia",
+   "sub": "Edad contemporánea",
+   "title": "Hasta la era Meiji, la mayoría de los japoneses no tenían apellido",
+   "desc": "A partir de 1868, Japón abolió los privilegios de los samuráis, permitió los apellidos a la población e impuso el servicio militar obligatorio para modernizarse.",
+   "body": "La Restauración Meiji fue una cadena de cambios que transformó la política y la sociedad de Japón a partir de 1868. Durante siglos, el país había estado gobernado de hecho por los shogunes, jefes militares de la familia Tokugawa, mientras el emperador tenía un papel simbólico. En 1866, los dominios de Satsuma y Choshu se aliaron para acabar con el shogunato, que terminó en 1867.\n\nEn enero de 1868, en la guerra Boshin, derrotaron al ejército del antiguo shogun. Comenzó así la era Meiji. En la práctica, el poder no pasó al emperador, sino a una oligarquía de líderes. Pero el país cambió de forma radical: se abolieron los privilegios especiales de los samuráis y se permitió a la gente común tener apellido, algo que hasta entonces era un privilegio de la aristocracia.",
+   "deep": "Japón emprendió una modernización acelerada siguiendo modelos occidentales. El 10 de enero de 1873, el gobierno impuso el servicio militar obligatorio: todos los hombres de 20 años debían servir en el ejército, sin importar su clase social, lo que puso fin al monopolio militar de los samuráis. El país construyó un sistema nacional de ferrocarriles y comunicaciones modernas, y sus zonas industriales crecieron muchísimo, provocando grandes migraciones del campo a la ciudad. También se legalizó el cristianismo y se reforzó el sintoísmo como religión ligada a la familia imperial. Los cambios provocaron inestabilidad y rebeliones, pero en pocas décadas Japón pasó de ser un país aislado a convertirse en una potencia industrial y militar.",
+   "sources": [
+    {
+     "t": "Wikipedia — Restauración Meiji",
+     "org": "Wikipedia en español",
+     "title": "Restauración Meiji",
+     "u": "https://es.wikipedia.org/wiki/Restauraci%C3%B3n_Meiji",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-unificacion-alemana",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Edad contemporánea",
+   "title": "El Imperio alemán se proclamó en Francia, en el Salón de los Espejos de Versalles",
+   "desc": "Hasta 1871, Alemania estaba dividida en decenas de Estados. Bismarck la unificó en torno a Prusia y el rey Guillermo I fue proclamado káiser en territorio francés.",
+   "body": "Hasta la segunda mitad del siglo XIX, Alemania no existía como país unificado. Su territorio era un mosaico político de 39 Estados independientes, entre los que destacaban el Imperio austriaco y el Reino de Prusia. Tras las guerras napoleónicas, la idea de unirlos en un solo Estado fue ganando fuerza.\n\nUn primer paso fue económico: en 1834 se creó una unión aduanera, el Zollverein, que formó un mercado común entre Prusia y otros Estados alemanes. La unidad política llegó después, de la mano de Otto von Bismarck, primer ministro de Prusia desde 1862 y conocido como «el Canciller de Hierro». Bismarck quería una Alemania unida bajo la dirección de Prusia y sin Austria.",
+   "deep": "Para lograrlo, Prusia libró varias guerras. La última fue la guerra franco-prusiana, que terminó con una victoria prusiana sobre Francia. Como gesto de triunfo, el rey de Prusia, Guillermo I, fue proclamado káiser, es decir, emperador, de Alemania el 18 de enero de 1871 en la Galería de los Espejos del palacio de Versalles, cerca de París. Nació así el Imperio alemán, que reunía Estados hasta entonces independientes como Prusia, Baviera o Sajonia. Francia perdió además Alsacia y Lorena, que serían territorio alemán hasta 1919. La humillación de aquella ceremonia no se olvidó: casi medio siglo después, en 1919, Alemania tuvo que firmar el tratado que puso fin a la Primera Guerra Mundial en ese mismo salón.",
+   "sources": [
+    {
+     "t": "Wikipedia — Unificación alemana",
+     "org": "Wikipedia en español",
+     "title": "Unificación alemana",
+     "u": "https://es.wikipedia.org/wiki/Unificaci%C3%B3n_alemana",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-paz-westfalia",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "geopolitica",
+   "sub": "Estados y soberanía",
+   "title": "La idea moderna de Estado soberano nació con una paz firmada en 1648",
+   "desc": "La Paz de Westfalia terminó con la guerra de los Treinta Años y estableció que cada Estado manda dentro de sus fronteras. Fue el primer congreso diplomático moderno.",
+   "body": "El 24 de octubre de 1648 se firmaron en las ciudades de Osnabrück y Münster, en la región alemana de Westfalia, los tratados que pusieron fin a dos largas guerras: la de los Treinta Años, en Alemania, y la de los Ochenta Años, entre España y los Países Bajos. Participaron el emperador del Sacro Imperio, la Monarquía Hispánica, Francia, Suecia, las Provincias Unidas y numerosos príncipes alemanes.\n\nAquella paz dio lugar al primer congreso diplomático moderno y a un nuevo orden en Europa basado en la soberanía nacional. Muchos historiadores le dan una importancia capital, porque estableció que la integridad territorial es la base de la existencia de los Estados.",
+   "deep": "Antes de Westfalia predominaba una concepción feudal, en la que los territorios y sus habitantes eran un patrimonio hereditario de las familias gobernantes. A partir de entonces se fue imponiendo la idea de que cada Estado tiene autoridad suprema dentro de sus fronteras y que los demás no deben intervenir en sus asuntos internos. Por eso, en relaciones internacionales se habla del «sistema westfaliano» para referirse al mundo organizado en Estados soberanos e iguales en derechos. Ese principio sigue siendo la base del derecho internacional y de organizaciones como la ONU. Algunos especialistas discuten si los tratados de 1648 crearon realmente ese sistema o si su importancia se ha exagerado con el tiempo, pero Westfalia sigue siendo el símbolo de su nacimiento.",
+   "sources": [
+    {
+     "t": "Wikipedia — Paz de Westfalia",
+     "org": "Wikipedia en español",
+     "title": "Paz de Westfalia",
+     "u": "https://es.wikipedia.org/wiki/Paz_de_Westfalia",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-teoria-heartland",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "geopolitica",
+   "sub": "Poder mundial",
+   "title": "Un geógrafo británico afirmó que quien controlara el centro de Eurasia controlaría el mundo",
+   "desc": "Es la teoría del Heartland, de Halford Mackinder. En 1919 la resumió en una frase que se convirtió en una de las más citadas de la geopolítica.",
+   "body": "A comienzos del siglo XX, el geógrafo y político inglés Halford Mackinder propuso una de las teorías más influyentes de la geopolítica: la teoría del Heartland, o «corazón continental». Según ella, el dominio de una región concreta del planeta permitiría dominar el mundo entero.\n\nEsa región pivote estaba formada por Europa del Este y Asia Central, una enorme zona interior de difícil acceso por mar. Mackinder pensaba que allí el poder terrestre tendría ventaja sobre el poder naval, gracias a su inaccesibilidad, a los nuevos medios de transporte por tierra, como el ferrocarril, y a sus abundantes recursos.",
+   "deep": "Mackinder dividía la superficie terrestre en varias zonas. La principal era la «Isla Mundial», formada por Europa, Asia y África, el conjunto de tierras más grande, poblado y rico del planeta. En 1919 resumió su teoría en una frase famosa: «Quien gobierne en Europa del Este dominará el Heartland; quien gobierne el Heartland dominará la Isla Mundial; quien gobierne la Isla Mundial controlará el mundo». Según su razonamiento, quien controlara esa Isla Mundial dispondría de más de la mitad de los recursos del planeta. La teoría influyó en la estrategia de las grandes potencias durante el siglo XX, incluida la Guerra Fría, cuando la Unión Soviética ocupaba buena parte de ese corazón continental. Hoy se considera una teoría discutida, pero sigue siendo un clásico para entender cómo la geografía influye en el poder.",
+   "sources": [
+    {
+     "t": "Wikipedia — Teoría del Heartland",
+     "org": "Wikipedia en español",
+     "title": "Teoría del Heartland",
+     "u": "https://es.wikipedia.org/wiki/Teor%C3%ADa_del_Heartland",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-consejo-seguridad-veto",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "geopolitica",
+   "sub": "Organismos internacionales",
+   "title": "Cinco países pueden bloquear cualquier decisión importante del Consejo de Seguridad de la ONU",
+   "desc": "Estados Unidos, Rusia, China, Francia y el Reino Unido tienen derecho de veto. El Consejo es el único órgano de la ONU cuyas decisiones son obligatorias.",
+   "body": "La Organización de las Naciones Unidas tiene varios órganos, pero el más poderoso es el Consejo de Seguridad, encargado de mantener la paz y la seguridad en el mundo. A diferencia de otras instituciones de la ONU, que solo pueden hacer recomendaciones, el Consejo puede adoptar decisiones vinculantes, llamadas resoluciones, que los países miembros están obligados a cumplir según la Carta de las Naciones Unidas.\n\nEl Consejo tiene 15 miembros. Cinco son permanentes y tienen derecho de veto: Estados Unidos, Rusia, China, Francia y el Reino Unido. Los otros diez no son permanentes: la Asamblea General elige cinco cada año para un periodo de dos años. La presidencia del Consejo rota cada mes, por orden alfabético.",
+   "deep": "Cada miembro tiene un voto, y las decisiones necesitan en general al menos nueve votos a favor. Pero en los asuntos importantes, basta con que uno de los cinco miembros permanentes vote en contra para bloquear la decisión, aunque los otros catorce estén a favor. Ese es el famoso veto. Los cinco permanentes son las principales potencias vencedoras de la Segunda Guerra Mundial, cuando se creó la ONU, en 1945. Junto con el Consejo, otros organismos internacionales marcan la economía mundial, como el Fondo Monetario Internacional, que ayuda a países con problemas financieros, y la Organización Mundial del Comercio, que regula el comercio entre países. El veto es muy criticado, porque permite a una potencia bloquear acciones que la afectan a ella o a sus aliados, y desde hace años se debate una reforma del Consejo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Consejo de Seguridad de las Naciones Unidas",
+     "org": "Wikipedia en español",
+     "title": "Consejo de Seguridad de las Naciones Unidas",
+     "u": "https://es.wikipedia.org/wiki/Consejo_de_Seguridad_de_las_Naciones_Unidas",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-inmunidad-diplomatica",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "geopolitica",
+   "sub": "Diplomacia",
+   "title": "Un diplomático extranjero no puede ser juzgado por los tribunales del país donde trabaja",
+   "desc": "Es la inmunidad diplomática, regulada por la Convención de Viena de 1961. No existe para proteger a la persona, sino para que pueda hacer su trabajo.",
+   "body": "La inmunidad diplomática protege a los diplomáticos que trabajan en otro país. Gozan de inviolabilidad personal, están exentos de ciertos impuestos y no pueden ser juzgados por los tribunales civiles ni penales del país donde residen. El derecho se extiende también a sus familias.\n\nEsta protección no se concede en beneficio de la persona, sino para que pueda ejercer correctamente sus funciones. Se acordó históricamente porque el diplomático representa a otro Estado soberano, y se buscaba que nadie pudiera entorpecer su trabajo, por ejemplo presionándolo con detenciones o juicios.",
+   "deep": "La inmunidad diplomática está regulada por la Convención de Viena sobre Relaciones Diplomáticas, de 1961, y la de los cónsules por otra Convención de Viena, de 1963. Un detalle importante: solo el gobierno del país que representa el diplomático puede renunciar a su inmunidad. Si un diplomático comete un delito grave, el país anfitrión no puede juzgarlo, pero sí puede declararlo «persona non grata» y obligarlo a abandonar el país, o pedir a su gobierno que retire la inmunidad. Las embajadas, además, son inviolables: las autoridades locales no pueden entrar sin permiso. Este sistema, que a veces se critica por los abusos que permite, es una de las bases de la diplomacia: garantiza que los países puedan comunicarse incluso en los momentos de mayor tensión.",
+   "sources": [
+    {
+     "t": "Wikipedia — Inmunidad diplomática",
+     "org": "Wikipedia en español",
+     "title": "Inmunidad diplomática",
+     "u": "https://es.wikipedia.org/wiki/Inmunidad_diplom%C3%A1tica",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ventaja-comparativa",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "geopolitica",
+   "sub": "Comercio internacional",
+   "title": "A un país le conviene comerciar aunque lo produzca todo más caro que los demás",
+   "desc": "Es la idea de la ventaja comparativa, de David Ricardo. Cada país gana especializándose en aquello en que es relativamente menos ineficiente.",
+   "body": "¿Por qué comercian los países? A principios del siglo XIX, el economista británico David Ricardo dio una respuesta que sigue siendo la base de la teoría del comercio internacional: la ventaja comparativa. Según ella, los países tienden a especializarse en producir y exportar los bienes que fabrican con un coste relativamente más bajo, y a importar aquellos que producen de forma relativamente más cara.\n\nLa parte sorprendente es esta: aunque un país fabrique todos sus productos de forma más cara que el resto del mundo, le sigue conviniendo comerciar. Le basta con especializarse en aquello en lo que su desventaja es menor, e intercambiarlo por lo demás.",
+   "deep": "La idea de Ricardo supuso un avance respecto a la de Adam Smith, que hablaba de ventaja absoluta: producir algo más barato que nadie. Para Ricardo, lo decisivo no son los costes absolutos, sino los relativos. Un ejemplo cotidiano ayuda a entenderlo: una abogada que escribe a máquina más rápido que su secretario hace bien en dedicarse a los juicios y dejarle a él la mecanografía, porque así ambos producen más en conjunto. Con los países pasa lo mismo: si cada uno se concentra en lo que hace comparativamente mejor y luego intercambia, todos pueden salir ganando. El modelo original partía de supuestos simplificados, como solo dos países, comercio libre y sin costes de transporte. Aun así, sigue siendo uno de los argumentos centrales a favor del comercio internacional.",
+   "sources": [
+    {
+     "t": "Wikipedia — Ventaja comparativa",
+     "org": "Wikipedia en español",
+     "title": "Ventaja comparativa",
+     "u": "https://es.wikipedia.org/wiki/Ventaja_comparativa",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-poder-blando",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "geopolitica",
+   "sub": "Poder mundial",
+   "title": "Las películas, la música y las universidades también son una forma de poder",
+   "desc": "Se llama «poder blando»: influir en otros países con la cultura y las ideas en lugar de la fuerza. El término lo acuñó Joseph Nye en 1990.",
+   "body": "Un país puede influir en otros de dos maneras. Una es el poder duro: la fuerza militar o la presión económica, como las amenazas, las sanciones o la guerra. La otra es el poder blando: la capacidad de atraer y persuadir mediante la cultura, las ideas y la diplomacia.\n\nEl término lo acuñó el profesor de la Universidad de Harvard Joseph Nye en su libro de 1990 sobre la naturaleza cambiante del poder estadounidense, y lo desarrolló en 2004 en otro libro titulado precisamente «Poder blando». Para Nye, el poder es la capacidad de influir en el comportamiento de otros para obtener los resultados que uno desea.",
+   "deep": "El poder blando funciona por atracción: cuando otros países admiran tu cultura, comparten tus valores o quieren parecerse a ti, es más fácil que sigan tu liderazgo sin necesidad de obligarlos. Son ejemplos de poder blando el cine de Hollywood, la música, las grandes universidades que atraen a estudiantes de todo el mundo, la gastronomía, el deporte o los programas de ayuda internacional. Países como Corea del Sur han ganado mucha influencia internacional gracias a su música, sus series y su cultura popular. El concepto ha sido muy usado, aunque también discutido: algunos críticos señalan que es difícil de medir y que no siempre se traduce en influencia real. Con los años, se ha hablado también de «poder inteligente», que combina el poder blando y el duro según la situación.",
+   "sources": [
+    {
+     "t": "Wikipedia — Poder blando",
+     "org": "Wikipedia en español",
+     "title": "Poder blando",
+     "u": "https://es.wikipedia.org/wiki/Poder_blando",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-sanciones-embargo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "geopolitica",
+   "sub": "Comercio internacional",
+   "title": "Un embargo comercial es legal, pero un bloqueo puede considerarse un acto de guerra",
+   "desc": "Las sanciones económicas son castigos comerciales y financieros que un país impone a otro. El embargo es su forma más severa.",
+   "body": "Una sanción económica es una penalización comercial y financiera que uno o varios países imponen a un Estado, a un grupo o a una persona. Puede incluir aranceles, barreras al comercio o restricciones a las operaciones financieras, como congelar cuentas o prohibir transferencias.\n\nLas sanciones no se imponen necesariamente por motivos económicos. A menudo responden a razones políticas, militares o sociales: presionar a un gobierno para que cambie su conducta, castigar violaciones de derechos humanos o frenar un programa de armas. Son una herramienta intermedia entre la diplomacia y la fuerza militar.",
+   "deep": "Su forma más severa es el embargo: la prohibición parcial o total del comercio y las transacciones con un país o un grupo de países, impuesta para conseguir un resultado concreto. Los embargos se consideran barreras legales al comercio y no deben confundirse con los bloqueos. La diferencia es importante: un bloqueo impide físicamente, por ejemplo con barcos de guerra, que entren o salgan mercancías de un país, y suele considerarse un acto de guerra. Las sanciones son muy debatidas. Sus defensores las ven como una alternativa a la guerra; sus críticos señalan que a menudo no cambian la conducta de los gobiernos y que sus efectos los sufre sobre todo la población, con escasez de productos y empeoramiento de la economía.",
+   "sources": [
+    {
+     "t": "Wikipedia — Sanción económica",
+     "org": "Wikipedia en español",
+     "title": "Sanción económica",
+     "u": "https://es.wikipedia.org/wiki/Sanci%C3%B3n_econ%C3%B3mica",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-polaridad-mundial",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "geopolitica",
+   "sub": "Poder mundial",
+   "title": "El mundo puede tener uno, dos o varios centros de poder, y eso cambia las reglas del juego",
+   "desc": "Los expertos hablan de mundo unipolar, bipolar o multipolar. La Guerra Fría fue el gran ejemplo de mundo bipolar.",
+   "body": "En relaciones internacionales, la polaridad describe cómo se reparte el poder en el mundo en un momento determinado. Depende de cuántas potencias tienen capacidad real de influir en el sistema internacional, según factores como su fuerza militar, su capacidad nuclear, su peso en los organismos internacionales o su influencia cultural.\n\nHay tres grandes modelos. En un mundo unipolar, una sola potencia domina. En un mundo bipolar, dos grandes potencias se reparten la influencia. Y en un mundo multipolar, varias potencias compiten entre sí.",
+   "deep": "El ejemplo clásico de mundo bipolar es la Guerra Fría, entre el final de la Segunda Guerra Mundial y 1991, cuando Estados Unidos y la Unión Soviética lideraban dos bloques enfrentados. Tras la disolución de la Unión Soviética, muchos analistas describieron un momento unipolar, con Estados Unidos como única superpotencia. Hoy se debate si el mundo avanza hacia un sistema multipolar, con el ascenso de China y el peso creciente de otras potencias regionales. Cada modelo tiene sus riesgos. Algunos teóricos sostienen que el mundo bipolar era más estable, porque las reglas estaban claras; otros creen que un mundo con varias potencias equilibradas reduce el riesgo de que una sola imponga su voluntad. Comprender la polaridad ayuda a interpretar los grandes cambios del poder global.",
+   "sources": [
+    {
+     "t": "Wikipedia — Polaridad (relaciones internacionales)",
+     "org": "Wikipedia en español",
+     "title": "Polaridad (relaciones internacionales)",
+     "u": "https://es.wikipedia.org/wiki/Polaridad_(relaciones_internacionales)",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-zona-economica-exclusiva",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "geopolitica",
+   "sub": "Fronteras",
+   "title": "Los países controlan los recursos del mar hasta 370 kilómetros de su costa",
+   "desc": "Es la zona económica exclusiva, de 200 millas náuticas. No da soberanía plena sobre el agua, pero sí sobre la pesca, el petróleo o la energía del viento.",
+   "body": "Los mares también tienen fronteras. La Convención de las Naciones Unidas sobre el Derecho del Mar, de 1982, establece varias franjas. La más cercana a la costa es el mar territorial, de hasta 12 millas náuticas, sobre el que el país tiene plena soberanía, casi como si fuera tierra firme.\n\nMás allá está la zona económica exclusiva, que se extiende hasta las 200 millas náuticas, unos 370 kilómetros, desde la costa. En ella, el país tiene derechos especiales para explorar y explotar los recursos marinos: pesca, petróleo, gas, minerales e incluso la producción de energía a partir del agua y el viento.",
+   "deep": "La diferencia entre ambas franjas es importante. En el mar territorial, el Estado tiene soberanía plena sobre las aguas. En la zona económica exclusiva, en cambio, solo tiene derechos sobre los recursos: los barcos de otros países pueden navegar libremente por ella. Además, en algunos casos un país puede reclamar derechos sobre la plataforma continental más allá de las 200 millas, hasta un máximo de 350. Estas reglas explican por qué las pequeñas islas tienen tanto valor estratégico: una isla diminuta en medio del océano puede dar a su país una enorme zona económica exclusiva a su alrededor. Por eso muchas disputas territoriales actuales giran en torno a islas, islotes y arrecifes, sobre todo en zonas ricas en pesca o hidrocarburos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Zona económica exclusiva",
+     "org": "Wikipedia en español",
+     "title": "Zona económica exclusiva",
+     "u": "https://es.wikipedia.org/wiki/Zona_econ%C3%B3mica_exclusiva",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-trampa-tucidides",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "geopolitica",
+   "sub": "Poder mundial",
+   "title": "Una frase escrita hace 2.400 años se usa hoy para analizar la rivalidad entre Estados Unidos y China",
+   "desc": "Es la «trampa de Tucídides»: el riesgo de guerra cuando una potencia emergente desafía a la dominante. La popularizó el politólogo Graham Allison.",
+   "body": "El historiador griego Tucídides escribió sobre la guerra del Peloponeso entre Atenas y Esparta, en el siglo V antes de Cristo. En su obra explicó la causa de fondo del conflicto con una idea que se ha hecho famosa: fue el ascenso de Atenas y el temor que eso provocó en Esparta lo que hizo inevitable la guerra.\n\nInspirándose en esa frase, el politólogo estadounidense Graham Allison acuñó en 2012, en un artículo para el Financial Times, la expresión «trampa de Tucídides». La popularizó en 2015 y la desarrolló en su libro de 2017 «Destinados a la guerra». Describe el riesgo de conflicto que surge cuando una potencia en ascenso rivaliza con una potencia dominante.",
+   "deep": "Allison creó el concepto pensando en la relación entre Estados Unidos y China en el siglo XXI. Para respaldarlo, analizó dieciséis casos históricos de potencias emergentes que desafiaban a otras dominantes, como Alemania frente al Reino Unido antes de la Primera Guerra Mundial, y concluyó que la mayoría terminaron en guerra. Pero su mensaje no es fatalista: también estudió los casos en que se evitó el conflicto, y señaló que para lograrlo hicieron falta enormes y dolorosos ajustes tanto del país en ascenso como del dominante. El concepto ha sido muy influyente y también criticado. Algunos historiadores cuestionan la selección de casos o la interpretación de Tucídides, y recuerdan que la guerra nunca es inevitable.",
+   "sources": [
+    {
+     "t": "Wikipedia — Trampa de Tucídides",
+     "org": "Wikipedia en español",
+     "title": "Trampa de Tucídides",
+     "u": "https://es.wikipedia.org/wiki/Trampa_de_Tuc%C3%ADdides",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-estrecho-ormuz",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "geopolitica",
+   "sub": "Puntos estratégicos",
+   "title": "Por un estrecho de unos 39 kilómetros en su parte más angosta pasa cerca del 20 % del petróleo del mundo",
+   "desc": "El estrecho de Ormuz es la única salida marítima del golfo Pérsico. Por eso es uno de los puntos más vigilados del planeta.",
+   "body": "El estrecho de Ormuz une el golfo Pérsico con el golfo de Omán y, a través de él, con el océano Índico. En su costa norte está Irán, y en la sur, la península de Musandam, compartida por los Emiratos Árabes Unidos y un enclave de Omán. Tiene unos 167 kilómetros de largo, y su anchura varía entre unos 97 y 39 kilómetros.\n\nSu importancia es enorme porque es la salida al mar del golfo Pérsico, una de las regiones más ricas en petróleo del mundo. Según la fuente consultada, casi el 20 % del petróleo mundial y alrededor del 35 % del que se comercia por mar atraviesan este estrecho.",
+   "deep": "Por allí sale buena parte del petróleo y el gas de países como Arabia Saudita, los Emiratos Árabes Unidos, Irak, Kuwait, Catar e Irán. Entre 2023 y 2025, alrededor del 20 % del gas natural licuado y el 25 % del comercio marítimo de petróleo del mundo pasaron cada año por Ormuz. Los expertos llaman a estos lugares «puntos de estrangulamiento»: pasos estrechos por los que circula una parte enorme del comercio mundial y que, si se cierran o se vuelven peligrosos, pueden disparar los precios en todo el planeta. Otros puntos de este tipo son el canal de Suez, el canal de Panamá, el estrecho de Malaca, entre Indonesia y Malasia, y el de Bab el-Mandeb, a la entrada del mar Rojo. Cualquier tensión en Ormuz se nota de inmediato en el precio del petróleo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Estrecho de Ormuz",
+     "org": "Wikipedia en español",
+     "title": "Estrecho de Ormuz",
+     "u": "https://es.wikipedia.org/wiki/Estrecho_de_Ormuz",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-destruccion-mutua-asegurada",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "geopolitica",
+   "sub": "Seguridad",
+   "title": "Durante la Guerra Fría, la paz dependió de que una guerra nuclear destruyera a ambos bandos",
+   "desc": "Es la doctrina de la «destrucción mutua asegurada», cuyas siglas en inglés forman la palabra MAD, «loco». También se resume como «1 + 1 = 0».",
+   "body": "La destrucción mutua asegurada es una doctrina militar según la cual cualquier uso de armas nucleares por uno de dos bandos enfrentados provocaría la destrucción completa de ambos: del atacante y del atacado. Sus siglas en inglés, MAD, forman una palabra que significa «loco», y también se resume con la fórmula «1 + 1 = 0». Se atribuye su concepción al matemático John von Neumann.\n\nLa idea se basa en la disuasión. Si los dos bandos tienen suficientes armas nucleares para sobrevivir a un primer ataque y responder con un contraataque devastador, ninguno tiene interés en atacar primero, porque sabe que eso significaría su propia aniquilación.",
+   "deep": "Paradójicamente, durante toda la Guerra Fría, esta amenaza de destrucción total entre Estados Unidos y la Unión Soviética mantuvo una especie de «paz helada». Cuando la única consecuencia posible de un conflicto es la propia desaparición, el impulso de iniciar una guerra se reduce hasta casi desaparecer. Por eso las superpotencias se enfrentaron indirectamente, en conflictos de otros países, pero nunca de forma directa. La doctrina tiene críticos, que señalan que la paz basada en la amenaza de una catástrofe es muy frágil: un error, una falsa alarma o un malentendido podrían desencadenar una guerra nuclear. Durante la Guerra Fría hubo varios momentos de enorme tensión, como la crisis de los misiles de Cuba de 1962. La disuasión nuclear sigue siendo hoy un pilar de la estrategia de las potencias que tienen estas armas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Destrucción mutua asegurada",
+     "org": "Wikipedia en español",
+     "title": "Destrucción mutua asegurada",
+     "u": "https://es.wikipedia.org/wiki/Destrucci%C3%B3n_mutua_asegurada",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-sur-global",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "geopolitica",
+   "sub": "Poder mundial",
+   "title": "El «Sur Global» no es un lugar del mapa: también incluye países del hemisferio norte",
+   "desc": "El término agrupa a los países en desarrollo con una historia de colonialismo y grandes desigualdades. Ha sustituido en parte a la expresión «tercer mundo».",
+   "body": "El Sur Global es un término usado para referirse al conjunto de países en desarrollo, lo que antes se llamaba a menudo «tercer mundo». A pesar de su nombre, no es una categoría estrictamente geográfica: incluye países del hemisferio norte, como la India o buena parte de África y Asia, e incluso puede referirse a las regiones más pobres dentro de países ricos.\n\nLo que tienen en común los países del Sur Global es, habitualmente, una historia de colonialismo y neocolonialismo, y estructuras sociales y económicas con grandes desigualdades en el nivel de vida, la esperanza de vida o el acceso a los recursos.",
+   "deep": "La mayoría de estos países se asocian con ingresos bajos, altos niveles de pobreza, un crecimiento rápido de la población, problemas de vivienda, oportunidades educativas limitadas y sistemas de salud con carencias. El término se usa en los estudios poscoloniales y en el análisis de las relaciones internacionales, en parte porque evita expresiones jerárquicas como «tercer mundo» o «países subdesarrollados». En los últimos años, el Sur Global ha ganado peso político: varios de sus países, como la India o Brasil, buscan una mayor voz en las instituciones internacionales y en la economía mundial, y a menudo mantienen posiciones propias frente a las grandes potencias. El concepto también es criticado, porque agrupa a países muy distintos entre sí, desde potencias emergentes hasta naciones muy pobres.",
+   "sources": [
+    {
+     "t": "Wikipedia — Sur global",
+     "org": "Wikipedia en español",
+     "title": "Sur global",
+     "u": "https://es.wikipedia.org/wiki/Sur_global",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-corte-internacional-justicia",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "geopolitica",
+   "sub": "Organismos internacionales",
+   "title": "Los países también pueden llevarse a juicio entre ellos, en un tribunal de La Haya",
+   "desc": "La Corte Internacional de Justicia es el principal tribunal de la ONU. Resuelve disputas entre Estados, no juzga a personas.",
+   "body": "La Corte Internacional de Justicia es el principal órgano judicial de las Naciones Unidas. Se estableció en 1945 en La Haya, en los Países Bajos, y desde 1946 continúa la labor de la antigua Corte Permanente de Justicia Internacional. Su estatuto forma parte de la Carta de las Naciones Unidas.\n\nTiene dos funciones principales. La primera es resolver, mediante sentencias, las disputas que le presentan los Estados, por ejemplo sobre fronteras, recursos o la interpretación de un tratado. La segunda es emitir opiniones consultivas sobre cuestiones jurídicas que le plantean la Asamblea General, el Consejo de Seguridad u otros organismos autorizados de la ONU.",
+   "deep": "Un detalle que a menudo se confunde: la Corte Internacional de Justicia juzga disputas entre Estados, no a personas. Los individuos acusados de crímenes de guerra, genocidio o crímenes de lesa humanidad pueden ser juzgados por otro tribunal distinto, la Corte Penal Internacional, que también tiene su sede en La Haya. Otra particularidad es que, en general, la Corte solo puede resolver un caso si los Estados implicados aceptan su jurisdicción. Y aunque sus sentencias son obligatorias, no tiene policía propia para hacerlas cumplir. Aun así, ha resuelto numerosas disputas territoriales y marítimas de forma pacífica, también entre países de América Latina, y es uno de los pilares del derecho internacional.",
+   "sources": [
+    {
+     "t": "Wikipedia — Corte Internacional de Justicia",
+     "org": "Wikipedia en español",
+     "title": "Corte Internacional de Justicia",
+     "u": "https://es.wikipedia.org/wiki/Corte_Internacional_de_Justicia",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-convencion-refugiados",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "geopolitica",
+   "sub": "Derecho internacional",
+   "title": "Un refugiado no puede ser devuelto a un país donde su vida corre peligro",
+   "desc": "Es el principio de no devolución, recogido en la Convención sobre el Estatuto de los Refugiados de 1951. Al principio solo protegía a refugiados europeos.",
+   "body": "La Convención sobre el Estatuto de los Refugiados es un tratado internacional que define quién es un refugiado, cuáles son sus derechos y qué responsabilidades tienen los países que les conceden asilo. También establece quiénes no pueden considerarse refugiados, como los criminales de guerra.\n\nSe aprobó el 28 de julio de 1951 en una conferencia especial de las Naciones Unidas celebrada en Ginebra. Al principio estaba limitada a proteger a los refugiados europeos de la Segunda Guerra Mundial, pero un protocolo de 1967 eliminó esas restricciones de lugar y de tiempo, y la convención pasó a aplicarse a refugiados de todo el mundo.",
+   "deep": "Uno de sus principios más importantes es el de no devolución: un país no puede expulsar a un refugiado a un territorio donde su vida o su libertad estén en peligro. La convención prevé también documentos de viaje para los refugiados. Un refugiado no es lo mismo que un migrante: el refugiado huye de persecución, guerra o violencia y no puede volver a su país con seguridad, mientras que un migrante suele trasladarse por otros motivos, como buscar trabajo. Aunque a veces se la llama «convención de Ginebra», no forma parte de los Convenios de Ginebra sobre el derecho de la guerra. Hoy hay decenas de millones de personas desplazadas por la fuerza en el mundo, y esta convención sigue siendo la base de su protección.",
+   "sources": [
+    {
+     "t": "Wikipedia — Convención sobre el Estatuto de los Refugiados",
+     "org": "Wikipedia en español",
+     "title": "Convención sobre el Estatuto de los Refugiados",
+     "u": "https://es.wikipedia.org/wiki/Convenci%C3%B3n_sobre_el_Estatuto_de_los_Refugiados",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-dilema-seguridad",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "geopolitica",
+   "sub": "Seguridad",
+   "title": "Cuando un país se arma para sentirse más seguro, puede acabar haciendo el mundo más peligroso",
+   "desc": "Es el «dilema de seguridad»: las medidas defensivas de un Estado son vistas como amenazas por otros, que responden igual. Así empiezan las carreras armamentistas.",
+   "body": "El dilema de seguridad es un concepto de las relaciones internacionales que explica una paradoja. Un Estado, para sentirse más seguro, aumenta su fuerza militar o firma alianzas. Pero otros Estados pueden interpretar esas medidas como una amenaza y responder haciendo lo mismo.\n\nEl resultado es una espiral: cada país se arma porque los demás se arman, y todos terminan menos seguros que al principio. Por eso este fenómeno también se conoce como modelo espiral. La clave está en que es muy difícil distinguir si las armas de otro país son defensivas u ofensivas, y en la duda, se suele suponer lo peor.",
+   "deep": "El dilema tiene otra cara: no solo la fuerza puede ser peligrosa, también la debilidad. Si una nación es demasiado fuerte, otros pueden verla como una provocación. Pero si es demasiado débil, un posible agresor puede pensar que no será capaz de defenderse. Así, tanto la fuerza como la debilidad pueden alterar el equilibrio. El dilema de seguridad ayuda a explicar las carreras armamentistas, como la competencia nuclear entre Estados Unidos y la Unión Soviética durante la Guerra Fría, o la escalada de tensiones antes de la Primera Guerra Mundial. Para romper la espiral, los Estados recurren a herramientas como los tratados de control de armas, la transparencia militar, las inspecciones mutuas o las medidas de confianza, que buscan reducir la incertidumbre sobre las intenciones del otro.",
+   "sources": [
+    {
+     "t": "Wikipedia — Dilema de seguridad",
+     "org": "Wikipedia en español",
+     "title": "Dilema de seguridad",
+     "u": "https://es.wikipedia.org/wiki/Dilema_de_seguridad",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
   }
  ],
  "questions": [
@@ -63480,6 +64368,390 @@ window.SQ_CONTENT = {
    ],
    "a": 0,
    "exp": "La escasez obliga a elegir y explica el comercio y los precios."
+  },
+  {
+   "id": "q1003",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-fuego-griego",
+   "q": "¿Qué propiedad hacía tan temido al fuego griego?",
+   "o": [
+    "Seguía ardiendo incluso sobre el agua",
+    "Era invisible",
+    "Explotaba al tocar el aire frío",
+    "Solo funcionaba de noche"
+   ],
+   "a": 0,
+   "exp": "Su fórmula, secreto de Estado bizantino, se ha perdido."
+  },
+  {
+   "id": "q1004",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-caida-constantinopla",
+   "q": "¿En qué año cayó Constantinopla en manos otomanas?",
+   "o": [
+    "En 1453",
+    "En 1492",
+    "En 1066",
+    "En 1789"
+   ],
+   "a": 0,
+   "exp": "La tomó el sultán Mehmed II tras 53 días de asedio."
+  },
+  {
+   "id": "q1005",
+   "cat": "historia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-imperio-gupta",
+   "q": "¿Qué juego se cree que se originó en la época del Imperio gupta?",
+   "o": [
+    "El ajedrez",
+    "El dominó",
+    "Los naipes",
+    "El go"
+   ],
+   "a": 0,
+   "exp": "Su forma primitiva se llamaba chaturanga."
+  },
+  {
+   "id": "q1006",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-numeracion-maya",
+   "q": "¿En qué base contaban los mayas?",
+   "o": [
+    "En base 20",
+    "En base 10",
+    "En base 2",
+    "En base 60"
+   ],
+   "a": 0,
+   "exp": "Usaban puntos, rayas y un símbolo para el cero."
+  },
+  {
+   "id": "q1007",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-95-tesis",
+   "q": "¿Qué criticaba Lutero en sus 95 tesis?",
+   "o": [
+    "La venta de indulgencias",
+    "El uso del latín",
+    "Los impuestos del rey",
+    "La imprenta"
+   ],
+   "a": 0,
+   "exp": "Las escribió en 1517 e iniciaron la Reforma protestante."
+  },
+  {
+   "id": "q1008",
+   "cat": "historia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-trata-atlantica",
+   "q": "¿Cuántos africanos, aproximadamente, fueron transportados en la trata transatlántica?",
+   "o": [
+    "Unos 12 millones",
+    "Unos 100.000",
+    "Unos 500 millones",
+    "Unos 50.000"
+   ],
+   "a": 0,
+   "exp": "Durante unos 400 años; entre 1,2 y 2,4 millones murieron en la travesía."
+  },
+  {
+   "id": "q1009",
+   "cat": "historia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-restauracion-meiji",
+   "q": "¿Qué derecho obtuvo la gente común en Japón durante la era Meiji?",
+   "o": [
+    "Tener apellido",
+    "Elegir al emperador",
+    "Ser samurái",
+    "No pagar impuestos"
+   ],
+   "a": 0,
+   "exp": "Hasta entonces, el apellido era un privilegio de la aristocracia."
+  },
+  {
+   "id": "q1010",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-unificacion-alemana",
+   "q": "¿Dónde fue proclamado el Imperio alemán en 1871?",
+   "o": [
+    "En el palacio de Versalles, en Francia",
+    "En Berlín",
+    "En Viena",
+    "En Múnich"
+   ],
+   "a": 0,
+   "exp": "Guillermo I fue proclamado káiser en la Galería de los Espejos."
+  },
+  {
+   "id": "q1011",
+   "cat": "geopolitica",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-paz-westfalia",
+   "q": "¿Qué principio se asocia a la Paz de Westfalia de 1648?",
+   "o": [
+    "La soberanía de los Estados dentro de sus fronteras",
+    "La unión de toda Europa en un solo país",
+    "El fin de la monarquía",
+    "La creación de la ONU"
+   ],
+   "a": 0,
+   "exp": "Puso fin a la guerra de los Treinta Años."
+  },
+  {
+   "id": "q1012",
+   "cat": "geopolitica",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-teoria-heartland",
+   "q": "Según la teoría del Heartland, ¿qué región era la clave para dominar el mundo?",
+   "o": [
+    "Europa del Este y Asia Central",
+    "Sudamérica",
+    "Las islas del Pacífico",
+    "El norte de África"
+   ],
+   "a": 0,
+   "exp": "La formuló Halford Mackinder; la resumió en una frase en 1919."
+  },
+  {
+   "id": "q1013",
+   "cat": "geopolitica",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-consejo-seguridad-veto",
+   "q": "¿Cuántos miembros permanentes con derecho de veto tiene el Consejo de Seguridad de la ONU?",
+   "o": [
+    "Cinco",
+    "Quince",
+    "Diez",
+    "Uno"
+   ],
+   "a": 0,
+   "exp": "Estados Unidos, Rusia, China, Francia y el Reino Unido."
+  },
+  {
+   "id": "q1014",
+   "cat": "geopolitica",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-inmunidad-diplomatica",
+   "q": "¿Quién puede renunciar a la inmunidad de un diplomático?",
+   "o": [
+    "Solo el gobierno del país que representa",
+    "El propio diplomático",
+    "El juez del país anfitrión",
+    "La policía local"
+   ],
+   "a": 0,
+   "exp": "Está regulada por la Convención de Viena de 1961."
+  },
+  {
+   "id": "q1015",
+   "cat": "geopolitica",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-ventaja-comparativa",
+   "q": "Según la ventaja comparativa, ¿en qué debe especializarse un país?",
+   "o": [
+    "En lo que produce con un coste relativamente menor",
+    "Solo en lo que nadie más produce",
+    "En todo a la vez",
+    "En lo más caro"
+   ],
+   "a": 0,
+   "exp": "La formuló David Ricardo a principios del siglo XIX."
+  },
+  {
+   "id": "q1016",
+   "cat": "geopolitica",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-poder-blando",
+   "q": "¿Qué es el «poder blando»?",
+   "o": [
+    "Influir en otros países con la cultura, las ideas y la diplomacia",
+    "La fuerza militar",
+    "Las sanciones económicas",
+    "El control de internet"
+   ],
+   "a": 0,
+   "exp": "El término lo acuñó Joseph Nye en 1990."
+  },
+  {
+   "id": "q1017",
+   "cat": "geopolitica",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-sanciones-embargo",
+   "q": "¿Qué diferencia a un bloqueo de un embargo?",
+   "o": [
+    "El bloqueo impide físicamente el comercio y suele considerarse un acto de guerra",
+    "No hay ninguna diferencia",
+    "El embargo es militar",
+    "El bloqueo solo afecta a la comida"
+   ],
+   "a": 0,
+   "exp": "El embargo es una prohibición legal del comercio."
+  },
+  {
+   "id": "q1018",
+   "cat": "geopolitica",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-polaridad-mundial",
+   "q": "¿Qué tipo de mundo fue la Guerra Fría, según la polaridad?",
+   "o": [
+    "Bipolar",
+    "Unipolar",
+    "Multipolar",
+    "Apolar"
+   ],
+   "a": 0,
+   "exp": "Estados Unidos y la Unión Soviética lideraban dos bloques enfrentados."
+  },
+  {
+   "id": "q1019",
+   "cat": "geopolitica",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-zona-economica-exclusiva",
+   "q": "¿Hasta qué distancia de la costa llega la zona económica exclusiva?",
+   "o": [
+    "200 millas náuticas, unos 370 km",
+    "12 millas náuticas",
+    "1.000 km",
+    "5 km"
+   ],
+   "a": 0,
+   "exp": "El mar territorial, con soberanía plena, llega solo a 12 millas."
+  },
+  {
+   "id": "q1020",
+   "cat": "geopolitica",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-trampa-tucidides",
+   "q": "¿Qué describe la «trampa de Tucídides»?",
+   "o": [
+    "El riesgo de guerra cuando una potencia emergente desafía a la dominante",
+    "Un truco de los espías griegos",
+    "Una estrategia naval",
+    "Un tipo de tratado de paz"
+   ],
+   "a": 0,
+   "exp": "La popularizó Graham Allison inspirándose en la guerra entre Atenas y Esparta."
+  },
+  {
+   "id": "q1021",
+   "cat": "geopolitica",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-estrecho-ormuz",
+   "q": "¿Por qué es tan importante el estrecho de Ormuz?",
+   "o": [
+    "Porque por él sale buena parte del petróleo del golfo Pérsico",
+    "Porque es el más largo del mundo",
+    "Porque une dos continentes americanos",
+    "Porque es un destino turístico"
+   ],
+   "a": 0,
+   "exp": "Casi el 20 % del petróleo mundial pasa por él."
+  },
+  {
+   "id": "q1022",
+   "cat": "geopolitica",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-destruccion-mutua-asegurada",
+   "q": "¿En qué se basa la «destrucción mutua asegurada»?",
+   "o": [
+    "En que un ataque nuclear destruiría a ambos bandos, lo que disuade de atacar",
+    "En que solo un país tiene armas nucleares",
+    "En el desarme total",
+    "En una alianza militar"
+   ],
+   "a": 0,
+   "exp": "Sus siglas en inglés forman MAD, «loco»."
+  },
+  {
+   "id": "q1023",
+   "cat": "geopolitica",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-sur-global",
+   "q": "¿Qué tienen en común, por lo general, los países del Sur Global?",
+   "o": [
+    "Una historia de colonialismo y grandes desigualdades",
+    "Que todos están en el hemisferio sur",
+    "Que todos son ricos",
+    "Que hablan el mismo idioma"
+   ],
+   "a": 0,
+   "exp": "El término ha sustituido en parte a «tercer mundo»."
+  },
+  {
+   "id": "q1024",
+   "cat": "geopolitica",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-corte-internacional-justicia",
+   "q": "¿A quién juzga la Corte Internacional de Justicia?",
+   "o": [
+    "A los Estados en sus disputas entre ellos",
+    "A personas acusadas de crímenes",
+    "A empresas privadas",
+    "A los diplomáticos"
+   ],
+   "a": 0,
+   "exp": "Las personas son juzgadas por la Corte Penal Internacional."
+  },
+  {
+   "id": "q1025",
+   "cat": "geopolitica",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-convencion-refugiados",
+   "q": "¿Qué establece el principio de no devolución?",
+   "o": [
+    "Que no se puede devolver a un refugiado a un lugar donde corre peligro",
+    "Que los refugiados deben volver a su país",
+    "Que no pueden viajar",
+    "Que pierden su nacionalidad"
+   ],
+   "a": 0,
+   "exp": "La convención se aprobó en 1951 y se amplió en 1967."
+  },
+  {
+   "id": "q1026",
+   "cat": "geopolitica",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-dilema-seguridad",
+   "q": "¿Qué explica el «dilema de seguridad»?",
+   "o": [
+    "Que armarse para estar seguro puede provocar que otros se armen y aumente el peligro",
+    "Que la paz es imposible",
+    "Que solo los países pequeños se arman",
+    "Que las alianzas siempre fallan"
+   ],
+   "a": 0,
+   "exp": "También se conoce como modelo espiral."
   }
  ],
  "series": [
