@@ -1,4 +1,4 @@
-/* Lumbrario — Base de contenido v6 (994 contenidos, 1076 preguntas).
+/* Lumbrario — Base de contenido v6 (1012 contenidos, 1094 preguntas).
  * Cada contenido tiene fuentes verificadas automáticamente contra el texto de la fuente.
  * Tipos: "articulo" | "curiosidad" | "mito". Estado: "publicado" | "borrador". Nivel: 1-3.
  * Este archivo lo puede regenerar el panel admin (admin.html → Publicar → Descargar content.js).
@@ -50181,6 +50181,672 @@ window.SQ_CONTENT = {
      "note": "Publicación, con datos verificados contra las fuentes"
     }
    ]
+  },
+  {
+   "id": "c-identidad-social",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "psicologia",
+   "sub": "Percepción social",
+   "title": "Basta con dividir a la gente en grupos al azar para que favorezcan a «los suyos»",
+   "desc": "En experimentos de «grupo mínimo», personas separadas incluso por lanzar una moneda preferían a su propio grupo. Lo explica la teoría de la identidad social.",
+   "body": "La identidad social es la parte de nuestra imagen de nosotros mismos que procede de los grupos a los que sentimos que pertenecemos: un país, un equipo, una religión, una profesión o un barrio. Los psicólogos sociales Henri Tajfel y John Turner formularon en los años setenta y ochenta la teoría de la identidad social para explicar cómo nos comportamos entre grupos.\n\nLa teoría distingue entre el «endogrupo», el grupo propio, y el «exogrupo», los demás. Una de sus bases fueron los llamados experimentos de grupo mínimo, en los que se formaban grupos con criterios completamente arbitrarios, por ejemplo lanzando una moneda para separar a los participantes en «caras» y «cruces».",
+   "deep": "El resultado sorprendió: incluso con grupos tan triviales, sin historia ni rivalidad previa, las personas tendían a favorecer a los miembros de su propio grupo al repartir recursos. En algunas condiciones, llegaban a preferir repartos que maximizaban la ventaja de su grupo sobre el otro, aunque eso fuera en contra de su propio interés. Según la teoría, buscamos que nuestro grupo se distinga positivamente de los demás, porque eso mejora la imagen que tenemos de nosotros mismos. Esto ayuda a explicar desde el fervor por un equipo de fútbol hasta ciertos prejuicios. Sin embargo, los investigadores advierten que la teoría no dice que identificarse con un grupo lleve automáticamente a la discriminación: el conflicto entre grupos aparece solo en determinadas condiciones, como cuando hay competencia o se perciben injusticias.",
+   "sources": [
+    {
+     "t": "Wikipedia — Social identity theory",
+     "org": "Wikipedia en inglés",
+     "title": "Social identity theory",
+     "u": "https://en.wikipedia.org/wiki/Social_identity_theory",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-imperio-aquemenida",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "historia",
+   "sub": "Antigüedad",
+   "title": "El Imperio persa fue el más grande de su tiempo y tenía un sistema de correos organizado",
+   "desc": "Fundado por Ciro el Grande en el 550 a. C., llegó a ocupar unos 5,5 millones de km². Destacó por su administración, su Camino Real y su tolerancia religiosa.",
+   "body": "El Imperio aqueménida, conocido como el primer Imperio persa, lo fundó Ciro el Grande en el año 550 antes de Cristo. En su momento de mayor extensión ocupaba alrededor de 5,5 millones de kilómetros cuadrados, lo que lo convirtió en el imperio más grande de su época. Desde la meseta de Irán, se extendía desde los Balcanes y el norte de África, al oeste, hasta el valle del Indo, al este.\n\nGobernar un territorio tan enorme y tan diverso requería una organización excepcional. Los persas crearon una administración centralizada y burocrática, usaron lenguas oficiales comunes, el persa y el arameo, y desarrollaron un ejército y una flota profesionales.",
+   "deep": "Entre sus grandes obras estaba el Camino Real, una larga ruta que conectaba distintas partes del imperio, con un servicio de correos organizado que permitía enviar mensajes a gran velocidad mediante relevos. El imperio es recordado también por su política multicultural y su tolerancia religiosa, especialmente bajo Ciro, que respetó las costumbres y creencias de los pueblos conquistados. El llamado Cilindro de Ciro, una pieza de arcilla con inscripciones, es la genealogía más antigua que se conserva de esta dinastía. Muchas de las soluciones persas, como su sistema administrativo y de comunicaciones, fueron adoptadas y ampliadas después por imperios posteriores, incluidos los del mundo grecorromano. El imperio cayó ante Alejandro Magno en el siglo IV antes de Cristo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Achaemenid Empire",
+     "org": "Wikipedia en inglés",
+     "title": "Achaemenid Empire",
+     "u": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-dinastia-han",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "historia",
+   "sub": "Antigüedad",
+   "title": "El papel, el timón de los barcos y un detector de terremotos se inventaron en la China de la dinastía Han",
+   "desc": "Esta dinastía gobernó China durante unos cuatro siglos, desde el 202 a. C. Su época fue de grandes avances y de la apertura de la Ruta de la Seda.",
+   "body": "La dinastía Han gobernó China entre el año 202 antes de Cristo y el 220 después de Cristo, con una breve interrupción entre los años 9 y 23. La fundó Liu Bang, tras el corto gobierno de la dinastía Qin. Es uno de los periodos más importantes de la historia china, hasta el punto de que la etnia mayoritaria del país todavía se llama «han».\n\nFue una época de enormes avances científicos y técnicos. Durante la dinastía Han se inventó la fabricación de papel, el timón para dirigir los barcos, se usaron números negativos en matemáticas, se hicieron mapas en relieve y esferas armilares movidas por agua para la astronomía.",
+   "deep": "Uno de sus inventos más curiosos fue un sismómetro capaz de indicar la dirección de un terremoto lejano gracias a un péndulo en su interior. La dinastía Han también tuvo un papel clave en el comercio mundial. Tras muchos conflictos con los xiongnu, un pueblo nómada de las estepas, el emperador Wu lanzó campañas militares que abrieron el corredor de Hexi y la cuenca del Tarim, en Asia central, y ayudaron a establecer la Ruta de la Seda, la red de caminos comerciales que conectaría China con Asia central, Oriente Próximo y Europa. El Estado también controló industrias clave: en el año 117 antes de Cristo nacionalizó la sal y el hierro, creando monopolios estatales. El papel, nacido en esta época, transformaría siglos después la forma de escribir y transmitir el conocimiento en todo el mundo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Han dynasty",
+     "org": "Wikipedia en inglés",
+     "title": "Han dynasty",
+     "u": "https://en.wikipedia.org/wiki/Han_dynasty",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-opep",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "geopolitica",
+   "sub": "Recursos y energía",
+   "title": "Venezuela fue uno de los cinco países que fundaron la OPEP en 1960",
+   "desc": "La Organización de Países Exportadores de Petróleo nació en Bagdad para influir en el mercado mundial del crudo. En 1973 su embargo sacudió la economía de Occidente.",
+   "body": "La Organización de Países Exportadores de Petróleo, la OPEP, es una organización intergubernamental que reúne a grandes países productores de petróleo para coordinar sus políticas y influir de forma conjunta en el mercado mundial del crudo. Funciona como un cártel: sus miembros acuerdan cuánto producir para afectar el precio.\n\nSe fundó el 14 de septiembre de 1960 en Bagdad, Irak, por cinco países: Irán, Irak, Kuwait, Arabia Saudita y Venezuela. Con el tiempo se unieron otros. Según la fuente consultada, en 2022 sus miembros producían el 38 % del petróleo mundial, y en ellos se encuentra una gran mayoría de las reservas probadas de petróleo del planeta.",
+   "deep": "El momento más famoso de su historia llegó en 1973, cuando los países árabes productores impusieron un embargo petrolero a varios países occidentales. El precio del petróleo se disparó y provocó una grave crisis económica en buena parte del mundo, con largas filas en las gasolineras. Aquel episodio mostró hasta qué punto el control de los recursos naturales y la energía puede ser un arma geopolítica. Desde entonces, otros productores, como Rusia, coordinan a menudo sus decisiones con la OPEP, en el grupo conocido como OPEP+. Para países importadores de petróleo, como la República Dominicana, las decisiones de la OPEP se notan en el precio de los combustibles y, a través de él, en el coste de la vida.",
+   "sources": [
+    {
+     "t": "Wikipedia — OPEC",
+     "org": "Wikipedia en inglés",
+     "title": "OPEC",
+     "u": "https://en.wikipedia.org/wiki/OPEC",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-geografia-politica",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "geopolitica",
+   "sub": "Estados y soberanía",
+   "title": "El concepto de «espacio vital», que usaron los nazis, nació en un libro de geografía de 1901",
+   "desc": "El geógrafo alemán Friedrich Ratzel trató al Estado como un organismo que necesita territorio. Su obra fundó la geografía política moderna, y sus ideas fueron luego manipuladas.",
+   "body": "La geografía política es la parte de la geografía humana que estudia la relación entre el territorio y la organización política: cómo se reparten los Estados el espacio, cómo se trazan las fronteras y cómo influyen la situación, el tamaño o la forma de un país en su poder. Estudia instituciones de todo tipo, desde pequeños grupos organizados hasta grandes bloques económicos o políticos internacionales.\n\nAntes del siglo XIX ya hubo pensadores que relacionaron el territorio con la política. El francés Jean Bodin, en el siglo XVI, creía que las condiciones naturales influyen en la forma de vida y las instituciones de los pueblos, y Montesquieu, en el XVIII, tuvo en cuenta el clima y la geografía para explicar las leyes.",
+   "deep": "Pero la geografía política como disciplina sistemática nació con el geógrafo alemán Friedrich Ratzel, que vivió entre 1844 y 1904. En sus libros «Geografía política», de 1897, y «El espacio vital», de 1901, estudió las relaciones entre las sociedades y el territorio que ocupan, usando conceptos de las ciencias naturales. Consideraba al Estado como un «organismo» territorial que compite con otros por espacio para crecer, y analizaba su situación, sus fronteras y la forma de su territorio. Escribió en una Alemania que estaba ampliando su poder, y décadas después el régimen nazi tomó y deformó la idea del «espacio vital» para justificar su expansión por Europa. Hoy la geografía política se ocupa de temas como las fronteras, las disputas territoriales, la organización interna de los Estados o los bloques regionales.",
+   "sources": [
+    {
+     "t": "Wikipedia — Geografía política",
+     "org": "Wikipedia en español",
+     "title": "Geografía política",
+     "u": "https://es.wikipedia.org/wiki/Geograf%C3%ADa_pol%C3%ADtica",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-realismo-liberalismo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "geopolitica",
+   "sub": "Poder mundial",
+   "title": "Para los «realistas», el mundo no tiene policía: cada país debe protegerse solo",
+   "desc": "El realismo ve la política internacional como una competencia de poder entre Estados; el liberalismo cree en la cooperación y las instituciones. Son dos grandes formas de entender el mundo.",
+   "body": "En la teoría de las relaciones internacionales hay dos grandes escuelas que se enfrentan desde hace un siglo. El realismo concibe la política mundial como una competencia permanente entre Estados que buscan su propio interés, poder y seguridad, en un sistema «anárquico»: no en el sentido de caótico, sino porque no hay una autoridad por encima de los países capaz de imponer orden, como una policía mundial.\n\nPara los realistas, cada Estado debe velar por su propia supervivencia, lo que lo lleva a fortalecer su ejército, buscar alianzas y mantener un equilibrio de poder. En ese contexto, la guerra se ve como una posibilidad siempre presente. El liberalismo, en cambio, cree que la cooperación es posible y beneficiosa, y que el comercio, las instituciones internacionales, el derecho y la democracia pueden reducir los conflictos.",
+   "deep": "El realismo moderno se desarrolló en el siglo XX con pensadores como Reinhold Niebuhr y Hans Morgenthau, como reacción al optimismo de liberales como el presidente estadounidense Woodrow Wilson, impulsor de la Sociedad de Naciones tras la Primera Guerra Mundial. Durante la Guerra Fría surgió el neorrealismo, con autores como Kenneth Waltz, y hoy John Mearsheimer y Stephen Walt están entre sus defensores más influyentes. Los realistas consideran precursores a clásicos como Tucídides, Maquiavelo y Thomas Hobbes. Los liberales, por su parte, señalan el éxito de la integración europea o del comercio mundial como prueba de que la cooperación funciona. Muchos analistas combinan elementos de ambas teorías para interpretar la actualidad, y existen otras corrientes que ponen el foco en las ideas y las identidades.",
+   "sources": [
+    {
+     "t": "Wikipedia — Realism (international relations)",
+     "org": "Wikipedia en inglés",
+     "title": "Realism (international relations)",
+     "u": "https://en.wikipedia.org/wiki/Realism_(international_relations)",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-doctrina-monroe",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "geopolitica",
+   "sub": "Hegemonía",
+   "title": "«América para los americanos»: la doctrina de 1823 que marcó la influencia de EE. UU. en el continente",
+   "desc": "El presidente James Monroe advirtió a Europa que no interviniera en América. La idea se convirtió en la base de la hegemonía regional de Estados Unidos.",
+   "body": "El 2 de diciembre de 1823, en su mensaje anual al Congreso, el presidente estadounidense James Monroe expuso una idea que se convertiría en uno de los pilares de la política exterior de su país: Estados Unidos se opondría a cualquier intervención de potencias extranjeras en el continente americano. Toda injerencia europea en los asuntos de América sería considerada un acto potencialmente hostil contra Estados Unidos.\n\nEn aquel momento, casi todas las colonias españolas de América habían logrado su independencia o estaban a punto de hacerlo, y la doctrina pretendía evitar que las potencias europeas intentaran recuperarlas. Curiosamente, la doctrina no recibió el nombre de Monroe hasta 1850, y se suele resumir con la frase «América para los americanos».",
+   "deep": "Con el tiempo, la doctrina se reinterpretó y se convirtió en la justificación de una esfera de influencia estadounidense en el continente, una forma de hegemonía regional, es decir, el predominio de una potencia sobre su región. A principios del siglo XX, el llamado corolario Roosevelt la usó para justificar que Estados Unidos interviniera en países del Caribe y Centroamérica con problemas para pagar sus deudas, con el argumento de evitar que lo hicieran los europeos. La historia dominicana está ligada a estos debates: en 1861, cuando Estados Unidos estaba ocupado con su guerra civil, el general Pedro Santana devolvió la República Dominicana a la soberanía de España, algo que contradecía el espíritu de la doctrina. La Restauración acabaría con aquella anexión en 1865.",
+   "sources": [
+    {
+     "t": "Wikipedia — Monroe Doctrine",
+     "org": "Wikipedia en inglés",
+     "title": "Monroe Doctrine",
+     "u": "https://en.wikipedia.org/wiki/Monroe_Doctrine",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-multilateralismo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "geopolitica",
+   "sub": "Organismos internacionales",
+   "title": "Algunos problemas no los puede resolver ningún país solo",
+   "desc": "El multilateralismo es la cooperación entre muchos países para lograr objetivos comunes, como frenar el cambio climático o una pandemia.",
+   "body": "En relaciones internacionales, el multilateralismo es la cooperación entre varios países que persiguen un objetivo común. Se basa en los principios de inclusión, igualdad y cooperación, y busca un mundo más pacífico, próspero y sostenible. Se opone al unilateralismo, en el que un país actúa por su cuenta, y se distingue del bilateralismo, los acuerdos entre solo dos países.\n\nSu gran ventaja es que permite afrontar problemas que traspasan las fronteras, como el cambio climático, el terrorismo o las pandemias, repartiendo las responsabilidades y los costes entre todos. Ningún país, por poderoso que sea, puede frenar por sí solo el calentamiento global o detener un virus que viaja en avión.",
+   "deep": "Las grandes organizaciones internacionales son la expresión del multilateralismo: las Naciones Unidas y sus agencias, la Organización Mundial del Comercio, el Fondo Monetario Internacional, la Organización Mundial de la Salud o los acuerdos sobre el clima. Según la fuente consultada, las llamadas potencias medias, países con influencia pero sin el peso de las superpotencias, desempeñan un papel clave en promoverlo. El multilateralismo también tiene críticos y dificultades: las decisiones entre muchos países suelen ser lentas, a menudo exigen compromisos que dejan insatisfechos a todos, y las grandes potencias pueden bloquearlas o ignorarlas cuando no les convienen. Aun así, la mayoría de los expertos coincide en que los retos globales del siglo XXI exigen algún tipo de cooperación entre naciones.",
+   "sources": [
+    {
+     "t": "Wikipedia — Multilateralism",
+     "org": "Wikipedia en inglés",
+     "title": "Multilateralism",
+     "u": "https://en.wikipedia.org/wiki/Multilateralism",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-interdependencia-compleja",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "geopolitica",
+   "sub": "Comercio internacional",
+   "title": "Cuando los países dependen tanto unos de otros, la guerra se vuelve más costosa",
+   "desc": "Es la idea de la «interdependencia compleja», de Robert Keohane y Joseph Nye. En un mundo conectado, las empresas y las organizaciones también tienen poder.",
+   "body": "En los años setenta, los politólogos estadounidenses Robert Keohane y Joseph Nye propusieron el concepto de interdependencia compleja para describir cómo estaba cambiando la economía política mundial. Según ellos, las relaciones entre Estados se estaban volviendo cada vez más profundas y complicadas, con múltiples lazos económicos, financieros, tecnológicos y sociales.\n\nEsas redes de interdependencia tienen dos efectos. Por un lado, limitan el poder de los Estados, porque ninguno puede actuar sin tener en cuenta a los demás. Por otro, aumentan la influencia de actores que no son Estados, como las empresas multinacionales, las organizaciones internacionales o los grupos de la sociedad civil.",
+   "deep": "La idea se relaciona con una vieja intuición de la economía: cuanto más comercian e invierten dos países entre sí, más tienen que perder si entran en conflicto, porque una guerra rompería cadenas de suministro, mercados y negocios de ambos lados. Hoy, la interdependencia económica es evidente: un teléfono puede llevar piezas de decenas de países, y una crisis en una región puede afectar a los precios en todo el mundo. Pero la interdependencia también puede convertirse en un arma: quien controla un recurso o una pieza clave, como el petróleo, el gas o los microchips, puede presionar a quien depende de él. El concepto puede analizarse tanto desde el liberalismo, que destaca la cooperación, como desde el realismo, que pone el foco en el poder. Joseph Nye es también el creador del término «poder blando».",
+   "sources": [
+    {
+     "t": "Wikipedia — Complex interdependence",
+     "org": "Wikipedia en inglés",
+     "title": "Complex interdependence",
+     "u": "https://en.wikipedia.org/wiki/Complex_interdependence",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-indice-corrupcion",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "politica",
+   "sub": "Gobernanza",
+   "title": "El índice de corrupción más conocido del mundo no mide la corrupción, sino cómo se percibe",
+   "desc": "Transparencia Internacional publica cada año desde 1995 el Índice de Percepción de la Corrupción, de 0 a 100. Se basa en evaluaciones de expertos y empresarios.",
+   "body": "La corrupción es muy difícil de medir directamente, porque por su propia naturaleza se oculta. Por eso, el indicador más usado del mundo, el Índice de Percepción de la Corrupción, mide otra cosa: cómo perciben la corrupción en el sector público los expertos y los empresarios. Lo publica cada año desde 1995 la organización Transparencia Internacional, registrada en Alemania.\n\nEl índice define en general la corrupción como «el abuso del poder encomendado para beneficio privado». Desde 2012 puntúa a los países en una escala de 0 a 100, en la que 100 significa muy limpio y 0, muy corrupto. Antes de esa fecha, la escala iba de 0 a 10.",
+   "deep": "Según la fuente consultada, en el índice de 2025, publicado en febrero de 2026, figuraban 182 países, y entre las mejores puntuaciones estaban Dinamarca, Finlandia y Singapur. El índice es una herramienta muy útil para comparar países y seguir su evolución, y lo usan gobiernos, periodistas e inversores. Pero tiene limitaciones: al basarse en percepciones, no recoge todas las formas de corrupción, como la del sector privado o el blanqueo de dinero, y la imagen de un país puede cambiar más despacio que la realidad. La gobernanza, la forma en que se ejercen el poder y la gestión pública, se considera clave para combatir la corrupción: instituciones independientes, transparencia en las cuentas, prensa libre y tribunales que funcionen son algunas de sus herramientas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Corruption Perceptions Index",
+     "org": "Wikipedia en inglés",
+     "title": "Corruption Perceptions Index",
+     "u": "https://en.wikipedia.org/wiki/Corruption_Perceptions_Index",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-sufragio-femenino",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "politica",
+   "sub": "Elecciones",
+   "title": "El primer país donde las mujeres votaron en elecciones nacionales fue Nueva Zelanda, en 1893",
+   "desc": "Durante siglos, las mujeres no pudieron votar ni siquiera en las democracias. El sufragio femenino se extendió a finales del siglo XIX y en el XX.",
+   "body": "El sufragio femenino es el derecho de las mujeres a votar en las elecciones. Durante la mayor parte de la historia, las mujeres no pudieron votar, ni siquiera en los países que se consideraban democráticos. En el siglo XIX, muchos movimientos lucharon por el sufragio «universal», que en realidad solo se refería a los hombres.\n\nDespués surgieron movimientos que reclamaban el voto para las mujeres. El primer lugar donde las mujeres obtuvieron el derecho a votar en elecciones nacionales fue Nueva Zelanda, entonces una colonia británica autónoma, en 1893. A partir de ahí, el sufragio femenino se extendió primero por Oceanía, luego por Europa y después por América.",
+   "deep": "Para coordinar sus esfuerzos, los movimientos de distintos países crearon organizaciones internacionales, como la Alianza Internacional por el Sufragio de la Mujer, fundada en Berlín en 1904. La mayoría de las grandes potencias occidentales reconocieron el voto femenino en el periodo de entreguerras: Canadá lo hizo en 1917, por ejemplo. En la República Dominicana, las mujeres votaron por primera vez en 1942. La lucha por el voto fue larga y difícil: las sufragistas organizaron manifestaciones, huelgas de hambre y campañas, y muchas fueron detenidas. El voto femenino forma parte de la representación política, la idea de que los ciudadanos eligen a quienes los representan en las instituciones. Hoy, en casi todos los países, hombres y mujeres votan en igualdad de condiciones.",
+   "sources": [
+    {
+     "t": "Wikipedia — Women's suffrage",
+     "org": "Wikipedia en inglés",
+     "title": "Women's suffrage",
+     "u": "https://en.wikipedia.org/wiki/Women%27s_suffrage",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-federalismo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "politica",
+   "sub": "Instituciones",
+   "title": "En algunos países, como México o Brasil, el poder se reparte entre el gobierno central y los estados",
+   "desc": "Es el federalismo. Se opone al Estado unitario, como la República Dominicana, donde las regiones dependen del gobierno central.",
+   "body": "El federalismo es una forma de organizar un país que combina dos niveles de gobierno: uno general, el gobierno central o federal, y otro regional, formado por estados, provincias, cantones o territorios. La clave es que el poder se reparte entre ambos niveles, y cada uno tiene competencias propias que el otro no puede quitarle.\n\nSe considera padres del federalismo moderno al pensador alemán Johannes Althusius, que vivió entre 1563 y 1638, y al francés Montesquieu, que en 1748, en «El espíritu de las leyes», analizó varios ejemplos de gobiernos federales. Hoy son países federales, entre otros, Argentina, Australia, Brasil, Canadá, Alemania, la India, México, Nigeria, Rusia, Suiza y Estados Unidos.",
+   "deep": "El federalismo se diferencia del Estado unitario, en el que los gobiernos regionales están subordinados al gobierno central, aunque este les haya traspasado algunas competencias. El Reino Unido es un ejemplo, y también lo es la República Dominicana: sus provincias no tienen gobiernos propios con poder legislativo, sino que dependen del gobierno central, que nombra a sus gobernadores. En un país federal, en cambio, cada estado puede tener su propia constitución, su parlamento y sus leyes en muchos ámbitos, como la educación o la policía, siempre dentro del marco de la constitución nacional. Sus defensores destacan que acerca las decisiones a los ciudadanos y respeta la diversidad de un territorio grande; sus críticos, que puede generar desigualdades entre regiones y duplicar administraciones.",
+   "sources": [
+    {
+     "t": "Wikipedia — Federalism",
+     "org": "Wikipedia en inglés",
+     "title": "Federalism",
+     "u": "https://en.wikipedia.org/wiki/Federalism",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-legitimidad-weber",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "politica",
+   "sub": "Teoría política",
+   "title": "Un gobierno puede mandar por tradición, por carisma o por las leyes, según Max Weber",
+   "desc": "El sociólogo alemán distinguió tres tipos de legitimidad política. Un gobierno legítimo es el que la sociedad acepta como autoridad.",
+   "body": "En ciencia política, la legitimidad es el derecho reconocido de una autoridad para gobernar. Un gobierno legítimo no se mantiene solo por la fuerza, sino porque la sociedad acepta que tiene derecho a mandar. La pregunta de qué hace legítimo un poder es una de las más antiguas de la política. En la antigua China, por ejemplo, desde la dinastía Zhou, la legitimidad de un gobernante procedía del «Mandato del Cielo», que se perdía si gobernaba de forma injusta.\n\nEl sociólogo alemán Max Weber, en su conferencia «La política como vocación», distinguió tres tipos de legitimidad. La tradicional se basa en la costumbre: se obedece porque siempre ha sido así, como en las monarquías hereditarias. La carismática se basa en las cualidades personales de un líder que fascina y arrastra a sus seguidores.",
+   "deep": "El tercer tipo es la legitimidad racional-legal, basada en un sistema de leyes y procedimientos: se obedece a quien ocupa un cargo porque ha llegado a él según las reglas establecidas, por ejemplo mediante elecciones, y no por quién es. Es el tipo predominante en las democracias modernas. Weber advirtió que los gobiernos basados en el carisma suelen tener instituciones débiles, porque su autoridad depende de la persona del líder, y a menudo desaparecen cuando este se va, salvo que logre transmitir su autoridad a un sucesor. En la práctica, muchos gobiernos combinan varios tipos de legitimidad. Cuando un gobierno pierde su legitimidad ante la población, puede verse obligado a recurrir cada vez más a la fuerza para mantenerse.",
+   "sources": [
+    {
+     "t": "Wikipedia — Political legitimacy",
+     "org": "Wikipedia en inglés",
+     "title": "Political legitimacy",
+     "u": "https://en.wikipedia.org/wiki/Political_legitimacy",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-descentralizacion",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "politica",
+   "sub": "Instituciones",
+   "title": "Según el principio de subsidiariedad, cada problema debe resolverlo la autoridad más cercana capaz de hacerlo",
+   "desc": "La descentralización traspasa decisiones y recursos del gobierno central a regiones y municipios. Busca más participación y eficiencia, aunque tiene riesgos.",
+   "body": "La descentralización es el proceso por el que las decisiones, la planificación y los recursos de una organización se trasladan desde un centro de poder hacia niveles más pequeños o cercanos. En política, significa que el gobierno central transfiere competencias a regiones, provincias o ayuntamientos.\n\nUn principio que se suele invocar para defenderla es el de subsidiariedad: un asunto debe resolverlo la autoridad más baja o más cercana que sea capaz de hacerlo con eficacia. Por ejemplo, el arreglo de una calle tiene más sentido que lo decida el ayuntamiento que el gobierno nacional.",
+   "deep": "Las palabras «centralización» y «descentralización» entraron en uso a comienzos del siglo XIX. El pensador francés Alexis de Tocqueville escribió que la Revolución francesa empezó con un impulso descentralizador, pero acabó siendo una ampliación de la centralización. Entre los objetivos que suelen atribuirse a la descentralización están aumentar la participación ciudadana, mejorar la eficiencia de los servicios y ayudar a resolver conflictos entre regiones. También puede incluir la descentralización fiscal, que da a los gobiernos locales capacidad para recaudar y gastar. Según la fuente consultada, funciona mejor donde existen tradiciones sólidas de democracia, rendición de cuentas y profesionalidad. Si no, puede trasladar al nivel local problemas como la corrupción o la falta de capacidad técnica.",
+   "sources": [
+    {
+     "t": "Wikipedia — Decentralization",
+     "org": "Wikipedia en inglés",
+     "title": "Decentralization",
+     "u": "https://en.wikipedia.org/wiki/Decentralization",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-adquisicion-lenguaje",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "lengua",
+   "sub": "Idioma",
+   "title": "Los bebés sordos también balbucean, lo que demuestra que balbucear no es solo imitar",
+   "desc": "Aprender a hablar es un proceso natural del desarrollo. Los bebés sordos balbucean con los mismos patrones que los oyentes, aunque empiezan más tarde.",
+   "body": "La adquisición del lenguaje es el proceso por el que los seres humanos desarrollamos la capacidad de percibir, comprender y producir el lenguaje. Para lograrlo, un niño debe dominar muchas herramientas a la vez: los sonidos de su idioma, la forma de las palabras, el orden de las frases, los significados y un vocabulario enorme.\n\nDesde muy pequeños, los bebés pueden distinguir sonidos distintos aunque todavía no sepan producirlos. Durante la infancia empiezan a balbucear, repitiendo sílabas como «ba-ba» o «ma-ma». Un dato revelador: los bebés sordos balbucean con los mismos patrones que los bebés que oyen. Eso demuestra que el balbuceo no es una simple imitación de lo que escuchan, sino una parte natural del desarrollo del lenguaje.",
+   "deep": "Según la fuente consultada, los bebés sordos suelen balbucear menos y empezar más tarde: hacia los 11 meses, frente a los 6 meses aproximadamente de los bebés oyentes. Uno de los grandes debates de esta área es cuánto del lenguaje es innato y cuánto se aprende del entorno. Algunos lingüistas sostienen que nacemos con una capacidad especial para el lenguaje; otros insisten en el papel de lo que el niño escucha y de la interacción con los adultos. Muchos investigadores defienden la existencia de un periodo crítico, una etapa de la infancia en la que aprender a hablar resulta mucho más fácil, y por eso los niños pequeños aprenden idiomas con más facilidad que los adultos. Las ideas sobre cuándo dice un niño su primera palabra varían también según las culturas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Language acquisition",
+     "org": "Wikipedia en inglés",
+     "title": "Language acquisition",
+     "u": "https://en.wikipedia.org/wiki/Language_acquisition",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-achebe",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "lengua",
+   "sub": "Literatura",
+   "title": "Una de las novelas africanas más traducidas toma su título de un poema irlandés",
+   "desc": "«Todo se desmorona», de Chinua Achebe, publicada en 1958, cuenta el choque del colonialismo en Nigeria desde la mirada africana. Es un clásico de la literatura poscolonial.",
+   "body": "En 1958, el escritor nigeriano Chinua Achebe publicó su primera novela, «Todo se desmorona». Está ambientada en la Nigeria colonial y cuenta la historia de Okonkwo, un líder respetado de un clan igbo ficticio, Umuofia, que se opone a la llegada del colonialismo y de los primeros misioneros cristianos.\n\nEl título lo tomó de un verso de «La segunda venida», un poema de 1919 del poeta irlandés W. B. Yeats. Achebe la escribió mientras trabajaba en la radio nacional de Nigeria, y se publicó en Londres el 17 de junio de 1958. Después vinieron «Ya no hay tranquilidad», en 1960, y «La flecha de Dios», en 1964, que forman la llamada «trilogía africana».",
+   "deep": "La novela se considera un hito de la literatura africana. Fue un éxito de crítica y público desde su publicación y se ha traducido a más de cincuenta idiomas. Su importancia es enorme porque contó la historia del colonialismo desde el punto de vista de los pueblos africanos, que hasta entonces solían aparecer en la literatura europea como un simple decorado o retratados con prejuicios. Por eso se considera una obra clave de la literatura poscolonial, la que escriben autores de países que fueron colonias y que explora las consecuencias del colonialismo, la identidad y el choque de culturas. Achebe mostró una sociedad igbo compleja, con sus propias leyes, creencias y conflictos, y cómo se desmorona ante la llegada de los europeos. La novela se lee hoy en escuelas de todo el mundo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Things Fall Apart",
+     "org": "Wikipedia en inglés",
+     "title": "Things Fall Apart",
+     "u": "https://en.wikipedia.org/wiki/Things_Fall_Apart",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-semantica",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "lengua",
+   "sub": "Palabras",
+   "title": "«El lucero del alba» y «el lucero de la tarde» nombran lo mismo, pero no significan lo mismo",
+   "desc": "La semántica, la ciencia del significado, distingue entre el sentido de una expresión y aquello a lo que se refiere. Ambas expresiones designan el planeta Venus.",
+   "body": "La semántica es la rama de la lingüística que estudia el significado. Investiga qué es el significado, cómo las palabras adquieren el suyo y cómo el significado de una frase depende del de sus partes. El término se introdujo en francés, «sémantique», a finales del siglo XIX, de la mano del lingüista Michel Bréal.\n\nSe distingue de otras ramas del estudio del lenguaje. La sintaxis estudia las reglas para construir frases gramaticalmente correctas, sin importar lo que signifiquen. La pragmática estudia cómo el contexto cambia lo que queremos decir. La semántica se centra en el significado de las expresiones en sí.",
+   "deep": "Una de sus distinciones clave es la diferencia entre sentido y referencia. La referencia es el objeto del mundo al que apunta una expresión; el sentido, las ideas o conceptos asociados a ella. Un ejemplo clásico de la filosofía del lenguaje lo aclara: «el lucero del alba» y «el lucero de la tarde» se refieren al mismo objeto, el planeta Venus, que se ve brillante al amanecer o al anochecer. Tienen la misma referencia, pero distinto sentido, y por eso descubrir que eran el mismo astro fue un hallazgo. La semántica estudia también fenómenos cotidianos: la sinonimia, cuando dos palabras significan casi lo mismo; la polisemia, cuando una palabra tiene varios significados, como «banco»; o la ambigüedad de frases que pueden entenderse de dos maneras. Es clave para los diccionarios, la traducción y la inteligencia artificial que procesa el lenguaje.",
+   "sources": [
+    {
+     "t": "Wikipedia — Semantics",
+     "org": "Wikipedia en inglés",
+     "title": "Semantics",
+     "u": "https://en.wikipedia.org/wiki/Semantics",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-maximas-grice",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "lengua",
+   "sub": "Idioma",
+   "title": "Cuando alguien responde «algunos alumnos aprobaron», entiendes que no aprobaron todos, aunque no lo dijo",
+   "desc": "El filósofo Paul Grice explicó que la conversación sigue reglas implícitas de cooperación. Cuando alguien parece romperlas, comunica algo más.",
+   "body": "La pragmática es la rama de la lingüística que estudia cómo el contexto influye en lo que queremos decir. Una de sus ideas más influyentes es el principio de cooperación, propuesto por el filósofo británico Paul Grice: en una conversación, los hablantes colaboran para entenderse, y cada uno aporta lo que se necesita en ese momento para el propósito de la charla.\n\nGrice resumió este principio en cuatro máximas de la conversación. La de cantidad: da la información necesaria, ni más ni menos. La de calidad: no digas lo que crees falso ni aquello de lo que no tienes pruebas. La de relación: sé pertinente. Y la de modo: sé claro, breve y ordenado.",
+   "deep": "Aunque las máximas se formulan como órdenes, describen cómo nos comportamos normalmente. Y su utilidad principal es explicar cómo entendemos más de lo que se dice. Como suponemos que el otro coopera, cuando alguien parece romper una máxima buscamos un significado oculto, lo que Grice llamó implicatura. Si alguien pregunta «¿aprobaron los alumnos?» y le responden «algunos aprobaron», entiende que no aprobaron todos, porque si hubiera sido así, se habría dicho, según la máxima de cantidad. Si a la pregunta «¿qué tal el nuevo empleado?» alguien responde solo «es muy puntual», entendemos que no tiene mucho más bueno que decir. La ironía funciona igual: decir «¡qué buen día!» bajo un aguacero rompe a propósito la máxima de calidad para comunicar lo contrario. Así, gran parte de la comunicación ocurre entre líneas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Cooperative principle",
+     "org": "Wikipedia en inglés",
+     "title": "Cooperative principle",
+     "u": "https://en.wikipedia.org/wiki/Cooperative_principle",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
   }
  ],
  "questions": [
@@ -67456,6 +68122,294 @@ window.SQ_CONTENT = {
    ],
    "a": 0,
    "exp": "Le siguen el silicio, el aluminio y el hierro."
+  },
+  {
+   "id": "q1078",
+   "cat": "psicologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-identidad-social",
+   "q": "En los experimentos de «grupo mínimo», ¿qué hacían las personas aunque los grupos se formaran al azar?",
+   "o": [
+    "Favorecían a su propio grupo",
+    "Ignoraban los grupos",
+    "Favorecían al otro grupo",
+    "Abandonaban el experimento"
+   ],
+   "a": 0,
+   "exp": "La teoría de la identidad social la formularon Tajfel y Turner."
+  },
+  {
+   "id": "q1079",
+   "cat": "historia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-imperio-aquemenida",
+   "q": "¿Quién fundó el Imperio aqueménida o primer Imperio persa?",
+   "o": [
+    "Ciro el Grande",
+    "Alejandro Magno",
+    "Julio César",
+    "Gengis Kan"
+   ],
+   "a": 0,
+   "exp": "Llegó a ocupar unos 5,5 millones de km²."
+  },
+  {
+   "id": "q1080",
+   "cat": "historia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-dinastia-han",
+   "q": "¿Qué invento importante surgió durante la dinastía Han?",
+   "o": [
+    "El papel",
+    "La pólvora",
+    "La imprenta de tipos móviles",
+    "La brújula magnética para navegar"
+   ],
+   "a": 0,
+   "exp": "También el timón y un sismómetro con péndulo."
+  },
+  {
+   "id": "q1081",
+   "cat": "geopolitica",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-opep",
+   "q": "¿Qué país latinoamericano fue uno de los fundadores de la OPEP?",
+   "o": [
+    "Venezuela",
+    "México",
+    "Brasil",
+    "Argentina"
+   ],
+   "a": 0,
+   "exp": "La OPEP se fundó en Bagdad en 1960."
+  },
+  {
+   "id": "q1082",
+   "cat": "geopolitica",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-geografia-politica",
+   "q": "¿Qué geógrafo fundó la geografía política moderna y habló del «espacio vital»?",
+   "o": [
+    "Friedrich Ratzel",
+    "Alexander von Humboldt",
+    "Halford Mackinder",
+    "Karl Marx"
+   ],
+   "a": 0,
+   "exp": "Publicó «Geografía política» en 1897 y «El espacio vital» en 1901."
+  },
+  {
+   "id": "q1083",
+   "cat": "geopolitica",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-realismo-liberalismo",
+   "q": "¿Qué significa que el sistema internacional sea «anárquico» para los realistas?",
+   "o": [
+    "Que no hay una autoridad por encima de los Estados",
+    "Que siempre hay guerra",
+    "Que no existen gobiernos",
+    "Que todos los países son iguales en poder"
+   ],
+   "a": 0,
+   "exp": "El liberalismo, en cambio, confía en la cooperación y las instituciones."
+  },
+  {
+   "id": "q1084",
+   "cat": "geopolitica",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-doctrina-monroe",
+   "q": "¿Qué establecía la doctrina Monroe de 1823?",
+   "o": [
+    "Que EE. UU. se opondría a la intervención europea en América",
+    "Que América debía volver a Europa",
+    "Que EE. UU. no tendría ejército",
+    "Que se crearía la ONU"
+   ],
+   "a": 0,
+   "exp": "Se resume con la frase «América para los americanos»."
+  },
+  {
+   "id": "q1085",
+   "cat": "geopolitica",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-multilateralismo",
+   "q": "¿Qué es el multilateralismo?",
+   "o": [
+    "La cooperación entre varios países para lograr objetivos comunes",
+    "Que un país actúe solo",
+    "Un acuerdo entre dos países",
+    "Una guerra entre muchos países"
+   ],
+   "a": 0,
+   "exp": "Sirve para problemas que traspasan las fronteras, como el clima."
+  },
+  {
+   "id": "q1086",
+   "cat": "geopolitica",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-interdependencia-compleja",
+   "q": "¿Quiénes propusieron el concepto de interdependencia compleja?",
+   "o": [
+    "Robert Keohane y Joseph Nye",
+    "Karl Marx y Engels",
+    "Adam Smith y Ricardo",
+    "Mackinder y Ratzel"
+   ],
+   "a": 0,
+   "exp": "Lo hicieron en los años setenta."
+  },
+  {
+   "id": "q1087",
+   "cat": "politica",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-indice-corrupcion",
+   "q": "¿Qué mide en realidad el Índice de Percepción de la Corrupción?",
+   "o": [
+    "Cómo perciben la corrupción expertos y empresarios",
+    "El número de corruptos detenidos",
+    "El dinero robado",
+    "Los impuestos"
+   ],
+   "a": 0,
+   "exp": "Lo publica Transparencia Internacional desde 1995."
+  },
+  {
+   "id": "q1088",
+   "cat": "politica",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-sufragio-femenino",
+   "q": "¿Cuál fue el primer país en el que las mujeres votaron en elecciones nacionales?",
+   "o": [
+    "Nueva Zelanda, en 1893",
+    "Estados Unidos, en 1776",
+    "Francia, en 1789",
+    "Japón, en 1950"
+   ],
+   "a": 0,
+   "exp": "En la República Dominicana, las mujeres votaron por primera vez en 1942."
+  },
+  {
+   "id": "q1089",
+   "cat": "politica",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-federalismo",
+   "q": "¿Qué es el federalismo?",
+   "o": [
+    "Un sistema que reparte el poder entre el gobierno central y los regionales",
+    "Un gobierno con un solo dirigente",
+    "Una alianza militar",
+    "Un tipo de impuesto"
+   ],
+   "a": 0,
+   "exp": "Se diferencia del Estado unitario, como el de la República Dominicana."
+  },
+  {
+   "id": "q1090",
+   "cat": "politica",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-legitimidad-weber",
+   "q": "Según Max Weber, ¿cuáles son los tres tipos de legitimidad política?",
+   "o": [
+    "Tradicional, carismática y racional-legal",
+    "Militar, económica y religiosa",
+    "Antigua, moderna y futura",
+    "Local, nacional e internacional"
+   ],
+   "a": 0,
+   "exp": "En las democracias predomina la racional-legal."
+  },
+  {
+   "id": "q1091",
+   "cat": "politica",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-descentralizacion",
+   "q": "¿Qué dice el principio de subsidiariedad?",
+   "o": [
+    "Que cada asunto lo resuelva la autoridad más cercana capaz de hacerlo",
+    "Que todo lo decida el gobierno central",
+    "Que no haya gobiernos locales",
+    "Que se suban los impuestos"
+   ],
+   "a": 0,
+   "exp": "La descentralización traspasa competencias a regiones y municipios."
+  },
+  {
+   "id": "q1092",
+   "cat": "lengua",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-adquisicion-lenguaje",
+   "q": "¿Qué demuestra que los bebés sordos también balbuceen?",
+   "o": [
+    "Que el balbuceo es parte natural del desarrollo, no solo imitación",
+    "Que oyen en secreto",
+    "Que no aprenderán a comunicarse",
+    "Que el balbuceo es inútil"
+   ],
+   "a": 0,
+   "exp": "Suelen empezar hacia los 11 meses, frente a unos 6 en los bebés oyentes."
+  },
+  {
+   "id": "q1093",
+   "cat": "lengua",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-achebe",
+   "q": "¿De dónde tomó Chinua Achebe el título de «Todo se desmorona»?",
+   "o": [
+    "De un verso de un poema de W. B. Yeats",
+    "De un proverbio igbo",
+    "De la Biblia",
+    "De una canción popular"
+   ],
+   "a": 0,
+   "exp": "La novela se publicó en 1958 y es un clásico poscolonial."
+  },
+  {
+   "id": "q1094",
+   "cat": "lengua",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-semantica",
+   "q": "¿Qué estudia la semántica?",
+   "o": [
+    "El significado de las expresiones del lenguaje",
+    "El orden de las palabras en una frase",
+    "La pronunciación",
+    "La caligrafía"
+   ],
+   "a": 0,
+   "exp": "Distingue entre sentido y referencia."
+  },
+  {
+   "id": "q1095",
+   "cat": "lengua",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-maximas-grice",
+   "q": "¿Cuántas máximas de la conversación propuso Paul Grice?",
+   "o": [
+    "Cuatro: cantidad, calidad, relación y modo",
+    "Diez",
+    "Dos",
+    "Una sola"
+   ],
+   "a": 0,
+   "exp": "Cuando parecen romperse, comunican significados implícitos."
   }
  ],
  "series": [
@@ -67675,6 +68629,215 @@ window.SQ_CONTENT = {
     "c-koch-tuberculosis",
     "c-trasplante-corazon",
     "c-vacunas-arnm"
+   ]
+  },
+  {
+   "id": "area-psicologia",
+   "title": "Psicología y comportamiento humano",
+   "desc": "Cómo pensamos, sentimos y decidimos: procesos automáticos, sesgos, influencia social, personalidad y hábitos.",
+   "ids": [
+    "c-automaticidad",
+    "c-neuroplasticidad-taxistas",
+    "c-procesos-duales",
+    "c-marcador-somatico",
+    "c-memoria-de-trabajo",
+    "c-sesgos-cognitivos",
+    "c-pensamiento-de-grupo",
+    "c-prueba-social",
+    "c-identidad-social",
+    "c-espectador",
+    "c-teoria-apego",
+    "c-condicionamiento-operante",
+    "c-cinco-grandes-personalidad",
+    "c-disonancia-cognitiva",
+    "a-milgram",
+    "c-aversion-perdida",
+    "c-indefension-aprendida",
+    "c-pie-en-la-puerta",
+    "c-motivacion-intrinseca",
+    "c-gorila-invisible",
+    "c-formacion-habitos"
+   ]
+  },
+  {
+   "id": "area-economia",
+   "title": "Economía y sistemas económicos",
+   "desc": "De la oferta y la demanda a Bretton Woods: los conceptos clave para entender la economía.",
+   "ids": [
+    "c-micro-macro",
+    "c-oferta-demanda",
+    "c-deflacion",
+    "c-coste-oportunidad",
+    "c-competencia-perfecta",
+    "c-politica-monetaria",
+    "c-pib-kuznets",
+    "c-crack-1929",
+    "c-coeficiente-gini",
+    "c-globalizacion",
+    "c-economia-planificada",
+    "c-keynesianismo",
+    "c-economia-conductual",
+    "c-dilema-prisionero",
+    "c-oligopolio-cartel",
+    "c-big-mac",
+    "c-salario-minimo",
+    "c-indice-desarrollo-humano",
+    "c-bretton-woods",
+    "c-economia-informal",
+    "c-efecto-senuelo",
+    "c-externalidades",
+    "c-escasez"
+   ]
+  },
+  {
+   "id": "area-historia",
+   "title": "Historia y civilizaciones",
+   "desc": "Imperios, revoluciones y rutas comerciales que dieron forma al mundo.",
+   "ids": [
+    "c-codigo-hammurabi",
+    "c-fuego-griego",
+    "c-caida-constantinopla",
+    "c-mongoles",
+    "c-imperio-aquemenida",
+    "c-imperio-gupta",
+    "c-dinastia-han",
+    "c-tenochtitlan",
+    "c-numeracion-maya",
+    "c-95-tesis",
+    "c-trata-atlantica",
+    "c-restauracion-meiji",
+    "c-unificacion-alemana",
+    "c-ruta-seda"
+   ]
+  },
+  {
+   "id": "area-geopolitica",
+   "title": "Geopolítica y relaciones internacionales",
+   "desc": "Soberanía, poder, alianzas, comercio, fronteras y derecho internacional.",
+   "ids": [
+    "c-geografia-politica",
+    "c-paz-westfalia",
+    "c-teoria-heartland",
+    "c-consejo-seguridad-veto",
+    "c-inmunidad-diplomatica",
+    "c-ventaja-comparativa",
+    "c-poder-blando",
+    "c-india-pakistan-2025",
+    "c-opep",
+    "c-sanciones-embargo",
+    "c-polaridad-mundial",
+    "c-realismo-liberalismo",
+    "c-zona-economica-exclusiva",
+    "c-trampa-tucidides",
+    "c-estrecho-ormuz",
+    "c-destruccion-mutua-asegurada",
+    "c-doctrina-monroe",
+    "c-sur-global",
+    "c-multilateralismo",
+    "c-corte-internacional-justicia",
+    "c-convencion-refugiados",
+    "c-interdependencia-compleja",
+    "c-dilema-seguridad"
+   ]
+  },
+  {
+   "id": "area-politica",
+   "title": "Política y gobierno",
+   "desc": "Cómo se organiza el poder: democracia, instituciones, elecciones, derechos y opinión pública.",
+   "ids": [
+    "c-izquierda-derecha",
+    "c-democracia-ateniense-sorteo",
+    "c-separacion-poderes",
+    "c-constitucion-eeuu",
+    "c-bicameralismo",
+    "c-sistema-dhondt",
+    "c-ley-goodhart",
+    "c-riqueza-naciones",
+    "c-indice-corrupcion",
+    "c-declaracion-derechos-humanos",
+    "c-sufragio-femenino",
+    "c-federalismo",
+    "c-populismo-origen",
+    "c-lobby-origen",
+    "c-ley-parkinson",
+    "c-marbury-madison",
+    "c-legitimidad-weber",
+    "c-marcha-sal",
+    "c-gerrymandering",
+    "c-descentralizacion",
+    "c-ombudsman",
+    "c-propaganda-origen",
+    "c-estado-bienestar-bismarck"
+   ]
+  },
+  {
+   "id": "area-lengua",
+   "title": "Lengua y literatura",
+   "desc": "Cómo funciona el lenguaje, cómo cambia y cómo lo usa la literatura.",
+   "ids": [
+    "c-saussure-linguistica",
+    "c-sociolinguistica",
+    "c-adquisicion-lenguaje",
+    "c-shakespeare-tragedias",
+    "c-achebe",
+    "c-muerte-del-autor",
+    "c-semantica",
+    "c-maximas-grice",
+    "m-guerra-mundos-panico",
+    "c-vanguardias-poesia"
+   ]
+  },
+  {
+   "id": "area-ciencia",
+   "title": "Ciencia",
+   "desc": "Genética, evolución, cerebro, cuerpo, física y clima: grandes ideas de la ciencia.",
+   "ids": [
+    "c-genoma-humano",
+    "c-origen-especies-wallace",
+    "c-leeuwenhoek",
+    "c-gato-schrodinger",
+    "c-entropia",
+    "c-astrofisica-espectros",
+    "c-curva-keeling",
+    "c-crispr"
+   ]
+  },
+  {
+   "id": "area-tecnologia",
+   "title": "Tecnología de la información",
+   "desc": "De la máquina de Turing a la nube: las ideas que hacen funcionar la informática.",
+   "ids": [
+    "c-maquina-turing",
+    "c-algebra-boole",
+    "c-notacion-o-grande",
+    "c-prueba-turing",
+    "c-aprendizaje-profundo",
+    "c-ingenieria-social",
+    "c-clave-publica",
+    "c-ciencia-datos",
+    "c-nube-mccarthy",
+    "c-blockchain-nyt"
+   ]
+  },
+  {
+   "id": "area-tierra",
+   "title": "Ciencias de la Tierra",
+   "desc": "Rocas, suelos, hielo, aire, agua y riesgos naturales: cómo funciona el planeta.",
+   "ids": [
+    "c-estratigrafia-steno",
+    "c-edafologia-dokuchaev",
+    "c-glaciares-agua-dulce",
+    "c-atmosfera-capas",
+    "c-testigos-hielo",
+    "c-ciclo-carbono",
+    "c-erosion-costera",
+    "c-landsat",
+    "c-geologia-planetaria",
+    "c-geologia-ambiental",
+    "c-dorsal-mesoatlantica",
+    "c-ciclo-agua-oceanos",
+    "c-sedimentologia",
+    "c-geoquimica-elementos"
    ]
   }
  ],

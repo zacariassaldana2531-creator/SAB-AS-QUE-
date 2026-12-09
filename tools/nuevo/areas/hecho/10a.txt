@@ -1,0 +1,83 @@
+@c-identidad-social
+cat: psicologia
+type: curiosidad
+sub: Percepción social
+level: 2
+claim: hecho
+title: Basta con dividir a la gente en grupos al azar para que favorezcan a «los suyos»
+desc: En experimentos de «grupo mínimo», personas separadas incluso por lanzar una moneda preferían a su propio grupo. Lo explica la teoría de la identidad social.
+b: La identidad social es la parte de nuestra imagen de nosotros mismos que procede de los grupos a los que sentimos que pertenecemos: un país, un equipo, una religión, una profesión o un barrio. Los psicólogos sociales Henri Tajfel y John Turner formularon en los años setenta y ochenta la teoría de la identidad social para explicar cómo nos comportamos entre grupos.
+b: La teoría distingue entre el «endogrupo», el grupo propio, y el «exogrupo», los demás. Una de sus bases fueron los llamados experimentos de grupo mínimo, en los que se formaban grupos con criterios completamente arbitrarios, por ejemplo lanzando una moneda para separar a los participantes en «caras» y «cruces».
+d: El resultado sorprendió: incluso con grupos tan triviales, sin historia ni rivalidad previa, las personas tendían a favorecer a los miembros de su propio grupo al repartir recursos. En algunas condiciones, llegaban a preferir repartos que maximizaban la ventaja de su grupo sobre el otro, aunque eso fuera en contra de su propio interés. Según la teoría, buscamos que nuestro grupo se distinga positivamente de los demás, porque eso mejora la imagen que tenemos de nosotros mismos. Esto ayuda a explicar desde el fervor por un equipo de fútbol hasta ciertos prejuicios. Sin embargo, los investigadores advierten que la teoría no dice que identificarse con un grupo lleve automáticamente a la discriminación: el conflicto entre grupos aparece solo en determinadas condiciones, como cuando hay competencia o se perciben injusticias.
+src: https://en.wikipedia.org/wiki/Social_identity_theory | Wikipedia en inglés | Social identity theory
+q: En los experimentos de «grupo mínimo», ¿qué hacían las personas aunque los grupos se formaran al azar? | Favorecían a su propio grupo ; Ignoraban los grupos ; Favorecían al otro grupo ; Abandonaban el experimento | 0 | La teoría de la identidad social la formularon Tajfel y Turner.
+
+@c-imperio-aquemenida
+cat: historia
+type: curiosidad
+sub: Antigüedad
+level: 2
+claim: hecho
+title: El Imperio persa fue el más grande de su tiempo y tenía un sistema de correos organizado
+desc: Fundado por Ciro el Grande en el 550 a. C., llegó a ocupar unos 5,5 millones de km². Destacó por su administración, su Camino Real y su tolerancia religiosa.
+b: El Imperio aqueménida, conocido como el primer Imperio persa, lo fundó Ciro el Grande en el año 550 antes de Cristo. En su momento de mayor extensión ocupaba alrededor de 5,5 millones de kilómetros cuadrados, lo que lo convirtió en el imperio más grande de su época. Desde la meseta de Irán, se extendía desde los Balcanes y el norte de África, al oeste, hasta el valle del Indo, al este.
+b: Gobernar un territorio tan enorme y tan diverso requería una organización excepcional. Los persas crearon una administración centralizada y burocrática, usaron lenguas oficiales comunes, el persa y el arameo, y desarrollaron un ejército y una flota profesionales.
+d: Entre sus grandes obras estaba el Camino Real, una larga ruta que conectaba distintas partes del imperio, con un servicio de correos organizado que permitía enviar mensajes a gran velocidad mediante relevos. El imperio es recordado también por su política multicultural y su tolerancia religiosa, especialmente bajo Ciro, que respetó las costumbres y creencias de los pueblos conquistados. El llamado Cilindro de Ciro, una pieza de arcilla con inscripciones, es la genealogía más antigua que se conserva de esta dinastía. Muchas de las soluciones persas, como su sistema administrativo y de comunicaciones, fueron adoptadas y ampliadas después por imperios posteriores, incluidos los del mundo grecorromano. El imperio cayó ante Alejandro Magno en el siglo IV antes de Cristo.
+src: https://en.wikipedia.org/wiki/Achaemenid_Empire | Wikipedia en inglés | Achaemenid Empire
+q: ¿Quién fundó el Imperio aqueménida o primer Imperio persa? | Ciro el Grande ; Alejandro Magno ; Julio César ; Gengis Kan | 0 | Llegó a ocupar unos 5,5 millones de km².
+
+@c-dinastia-han
+cat: historia
+type: curiosidad
+sub: Antigüedad
+level: 1
+claim: hecho
+title: El papel, el timón de los barcos y un detector de terremotos se inventaron en la China de la dinastía Han
+desc: Esta dinastía gobernó China durante unos cuatro siglos, desde el 202 a. C. Su época fue de grandes avances y de la apertura de la Ruta de la Seda.
+b: La dinastía Han gobernó China entre el año 202 antes de Cristo y el 220 después de Cristo, con una breve interrupción entre los años 9 y 23. La fundó Liu Bang, tras el corto gobierno de la dinastía Qin. Es uno de los periodos más importantes de la historia china, hasta el punto de que la etnia mayoritaria del país todavía se llama «han».
+b: Fue una época de enormes avances científicos y técnicos. Durante la dinastía Han se inventó la fabricación de papel, el timón para dirigir los barcos, se usaron números negativos en matemáticas, se hicieron mapas en relieve y esferas armilares movidas por agua para la astronomía.
+d: Uno de sus inventos más curiosos fue un sismómetro capaz de indicar la dirección de un terremoto lejano gracias a un péndulo en su interior. La dinastía Han también tuvo un papel clave en el comercio mundial. Tras muchos conflictos con los xiongnu, un pueblo nómada de las estepas, el emperador Wu lanzó campañas militares que abrieron el corredor de Hexi y la cuenca del Tarim, en Asia central, y ayudaron a establecer la Ruta de la Seda, la red de caminos comerciales que conectaría China con Asia central, Oriente Próximo y Europa. El Estado también controló industrias clave: en el año 117 antes de Cristo nacionalizó la sal y el hierro, creando monopolios estatales. El papel, nacido en esta época, transformaría siglos después la forma de escribir y transmitir el conocimiento en todo el mundo.
+src: https://en.wikipedia.org/wiki/Han_dynasty | Wikipedia en inglés | Han dynasty
+q: ¿Qué invento importante surgió durante la dinastía Han? | El papel ; La pólvora ; La imprenta de tipos móviles ; La brújula magnética para navegar | 0 | También el timón y un sismómetro con péndulo.
+
+@c-opep
+cat: geopolitica
+type: curiosidad
+sub: Recursos y energía
+level: 1
+claim: hecho
+title: Venezuela fue uno de los cinco países que fundaron la OPEP en 1960
+desc: La Organización de Países Exportadores de Petróleo nació en Bagdad para influir en el mercado mundial del crudo. En 1973 su embargo sacudió la economía de Occidente.
+b: La Organización de Países Exportadores de Petróleo, la OPEP, es una organización intergubernamental que reúne a grandes países productores de petróleo para coordinar sus políticas y influir de forma conjunta en el mercado mundial del crudo. Funciona como un cártel: sus miembros acuerdan cuánto producir para afectar el precio.
+b: Se fundó el 14 de septiembre de 1960 en Bagdad, Irak, por cinco países: Irán, Irak, Kuwait, Arabia Saudita y Venezuela. Con el tiempo se unieron otros. Según la fuente consultada, en 2022 sus miembros producían el 38 % del petróleo mundial, y en ellos se encuentra una gran mayoría de las reservas probadas de petróleo del planeta.
+d: El momento más famoso de su historia llegó en 1973, cuando los países árabes productores impusieron un embargo petrolero a varios países occidentales. El precio del petróleo se disparó y provocó una grave crisis económica en buena parte del mundo, con largas filas en las gasolineras. Aquel episodio mostró hasta qué punto el control de los recursos naturales y la energía puede ser un arma geopolítica. Desde entonces, otros productores, como Rusia, coordinan a menudo sus decisiones con la OPEP, en el grupo conocido como OPEP+. Para países importadores de petróleo, como la República Dominicana, las decisiones de la OPEP se notan en el precio de los combustibles y, a través de él, en el coste de la vida.
+src: https://en.wikipedia.org/wiki/OPEC | Wikipedia en inglés | OPEC
+q: ¿Qué país latinoamericano fue uno de los fundadores de la OPEP? | Venezuela ; México ; Brasil ; Argentina | 0 | La OPEP se fundó en Bagdad en 1960.
+
+@c-geografia-politica
+cat: geopolitica
+type: curiosidad
+sub: Estados y soberanía
+level: 2
+claim: hecho
+title: El concepto de «espacio vital», que usaron los nazis, nació en un libro de geografía de 1901
+desc: El geógrafo alemán Friedrich Ratzel trató al Estado como un organismo que necesita territorio. Su obra fundó la geografía política moderna, y sus ideas fueron luego manipuladas.
+b: La geografía política es la parte de la geografía humana que estudia la relación entre el territorio y la organización política: cómo se reparten los Estados el espacio, cómo se trazan las fronteras y cómo influyen la situación, el tamaño o la forma de un país en su poder. Estudia instituciones de todo tipo, desde pequeños grupos organizados hasta grandes bloques económicos o políticos internacionales.
+b: Antes del siglo XIX ya hubo pensadores que relacionaron el territorio con la política. El francés Jean Bodin, en el siglo XVI, creía que las condiciones naturales influyen en la forma de vida y las instituciones de los pueblos, y Montesquieu, en el XVIII, tuvo en cuenta el clima y la geografía para explicar las leyes.
+d: Pero la geografía política como disciplina sistemática nació con el geógrafo alemán Friedrich Ratzel, que vivió entre 1844 y 1904. En sus libros «Geografía política», de 1897, y «El espacio vital», de 1901, estudió las relaciones entre las sociedades y el territorio que ocupan, usando conceptos de las ciencias naturales. Consideraba al Estado como un «organismo» territorial que compite con otros por espacio para crecer, y analizaba su situación, sus fronteras y la forma de su territorio. Escribió en una Alemania que estaba ampliando su poder, y décadas después el régimen nazi tomó y deformó la idea del «espacio vital» para justificar su expansión por Europa. Hoy la geografía política se ocupa de temas como las fronteras, las disputas territoriales, la organización interna de los Estados o los bloques regionales.
+src: https://es.wikipedia.org/wiki/Geograf%C3%ADa_pol%C3%ADtica | Wikipedia en español | Geografía política
+q: ¿Qué geógrafo fundó la geografía política moderna y habló del «espacio vital»? | Friedrich Ratzel ; Alexander von Humboldt ; Halford Mackinder ; Karl Marx | 0 | Publicó «Geografía política» en 1897 y «El espacio vital» en 1901.
+
+@c-realismo-liberalismo
+cat: geopolitica
+type: curiosidad
+sub: Poder mundial
+level: 2
+claim: hecho
+title: Para los «realistas», el mundo no tiene policía: cada país debe protegerse solo
+desc: El realismo ve la política internacional como una competencia de poder entre Estados; el liberalismo cree en la cooperación y las instituciones. Son dos grandes formas de entender el mundo.
+b: En la teoría de las relaciones internacionales hay dos grandes escuelas que se enfrentan desde hace un siglo. El realismo concibe la política mundial como una competencia permanente entre Estados que buscan su propio interés, poder y seguridad, en un sistema «anárquico»: no en el sentido de caótico, sino porque no hay una autoridad por encima de los países capaz de imponer orden, como una policía mundial.
+b: Para los realistas, cada Estado debe velar por su propia supervivencia, lo que lo lleva a fortalecer su ejército, buscar alianzas y mantener un equilibrio de poder. En ese contexto, la guerra se ve como una posibilidad siempre presente. El liberalismo, en cambio, cree que la cooperación es posible y beneficiosa, y que el comercio, las instituciones internacionales, el derecho y la democracia pueden reducir los conflictos.
+d: El realismo moderno se desarrolló en el siglo XX con pensadores como Reinhold Niebuhr y Hans Morgenthau, como reacción al optimismo de liberales como el presidente estadounidense Woodrow Wilson, impulsor de la Sociedad de Naciones tras la Primera Guerra Mundial. Durante la Guerra Fría surgió el neorrealismo, con autores como Kenneth Waltz, y hoy John Mearsheimer y Stephen Walt están entre sus defensores más influyentes. Los realistas consideran precursores a clásicos como Tucídides, Maquiavelo y Thomas Hobbes. Los liberales, por su parte, señalan el éxito de la integración europea o del comercio mundial como prueba de que la cooperación funciona. Muchos analistas combinan elementos de ambas teorías para interpretar la actualidad, y existen otras corrientes que ponen el foco en las ideas y las identidades.
+src: https://en.wikipedia.org/wiki/Realism_(international_relations) | Wikipedia en inglés | Realism (international relations)
+q: ¿Qué significa que el sistema internacional sea «anárquico» para los realistas? | Que no hay una autoridad por encima de los Estados ; Que siempre hay guerra ; Que no existen gobiernos ; Que todos los países son iguales en poder | 0 | El liberalismo, en cambio, confía en la cooperación y las instituciones.

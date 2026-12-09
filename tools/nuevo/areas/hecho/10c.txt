@@ -1,0 +1,69 @@
+@c-federalismo
+cat: politica
+type: curiosidad
+sub: Instituciones
+level: 1
+claim: hecho
+title: En algunos países, como México o Brasil, el poder se reparte entre el gobierno central y los estados
+desc: Es el federalismo. Se opone al Estado unitario, como la República Dominicana, donde las regiones dependen del gobierno central.
+b: El federalismo es una forma de organizar un país que combina dos niveles de gobierno: uno general, el gobierno central o federal, y otro regional, formado por estados, provincias, cantones o territorios. La clave es que el poder se reparte entre ambos niveles, y cada uno tiene competencias propias que el otro no puede quitarle.
+b: Se considera padres del federalismo moderno al pensador alemán Johannes Althusius, que vivió entre 1563 y 1638, y al francés Montesquieu, que en 1748, en «El espíritu de las leyes», analizó varios ejemplos de gobiernos federales. Hoy son países federales, entre otros, Argentina, Australia, Brasil, Canadá, Alemania, la India, México, Nigeria, Rusia, Suiza y Estados Unidos.
+d: El federalismo se diferencia del Estado unitario, en el que los gobiernos regionales están subordinados al gobierno central, aunque este les haya traspasado algunas competencias. El Reino Unido es un ejemplo, y también lo es la República Dominicana: sus provincias no tienen gobiernos propios con poder legislativo, sino que dependen del gobierno central, que nombra a sus gobernadores. En un país federal, en cambio, cada estado puede tener su propia constitución, su parlamento y sus leyes en muchos ámbitos, como la educación o la policía, siempre dentro del marco de la constitución nacional. Sus defensores destacan que acerca las decisiones a los ciudadanos y respeta la diversidad de un territorio grande; sus críticos, que puede generar desigualdades entre regiones y duplicar administraciones.
+src: https://en.wikipedia.org/wiki/Federalism | Wikipedia en inglés | Federalism
+q: ¿Qué es el federalismo? | Un sistema que reparte el poder entre el gobierno central y los regionales ; Un gobierno con un solo dirigente ; Una alianza militar ; Un tipo de impuesto | 0 | Se diferencia del Estado unitario, como el de la República Dominicana.
+
+@c-legitimidad-weber
+cat: politica
+type: curiosidad
+sub: Teoría política
+level: 2
+claim: hecho
+title: Un gobierno puede mandar por tradición, por carisma o por las leyes, según Max Weber
+desc: El sociólogo alemán distinguió tres tipos de legitimidad política. Un gobierno legítimo es el que la sociedad acepta como autoridad.
+b: En ciencia política, la legitimidad es el derecho reconocido de una autoridad para gobernar. Un gobierno legítimo no se mantiene solo por la fuerza, sino porque la sociedad acepta que tiene derecho a mandar. La pregunta de qué hace legítimo un poder es una de las más antiguas de la política. En la antigua China, por ejemplo, desde la dinastía Zhou, la legitimidad de un gobernante procedía del «Mandato del Cielo», que se perdía si gobernaba de forma injusta.
+b: El sociólogo alemán Max Weber, en su conferencia «La política como vocación», distinguió tres tipos de legitimidad. La tradicional se basa en la costumbre: se obedece porque siempre ha sido así, como en las monarquías hereditarias. La carismática se basa en las cualidades personales de un líder que fascina y arrastra a sus seguidores.
+d: El tercer tipo es la legitimidad racional-legal, basada en un sistema de leyes y procedimientos: se obedece a quien ocupa un cargo porque ha llegado a él según las reglas establecidas, por ejemplo mediante elecciones, y no por quién es. Es el tipo predominante en las democracias modernas. Weber advirtió que los gobiernos basados en el carisma suelen tener instituciones débiles, porque su autoridad depende de la persona del líder, y a menudo desaparecen cuando este se va, salvo que logre transmitir su autoridad a un sucesor. En la práctica, muchos gobiernos combinan varios tipos de legitimidad. Cuando un gobierno pierde su legitimidad ante la población, puede verse obligado a recurrir cada vez más a la fuerza para mantenerse.
+src: https://en.wikipedia.org/wiki/Political_legitimacy | Wikipedia en inglés | Political legitimacy
+q: Según Max Weber, ¿cuáles son los tres tipos de legitimidad política? | Tradicional, carismática y racional-legal ; Militar, económica y religiosa ; Antigua, moderna y futura ; Local, nacional e internacional | 0 | En las democracias predomina la racional-legal.
+
+@c-descentralizacion
+cat: politica
+type: curiosidad
+sub: Instituciones
+level: 1
+claim: hecho
+title: Según el principio de subsidiariedad, cada problema debe resolverlo la autoridad más cercana capaz de hacerlo
+desc: La descentralización traspasa decisiones y recursos del gobierno central a regiones y municipios. Busca más participación y eficiencia, aunque tiene riesgos.
+b: La descentralización es el proceso por el que las decisiones, la planificación y los recursos de una organización se trasladan desde un centro de poder hacia niveles más pequeños o cercanos. En política, significa que el gobierno central transfiere competencias a regiones, provincias o ayuntamientos.
+b: Un principio que se suele invocar para defenderla es el de subsidiariedad: un asunto debe resolverlo la autoridad más baja o más cercana que sea capaz de hacerlo con eficacia. Por ejemplo, el arreglo de una calle tiene más sentido que lo decida el ayuntamiento que el gobierno nacional.
+d: Las palabras «centralización» y «descentralización» entraron en uso a comienzos del siglo XIX. El pensador francés Alexis de Tocqueville escribió que la Revolución francesa empezó con un impulso descentralizador, pero acabó siendo una ampliación de la centralización. Entre los objetivos que suelen atribuirse a la descentralización están aumentar la participación ciudadana, mejorar la eficiencia de los servicios y ayudar a resolver conflictos entre regiones. También puede incluir la descentralización fiscal, que da a los gobiernos locales capacidad para recaudar y gastar. Según la fuente consultada, funciona mejor donde existen tradiciones sólidas de democracia, rendición de cuentas y profesionalidad. Si no, puede trasladar al nivel local problemas como la corrupción o la falta de capacidad técnica.
+src: https://en.wikipedia.org/wiki/Decentralization | Wikipedia en inglés | Decentralization
+q: ¿Qué dice el principio de subsidiariedad? | Que cada asunto lo resuelva la autoridad más cercana capaz de hacerlo ; Que todo lo decida el gobierno central ; Que no haya gobiernos locales ; Que se suban los impuestos | 0 | La descentralización traspasa competencias a regiones y municipios.
+
+@c-adquisicion-lenguaje
+cat: lengua
+type: curiosidad
+sub: Idioma
+level: 1
+claim: hecho
+title: Los bebés sordos también balbucean, lo que demuestra que balbucear no es solo imitar
+desc: Aprender a hablar es un proceso natural del desarrollo. Los bebés sordos balbucean con los mismos patrones que los oyentes, aunque empiezan más tarde.
+b: La adquisición del lenguaje es el proceso por el que los seres humanos desarrollamos la capacidad de percibir, comprender y producir el lenguaje. Para lograrlo, un niño debe dominar muchas herramientas a la vez: los sonidos de su idioma, la forma de las palabras, el orden de las frases, los significados y un vocabulario enorme.
+b: Desde muy pequeños, los bebés pueden distinguir sonidos distintos aunque todavía no sepan producirlos. Durante la infancia empiezan a balbucear, repitiendo sílabas como «ba-ba» o «ma-ma». Un dato revelador: los bebés sordos balbucean con los mismos patrones que los bebés que oyen. Eso demuestra que el balbuceo no es una simple imitación de lo que escuchan, sino una parte natural del desarrollo del lenguaje.
+d: Según la fuente consultada, los bebés sordos suelen balbucear menos y empezar más tarde: hacia los 11 meses, frente a los 6 meses aproximadamente de los bebés oyentes. Uno de los grandes debates de esta área es cuánto del lenguaje es innato y cuánto se aprende del entorno. Algunos lingüistas sostienen que nacemos con una capacidad especial para el lenguaje; otros insisten en el papel de lo que el niño escucha y de la interacción con los adultos. Muchos investigadores defienden la existencia de un periodo crítico, una etapa de la infancia en la que aprender a hablar resulta mucho más fácil, y por eso los niños pequeños aprenden idiomas con más facilidad que los adultos. Las ideas sobre cuándo dice un niño su primera palabra varían también según las culturas.
+src: https://en.wikipedia.org/wiki/Language_acquisition | Wikipedia en inglés | Language acquisition
+q: ¿Qué demuestra que los bebés sordos también balbuceen? | Que el balbuceo es parte natural del desarrollo, no solo imitación ; Que oyen en secreto ; Que no aprenderán a comunicarse ; Que el balbuceo es inútil | 0 | Suelen empezar hacia los 11 meses, frente a unos 6 en los bebés oyentes.
+
+@c-achebe
+cat: lengua
+type: curiosidad
+sub: Literatura
+level: 1
+claim: hecho
+title: Una de las novelas africanas más traducidas toma su título de un poema irlandés
+desc: «Todo se desmorona», de Chinua Achebe, publicada en 1958, cuenta el choque del colonialismo en Nigeria desde la mirada africana. Es un clásico de la literatura poscolonial.
+b: En 1958, el escritor nigeriano Chinua Achebe publicó su primera novela, «Todo se desmorona». Está ambientada en la Nigeria colonial y cuenta la historia de Okonkwo, un líder respetado de un clan igbo ficticio, Umuofia, que se opone a la llegada del colonialismo y de los primeros misioneros cristianos.
+b: El título lo tomó de un verso de «La segunda venida», un poema de 1919 del poeta irlandés W. B. Yeats. Achebe la escribió mientras trabajaba en la radio nacional de Nigeria, y se publicó en Londres el 17 de junio de 1958. Después vinieron «Ya no hay tranquilidad», en 1960, y «La flecha de Dios», en 1964, que forman la llamada «trilogía africana».
+d: La novela se considera un hito de la literatura africana. Fue un éxito de crítica y público desde su publicación y se ha traducido a más de cincuenta idiomas. Su importancia es enorme porque contó la historia del colonialismo desde el punto de vista de los pueblos africanos, que hasta entonces solían aparecer en la literatura europea como un simple decorado o retratados con prejuicios. Por eso se considera una obra clave de la literatura poscolonial, la que escriben autores de países que fueron colonias y que explora las consecuencias del colonialismo, la identidad y el choque de culturas. Achebe mostró una sociedad igbo compleja, con sus propias leyes, creencias y conflictos, y cómo se desmorona ante la llegada de los europeos. La novela se lee hoy en escuelas de todo el mundo.
+src: https://en.wikipedia.org/wiki/Things_Fall_Apart | Wikipedia en inglés | Things Fall Apart
+q: ¿De dónde tomó Chinua Achebe el título de «Todo se desmorona»? | De un verso de un poema de W. B. Yeats ; De un proverbio igbo ; De la Biblia ; De una canción popular | 0 | La novela se publicó en 1958 y es un clásico poscolonial.

@@ -1,0 +1,27 @@
+@c-semantica
+cat: lengua
+type: curiosidad
+sub: Palabras
+level: 2
+claim: hecho
+title: «El lucero del alba» y «el lucero de la tarde» nombran lo mismo, pero no significan lo mismo
+desc: La semántica, la ciencia del significado, distingue entre el sentido de una expresión y aquello a lo que se refiere. Ambas expresiones designan el planeta Venus.
+b: La semántica es la rama de la lingüística que estudia el significado. Investiga qué es el significado, cómo las palabras adquieren el suyo y cómo el significado de una frase depende del de sus partes. El término se introdujo en francés, «sémantique», a finales del siglo XIX, de la mano del lingüista Michel Bréal.
+b: Se distingue de otras ramas del estudio del lenguaje. La sintaxis estudia las reglas para construir frases gramaticalmente correctas, sin importar lo que signifiquen. La pragmática estudia cómo el contexto cambia lo que queremos decir. La semántica se centra en el significado de las expresiones en sí.
+d: Una de sus distinciones clave es la diferencia entre sentido y referencia. La referencia es el objeto del mundo al que apunta una expresión; el sentido, las ideas o conceptos asociados a ella. Un ejemplo clásico de la filosofía del lenguaje lo aclara: «el lucero del alba» y «el lucero de la tarde» se refieren al mismo objeto, el planeta Venus, que se ve brillante al amanecer o al anochecer. Tienen la misma referencia, pero distinto sentido, y por eso descubrir que eran el mismo astro fue un hallazgo. La semántica estudia también fenómenos cotidianos: la sinonimia, cuando dos palabras significan casi lo mismo; la polisemia, cuando una palabra tiene varios significados, como «banco»; o la ambigüedad de frases que pueden entenderse de dos maneras. Es clave para los diccionarios, la traducción y la inteligencia artificial que procesa el lenguaje.
+src: https://en.wikipedia.org/wiki/Semantics | Wikipedia en inglés | Semantics
+q: ¿Qué estudia la semántica? | El significado de las expresiones del lenguaje ; El orden de las palabras en una frase ; La pronunciación ; La caligrafía | 0 | Distingue entre sentido y referencia.
+
+@c-maximas-grice
+cat: lengua
+type: curiosidad
+sub: Idioma
+level: 2
+claim: hecho
+title: Cuando alguien responde «algunos alumnos aprobaron», entiendes que no aprobaron todos, aunque no lo dijo
+desc: El filósofo Paul Grice explicó que la conversación sigue reglas implícitas de cooperación. Cuando alguien parece romperlas, comunica algo más.
+b: La pragmática es la rama de la lingüística que estudia cómo el contexto influye en lo que queremos decir. Una de sus ideas más influyentes es el principio de cooperación, propuesto por el filósofo británico Paul Grice: en una conversación, los hablantes colaboran para entenderse, y cada uno aporta lo que se necesita en ese momento para el propósito de la charla.
+b: Grice resumió este principio en cuatro máximas de la conversación. La de cantidad: da la información necesaria, ni más ni menos. La de calidad: no digas lo que crees falso ni aquello de lo que no tienes pruebas. La de relación: sé pertinente. Y la de modo: sé claro, breve y ordenado.
+d: Aunque las máximas se formulan como órdenes, describen cómo nos comportamos normalmente. Y su utilidad principal es explicar cómo entendemos más de lo que se dice. Como suponemos que el otro coopera, cuando alguien parece romper una máxima buscamos un significado oculto, lo que Grice llamó implicatura. Si alguien pregunta «¿aprobaron los alumnos?» y le responden «algunos aprobaron», entiende que no aprobaron todos, porque si hubiera sido así, se habría dicho, según la máxima de cantidad. Si a la pregunta «¿qué tal el nuevo empleado?» alguien responde solo «es muy puntual», entendemos que no tiene mucho más bueno que decir. La ironía funciona igual: decir «¡qué buen día!» bajo un aguacero rompe a propósito la máxima de calidad para comunicar lo contrario. Así, gran parte de la comunicación ocurre entre líneas.
+src: https://en.wikipedia.org/wiki/Cooperative_principle | Wikipedia en inglés | Cooperative principle
+q: ¿Cuántas máximas de la conversación propuso Paul Grice? | Cuatro: cantidad, calidad, relación y modo ; Diez ; Dos ; Una sola | 0 | Cuando parecen romperse, comunican significados implícitos.
