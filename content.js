@@ -1,4 +1,4 @@
-/* Lumbrario — Base de contenido v6 (1012 contenidos, 1094 preguntas).
+/* Lumbrario — Base de contenido v6 (1024 contenidos, 1106 preguntas).
  * Cada contenido tiene fuentes verificadas automáticamente contra el texto de la fuente.
  * Tipos: "articulo" | "curiosidad" | "mito". Estado: "publicado" | "borrador". Nivel: 1-3.
  * Este archivo lo puede regenerar el panel admin (admin.html → Publicar → Descargar content.js).
@@ -50847,6 +50847,450 @@ window.SQ_CONTENT = {
      "note": "Publicación, con datos verificados contra las fuentes"
     }
    ]
+  },
+  {
+   "id": "c-cambio-codigo",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "lengua",
+   "sub": "El español en el mundo",
+   "title": "Mezclar inglés y español en una misma frase no es hablar mal: los lingüistas lo estudian y tiene reglas",
+   "desc": "Se llama alternancia de códigos o «code-switching». Es muy común entre las personas bilingües, como muchos dominicanos en Estados Unidos.",
+   "body": "La alternancia de códigos, en inglés «code-switching», es el paso de una lengua o un dialecto a otro dentro de una misma conversación, e incluso dentro de una misma frase, según el contexto social. Es muy habitual entre las personas que hablan más de un idioma, como las comunidades latinas de Estados Unidos.\n\nNo es lo mismo que ser plurilingüe. El plurilingüismo es la capacidad de una persona de usar varias lenguas; la alternancia de códigos es el acto de usarlas juntas. Y no es un signo de que alguien hable mal ninguno de los dos idiomas: suele cumplir funciones sociales, por ejemplo mostrar que los hablantes comparten una identidad o una historia lingüística parecida.",
+   "deep": "Los lingüistas han descubierto que estas mezclas no son caóticas, sino que siguen reglas gramaticales. Una de las teorías más influyentes es la de la lingüista Shana Poplack, de 1980, basada en el habla de puertorriqueños de Nueva York. Su artículo tenía un título que es en sí mismo un ejemplo: «Sometimes I'll start a sentence in Spanish y termino en español». Según su modelo, el cambio de idioma tiende a producirse en puntos de la frase donde la gramática de ambas lenguas es compatible. De manera informal, se llaman así también a mezclas más estables, como el spanglish, mezcla de español e inglés, el taglish, de tagalo e inglés, o el hinglish, de hindi e inglés. Muchos escritores latinos, angloindios o chinoestadounidenses usan este recurso en sus novelas para reflejar la vida entre dos culturas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Code-switching",
+     "org": "Wikipedia en inglés",
+     "title": "Code-switching",
+     "u": "https://en.wikipedia.org/wiki/Code-switching",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ley-grimm",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "lengua",
+   "sub": "Historia del español",
+   "title": "El hombre de los cuentos de hadas, Jacob Grimm, descubrió una ley sobre cómo cambian los sonidos de las lenguas",
+   "desc": "La ley de Grimm explica por qué el latín «pater» se parece al inglés «father». Demostró que los cambios en las lenguas siguen reglas.",
+   "body": "Jacob Grimm es famoso por recopilar, junto con su hermano Wilhelm, cuentos como «Blancanieves» o «Hansel y Gretel». Pero también fue un gran lingüista. Su nombre está ligado a la ley de Grimm, que describe cómo cambiaron ciertas consonantes al pasar de la antigua lengua protoindoeuropea a las lenguas germánicas, como el inglés y el alemán, hace más de dos mil años.\n\nLa ley la descubrió primero el lingüista danés Rasmus Rask, pero fue Grimm quien la formuló de manera sistemática. Establece correspondencias regulares entre sonidos: por ejemplo, donde lenguas como el latín conservan una «p», las germánicas tienen una «f».",
+   "deep": "Por eso el latín «pater», de donde viene el español «padre», se corresponde con el inglés «father» y el alemán «Vater»; o el latín «pes», pie, con el inglés «foot». Son la misma palabra antigua, transformada a lo largo de siglos según reglas fijas. La importancia de la ley de Grimm fue enorme: por primera vez, los estudiosos comprobaron que los cambios de sonido en las lenguas son sistemáticos y no accidentales. Así sentó las bases de la fonología histórica y de la lingüística comparada, que estudia cómo evolucionan las lenguas y cómo se emparentan entre sí. Gracias a este tipo de leyes sabemos que el español, el inglés, el hindi o el persa descienden de un antepasado común, el protoindoeuropeo, aunque hoy parezcan tan distintos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Grimm's law",
+     "org": "Wikipedia en inglés",
+     "title": "Grimm's law",
+     "u": "https://en.wikipedia.org/wiki/Grimm%27s_law",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-phineas-gage",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "ciencia",
+   "sub": "Biología",
+   "title": "Una barra de hierro le atravesó la cabeza en 1848, sobrevivió y cambió lo que sabemos del cerebro",
+   "desc": "Phineas Gage, capataz de ferrocarril, perdió buena parte del lóbulo frontal izquierdo. Sus amigos decían que ya «no era Gage». Su caso se ha exagerado con los años.",
+   "body": "El 13 de septiembre de 1848, Phineas Gage, un capataz que dirigía la voladura de rocas para construir un ferrocarril cerca de Cavendish, en Vermont, Estados Unidos, sufrió un accidente increíble. Una explosión lanzó una barra de hierro que usaba para colocar las cargas, y la barra le atravesó la cabeza por completo, destruyendo gran parte del lóbulo frontal izquierdo de su cerebro.\n\nContra todo pronóstico, Gage sobrevivió y vivió otros doce años. Pero, según los relatos, su personalidad cambió tanto que sus amigos decían que ya «no era Gage». El médico John Martyn Harlow, que lo conocía de antes y lo atendió, lo había descrito como un joven sano, fuerte y muy capaz.",
+   "deep": "Su caso, conocido como «el caso de la barra de hierro», influyó mucho en la neurociencia del siglo XIX y en los debates sobre qué funciones dependen de cada parte del cerebro. Fue una de las primeras pistas de que los lóbulos frontales están relacionados con la personalidad, la conducta social y la toma de decisiones. Sin embargo, los historiadores advierten que se sabe muy poco con certeza sobre su vida después del accidente. Según el investigador Malcolm Macmillan, el caso muestra con qué facilidad unos pocos hechos se convierten en un mito popular y científico, porque se pudieron encajar en casi cualquier teoría. De hecho, hay indicios de que Gage se recuperó en parte y trabajó durante años como conductor de diligencias. Su cráneo y la barra se conservan en un museo de la Universidad de Harvard.",
+   "sources": [
+    {
+     "t": "Wikipedia — Phineas Gage",
+     "org": "Wikipedia en inglés",
+     "title": "Phineas Gage",
+     "u": "https://en.wikipedia.org/wiki/Phineas_Gage",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-sistema-inmunitario",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "medicina",
+   "sub": "Inmunidad",
+   "title": "Tu sistema inmunitario tiene memoria, y en eso se basan las vacunas",
+   "desc": "El cuerpo tiene una defensa innata, que reacciona igual ante todo, y otra adaptativa, que aprende a reconocer a cada invasor y lo recuerda.",
+   "body": "El sistema inmunitario es una red de órganos, células y moléculas que protege al organismo de las enfermedades. Detecta y combate una gran variedad de amenazas, como virus, bacterias y parásitos, e incluso células cancerosas y objetos extraños, como una astilla. Su gran desafío es distinguir a los invasores de los tejidos sanos del propio cuerpo.\n\nTiene dos grandes subsistemas. El sistema inmunitario innato ofrece una respuesta rápida y general ante amplios grupos de amenazas: por ejemplo, la inflamación, con enrojecimiento e hinchazón, o la fiebre. El sistema adaptativo, en cambio, da una respuesta específica para cada invasor, y aprende a reconocer moléculas que ya ha encontrado antes.",
+   "deep": "Esa capacidad de aprender crea una memoria inmunitaria: si el mismo microbio vuelve a atacar, el cuerpo lo reconoce y responde mucho más rápido y con más fuerza. Este mecanismo es la base de la vacunación. Una vacuna enseña al sistema inmunitario a reconocer un microbio, o una parte de él, sin necesidad de pasar la enfermedad, de modo que el cuerpo queda preparado. Casi todos los seres vivos tienen algún tipo de sistema inmunitario; incluso las bacterias tienen uno rudimentario. Cuando el sistema falla, pueden aparecer problemas: si se vuelve contra el propio cuerpo surgen enfermedades autoinmunes, y si funciona por debajo de lo normal hablamos de inmunodeficiencia, que deja a la persona más expuesta a infecciones. La inmunología es la ciencia que estudia este sistema.",
+   "sources": [
+    {
+     "t": "Wikipedia — Immune system",
+     "org": "Wikipedia en inglés",
+     "title": "Immune system",
+     "u": "https://en.wikipedia.org/wiki/Immune_system",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-aprendizaje-automatico",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "tecnologia",
+   "sub": "Inteligencia artificial",
+   "title": "El término «aprendizaje automático» nació en 1959 con un programa que jugaba a las damas",
+   "desc": "Lo acuñó Arthur Samuel, de IBM, cuyo programa calculaba qué jugadas daban más probabilidades de ganar. Hoy es el corazón de la inteligencia artificial.",
+   "body": "El aprendizaje automático, en inglés «machine learning», es una rama de la inteligencia artificial en la que los ordenadores usan algoritmos estadísticos para descubrir patrones en los datos y aplicarlos a casos nuevos. En lugar de programar cada instrucción paso a paso, se le dan al sistema muchos ejemplos y aprende a resolver la tarea por sí mismo.\n\nEl término lo acuñó en 1959 Arthur Samuel, un empleado de IBM pionero de los juegos por ordenador y de la inteligencia artificial. En los años cincuenta, Samuel creó uno de los primeros programas de aprendizaje automático: jugaba a las damas y calculaba, para cada lado, la probabilidad de ganar según la posición, mejorando con la práctica.",
+   "deep": "En aquella época también se hablaba de «ordenadores que se enseñan a sí mismos». Hoy el aprendizaje automático está en todas partes: filtra el correo no deseado, recomienda series y canciones, reconoce rostros en las fotos, detecta fraudes con tarjetas, traduce textos y predice el tráfico. Muchos de sus sistemas usan redes neuronales, y su rama más potente es el aprendizaje profundo. Aunque hoy los términos «aprendizaje automático» e «inteligencia artificial» se usan a menudo como sinónimos, no lo son: el aprendizaje automático es una de las formas de conseguir inteligencia artificial. Su calidad depende mucho de los datos con los que aprende: si esos datos tienen sesgos o errores, el sistema puede reproducirlos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Machine learning",
+     "org": "Wikipedia en inglés",
+     "title": "Machine learning",
+     "u": "https://en.wikipedia.org/wiki/Machine_learning",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ley-fitts",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "tecnologia",
+   "sub": "Software",
+   "title": "Las esquinas de la pantalla son los botones más fáciles de pulsar, según una ley de 1954",
+   "desc": "La ley de Fitts predice cuánto tardamos en alcanzar un objetivo según su distancia y su tamaño. Los diseñadores de interfaces la usan constantemente.",
+   "body": "La interacción humano-computadora es el campo que estudia cómo las personas usamos los ordenadores, teléfonos y otros dispositivos, para diseñarlos de forma más fácil y eficaz. Una de sus herramientas clásicas es la ley de Fitts, propuesta en 1954 por el psicólogo estadounidense Paul Fitts.\n\nLa ley predice que el tiempo que tardamos en mover rápidamente la mano, un dedo o el puntero del ratón hasta un objetivo depende de dos cosas: la distancia hasta el objetivo y su tamaño. Cuanto más lejos y más pequeño es, más tardamos en alcanzarlo con precisión.",
+   "deep": "De ahí salen muchas decisiones de diseño. Los botones importantes deben ser grandes y estar cerca de donde suele estar el dedo o el puntero. Las esquinas y los bordes de la pantalla tienen una ventaja especial: como el puntero del ratón no puede salirse de la pantalla, basta con lanzarlo hacia una esquina para acertar, así que funcionan como botones teóricamente infinitos. Por eso sistemas como macOS colocan la barra de menús en el borde superior de la pantalla, y Windows, durante muchos años, puso el botón de Inicio en la esquina inferior izquierda. La ley se ha comprobado en muchos contextos: con distintos dispositivos de entrada, con personas jóvenes y mayores e incluso bajo el agua. En los teléfonos táctiles ayuda a explicar por qué los botones demasiado pequeños resultan tan frustrantes.",
+   "sources": [
+    {
+     "t": "Wikipedia — Fitts's law",
+     "org": "Wikipedia en inglés",
+     "title": "Fitts's law",
+     "u": "https://en.wikipedia.org/wiki/Fitts%27s_law",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ciclo-rocas",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "tierra",
+   "sub": "Rocas y estratos",
+   "title": "Las rocas también se reciclan: una puede convertirse en otra a lo largo de millones de años",
+   "desc": "El ciclo de las rocas explica cómo se transforman las rocas ígneas, sedimentarias y metamórficas, impulsado por la tectónica de placas y el agua.",
+   "body": "La petrología es la ciencia que estudia las rocas: su origen, su composición y cómo se transforman. Las clasifica en tres grandes tipos. Las ígneas se forman cuando el magma o la lava se enfrían y solidifican, como el basalto o el granito. Las sedimentarias se forman por la acumulación y compactación de sedimentos, como la arenisca o la caliza. Y las metamórficas se forman cuando otras rocas se transforman por el calor y la presión, como el mármol.\n\nEl ciclo de las rocas es un concepto básico de la geología que describe cómo una roca puede pasar de un tipo a otro a lo largo del tiempo geológico. Cada roca cambia cuando las condiciones a su alrededor la sacan de su equilibrio.",
+   "deep": "Un ejemplo: un basalto, una roca ígnea, puede desgastarse y disolverse al quedar expuesto al aire y al agua; sus fragmentos son arrastrados por los ríos, se depositan en el mar y, con el tiempo, forman una roca sedimentaria. Si esa roca queda enterrada a gran profundidad, el calor y la presión pueden convertirla en metamórfica. Y si se hunde todavía más, por ejemplo cuando una placa tectónica se mete bajo otra, puede fundirse y volver a ser magma, que al enfriarse formará una nueva roca ígnea. Los motores de este ciclo son la tectónica de placas y el ciclo del agua. Como cambian continuamente, las rocas nunca permanecen en equilibrio durante mucho tiempo. Así, los materiales de la Tierra se reciclan una y otra vez, aunque a un ritmo de millones de años.",
+   "sources": [
+    {
+     "t": "Wikipedia — Rock cycle",
+     "org": "Wikipedia en inglés",
+     "title": "Rock cycle",
+     "u": "https://en.wikipedia.org/wiki/Rock_cycle",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-polarizacion",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 2,
+   "cat": "politica",
+   "sub": "Opinión pública",
+   "title": "La polarización no es solo pensar distinto: también puede ser rechazar a quien piensa distinto",
+   "desc": "Los politólogos distinguen dos tipos: la ideológica, sobre las ideas, y la afectiva, la antipatía y desconfianza hacia los rivales políticos.",
+   "body": "La polarización política es el alejamiento de las posiciones políticas del centro hacia los extremos. Cuando una sociedad se polariza, los grupos políticos se separan cada vez más y les cuesta más encontrar puntos de acuerdo.\n\nLos especialistas distinguen dos tipos. La polarización ideológica se refiere a las diferencias en las ideas: qué opinan los partidos o los ciudadanos sobre los impuestos, la inmigración o la educación. La polarización afectiva, en cambio, se refiere a las emociones: la antipatía y la desconfianza hacia quienes pertenecen al bando político contrario.",
+   "deep": "La distinción es importante, porque ambas no siempre van juntas. Dos personas pueden tener ideas bastante parecidas y, aun así, desconfiar profundamente la una de la otra por identificarse con partidos distintos. La polarización afectiva se relaciona con la identidad social: cuando la política se convierte en una seña de identidad, como un equipo, el rival deja de ser alguien con otra opinión para convertirse en un adversario. En los sistemas con dos grandes partidos, la polarización suele reflejar la tensión entre dos ideologías e identidades enfrentadas. Los investigadores estudian sus posibles causas, como los cambios en los medios de comunicación, las redes sociales, la desigualdad o las estrategias de los partidos, sin que haya una explicación única. Una polarización intensa puede dificultar los acuerdos y el funcionamiento de las instituciones democráticas.",
+   "sources": [
+    {
+     "t": "Wikipedia — Political polarization",
+     "org": "Wikipedia en inglés",
+     "title": "Political polarization",
+     "u": "https://en.wikipedia.org/wiki/Political_polarization",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-punta-lengua",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "lengua",
+   "sub": "Palabras",
+   "title": "Cuando tienes una palabra «en la punta de la lengua», a menudo recuerdas su primera letra",
+   "desc": "Este fenómeno muestra que el cerebro busca las palabras por etapas. Lo estudiaron experimentalmente por primera vez dos investigadores de Harvard en 1966.",
+   "body": "Seguro que te ha pasado: sabes perfectamente una palabra, sientes que está a punto de salir, pero no consigues recordarla. Es el fenómeno de la punta de la lengua, que la psicolingüística, la ciencia que estudia cómo el cerebro produce y comprende el lenguaje, ha investigado durante décadas.\n\nEl fenómeno lo describió por primera vez el psicólogo William James en 1890, aunque sin darle ese nombre. La primera investigación experimental la hicieron los investigadores de Harvard Roger Brown y David McNeill, que publicaron sus resultados en 1966. Querían saber si la sensación de estar a punto de recordar era real o solo una ilusión.",
+   "deep": "Para comprobarlo, leían a los participantes definiciones de palabras poco comunes y les pedían que dijeran de qué palabra se trataba. Cuando alguien sentía que la tenía en la punta de la lengua, le preguntaban qué recordaba de ella. Muchas veces, las personas acertaban rasgos de la palabra buscada, como la primera letra o el número de sílabas, aunque no pudieran decirla entera. Esto reveló que el acceso a las palabras en el cerebro ocurre por etapas: primero se recupera el significado y después la forma sonora, y a veces el proceso se atasca entre las dos. El fenómeno es muy común y le ocurre a todo el mundo, aunque suele ser más frecuente con nombres propios, con el cansancio y con la edad. Casi siempre, la palabra aparece sola más tarde, cuando dejamos de buscarla.",
+   "sources": [
+    {
+     "t": "Wikipedia — Tip of the tongue",
+     "org": "Wikipedia en inglés",
+     "title": "Tip of the tongue",
+     "u": "https://en.wikipedia.org/wiki/Tip_of_the_tongue",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-homeostasis",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "cuerpo",
+   "sub": "Fisiología",
+   "title": "Tu cuerpo ajusta sin parar la temperatura, el azúcar y la sal de la sangre para mantenerlos estables",
+   "desc": "Se llama homeostasis. La idea la desarrolló Claude Bernard en el siglo XIX y el nombre lo puso Walter Cannon en 1926.",
+   "body": "La homeostasis es el proceso por el que los seres vivos mantienen estables sus condiciones internas, aunque cambie lo que ocurre dentro o fuera de ellos. En el cuerpo humano se regulan así muchas variables: la temperatura corporal, el azúcar de la sangre, la presión arterial, el equilibrio de líquidos, el oxígeno y el dióxido de carbono en la sangre, la acidez y las concentraciones de sodio, potasio y calcio.\n\nLa idea de que el organismo regula su «medio interno» la desarrolló en el siglo XIX el fisiólogo francés Claude Bernard. El término «homeostasis» lo acuñó en 1926 el fisiólogo estadounidense Walter Bradford Cannon. La fisiología humana, la ciencia que estudia cómo funciona el cuerpo, tiene en este concepto uno de sus pilares.",
+   "deep": "La homeostasis funciona como un termostato. Cuando hace calor y la temperatura del cuerpo sube, sudamos, y el sudor al evaporarse nos enfría; cuando hace frío, tiritamos, y los temblores de los músculos producen calor. Cuando comemos y sube el azúcar en sangre, el páncreas libera insulina para que las células lo absorban. Cuando nos falta agua, sentimos sed y los riñones retienen más líquido. Todo ocurre sin que tengamos que pensarlo. Cuando estos mecanismos fallan, pueden aparecer enfermedades: según la fuente consultada, ejemplos son la diabetes tipo 1, algunos trastornos del calcio o las alteraciones del equilibrio del agua. Además, la eficacia del control homeostático puede disminuir con la edad.",
+   "sources": [
+    {
+     "t": "Wikipedia — Homeostasis",
+     "org": "Wikipedia en inglés",
+     "title": "Homeostasis",
+     "u": "https://en.wikipedia.org/wiki/Homeostasis",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-magnitud-momento",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "tierra",
+   "sub": "Riesgos y medio ambiente",
+   "title": "Un terremoto de magnitud 7 libera unas 32 veces más energía que uno de magnitud 6",
+   "desc": "La escala que se usa hoy no es la de Richter, sino la de magnitud de momento, de 1979, aunque los medios sigan llamándola «escala de Richter».",
+   "body": "Los riesgos naturales, como los terremotos, los huracanes o las erupciones, son uno de los grandes campos de estudio de las ciencias de la Tierra. Para medir el tamaño de un terremoto, los sismólogos usan hoy la escala de magnitud de momento, definida en 1979 por los científicos Thomas Hanks y Hiroo Kanamori. Se basa en el llamado momento sísmico, que tiene en cuenta el tamaño de la falla que se rompe y cuánto se desplaza.\n\nEs una escala logarítmica, igual que la famosa escala de Richter, creada por Charles Richter en 1935. Para terremotos pequeños, ambas dan valores parecidos. Pero la de Richter no funciona bien con los terremotos muy grandes, y por eso fue sustituida. Aun así, los medios de comunicación siguen hablando a menudo de «escala de Richter» cuando en realidad usan la de magnitud de momento.",
+   "deep": "Lo más importante de una escala logarítmica es que cada punto más significa mucho más. Según la fuente consultada, subir un grado en la escala equivale a liberar unas 32 veces más energía. Así, un terremoto de magnitud 7 libera unas 32 veces más energía que uno de magnitud 6, y unas mil veces más que uno de magnitud 5. Por eso un terremoto de magnitud 8 es enormemente más destructivo que uno de 6, aunque los números parezcan cercanos. La magnitud mide la energía liberada en el origen del terremoto; los daños en un lugar concreto dependen también de la distancia, la profundidad, el tipo de suelo y la calidad de las construcciones. La República Dominicana, situada en una zona sísmica del Caribe, ha sufrido terremotos importantes a lo largo de su historia.",
+   "sources": [
+    {
+     "t": "Wikipedia — Moment magnitude scale",
+     "org": "Wikipedia en inglés",
+     "title": "Moment magnitude scale",
+     "u": "https://en.wikipedia.org/wiki/Moment_magnitude_scale",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-otan",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-09",
+   "level": 1,
+   "cat": "geopolitica",
+   "sub": "Alianzas militares",
+   "title": "El famoso artículo 5 de la OTAN solo se ha activado una vez, tras el 11 de septiembre",
+   "desc": "La alianza nació en 1949 con un principio sencillo: un ataque contra uno de sus miembros es un ataque contra todos. Estados Unidos lo invocó en 2001.",
+   "body": "La Organización del Tratado del Atlántico Norte, la OTAN, es una alianza militar entre países de Europa y América del Norte. Se fundó en 1949, tras la Segunda Guerra Mundial, con la firma del Tratado del Atlántico Norte. Según la fuente consultada, hoy la forman 32 países: 30 europeos, Estados Unidos y Canadá.\n\nSu base es la defensa colectiva, recogida en el artículo 5 del tratado: un ataque armado contra el territorio de uno de sus miembros se considerará un ataque contra todos ellos. La idea es disuadir a cualquier posible agresor, que sabe que tendría que enfrentarse a toda la alianza.",
+   "deep": "Durante la Guerra Fría, el objetivo principal de la OTAN era hacer frente a la amenaza de la Unión Soviética y sus aliados, que en 1955 formaron una alianza rival, el Pacto de Varsovia. Tras la disolución de la Unión Soviética en 1991, la OTAN se adaptó a la nueva situación y realizó sus primeras intervenciones militares, en las guerras de Bosnia y de Kosovo. Un dato poco conocido: el artículo 5 solo se ha invocado una vez en su historia, y no fue para defender a Europa, sino a Estados Unidos, después de los atentados del 11 de septiembre de 2001. Eso llevó a la participación de la OTAN en la guerra de Afganistán. Las alianzas militares como la OTAN son una pieza clave de la geopolítica, porque cambian el equilibrio de poder entre los países y a menudo generan tensiones con quienes quedan fuera de ellas.",
+   "sources": [
+    {
+     "t": "Wikipedia — NATO",
+     "org": "Wikipedia en inglés",
+     "title": "NATO",
+     "u": "https://en.wikipedia.org/wiki/NATO",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-09",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-09",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
   }
  ],
  "questions": [
@@ -68410,6 +68854,198 @@ window.SQ_CONTENT = {
    ],
    "a": 0,
    "exp": "Cuando parecen romperse, comunican significados implícitos."
+  },
+  {
+   "id": "q1096",
+   "cat": "lengua",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-cambio-codigo",
+   "q": "¿Qué es la alternancia de códigos o «code-switching»?",
+   "o": [
+    "Pasar de una lengua a otra en la misma conversación",
+    "Un idioma secreto",
+    "Un error de pronunciación",
+    "Una forma de cifrar mensajes"
+   ],
+   "a": 0,
+   "exp": "Es muy común entre bilingües y sigue reglas gramaticales."
+  },
+  {
+   "id": "q1097",
+   "cat": "lengua",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-ley-grimm",
+   "q": "¿Qué demostró la ley de Grimm sobre los cambios de sonido en las lenguas?",
+   "o": [
+    "Que son sistemáticos y siguen reglas",
+    "Que son totalmente aleatorios",
+    "Que solo ocurren en español",
+    "Que las lenguas no cambian"
+   ],
+   "a": 0,
+   "exp": "Explica por qué «pater» se corresponde con «father»."
+  },
+  {
+   "id": "q1098",
+   "cat": "ciencia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-phineas-gage",
+   "q": "¿Qué zona del cerebro dañó la barra de hierro de Phineas Gage?",
+   "o": [
+    "El lóbulo frontal izquierdo",
+    "El cerebelo",
+    "El tronco encefálico",
+    "El lóbulo occipital"
+   ],
+   "a": 0,
+   "exp": "Su caso influyó en el estudio de la personalidad y el cerebro."
+  },
+  {
+   "id": "q1099",
+   "cat": "medicina",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-sistema-inmunitario",
+   "q": "¿En qué mecanismo del sistema inmunitario se basan las vacunas?",
+   "o": [
+    "En la memoria del sistema inmunitario adaptativo",
+    "En la fiebre",
+    "En la digestión",
+    "En los reflejos"
+   ],
+   "a": 0,
+   "exp": "El sistema adaptativo aprende a reconocer a cada invasor."
+  },
+  {
+   "id": "q1100",
+   "cat": "tecnologia",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-aprendizaje-automatico",
+   "q": "¿Con qué juego trabajaba el programa pionero de Arthur Samuel?",
+   "o": [
+    "Las damas",
+    "El ajedrez",
+    "El póker",
+    "El tres en raya"
+   ],
+   "a": 0,
+   "exp": "Samuel acuñó el término «machine learning» en 1959."
+  },
+  {
+   "id": "q1101",
+   "cat": "tecnologia",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-ley-fitts",
+   "q": "Según la ley de Fitts, ¿de qué depende el tiempo para alcanzar un objetivo en pantalla?",
+   "o": [
+    "De su distancia y su tamaño",
+    "De su color",
+    "De la marca del ordenador",
+    "De la hora del día"
+   ],
+   "a": 0,
+   "exp": "Las esquinas funcionan como botones casi infinitos."
+  },
+  {
+   "id": "q1102",
+   "cat": "tierra",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-ciclo-rocas",
+   "q": "¿Cuáles son los tres grandes tipos de rocas del ciclo de las rocas?",
+   "o": [
+    "Ígneas, sedimentarias y metamórficas",
+    "Duras, blandas y líquidas",
+    "Grandes, medianas y pequeñas",
+    "Volcánicas, marinas y lunares"
+   ],
+   "a": 0,
+   "exp": "La tectónica de placas y el agua impulsan el ciclo."
+  },
+  {
+   "id": "q1103",
+   "cat": "politica",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-polarizacion",
+   "q": "¿Qué es la polarización afectiva?",
+   "o": [
+    "La antipatía y desconfianza hacia los rivales políticos",
+    "Una diferencia en el programa de gobierno",
+    "El cariño por un líder",
+    "Un tipo de voto"
+   ],
+   "a": 0,
+   "exp": "Se distingue de la polarización ideológica, que se refiere a las ideas."
+  },
+  {
+   "id": "q1104",
+   "cat": "lengua",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-punta-lengua",
+   "q": "¿Qué suelen recordar las personas cuando tienen una palabra «en la punta de la lengua»?",
+   "o": [
+    "Rasgos como la primera letra o el número de sílabas",
+    "Nada en absoluto",
+    "Solo su traducción a otro idioma",
+    "El día en que la aprendieron"
+   ],
+   "a": 0,
+   "exp": "Lo estudiaron Brown y McNeill en 1966."
+  },
+  {
+   "id": "q1105",
+   "cat": "cuerpo",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-homeostasis",
+   "q": "¿Qué es la homeostasis?",
+   "o": [
+    "La capacidad del cuerpo de mantener estables sus condiciones internas",
+    "Una enfermedad de la sangre",
+    "Un tipo de dieta",
+    "El crecimiento de los huesos"
+   ],
+   "a": 0,
+   "exp": "El término lo acuñó Walter Cannon en 1926."
+  },
+  {
+   "id": "q1106",
+   "cat": "tierra",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-magnitud-momento",
+   "q": "¿Cuánta energía más libera un terremoto por cada punto que sube en la escala de magnitud?",
+   "o": [
+    "Unas 32 veces más",
+    "El doble",
+    "Diez veces menos",
+    "La misma"
+   ],
+   "a": 0,
+   "exp": "Hoy se usa la escala de magnitud de momento, de 1979."
+  },
+  {
+   "id": "q1107",
+   "cat": "geopolitica",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-otan",
+   "q": "¿Qué establece el artículo 5 del tratado de la OTAN?",
+   "o": [
+    "Que un ataque contra un miembro es un ataque contra todos",
+    "Que los miembros comparten moneda",
+    "Que cada país se defiende solo",
+    "Que no se pueden tener armas"
+   ],
+   "a": 0,
+   "exp": "Solo se ha invocado una vez, tras el 11 de septiembre de 2001."
   }
  ],
  "series": [
@@ -68722,6 +69358,7 @@ window.SQ_CONTENT = {
     "c-inmunidad-diplomatica",
     "c-ventaja-comparativa",
     "c-poder-blando",
+    "c-otan",
     "c-india-pakistan-2025",
     "c-opep",
     "c-sanciones-embargo",
@@ -68758,6 +69395,7 @@ window.SQ_CONTENT = {
     "c-sufragio-femenino",
     "c-federalismo",
     "c-populismo-origen",
+    "c-polarizacion",
     "c-lobby-origen",
     "c-ley-parkinson",
     "c-marbury-madison",
@@ -68777,12 +69415,15 @@ window.SQ_CONTENT = {
    "ids": [
     "c-saussure-linguistica",
     "c-sociolinguistica",
+    "c-punta-lengua",
     "c-adquisicion-lenguaje",
     "c-shakespeare-tragedias",
     "c-achebe",
     "c-muerte-del-autor",
     "c-semantica",
     "c-maximas-grice",
+    "c-cambio-codigo",
+    "c-ley-grimm",
     "m-guerra-mundos-panico",
     "c-vanguardias-poesia"
    ]
@@ -68794,7 +69435,10 @@ window.SQ_CONTENT = {
    "ids": [
     "c-genoma-humano",
     "c-origen-especies-wallace",
+    "c-phineas-gage",
+    "c-homeostasis",
     "c-leeuwenhoek",
+    "c-sistema-inmunitario",
     "c-gato-schrodinger",
     "c-entropia",
     "c-astrofisica-espectros",
@@ -68811,12 +69455,14 @@ window.SQ_CONTENT = {
     "c-algebra-boole",
     "c-notacion-o-grande",
     "c-prueba-turing",
+    "c-aprendizaje-automatico",
     "c-aprendizaje-profundo",
     "c-ingenieria-social",
     "c-clave-publica",
     "c-ciencia-datos",
     "c-nube-mccarthy",
-    "c-blockchain-nyt"
+    "c-blockchain-nyt",
+    "c-ley-fitts"
    ]
   },
   {
@@ -68824,6 +69470,7 @@ window.SQ_CONTENT = {
    "title": "Ciencias de la Tierra",
    "desc": "Rocas, suelos, hielo, aire, agua y riesgos naturales: cómo funciona el planeta.",
    "ids": [
+    "c-ciclo-rocas",
     "c-estratigrafia-steno",
     "c-edafologia-dokuchaev",
     "c-glaciares-agua-dulce",
@@ -68833,6 +69480,7 @@ window.SQ_CONTENT = {
     "c-erosion-costera",
     "c-landsat",
     "c-geologia-planetaria",
+    "c-magnitud-momento",
     "c-geologia-ambiental",
     "c-dorsal-mesoatlantica",
     "c-ciclo-agua-oceanos",

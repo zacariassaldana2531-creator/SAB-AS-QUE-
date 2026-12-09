@@ -1,0 +1,97 @@
+@c-cambio-codigo
+cat: lengua
+type: curiosidad
+sub: El español en el mundo
+level: 1
+claim: hecho
+title: Mezclar inglés y español en una misma frase no es hablar mal: los lingüistas lo estudian y tiene reglas
+desc: Se llama alternancia de códigos o «code-switching». Es muy común entre las personas bilingües, como muchos dominicanos en Estados Unidos.
+b: La alternancia de códigos, en inglés «code-switching», es el paso de una lengua o un dialecto a otro dentro de una misma conversación, e incluso dentro de una misma frase, según el contexto social. Es muy habitual entre las personas que hablan más de un idioma, como las comunidades latinas de Estados Unidos.
+b: No es lo mismo que ser plurilingüe. El plurilingüismo es la capacidad de una persona de usar varias lenguas; la alternancia de códigos es el acto de usarlas juntas. Y no es un signo de que alguien hable mal ninguno de los dos idiomas: suele cumplir funciones sociales, por ejemplo mostrar que los hablantes comparten una identidad o una historia lingüística parecida.
+d: Los lingüistas han descubierto que estas mezclas no son caóticas, sino que siguen reglas gramaticales. Una de las teorías más influyentes es la de la lingüista Shana Poplack, de 1980, basada en el habla de puertorriqueños de Nueva York. Su artículo tenía un título que es en sí mismo un ejemplo: «Sometimes I'll start a sentence in Spanish y termino en español». Según su modelo, el cambio de idioma tiende a producirse en puntos de la frase donde la gramática de ambas lenguas es compatible. De manera informal, se llaman así también a mezclas más estables, como el spanglish, mezcla de español e inglés, el taglish, de tagalo e inglés, o el hinglish, de hindi e inglés. Muchos escritores latinos, angloindios o chinoestadounidenses usan este recurso en sus novelas para reflejar la vida entre dos culturas.
+src: https://en.wikipedia.org/wiki/Code-switching | Wikipedia en inglés | Code-switching
+q: ¿Qué es la alternancia de códigos o «code-switching»? | Pasar de una lengua a otra en la misma conversación ; Un idioma secreto ; Un error de pronunciación ; Una forma de cifrar mensajes | 0 | Es muy común entre bilingües y sigue reglas gramaticales.
+
+@c-ley-grimm
+cat: lengua
+type: curiosidad
+sub: Historia del español
+level: 2
+claim: hecho
+title: El hombre de los cuentos de hadas, Jacob Grimm, descubrió una ley sobre cómo cambian los sonidos de las lenguas
+desc: La ley de Grimm explica por qué el latín «pater» se parece al inglés «father». Demostró que los cambios en las lenguas siguen reglas.
+b: Jacob Grimm es famoso por recopilar, junto con su hermano Wilhelm, cuentos como «Blancanieves» o «Hansel y Gretel». Pero también fue un gran lingüista. Su nombre está ligado a la ley de Grimm, que describe cómo cambiaron ciertas consonantes al pasar de la antigua lengua protoindoeuropea a las lenguas germánicas, como el inglés y el alemán, hace más de dos mil años.
+b: La ley la descubrió primero el lingüista danés Rasmus Rask, pero fue Grimm quien la formuló de manera sistemática. Establece correspondencias regulares entre sonidos: por ejemplo, donde lenguas como el latín conservan una «p», las germánicas tienen una «f».
+d: Por eso el latín «pater», de donde viene el español «padre», se corresponde con el inglés «father» y el alemán «Vater»; o el latín «pes», pie, con el inglés «foot». Son la misma palabra antigua, transformada a lo largo de siglos según reglas fijas. La importancia de la ley de Grimm fue enorme: por primera vez, los estudiosos comprobaron que los cambios de sonido en las lenguas son sistemáticos y no accidentales. Así sentó las bases de la fonología histórica y de la lingüística comparada, que estudia cómo evolucionan las lenguas y cómo se emparentan entre sí. Gracias a este tipo de leyes sabemos que el español, el inglés, el hindi o el persa descienden de un antepasado común, el protoindoeuropeo, aunque hoy parezcan tan distintos.
+src: https://en.wikipedia.org/wiki/Grimm%27s_law | Wikipedia en inglés | Grimm's law
+q: ¿Qué demostró la ley de Grimm sobre los cambios de sonido en las lenguas? | Que son sistemáticos y siguen reglas ; Que son totalmente aleatorios ; Que solo ocurren en español ; Que las lenguas no cambian | 0 | Explica por qué «pater» se corresponde con «father».
+
+@c-phineas-gage
+cat: ciencia
+type: curiosidad
+sub: Biología
+level: 1
+claim: hecho
+title: Una barra de hierro le atravesó la cabeza en 1848, sobrevivió y cambió lo que sabemos del cerebro
+desc: Phineas Gage, capataz de ferrocarril, perdió buena parte del lóbulo frontal izquierdo. Sus amigos decían que ya «no era Gage». Su caso se ha exagerado con los años.
+b: El 13 de septiembre de 1848, Phineas Gage, un capataz que dirigía la voladura de rocas para construir un ferrocarril cerca de Cavendish, en Vermont, Estados Unidos, sufrió un accidente increíble. Una explosión lanzó una barra de hierro que usaba para colocar las cargas, y la barra le atravesó la cabeza por completo, destruyendo gran parte del lóbulo frontal izquierdo de su cerebro.
+b: Contra todo pronóstico, Gage sobrevivió y vivió otros doce años. Pero, según los relatos, su personalidad cambió tanto que sus amigos decían que ya «no era Gage». El médico John Martyn Harlow, que lo conocía de antes y lo atendió, lo había descrito como un joven sano, fuerte y muy capaz.
+d: Su caso, conocido como «el caso de la barra de hierro», influyó mucho en la neurociencia del siglo XIX y en los debates sobre qué funciones dependen de cada parte del cerebro. Fue una de las primeras pistas de que los lóbulos frontales están relacionados con la personalidad, la conducta social y la toma de decisiones. Sin embargo, los historiadores advierten que se sabe muy poco con certeza sobre su vida después del accidente. Según el investigador Malcolm Macmillan, el caso muestra con qué facilidad unos pocos hechos se convierten en un mito popular y científico, porque se pudieron encajar en casi cualquier teoría. De hecho, hay indicios de que Gage se recuperó en parte y trabajó durante años como conductor de diligencias. Su cráneo y la barra se conservan en un museo de la Universidad de Harvard.
+src: https://en.wikipedia.org/wiki/Phineas_Gage | Wikipedia en inglés | Phineas Gage
+q: ¿Qué zona del cerebro dañó la barra de hierro de Phineas Gage? | El lóbulo frontal izquierdo ; El cerebelo ; El tronco encefálico ; El lóbulo occipital | 0 | Su caso influyó en el estudio de la personalidad y el cerebro.
+
+@c-sistema-inmunitario
+cat: medicina
+type: curiosidad
+sub: Inmunidad
+level: 1
+claim: hecho
+title: Tu sistema inmunitario tiene memoria, y en eso se basan las vacunas
+desc: El cuerpo tiene una defensa innata, que reacciona igual ante todo, y otra adaptativa, que aprende a reconocer a cada invasor y lo recuerda.
+b: El sistema inmunitario es una red de órganos, células y moléculas que protege al organismo de las enfermedades. Detecta y combate una gran variedad de amenazas, como virus, bacterias y parásitos, e incluso células cancerosas y objetos extraños, como una astilla. Su gran desafío es distinguir a los invasores de los tejidos sanos del propio cuerpo.
+b: Tiene dos grandes subsistemas. El sistema inmunitario innato ofrece una respuesta rápida y general ante amplios grupos de amenazas: por ejemplo, la inflamación, con enrojecimiento e hinchazón, o la fiebre. El sistema adaptativo, en cambio, da una respuesta específica para cada invasor, y aprende a reconocer moléculas que ya ha encontrado antes.
+d: Esa capacidad de aprender crea una memoria inmunitaria: si el mismo microbio vuelve a atacar, el cuerpo lo reconoce y responde mucho más rápido y con más fuerza. Este mecanismo es la base de la vacunación. Una vacuna enseña al sistema inmunitario a reconocer un microbio, o una parte de él, sin necesidad de pasar la enfermedad, de modo que el cuerpo queda preparado. Casi todos los seres vivos tienen algún tipo de sistema inmunitario; incluso las bacterias tienen uno rudimentario. Cuando el sistema falla, pueden aparecer problemas: si se vuelve contra el propio cuerpo surgen enfermedades autoinmunes, y si funciona por debajo de lo normal hablamos de inmunodeficiencia, que deja a la persona más expuesta a infecciones. La inmunología es la ciencia que estudia este sistema.
+src: https://en.wikipedia.org/wiki/Immune_system | Wikipedia en inglés | Immune system
+q: ¿En qué mecanismo del sistema inmunitario se basan las vacunas? | En la memoria del sistema inmunitario adaptativo ; En la fiebre ; En la digestión ; En los reflejos | 0 | El sistema adaptativo aprende a reconocer a cada invasor.
+
+@c-aprendizaje-automatico
+cat: tecnologia
+type: curiosidad
+sub: Inteligencia artificial
+level: 1
+claim: hecho
+title: El término «aprendizaje automático» nació en 1959 con un programa que jugaba a las damas
+desc: Lo acuñó Arthur Samuel, de IBM, cuyo programa calculaba qué jugadas daban más probabilidades de ganar. Hoy es el corazón de la inteligencia artificial.
+b: El aprendizaje automático, en inglés «machine learning», es una rama de la inteligencia artificial en la que los ordenadores usan algoritmos estadísticos para descubrir patrones en los datos y aplicarlos a casos nuevos. En lugar de programar cada instrucción paso a paso, se le dan al sistema muchos ejemplos y aprende a resolver la tarea por sí mismo.
+b: El término lo acuñó en 1959 Arthur Samuel, un empleado de IBM pionero de los juegos por ordenador y de la inteligencia artificial. En los años cincuenta, Samuel creó uno de los primeros programas de aprendizaje automático: jugaba a las damas y calculaba, para cada lado, la probabilidad de ganar según la posición, mejorando con la práctica.
+d: En aquella época también se hablaba de «ordenadores que se enseñan a sí mismos». Hoy el aprendizaje automático está en todas partes: filtra el correo no deseado, recomienda series y canciones, reconoce rostros en las fotos, detecta fraudes con tarjetas, traduce textos y predice el tráfico. Muchos de sus sistemas usan redes neuronales, y su rama más potente es el aprendizaje profundo. Aunque hoy los términos «aprendizaje automático» e «inteligencia artificial» se usan a menudo como sinónimos, no lo son: el aprendizaje automático es una de las formas de conseguir inteligencia artificial. Su calidad depende mucho de los datos con los que aprende: si esos datos tienen sesgos o errores, el sistema puede reproducirlos.
+src: https://en.wikipedia.org/wiki/Machine_learning | Wikipedia en inglés | Machine learning
+q: ¿Con qué juego trabajaba el programa pionero de Arthur Samuel? | Las damas ; El ajedrez ; El póker ; El tres en raya | 0 | Samuel acuñó el término «machine learning» en 1959.
+
+@c-ley-fitts
+cat: tecnologia
+type: curiosidad
+sub: Software
+level: 2
+claim: hecho
+title: Las esquinas de la pantalla son los botones más fáciles de pulsar, según una ley de 1954
+desc: La ley de Fitts predice cuánto tardamos en alcanzar un objetivo según su distancia y su tamaño. Los diseñadores de interfaces la usan constantemente.
+b: La interacción humano-computadora es el campo que estudia cómo las personas usamos los ordenadores, teléfonos y otros dispositivos, para diseñarlos de forma más fácil y eficaz. Una de sus herramientas clásicas es la ley de Fitts, propuesta en 1954 por el psicólogo estadounidense Paul Fitts.
+b: La ley predice que el tiempo que tardamos en mover rápidamente la mano, un dedo o el puntero del ratón hasta un objetivo depende de dos cosas: la distancia hasta el objetivo y su tamaño. Cuanto más lejos y más pequeño es, más tardamos en alcanzarlo con precisión.
+d: De ahí salen muchas decisiones de diseño. Los botones importantes deben ser grandes y estar cerca de donde suele estar el dedo o el puntero. Las esquinas y los bordes de la pantalla tienen una ventaja especial: como el puntero del ratón no puede salirse de la pantalla, basta con lanzarlo hacia una esquina para acertar, así que funcionan como botones teóricamente infinitos. Por eso sistemas como macOS colocan la barra de menús en el borde superior de la pantalla, y Windows, durante muchos años, puso el botón de Inicio en la esquina inferior izquierda. La ley se ha comprobado en muchos contextos: con distintos dispositivos de entrada, con personas jóvenes y mayores e incluso bajo el agua. En los teléfonos táctiles ayuda a explicar por qué los botones demasiado pequeños resultan tan frustrantes.
+src: https://en.wikipedia.org/wiki/Fitts%27s_law | Wikipedia en inglés | Fitts's law
+q: Según la ley de Fitts, ¿de qué depende el tiempo para alcanzar un objetivo en pantalla? | De su distancia y su tamaño ; De su color ; De la marca del ordenador ; De la hora del día | 0 | Las esquinas funcionan como botones casi infinitos.
+
+@c-ciclo-rocas
+cat: tierra
+type: curiosidad
+sub: Rocas y estratos
+level: 1
+claim: hecho
+title: Las rocas también se reciclan: una puede convertirse en otra a lo largo de millones de años
+desc: El ciclo de las rocas explica cómo se transforman las rocas ígneas, sedimentarias y metamórficas, impulsado por la tectónica de placas y el agua.
+b: La petrología es la ciencia que estudia las rocas: su origen, su composición y cómo se transforman. Las clasifica en tres grandes tipos. Las ígneas se forman cuando el magma o la lava se enfrían y solidifican, como el basalto o el granito. Las sedimentarias se forman por la acumulación y compactación de sedimentos, como la arenisca o la caliza. Y las metamórficas se forman cuando otras rocas se transforman por el calor y la presión, como el mármol.
+b: El ciclo de las rocas es un concepto básico de la geología que describe cómo una roca puede pasar de un tipo a otro a lo largo del tiempo geológico. Cada roca cambia cuando las condiciones a su alrededor la sacan de su equilibrio.
+d: Un ejemplo: un basalto, una roca ígnea, puede desgastarse y disolverse al quedar expuesto al aire y al agua; sus fragmentos son arrastrados por los ríos, se depositan en el mar y, con el tiempo, forman una roca sedimentaria. Si esa roca queda enterrada a gran profundidad, el calor y la presión pueden convertirla en metamórfica. Y si se hunde todavía más, por ejemplo cuando una placa tectónica se mete bajo otra, puede fundirse y volver a ser magma, que al enfriarse formará una nueva roca ígnea. Los motores de este ciclo son la tectónica de placas y el ciclo del agua. Como cambian continuamente, las rocas nunca permanecen en equilibrio durante mucho tiempo. Así, los materiales de la Tierra se reciclan una y otra vez, aunque a un ritmo de millones de años.
+src: https://en.wikipedia.org/wiki/Rock_cycle | Wikipedia en inglés | Rock cycle
+q: ¿Cuáles son los tres grandes tipos de rocas del ciclo de las rocas? | Ígneas, sedimentarias y metamórficas ; Duras, blandas y líquidas ; Grandes, medianas y pequeñas ; Volcánicas, marinas y lunares | 0 | La tectónica de placas y el agua impulsan el ciclo.
