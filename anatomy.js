@@ -444,7 +444,7 @@ window.SQ_ANATOMY = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Respiratory_system_complete_en.svg/960px-Respiratory_system_complete_en.svg.png",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "LadyofHats, Jmarchn",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Respiratory_system_complete_en.svg",
@@ -3014,7 +3014,7 @@ window.SQ_ANATOMY = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Illu_conducting_passages.svg/960px-Illu_conducting_passages.svg.png",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Lord Akryl, Jmarchn",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Illu_conducting_passages.svg",
@@ -3273,7 +3273,7 @@ window.SQ_ANATOMY = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Blausen_0780_SalivaryGlands.png/960px-Blausen_0780_SalivaryGlands.png",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "BruceBlaus (Blausen Medical)",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Blausen_0780_SalivaryGlands.png",
@@ -3371,7 +3371,7 @@ window.SQ_ANATOMY = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Respiratory_system.svg/960px-Respiratory_system.svg.png",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Theresa knott",
     "license": "CC BY-SA 2.5",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
     "page": "https://commons.wikimedia.org/wiki/File:Respiratory_system.svg",
@@ -3452,7 +3452,7 @@ window.SQ_ANATOMY = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Blausen_0801_SkeletalMuscle.png/960px-Blausen_0801_SkeletalMuscle.png",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "BruceBlaus (Blausen Medical)",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Blausen_0801_SkeletalMuscle.png",
@@ -3759,7 +3759,7 @@ window.SQ_ANATOMY = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Illu_vertebral_column.svg/960px-Illu_vertebral_column.svg.png",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Arcadian; vector: Pixelsquid",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Illu_vertebral_column.svg",
@@ -3933,7 +3933,7 @@ window.SQ_ANATOMY = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Blood_vessels_%28retouched%29_-en.svg/960px-Blood_vessels_%28retouched%29_-en.svg.png",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Kelvinsong; obra derivada: Begoo",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Blood_vessels_%28retouched%29_-en.svg",
@@ -4089,7 +4089,7 @@ window.SQ_ANATOMY = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Illu_thymus.jpg/960px-Illu_thymus.jpg",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Autor desconocido",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Illu_thymus.jpg",

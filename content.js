@@ -444,7 +444,7 @@ window.SQ_CONTENT = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Eight_Allotropes_of_Carbon.svg/960px-Eight_Allotropes_of_Carbon.svg.png",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Andel",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Eight_Allotropes_of_Carbon.svg",
@@ -1483,7 +1483,7 @@ window.SQ_CONTENT = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Voynich_Manuscript_%2832%29.jpg/960px-Voynich_Manuscript_%2832%29.jpg",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Autor desconocido",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_%2832%29.jpg",
@@ -1678,7 +1678,7 @@ window.SQ_CONTENT = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Landlords_board_game_cover.jpg/960px-Landlords_board_game_cover.jpg",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Autor desconocido",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Landlords_board_game_cover.jpg",
@@ -2654,7 +2654,7 @@ window.SQ_CONTENT = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Cornea.png/960px-Cornea.png",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Mikael Häggström",
     "license": "CC0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Cornea.png",
@@ -2931,7 +2931,7 @@ window.SQ_CONTENT = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Arms_of_University_of_Oxford.svg/960px-Arms_of_University_of_Oxford.svg.png",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Autor desconocido",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Arms_of_University_of_Oxford.svg",
@@ -3300,7 +3300,7 @@ window.SQ_CONTENT = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Larimar.jpg/960px-Larimar.jpg",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Vassil (atribuido)",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Larimar.jpg",
@@ -5032,7 +5032,7 @@ window.SQ_CONTENT = {
    "date": "2026-10-30",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Schlacht_von_Azincourt.jpg/960px-Schlacht_von_Azincourt.jpg",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Autor desconocido",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Schlacht_von_Azincourt.jpg",
@@ -5315,7 +5315,7 @@ window.SQ_CONTENT = {
    "date": "2026-10-31",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Flammarion.jpg/960px-Flammarion.jpg",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Anónimo",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Flammarion.jpg",
@@ -6338,7 +6338,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-03",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Voyager_spacecraft_model.png/960px-Voyager_spacecraft_model.png",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "NASA",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Voyager_spacecraft_model.png",
@@ -7016,7 +7016,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-05",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/WiFi_Logo.svg/960px-WiFi_Logo.svg.png",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Autor desconocido",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:WiFi_Logo.svg",
@@ -7960,7 +7960,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-08",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/ISS027-E-17333_-_View_of_Dominican_Republic.jpg/960px-ISS027-E-17333_-_View_of_Dominican_Republic.jpg",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "NASA (Johnson Space Center)",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:ISS027-E-17333_-_View_of_Dominican_Republic.jpg",
@@ -8687,7 +8687,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-26",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Trolley_Problem.svg/960px-Trolley_Problem.svg.png",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "McGeddon; vector: Zapyon",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Trolley_Problem.svg",
@@ -9635,7 +9635,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-06",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mary_Celeste_as_Amazon_in_1861_%28cropped%29.jpg/960px-Mary_Celeste_as_Amazon_in_1861_%28cropped%29.jpg",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Atribuido a Honoré Pellegrin",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Mary_Celeste_as_Amazon_in_1861_%28cropped%29.jpg",
@@ -10029,7 +10029,7 @@ window.SQ_CONTENT = {
    "date": "2026-10-31",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Jan_Brueghel_the_Younger%2C_Satire_on_Tulip_Mania%2C_c._1640.jpg/960px-Jan_Brueghel_the_Younger%2C_Satire_on_Tulip_Mania%2C_c._1640.jpg",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Jan Brueghel the Younger",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Jan_Brueghel_the_Younger%2C_Satire_on_Tulip_Mania%2C_c._1640.jpg",
@@ -10768,7 +10768,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-24",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Rigveda_MS2097.jpg/960px-Rigveda_MS2097.jpg",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Autor desconocido",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Rigveda_MS2097.jpg",
@@ -10838,7 +10838,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-17",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Chora_Anastasis2.jpg/960px-Chora_Anastasis2.jpg",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Anónimo",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Chora_Anastasis2.jpg",
@@ -11100,7 +11100,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-25",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/960px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Leonardo da Vinci",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
@@ -11284,7 +11284,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-04",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Guira_from_Dominican_Repub.jpg/960px-Guira_from_Dominican_Repub.jpg",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Tim Ross (Wikipedia en inglés)",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Guira_from_Dominican_Repub.jpg",
@@ -11917,7 +11917,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-26",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Milgram_experiment_v2.svg/960px-Milgram_experiment_v2.svg.png",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Fred the Oyster",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Milgram_experiment_v2.svg",
@@ -12185,7 +12185,7 @@ window.SQ_CONTENT = {
    "date": "2026-10-22",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Pouring_liquid_mercury_bionerd.jpg/960px-Pouring_liquid_mercury_bionerd.jpg",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Bionerd",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Pouring_liquid_mercury_bionerd.jpg",
@@ -13439,7 +13439,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-24",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Forgetting_curve_decline.svg/960px-Forgetting_curve_decline.svg.png",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Icez (Wikipedia en inglés)",
     "license": "CC0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Forgetting_curve_decline.svg",
@@ -16686,7 +16686,7 @@ window.SQ_CONTENT = {
    "date": "2026-10-29",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Mawangdui_LaoTsu_Ms2.JPG/960px-Mawangdui_LaoTsu_Ms2.JPG",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Autor desconocido",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Mawangdui_LaoTsu_Ms2.JPG",
@@ -16751,7 +16751,7 @@ window.SQ_CONTENT = {
    "date": "2026-10-22",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Schrodingers_cat.svg/960px-Schrodingers_cat.svg.png",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Dhatfield",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Schrodingers_cat.svg",
@@ -17165,7 +17165,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-21",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ball_lightning.png/960px-Ball_lightning.png",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Autor desconocido",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Ball_lightning.png",
@@ -17295,7 +17295,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-07",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Phaistos_Disc_%E2%80%94_Side_A.jpg/960px-Phaistos_Disc_%E2%80%94_Side_A.jpg",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Gleb Simonov",
     "license": "CC0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Phaistos_Disc_%E2%80%94_Side_A.jpg",
@@ -17945,7 +17945,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-09",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hagia_Sophia_%28228968325%29.jpeg/960px-Hagia_Sophia_%28228968325%29.jpeg",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Adli Wahid",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_%28228968325%29.jpeg",
@@ -18422,7 +18422,7 @@ window.SQ_CONTENT = {
    "date": "2026-11-25",
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Radha-Krishna_chess.jpg/960px-Radha-Krishna_chess.jpg",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Darkness1089 (Wikipedia en inglés)",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Radha-Krishna_chess.jpg",
@@ -19388,7 +19388,7 @@ window.SQ_CONTENT = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Inzul%C3%ADn.jpg/960px-Inzul%C3%ADn.jpg",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Mr Hyde (Wikipedia en checo)",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Inzul%C3%ADn.jpg",
@@ -20497,7 +20497,7 @@ window.SQ_CONTENT = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Blood_donation_pictogram.svg/960px-Blood_donation_pictogram.svg.png",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Autor desconocido",
     "license": "CC0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Blood_donation_pictogram.svg",
@@ -21703,7 +21703,7 @@ window.SQ_CONTENT = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/RMS_Titanic_3_%28cropped_to_ship%29.jpg/960px-RMS_Titanic_3_%28cropped_to_ship%29.jpg",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Francis Godolphin Osbourne Stuart",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3_%28cropped_to_ship%29.jpg",
@@ -21908,7 +21908,7 @@ window.SQ_CONTENT = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Greek_uc_psi_icon.svg/960px-Greek_uc_psi_icon.svg.png",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Mrmw",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg",
@@ -22890,7 +22890,7 @@ window.SQ_CONTENT = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/FW82.jpg/960px-FW82.jpg",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Autor desconocido",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:FW82.jpg",
@@ -23460,7 +23460,7 @@ window.SQ_CONTENT = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Birmingham_Quran_manuscript_full.jpg/960px-Birmingham_Quran_manuscript_full.jpg",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "Anónimo",
     "license": "Dominio público",
     "licenseUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Birmingham_Quran_manuscript_full.jpg",
@@ -24827,7 +24827,7 @@ window.SQ_CONTENT = {
    ],
    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Gabon_Geology_Oklo.svg/960px-Gabon_Geology_Oklo.svg.png",
    "imgCredit": {
-    "artist": "Ver autoría en Wikimedia Commons",
+    "artist": "MesserWoland",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Gabon_Geology_Oklo.svg",
