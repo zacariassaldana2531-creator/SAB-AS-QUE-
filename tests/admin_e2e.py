@@ -1,0 +1,73 @@
+import sys, subprocess, time, json
+from playwright.sync_api import sync_playwright
+ROOT, OUT = sys.argv[1], sys.argv[2]
+srv = subprocess.Popen(["python3", __import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "serve.py"), "8766", ROOT], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+time.sleep(1)
+B = "http://127.0.0.1:8766/"
+res, errs = [], []
+def ck(n, c, i=""): res.append(("PASS" if c else "FAIL", n, i))
+try:
+    with sync_playwright() as p:
+        b = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"])
+        ctx = b.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True, accept_downloads=True)
+        pg = ctx.new_page()
+        pg.on("pageerror", lambda e: errs.append(str(e)))
+        pg.on("console", lambda m: errs.append(m.text) if m.type == "error" else None)
+        pg.goto(B + "admin.html")
+        pg.fill("#pin", "1234"); pg.click("#gf button"); pg.wait_for_selector(".grid4")
+        ck("acceso con PIN", True)
+        pg.screenshot(path=f"{OUT}/admin-resumen.png", full_page=True)
+        ck("resumen sin problemas de validación", "pasa la validación" in pg.content())
+        # nueva curiosidad sin fuentes -> no se puede publicar
+        pg.click('[data-a="new-item"][data-t="curiosidad"]')
+        pg.fill('[name="title"]', "Dato de prueba del panel admin")
+        pg.fill('[name="desc"]', "Descripción breve de prueba.")
+        pg.fill('[name="body"]', "Explicación completa de prueba.")
+        pg.select_option('[name="status"]', "publicado")
+        pg.click('#ef button[type="submit"]'); time.sleep(.3)
+        pg.click('[data-a="tab"][data-v="contenidos"]'); pg.fill('[data-f="q"]', "prueba del panel"); time.sleep(.6)
+        ck("sin fuentes se guarda como borrador", "borrador" in pg.locator(".it").first.inner_text().lower(), pg.locator(".it").first.inner_text()[:80])
+        pg.locator('.it [data-a="edit-item"]').first.click()
+        pg.fill('[name="sources"]', "Wikipedia — Prueba | https://es.wikipedia.org/wiki/Prueba")
+        pg.select_option('[name="status"]', "publicado")
+        pg.click('#ef button[type="submit"]'); time.sleep(.3)
+        pg.click('[data-a="tab"][data-v="contenidos"]'); pg.fill('[data-f="q"]', "prueba del panel"); time.sleep(.6)
+        ck("fuente incompleta y sin verificar sigue en borrador", "borrador" in pg.locator(".it").first.inner_text().lower())
+        pg.locator('.it [data-a="edit-item"]').first.click()
+        pg.fill('[name="sources"]', "NASA | Moon Facts | | https://science.nasa.gov/moon/facts/ | 2026-11-26")
+        pg.select_option('[name="vstatus"]', "verificado"); pg.fill('[name="reviewed"]', "2026-11-26")
+        pg.fill('[name="change"]', "Fuente institucional añadida")
+        pg.select_option('[name="status"]', "publicado")
+        pg.click('#ef button[type="submit"]'); time.sleep(.3)
+        pg.click('[data-a="tab"][data-v="contenidos"]'); pg.fill('[data-f="q"]', "prueba del panel"); time.sleep(.6)
+        ck("con fuente completa y verificada se publica", "publicado" in pg.locator(".it").first.inner_text().lower())
+        # pregunta nueva
+        pg.click('[data-a="tab"][data-v="preguntas"]'); pg.click('[data-a="new-q"]')
+        pg.fill('[name="q"]', "¿Pregunta de prueba?")
+        for k, t in enumerate(["A1", "B1", "C1", "D1"]): pg.fill(f'[name="o{k}"]', t)
+        pg.fill('[name="exp"]', "Explicación"); pg.select_option('[name="ref"]', index=1); pg.select_option('[name="status"]', "publicado")
+        pg.click('#ef button[type="submit"]'); time.sleep(.3)
+        ck("pregunta creada", "¿Pregunta de prueba?" in pg.content())
+        # vista previa en la app
+        pg.click('[data-a="tab"][data-v="publicar"]'); pg.click('[data-a="preview"]'); time.sleep(.2)
+        pg.screenshot(path=f"{OUT}/admin-publicar.png", full_page=True)
+        pg.goto(B + "index.html#/buscar?q=prueba del panel"); pg.wait_for_selector("#results")
+        ck("vista previa muestra el borrador en la app", pg.locator(".banner").count() == 1 and pg.locator("#results .rowc").count() == 1)
+        pg.click('[data-act="exit-preview"]'); pg.wait_for_selector(".view"); time.sleep(.3)
+        pg.goto(B + "index.html#/buscar?q=prueba del panel"); pg.wait_for_selector("#results"); time.sleep(.2)
+        ck("sin vista previa, la app usa el contenido publicado", pg.locator("#results .rowc").count() == 0)
+        # exportar
+        pg.goto(B + "admin.html"); pg.wait_for_selector(".grid4")
+        pg.click('[data-a="tab"][data-v="publicar"]')
+        with pg.expect_download() as d: pg.click('[data-a="export"]')
+        path = d.value.path(); txt = open(path).read()
+        open(f"{OUT}/exported-content.js", "w").write(txt)
+        ck("exporta content.js", txt.startswith("/*") and "window.SQ_CONTENT" in txt and "Dato de prueba del panel admin" in txt)
+        ctx.close(); b.close()
+finally:
+    srv.terminate()
+# el archivo exportado debe ser JS válido con la misma estructura
+r = subprocess.run(["node", "-e", f"global.window={{}};require('{OUT}/exported-content.js');const C=window.SQ_CONTENT;console.log(C.items.length,C.questions.length,C.categories.length)"], capture_output=True, text=True)
+ck("content.js exportado es válido", r.returncode == 0 and int(r.stdout.split()[0]) > 300, r.stdout.strip() + r.stderr[:200])
+for x in res: print(*x, sep=" | ")
+print("ERRORS:", errs); print(f"{sum(x[0]=='PASS' for x in res)}/{len(res)} PASS")
