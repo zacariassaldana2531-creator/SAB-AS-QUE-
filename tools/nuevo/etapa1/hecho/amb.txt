@@ -1,0 +1,100 @@
+@c-efecto-invernadero
+cat: medioambiente
+type: curiosidad
+sub: Clima
+level: 1
+claim: hecho
+title: El efecto invernadero no funciona como un invernadero, y sin él la Tierra sería mucho más fría
+desc: Los gases de efecto invernadero retienen parte del calor que emite el suelo. Es un proceso natural y necesario; el problema es su aumento.
+b: La luz del Sol atraviesa la atmósfera y calienta la superficie de la Tierra. El suelo caliente emite a su vez energía en forma de radiación infrarroja, es decir, calor. Una parte de ese calor no escapa al espacio, porque la absorben ciertos gases de la atmósfera, como el vapor de agua, el dióxido de carbono o el metano, que lo vuelven a irradiar en todas direcciones, también hacia el suelo.
+b: Ese proceso se llama efecto invernadero, y es natural y necesario: gracias a él, la temperatura media de la Tierra es mucho más alta de lo que sería si no existieran esos gases. Sin el efecto invernadero natural, la temperatura de equilibrio de la Tierra sería de unos 18 grados bajo cero. La temperatura media real de la superficie es de unos 14 grados: una diferencia de unos 33 grados que da idea de la magnitud del efecto.
+d: Curiosamente, el nombre es engañoso. Un invernadero de jardín se calienta sobre todo porque sus paredes de vidrio impiden que el aire caliente se escape y se mezcle con el de fuera. La atmósfera atrapa el calor de una forma fundamentalmente distinta: absorbiendo y reemitiendo radiación infrarroja. El problema actual no es el efecto invernadero en sí, sino su intensificación. Al quemar carbón, petróleo y gas, y al talar bosques, la humanidad ha aumentado la cantidad de dióxido de carbono y otros gases en la atmósfera. Más gases significa que se retiene más calor, lo que eleva la temperatura media del planeta. Ese calentamiento es la base del cambio climático actual, con consecuencias como el deshielo, la subida del nivel del mar y fenómenos meteorológicos más extremos.
+src: https://es.wikipedia.org/wiki/Efecto_invernadero | Wikipedia en español | Efecto invernadero
+q: ¿Por qué el efecto invernadero es necesario para la vida en la Tierra? | Porque mantiene la temperatura del planeta mucho más alta que sin él ; Porque produce oxígeno ; Porque detiene los huracanes ; No es necesario | 0 | El problema actual es su intensificación por las actividades humanas.
+
+@c-capa-ozono-descubrimiento
+cat: medioambiente
+type: curiosidad
+sub: Clima
+level: 1
+claim: hecho
+title: Una capa de gas entre 20 y 30 km de altura nos protege de casi toda la radiación ultravioleta del Sol
+desc: La capa de ozono absorbe entre el 97 % y el 99 % de los rayos ultravioleta más dañinos. La descubrieron dos físicos franceses en 1913.
+b: La capa de ozono es una zona de la estratosfera con una concentración relativamente alta de ozono, una forma del oxígeno formada por tres átomos en lugar de dos. La estratosfera se extiende aproximadamente entre los 15 y los 50 kilómetros de altura y contiene el 90 % del ozono de la atmósfera. La mayor parte se concentra en una franja más estrecha, entre los 20 y los 30 kilómetros.
+b: Su función es vital: absorbe entre el 97 % y el 99 % de la radiación ultravioleta de alta frecuencia que llega del Sol, la más dañina para los seres vivos. Sin ella, la exposición a esa radiación aumentaría muchísimo el riesgo de quemaduras, cáncer de piel y daños en los cultivos y en los ecosistemas.
+d: La capa de ozono la descubrieron los físicos franceses Charles Fabry y Henri Buisson en 1913. Sus propiedades las estudió en detalle el meteorólogo británico G. M. B. Dobson, que inventó un espectrofotómetro capaz de medir el ozono de la estratosfera desde el suelo. Entre 1928 y 1958, Dobson creó una red mundial de estaciones de medición que todavía funcionan, y la unidad con la que se mide el ozono lleva su nombre: la unidad Dobson. Más tarde se comprobó que ciertas sustancias fabricadas por el ser humano reaccionan con el ozono y lo destruyen. La respuesta internacional fue el Protocolo de Montreal, negociado en 1987, que se considera un ejemplo excepcional de cooperación internacional; se estima que, si los países cumplen sus objetivos, la capa podría recuperarse hacia 2050.
+src: https://es.wikipedia.org/wiki/Capa_de_ozono | Wikipedia en español | Capa de ozono
+q: ¿Qué hace la capa de ozono? | Absorbe la mayor parte de la radiación ultravioleta del Sol ; Produce la lluvia ; Genera el viento ; Refleja la luz de la Luna | 0 | La descubrieron Fabry y Buisson en 1913.
+
+@c-microplasticos
+cat: medioambiente
+type: curiosidad
+sub: Contaminación
+level: 1
+claim: hecho
+title: El plástico no desaparece: se rompe en pedazos cada vez más pequeños
+desc: Los microplásticos miden menos de 5 milímetros y vienen de cosméticos, ropa, redes de pesca y basura. Terminan dentro de muchos animales.
+b: Los microplásticos son trozos diminutos de plástico que contaminan el medio ambiente. La Administración Nacional Oceánica y Atmosférica de Estados Unidos, la NOAA, considera microplásticos los que miden menos de 5 milímetros. Proceden de fuentes muy variadas: cosméticos, ropa, artículos de pesca, objetos de plástico de uso diario y procesos industriales.
+b: Hay dos tipos. Los primarios se fabrican ya pequeños para usarse en productos, como algunas microesferas de cosméticos. Los secundarios se forman cuando objetos de plástico más grandes, como botellas o bolsas, se deterioran y se fragmentan con el sol, el viento y las olas.
+d: El problema de fondo es que el plástico no se biodegrada como la materia orgánica: solo se desintegra en partes cada vez más pequeñas. Por eso los microplásticos permanecen en el medio ambiente en concentraciones altas, sobre todo en mares y lagos. Muchos animales, como aves marinas, peces, tiburones y mamíferos marinos, los ingieren al confundirlos con alimento, y se acumulan en sus cuerpos y tejidos. Reducir el uso de plásticos de un solo uso, mejorar la gestión de residuos y evitar que la basura llegue a ríos y costas son algunas de las medidas para frenar el problema.
+src: https://es.wikipedia.org/wiki/Micropl%C3%A1stico | Wikipedia en español | Microplástico
+q: ¿Qué tamaño tienen los microplásticos según la NOAA? | Menos de 5 milímetros ; Más de un metro ; Exactamente 1 centímetro ; Son invisibles al microscopio | 0 | No se biodegradan: se fragmentan en trozos cada vez más pequeños.
+
+@c-pez-leon-caribe
+cat: medioambiente
+type: curiosidad
+sub: Especies invasoras
+level: 1
+claim: hecho
+title: El pez león, un invasor del Caribe, puede liberar unos 2 millones de huevos al año
+desc: Originario del Índico y el Pacífico, llegó al Atlántico probablemente desde los acuarios. Hoy está en las costas dominicanas y amenaza a los peces de los arrecifes.
+b: El pez león colorado es un pez venenoso originario de los arrecifes de coral del océano Índico y del Pacífico occidental. Desde mediados de los años noventa ha invadido el Atlántico occidental y el mar Caribe. El primer registro conocido es de un ejemplar frente a la costa sur de Florida, ya en 1985. Se cree que la fuente original fue el comercio de acuarios.
+b: Desde allí se extendió con las corrientes marinas: llegó a las Bahamas en 2004, a Barbados en 2013 y a Brasil a finales de 2014. La República Dominicana figura entre los lugares del Caribe donde se encuentran ejemplares adultos.
+d: Es un invasor muy dañino. Se alimenta de peces jóvenes de los arrecifes: según un estudio, un solo pez león redujo un 79 % la población de peces juveniles de un arrecife. Se reproduce muy rápido: las hembras liberan grupos de huevos que pueden contener hasta 15.000 cada uno, unos 2 millones de huevos al año, y los científicos advierten que podría reducir hasta un 80 % la diversidad de los arrecifes del Atlántico. Para controlarlo, se organizan capturas, concursos de pesca y campañas para comerlo: su carne es comestible, aunque hay que manipularlo con cuidado por sus espinas venenosas. Según los estudios citados, para controlarlo de forma eficaz habría que capturar cada mes al menos el 27 % de la población.
+src: https://en.wikipedia.org/wiki/Lionfish | Wikipedia en inglés | Lionfish
+src: https://es.wikipedia.org/wiki/Pterois_volitans | Wikipedia en español | Pterois volitans
+q: ¿Por qué el pez león es un problema en el Caribe? | Es una especie invasora que devora peces jóvenes de los arrecifes ; Porque es demasiado pequeño ; Porque come algas ; Porque desapareció | 0 | Puede liberar unos 2 millones de huevos al año.
+
+@c-manglares
+cat: medioambiente
+type: curiosidad
+sub: Ecosistemas
+level: 1
+claim: hecho
+title: Los manglares protegen las costas de los huracanes, y su nombre podría venir de una lengua indígena del Caribe
+desc: Estos bosques crecen donde el río se encuentra con el mar y toleran la sal. Albergan aves, peces y crustáceos y frenan las olas.
+b: Los manglares son bosques formados por árboles muy tolerantes a la sal, los mangles, que crecen en la zona entre la marea alta y la marea baja, cerca de las desembocaduras de los ríos, en regiones tropicales y subtropicales. Ocupan estuarios, ensenadas y costas protegidas, sobre fondos blandos de arena, limo o arcilla, nunca rocosos. Son hábitats anfibios, con características a la vez acuáticas y terrestres, y reciben periódicamente agua dulce de los ríos además del agua salada de las mareas.
+b: El nombre del árbol, mangle, procede probablemente de una lengua indígena caribeña, arahuaca o guaraní, y significaría «árbol torcido». De esa palabra deriva también el término «mangrove» que se usa en inglés, francés y alemán.
+d: Los manglares son ecosistemas de enorme valor. Tienen una gran diversidad biológica y una alta productividad: en ellos viven muchas especies de aves, peces, crustáceos y moluscos, y muchos peces de importancia comercial pasan allí sus primeras etapas de vida. Además, protegen las costas de forma natural contra los vientos fuertes, las olas de los huracanes e incluso los maremotos, y frenan la erosión. Protegerlos es una de las formas más eficaces de cuidar a la vez la biodiversidad y a las comunidades costeras.
+src: https://es.wikipedia.org/wiki/Manglar | Wikipedia en español | Manglar
+q: ¿Cómo protegen los manglares a las costas? | Frenan los vientos, las olas de los huracanes y la erosión ; Atraen los huracanes ; Producen arena nueva ; No las protegen | 0 | Su nombre probablemente viene de una lengua indígena del Caribe.
+
+@c-sargazo-cinturon
+cat: medioambiente
+type: curiosidad
+sub: Contaminación
+level: 1
+claim: hecho
+title: El sargazo que llega a las playas del Caribe no viene del mar de los Sargazos
+desc: Desde 2011 se forma cada verano un enorme cinturón de algas en el Atlántico. En 2022 se estimó que pesaba 24,2 millones de toneladas.
+b: El sargazo es un tipo de alga parda que flota en el mar gracias a pequeñas vesículas llenas de gas. En mar abierto forma masas que dan refugio a muchos organismos marinos. Pero en los últimos años se ha convertido en un problema para las playas del Caribe, incluidas las de la República Dominicana.
+b: En el verano de 2011 apareció por primera vez en el Atlántico una floración de sargazo lo bastante grande como para verse en imágenes de satélite, y desde entonces se repite casi todos los veranos. Se la conoce como el Gran Cinturón de Sargazo del Atlántico. En junio de 2022 se estimó que pesaba 24,2 millones de toneladas.
+d: Contra lo que mucha gente cree, este sargazo no procede del famoso mar de los Sargazos, en el Atlántico Norte. Los científicos lo relacionan con los nutrientes que arrastra el río Amazonas y con las corrientes que suben desde el fondo frente a la costa occidental de África. Cuando llega a la costa y se descompone, el sargazo libera sulfuro de hidrógeno, un gas que huele a huevos podridos. En el Caribe mexicano, las algas varadas en las playas llegaron a unos 3,4 millones de toneladas en 2025. Las fuentes recogen además una disminución del turismo en muchos países del Caribe atribuida a la percepción del sargazo.
+src: https://en.wikipedia.org/wiki/Great_Atlantic_Sargassum_Belt | Wikipedia en inglés | Great Atlantic Sargassum Belt
+src: https://es.wikipedia.org/wiki/Sargassum | Wikipedia en español | Sargassum
+q: ¿De dónde procede el sargazo que llega en masa a las playas del Caribe? | De un gran cinturón de algas del Atlántico, no del mar de los Sargazos ; Del océano Pacífico ; De los ríos dominicanos ; De la Antártida | 0 | Desde 2011 se forma casi cada verano.
+
+@c-huella-carbono-bp
+cat: medioambiente
+type: curiosidad
+sub: Clima
+level: 2
+claim: hecho
+title: Una petrolera ayudó a popularizar la idea de la «huella de carbono» personal
+desc: La compañía BP contrató a la agencia Ogilvy para difundir el cálculo de la huella individual. Sus críticos señalan que así se cargaba la responsabilidad en el consumidor.
+b: La huella de carbono es un indicador que intenta reflejar la totalidad de los gases de efecto invernadero emitidos, de forma directa o indirecta, por una persona, una organización, un evento o un producto. Se mide en toneladas de dióxido de carbono equivalente, una unidad que permite sumar el efecto de distintos gases.
+b: El concepto deriva de la «huella ecológica», una idea de los años noventa que convierte el impacto humano en la superficie de tierra necesaria para absorberlo. Según la fuente consultada, la expresión «huella de carbono» apareció por primera vez en 1999 en una revista británica de cocina vegetariana.
+d: Su gran difusión llegó a mediados de la década de 2000 con una campaña de la petrolera BP, que contrató a la agencia de publicidad Ogilvy para popularizar la idea de una huella de carbono individual. La campaña animaba a la gente a calcular su propia huella y a seguir una «dieta baja en carbono». La fuente fecha esa campaña en 2004 o 2005. Sus críticos sostienen que la campaña servía para vincular más estrechamente la responsabilidad de las emisiones a los consumidores individuales, desviando la atención de las grandes empresas productoras de combustibles fósiles. Hoy la huella de carbono se usa de forma muy amplia, siguiendo normas internacionales, para medir tanto el impacto de una persona como el de un producto o una empresa, y conocerla ayuda a diseñar estrategias para reducir o compensar las emisiones.
+src: https://en.wikipedia.org/wiki/Carbon_footprint | Wikipedia en inglés | Carbon footprint
+src: https://es.wikipedia.org/wiki/Huella_de_carbono | Wikipedia en español | Huella de carbono
+q: ¿Qué empresa ayudó a popularizar la idea de la huella de carbono personal? | La petrolera BP ; Una empresa de coches eléctricos ; La ONU ; Una red social | 0 | Contrató a la agencia de publicidad Ogilvy.

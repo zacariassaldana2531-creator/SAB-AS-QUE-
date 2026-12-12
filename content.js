@@ -1,11 +1,11 @@
-/* Lumbrario — Base de contenido v6 (1024 contenidos, 1106 preguntas).
+/* Lumbrario — Base de contenido v6 (1040 contenidos, 1122 preguntas).
  * Cada contenido tiene fuentes verificadas automáticamente contra el texto de la fuente.
  * Tipos: "articulo" | "curiosidad" | "mito". Estado: "publicado" | "borrador". Nivel: 1-3.
  * Este archivo lo puede regenerar el panel admin (admin.html → Publicar → Descargar content.js).
  */
 window.SQ_CONTENT = {
  "version": 6,
- "updated": "2026-12-09",
+ "updated": "2026-12-12",
  "categories": [
   {
    "id": "ciencia",
@@ -21,6 +21,13 @@ window.SQ_CONTENT = {
     "page": "https://commons.wikimedia.org/wiki/File:250_mL_Erlenmeyer_flask.jpg",
     "file": "250_mL_Erlenmeyer_flask.jpg"
    }
+  },
+  {
+   "id": "matematicas",
+   "name": "Matemáticas",
+   "icon": "➗",
+   "color": "#3b5bdb",
+   "desc": "Números, formas, probabilidad e infinito: las ideas y los problemas que han desafiado a generaciones."
   },
   {
    "id": "historia",
@@ -161,6 +168,13 @@ window.SQ_CONTENT = {
    "icon": "🪨",
    "color": "#a0672b",
    "desc": "Rocas, suelos, glaciares, atmósfera, sedimentos y riesgos naturales del planeta."
+  },
+  {
+   "id": "medioambiente",
+   "name": "Medioambiente",
+   "icon": "🌿",
+   "color": "#2f9e44",
+   "desc": "Clima, contaminación, ecosistemas y especies invasoras: cómo cambia el planeta y qué hacemos al respecto."
   },
   {
    "id": "animales",
@@ -12224,7 +12238,7 @@ window.SQ_CONTENT = {
   {
    "id": "c-protocolo-montreal",
    "type": "curiosidad",
-   "cat": "ciencia",
+   "cat": "medioambiente",
    "sub": "Medio ambiente",
    "level": 2,
    "title": "La humanidad logró frenar el agujero de la capa de ozono",
@@ -27105,7 +27119,7 @@ window.SQ_CONTENT = {
    "status": "publicado",
    "date": "2026-11-27",
    "level": 1,
-   "cat": "oceanos",
+   "cat": "medioambiente",
    "sub": "Contaminación",
    "verdict": "matizado",
    "title": "«En el Pacífico flota una isla de basura que se ve desde el espacio»",
@@ -51291,6 +51305,643 @@ window.SQ_CONTENT = {
      "note": "Publicación, con datos verificados contra las fuentes"
     }
    ]
+  },
+  {
+   "id": "c-efecto-invernadero",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-12",
+   "level": 1,
+   "cat": "medioambiente",
+   "sub": "Clima",
+   "title": "El efecto invernadero no funciona como un invernadero, y sin él la Tierra sería mucho más fría",
+   "desc": "Los gases de efecto invernadero retienen parte del calor que emite el suelo. Es un proceso natural y necesario; el problema es su aumento.",
+   "body": "La luz del Sol atraviesa la atmósfera y calienta la superficie de la Tierra. El suelo caliente emite a su vez energía en forma de radiación infrarroja, es decir, calor. Una parte de ese calor no escapa al espacio, porque la absorben ciertos gases de la atmósfera, como el vapor de agua, el dióxido de carbono o el metano, que lo vuelven a irradiar en todas direcciones, también hacia el suelo.\n\nEse proceso se llama efecto invernadero, y es natural y necesario: gracias a él, la temperatura media de la Tierra es mucho más alta de lo que sería si no existieran esos gases. Sin el efecto invernadero natural, la temperatura de equilibrio de la Tierra sería de unos 18 grados bajo cero. La temperatura media real de la superficie es de unos 14 grados: una diferencia de unos 33 grados que da idea de la magnitud del efecto.",
+   "deep": "Curiosamente, el nombre es engañoso. Un invernadero de jardín se calienta sobre todo porque sus paredes de vidrio impiden que el aire caliente se escape y se mezcle con el de fuera. La atmósfera atrapa el calor de una forma fundamentalmente distinta: absorbiendo y reemitiendo radiación infrarroja. El problema actual no es el efecto invernadero en sí, sino su intensificación. Al quemar carbón, petróleo y gas, y al talar bosques, la humanidad ha aumentado la cantidad de dióxido de carbono y otros gases en la atmósfera. Más gases significa que se retiene más calor, lo que eleva la temperatura media del planeta. Ese calentamiento es la base del cambio climático actual, con consecuencias como el deshielo, la subida del nivel del mar y fenómenos meteorológicos más extremos.",
+   "sources": [
+    {
+     "t": "Wikipedia — Efecto invernadero",
+     "org": "Wikipedia en español",
+     "title": "Efecto invernadero",
+     "u": "https://es.wikipedia.org/wiki/Efecto_invernadero",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-12",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-12",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-capa-ozono-descubrimiento",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-12",
+   "level": 1,
+   "cat": "medioambiente",
+   "sub": "Clima",
+   "title": "Una capa de gas entre 20 y 30 km de altura nos protege de casi toda la radiación ultravioleta del Sol",
+   "desc": "La capa de ozono absorbe entre el 97 % y el 99 % de los rayos ultravioleta más dañinos. La descubrieron dos físicos franceses en 1913.",
+   "body": "La capa de ozono es una zona de la estratosfera con una concentración relativamente alta de ozono, una forma del oxígeno formada por tres átomos en lugar de dos. La estratosfera se extiende aproximadamente entre los 15 y los 50 kilómetros de altura y contiene el 90 % del ozono de la atmósfera. La mayor parte se concentra en una franja más estrecha, entre los 20 y los 30 kilómetros.\n\nSu función es vital: absorbe entre el 97 % y el 99 % de la radiación ultravioleta de alta frecuencia que llega del Sol, la más dañina para los seres vivos. Sin ella, la exposición a esa radiación aumentaría muchísimo el riesgo de quemaduras, cáncer de piel y daños en los cultivos y en los ecosistemas.",
+   "deep": "La capa de ozono la descubrieron los físicos franceses Charles Fabry y Henri Buisson en 1913. Sus propiedades las estudió en detalle el meteorólogo británico G. M. B. Dobson, que inventó un espectrofotómetro capaz de medir el ozono de la estratosfera desde el suelo. Entre 1928 y 1958, Dobson creó una red mundial de estaciones de medición que todavía funcionan, y la unidad con la que se mide el ozono lleva su nombre: la unidad Dobson. Más tarde se comprobó que ciertas sustancias fabricadas por el ser humano reaccionan con el ozono y lo destruyen. La respuesta internacional fue el Protocolo de Montreal, negociado en 1987, que se considera un ejemplo excepcional de cooperación internacional; se estima que, si los países cumplen sus objetivos, la capa podría recuperarse hacia 2050.",
+   "sources": [
+    {
+     "t": "Wikipedia — Capa de ozono",
+     "org": "Wikipedia en español",
+     "title": "Capa de ozono",
+     "u": "https://es.wikipedia.org/wiki/Capa_de_ozono",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-12",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-12",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-microplasticos",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-12",
+   "level": 1,
+   "cat": "medioambiente",
+   "sub": "Contaminación",
+   "title": "El plástico no desaparece: se rompe en pedazos cada vez más pequeños",
+   "desc": "Los microplásticos miden menos de 5 milímetros y vienen de cosméticos, ropa, redes de pesca y basura. Terminan dentro de muchos animales.",
+   "body": "Los microplásticos son trozos diminutos de plástico que contaminan el medio ambiente. La Administración Nacional Oceánica y Atmosférica de Estados Unidos, la NOAA, considera microplásticos los que miden menos de 5 milímetros. Proceden de fuentes muy variadas: cosméticos, ropa, artículos de pesca, objetos de plástico de uso diario y procesos industriales.\n\nHay dos tipos. Los primarios se fabrican ya pequeños para usarse en productos, como algunas microesferas de cosméticos. Los secundarios se forman cuando objetos de plástico más grandes, como botellas o bolsas, se deterioran y se fragmentan con el sol, el viento y las olas.",
+   "deep": "El problema de fondo es que el plástico no se biodegrada como la materia orgánica: solo se desintegra en partes cada vez más pequeñas. Por eso los microplásticos permanecen en el medio ambiente en concentraciones altas, sobre todo en mares y lagos. Muchos animales, como aves marinas, peces, tiburones y mamíferos marinos, los ingieren al confundirlos con alimento, y se acumulan en sus cuerpos y tejidos. Reducir el uso de plásticos de un solo uso, mejorar la gestión de residuos y evitar que la basura llegue a ríos y costas son algunas de las medidas para frenar el problema.",
+   "sources": [
+    {
+     "t": "Wikipedia — Microplástico",
+     "org": "Wikipedia en español",
+     "title": "Microplástico",
+     "u": "https://es.wikipedia.org/wiki/Micropl%C3%A1stico",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-12",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-12",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-pez-leon-caribe",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-12",
+   "level": 1,
+   "cat": "medioambiente",
+   "sub": "Especies invasoras",
+   "title": "El pez león, un invasor del Caribe, puede liberar unos 2 millones de huevos al año",
+   "desc": "Originario del Índico y el Pacífico, llegó al Atlántico probablemente desde los acuarios. Hoy está en las costas dominicanas y amenaza a los peces de los arrecifes.",
+   "body": "El pez león colorado es un pez venenoso originario de los arrecifes de coral del océano Índico y del Pacífico occidental. Desde mediados de los años noventa ha invadido el Atlántico occidental y el mar Caribe. El primer registro conocido es de un ejemplar frente a la costa sur de Florida, ya en 1985. Se cree que la fuente original fue el comercio de acuarios.\n\nDesde allí se extendió con las corrientes marinas: llegó a las Bahamas en 2004, a Barbados en 2013 y a Brasil a finales de 2014. La República Dominicana figura entre los lugares del Caribe donde se encuentran ejemplares adultos.",
+   "deep": "Es un invasor muy dañino. Se alimenta de peces jóvenes de los arrecifes: según un estudio, un solo pez león redujo un 79 % la población de peces juveniles de un arrecife. Se reproduce muy rápido: las hembras liberan grupos de huevos que pueden contener hasta 15.000 cada uno, unos 2 millones de huevos al año, y los científicos advierten que podría reducir hasta un 80 % la diversidad de los arrecifes del Atlántico. Para controlarlo, se organizan capturas, concursos de pesca y campañas para comerlo: su carne es comestible, aunque hay que manipularlo con cuidado por sus espinas venenosas. Según los estudios citados, para controlarlo de forma eficaz habría que capturar cada mes al menos el 27 % de la población.",
+   "sources": [
+    {
+     "t": "Wikipedia — Lionfish",
+     "org": "Wikipedia en inglés",
+     "title": "Lionfish",
+     "u": "https://en.wikipedia.org/wiki/Lionfish",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-12",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Wikipedia — Pterois volitans",
+     "org": "Wikipedia en español",
+     "title": "Pterois volitans",
+     "u": "https://es.wikipedia.org/wiki/Pterois_volitans",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-12",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-12",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-manglares",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-12",
+   "level": 1,
+   "cat": "medioambiente",
+   "sub": "Ecosistemas",
+   "title": "Los manglares protegen las costas de los huracanes, y su nombre podría venir de una lengua indígena del Caribe",
+   "desc": "Estos bosques crecen donde el río se encuentra con el mar y toleran la sal. Albergan aves, peces y crustáceos y frenan las olas.",
+   "body": "Los manglares son bosques formados por árboles muy tolerantes a la sal, los mangles, que crecen en la zona entre la marea alta y la marea baja, cerca de las desembocaduras de los ríos, en regiones tropicales y subtropicales. Ocupan estuarios, ensenadas y costas protegidas, sobre fondos blandos de arena, limo o arcilla, nunca rocosos. Son hábitats anfibios, con características a la vez acuáticas y terrestres, y reciben periódicamente agua dulce de los ríos además del agua salada de las mareas.\n\nEl nombre del árbol, mangle, procede probablemente de una lengua indígena caribeña, arahuaca o guaraní, y significaría «árbol torcido». De esa palabra deriva también el término «mangrove» que se usa en inglés, francés y alemán.",
+   "deep": "Los manglares son ecosistemas de enorme valor. Tienen una gran diversidad biológica y una alta productividad: en ellos viven muchas especies de aves, peces, crustáceos y moluscos, y muchos peces de importancia comercial pasan allí sus primeras etapas de vida. Además, protegen las costas de forma natural contra los vientos fuertes, las olas de los huracanes e incluso los maremotos, y frenan la erosión. Protegerlos es una de las formas más eficaces de cuidar a la vez la biodiversidad y a las comunidades costeras.",
+   "sources": [
+    {
+     "t": "Wikipedia — Manglar",
+     "org": "Wikipedia en español",
+     "title": "Manglar",
+     "u": "https://es.wikipedia.org/wiki/Manglar",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-12",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-12",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-sargazo-cinturon",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-12",
+   "level": 1,
+   "cat": "medioambiente",
+   "sub": "Contaminación",
+   "title": "El sargazo que llega a las playas del Caribe no viene del mar de los Sargazos",
+   "desc": "Desde 2011 se forma cada verano un enorme cinturón de algas en el Atlántico. En 2022 se estimó que pesaba 24,2 millones de toneladas.",
+   "body": "El sargazo es un tipo de alga parda que flota en el mar gracias a pequeñas vesículas llenas de gas. En mar abierto forma masas que dan refugio a muchos organismos marinos. Pero en los últimos años se ha convertido en un problema para las playas del Caribe, incluidas las de la República Dominicana.\n\nEn el verano de 2011 apareció por primera vez en el Atlántico una floración de sargazo lo bastante grande como para verse en imágenes de satélite, y desde entonces se repite casi todos los veranos. Se la conoce como el Gran Cinturón de Sargazo del Atlántico. En junio de 2022 se estimó que pesaba 24,2 millones de toneladas.",
+   "deep": "Contra lo que mucha gente cree, este sargazo no procede del famoso mar de los Sargazos, en el Atlántico Norte. Los científicos lo relacionan con los nutrientes que arrastra el río Amazonas y con las corrientes que suben desde el fondo frente a la costa occidental de África. Cuando llega a la costa y se descompone, el sargazo libera sulfuro de hidrógeno, un gas que huele a huevos podridos. En el Caribe mexicano, las algas varadas en las playas llegaron a unos 3,4 millones de toneladas en 2025. Las fuentes recogen además una disminución del turismo en muchos países del Caribe atribuida a la percepción del sargazo.",
+   "sources": [
+    {
+     "t": "Wikipedia — Great Atlantic Sargassum Belt",
+     "org": "Wikipedia en inglés",
+     "title": "Great Atlantic Sargassum Belt",
+     "u": "https://en.wikipedia.org/wiki/Great_Atlantic_Sargassum_Belt",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-12",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Wikipedia — Sargassum",
+     "org": "Wikipedia en español",
+     "title": "Sargassum",
+     "u": "https://es.wikipedia.org/wiki/Sargassum",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-12",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-12",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-huella-carbono-bp",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-12",
+   "level": 2,
+   "cat": "medioambiente",
+   "sub": "Clima",
+   "title": "Una petrolera ayudó a popularizar la idea de la «huella de carbono» personal",
+   "desc": "La compañía BP contrató a la agencia Ogilvy para difundir el cálculo de la huella individual. Sus críticos señalan que así se cargaba la responsabilidad en el consumidor.",
+   "body": "La huella de carbono es un indicador que intenta reflejar la totalidad de los gases de efecto invernadero emitidos, de forma directa o indirecta, por una persona, una organización, un evento o un producto. Se mide en toneladas de dióxido de carbono equivalente, una unidad que permite sumar el efecto de distintos gases.\n\nEl concepto deriva de la «huella ecológica», una idea de los años noventa que convierte el impacto humano en la superficie de tierra necesaria para absorberlo. Según la fuente consultada, la expresión «huella de carbono» apareció por primera vez en 1999 en una revista británica de cocina vegetariana.",
+   "deep": "Su gran difusión llegó a mediados de la década de 2000 con una campaña de la petrolera BP, que contrató a la agencia de publicidad Ogilvy para popularizar la idea de una huella de carbono individual. La campaña animaba a la gente a calcular su propia huella y a seguir una «dieta baja en carbono». La fuente fecha esa campaña en 2004 o 2005. Sus críticos sostienen que la campaña servía para vincular más estrechamente la responsabilidad de las emisiones a los consumidores individuales, desviando la atención de las grandes empresas productoras de combustibles fósiles. Hoy la huella de carbono se usa de forma muy amplia, siguiendo normas internacionales, para medir tanto el impacto de una persona como el de un producto o una empresa, y conocerla ayuda a diseñar estrategias para reducir o compensar las emisiones.",
+   "sources": [
+    {
+     "t": "Wikipedia — Carbon footprint",
+     "org": "Wikipedia en inglés",
+     "title": "Carbon footprint",
+     "u": "https://en.wikipedia.org/wiki/Carbon_footprint",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-12",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Wikipedia — Huella de carbono",
+     "org": "Wikipedia en español",
+     "title": "Huella de carbono",
+     "u": "https://es.wikipedia.org/wiki/Huella_de_carbono",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-12",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-12",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-numero-pi",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-12",
+   "level": 1,
+   "cat": "matematicas",
+   "sub": "Números",
+   "title": "Ya se conocen 100 billones de cifras de pi, y nunca se llegará a la última",
+   "desc": "Pi es la relación entre la circunferencia y su diámetro. Es irracional: sus decimales no terminan ni se repiten. Arquímedes ya lo acotó hace unos 2.250 años.",
+   "body": "El número pi, que se escribe con la letra griega π, es la relación entre la longitud de una circunferencia y su diámetro. Da igual el tamaño del círculo: si divides lo que mide su contorno entre lo que mide de lado a lado, siempre obtienes el mismo número, alrededor de 3,14159.\n\nPi es un número irracional: no se puede escribir como una fracción exacta, y sus decimales siguen para siempre sin repetirse en ningún patrón. Lo demostró el matemático Johann Heinrich Lambert en 1768. En 1882, Ferdinand von Lindemann probó algo todavía más fuerte: que pi es trascendente, lo que significa que no es solución de ninguna ecuación con números enteros.",
+   "deep": "Calcular pi ha sido un reto durante milenios. Hacia el año 250 antes de Cristo, Arquímedes dibujó polígonos de 96 lados dentro y fuera de un círculo y demostró que pi está entre 223/71 y 22/7, es decir, entre 3,1408 y 3,1429. El símbolo π para este número lo usó por primera vez el matemático galés William Jones en 1706, y lo popularizó Leonhard Euler. Hoy los ordenadores han calculado cifras sin parar: en 2022, Emma Haruka Iwao obtuvo 100 billones de decimales. Cada 14 de marzo se celebra el Día de Pi, porque en el formato de fecha estadounidense se escribe 3/14.",
+   "sources": [
+    {
+     "t": "Wikipedia — Pi",
+     "org": "Wikipedia en inglés",
+     "title": "Pi",
+     "u": "https://en.wikipedia.org/wiki/Pi",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-12",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Wikipedia — Número π",
+     "org": "Wikipedia en español",
+     "title": "Número π",
+     "u": "https://es.wikipedia.org/wiki/N%C3%BAmero_%CF%80",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-12",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-12",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-teorema-pitagoras",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-12",
+   "level": 1,
+   "cat": "matematicas",
+   "sub": "Geometría",
+   "title": "El teorema de Pitágoras es probablemente el que más demostraciones distintas tiene",
+   "desc": "En un triángulo rectángulo, el cuadrado de la hipotenusa es igual a la suma de los cuadrados de los catetos. Se ha demostrado de cientos de maneras.",
+   "body": "El teorema de Pitágoras es una relación entre los tres lados de un triángulo rectángulo, es decir, un triángulo con un ángulo de 90 grados. Dice que el área del cuadrado construido sobre el lado más largo, la hipotenusa, es igual a la suma de las áreas de los cuadrados construidos sobre los otros dos lados, los catetos. Se escribe así: a² + b² = c².\n\nEs la proposición con nombre propio más conocida de las matemáticas. Y tiene un récord curioso: se ha demostrado muchísimas veces, por métodos muy diferentes, posiblemente más que ningún otro teorema. Hay pruebas geométricas y algebraicas, y algunas se remontan a miles de años atrás.",
+   "deep": "Lleva el nombre del griego Pitágoras, pero su historia es mucho más larga que la de un solo autor: se ha demostrado una y otra vez a lo largo de los siglos. Su utilidad práctica es enorme. Si un lado mide 3 metros y el otro 4, la diagonal mide 5, porque 9 + 16 = 25. Con esa idea, los constructores pueden comprobar si una esquina es realmente recta. El teorema se usa para calcular distancias en un mapa, en la navegación, en el diseño de pantallas y en los videojuegos, y se puede generalizar a más dimensiones y a otros tipos de geometría.",
+   "sources": [
+    {
+     "t": "Wikipedia — Teorema de Pitágoras",
+     "org": "Wikipedia en español",
+     "title": "Teorema de Pitágoras",
+     "u": "https://es.wikipedia.org/wiki/Teorema_de_Pit%C3%A1goras",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-12",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-12",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-fibonacci",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-12",
+   "level": 1,
+   "cat": "matematicas",
+   "sub": "Números",
+   "title": "Una sucesión en la que cada número suma los dos anteriores aparece en las flores y las piñas",
+   "desc": "En la sucesión de Fibonacci, cada número es la suma de los dos anteriores: 1, 1, 2, 3, 5, 8, 13... Leonardo de Pisa la describió en Europa en el siglo XIII.",
+   "body": "La sucesión de Fibonacci es una serie de números en la que cada término es la suma de los dos anteriores: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144... La describió en Europa Leonardo de Pisa, un matemático italiano del siglo XIII también conocido como Fibonacci. Según la referencia, se puede empezar con 0 y 1 o con 1 y 1.\n\nLa regla es tan sencilla que cualquiera puede continuarla con lápiz y papel: 55 + 89 = 144, 89 + 144 = 233, y así sin fin. Aun así, esta sucesión tiene numerosas aplicaciones en ciencias de la computación, en matemáticas y en teoría de juegos.",
+   "deep": "Lo sorprendente es que estos números aparecen en la naturaleza. Se han descrito en la disposición de las hojas en el tallo, en las ramas de los árboles, en las flores de las alcachofas y los girasoles, en las inflorescencias del brócoli romanesco y en la configuración de las piñas de las coníferas. Además, si divides cada número entre el anterior, el resultado se acerca cada vez más al número áureo, alrededor de 1,618. Esa relación con el número áureo es una propiedad matemática exacta: cuanto más avanzas en la sucesión, más cerca quedas de él. Conviene, eso sí, leer con espíritu crítico las listas de lugares donde supuestamente aparece: no toda espiral de la naturaleza es una espiral de Fibonacci.",
+   "sources": [
+    {
+     "t": "Wikipedia — Sucesión de Fibonacci",
+     "org": "Wikipedia en español",
+     "title": "Sucesión de Fibonacci",
+     "u": "https://es.wikipedia.org/wiki/Sucesi%C3%B3n_de_Fibonacci",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-12",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-12",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-hotel-hilbert",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-12",
+   "level": 2,
+   "cat": "matematicas",
+   "sub": "Infinito",
+   "title": "En un hotel con infinitas habitaciones, todas ocupadas, siempre cabe un huésped más",
+   "desc": "Es el hotel infinito de Hilbert, una historia que muestra lo extraño que es el infinito. Basta con mover a cada huésped a la habitación siguiente.",
+   "body": "El matemático alemán David Hilbert ideó una historia para explicar lo extraño que es el infinito. Imagina un hotel con infinitas habitaciones, numeradas 1, 2, 3 y así sin fin, y todas están ocupadas. Llega un nuevo huésped. En un hotel normal, no habría sitio. En el hotel de Hilbert, sí.\n\nLa solución es sencilla: el recepcionista pide a cada huésped que se mude a la habitación con el número siguiente. El de la 1 pasa a la 2, el de la 2 a la 3, y así sucesivamente. Como las habitaciones no se acaban nunca, todos tienen sitio, y la habitación 1 queda libre para el recién llegado.",
+   "deep": "La historia va más lejos. Si llega un autobús con infinitos pasajeros, también caben: basta con que cada huésped se mude a la habitación con el doble de su número, la 1 a la 2, la 2 a la 4, la 3 a la 6, y quedan libres todas las habitaciones impares, que son infinitas. Estas paradojas ilustran ideas del matemático Georg Cantor sobre los conjuntos infinitos: un conjunto infinito puede tener «el mismo tamaño» que una parte de sí mismo, algo imposible con cantidades finitas. Cantor demostró además que no todos los infinitos son iguales: hay infinitos más grandes que otros. Por ejemplo, hay más números reales que números enteros, aunque ambos sean infinitos.",
+   "sources": [
+    {
+     "t": "Wikipedia — El hotel infinito de Hilbert",
+     "org": "Wikipedia en español",
+     "title": "El hotel infinito de Hilbert",
+     "u": "https://es.wikipedia.org/wiki/El_hotel_infinito_de_Hilbert",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-12",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-12",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-infinitos-primos",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-12",
+   "level": 2,
+   "cat": "matematicas",
+   "sub": "Números",
+   "title": "Hace más de 2.000 años, Euclides demostró que los números primos nunca se acaban",
+   "desc": "Un primo solo se divide entre 1 y sí mismo. La demostración de Euclides de que hay infinitos es una de las más elegantes de las matemáticas.",
+   "body": "Un número primo es un número mayor que 1 que solo se puede dividir exactamente entre 1 y entre sí mismo, como 2, 3, 5, 7, 11 o 13. Son como los «átomos» de los números: cualquier número entero mayor que 1 se puede escribir como producto de primos.\n\n¿Hay un primo más grande que todos los demás? El matemático griego Euclides respondió que no hace más de 2.000 años. El teorema que lleva su nombre afirma que existen infinitos números primos, y su demostración es una de las más famosas y elegantes de la historia de las matemáticas.",
+   "deep": "El razonamiento es sencillo. Supongamos que solo existiera una lista finita de primos. Multiplicamos todos los de la lista y sumamos 1 al resultado. Ese nuevo número, al dividirlo entre cualquiera de los primos de la lista, siempre deja resto 1, así que no es divisible por ninguno. Entonces, o bien es primo, o bien es divisible por un primo que no estaba en la lista. En ambos casos, la lista estaba incompleta. Por tanto, no puede existir una lista finita: los primos son infinitos. Hoy los números primos son la base de la criptografía que protege las compras en internet, porque multiplicar dos primos grandes es fácil, pero averiguar cuáles se multiplicaron es extremadamente difícil.",
+   "sources": [
+    {
+     "t": "Wikipedia — Teorema de Euclides",
+     "org": "Wikipedia en español",
+     "title": "Teorema de Euclides",
+     "u": "https://es.wikipedia.org/wiki/Teorema_de_Euclides",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-12",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-12",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-monty-hall",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-12",
+   "level": 2,
+   "cat": "matematicas",
+   "sub": "Probabilidad",
+   "title": "En el problema de Monty Hall, cambiar de puerta duplica tus probabilidades de ganar",
+   "desc": "Un acertijo basado en un concurso de televisión confundió incluso a matemáticos. La respuesta correcta, cambiar, gana dos de cada tres veces.",
+   "body": "El problema de Monty Hall se basa en un concurso de televisión estadounidense, «Let's Make a Deal», presentado por Monty Hall. Hay tres puertas: detrás de una hay un coche y detrás de las otras dos, cabras. Eliges una puerta. El presentador, que sabe dónde está el coche, abre otra de las puertas y muestra una cabra. Entonces te pregunta: ¿quieres quedarte con tu puerta o cambiar a la otra que queda cerrada?\n\nLa intuición dice que da igual, que ahora es cincuenta y cincuenta. Pero no es así: si cambias, ganas el coche dos de cada tres veces; si te quedas, solo una de cada tres. El problema lo planteó y resolvió el estadístico Steve Selvin en 1975, y lo hizo famoso Marilyn vos Savant en la revista Parade en 1990.",
+   "deep": "La respuesta de vos Savant era correcta, aunque a mucha gente le parezca increíble al principio. La clave está en que el presentador no abre una puerta al azar: siempre abre una con cabra. Al elegir al principio, tienes un tercio de probabilidad de acertar y dos tercios de fallar. Si fallaste, que es lo más probable, el presentador te deja como única alternativa justo la puerta del coche. Por eso cambiar gana en esos dos tercios de los casos. Una forma de verlo es imaginar cien puertas: eliges una, el presentador abre 98 con cabras y deja una cerrada. ¿Te quedarías con la tuya?",
+   "sources": [
+    {
+     "t": "Wikipedia — Problema de Monty Hall",
+     "org": "Wikipedia en español",
+     "title": "Problema de Monty Hall",
+     "u": "https://es.wikipedia.org/wiki/Problema_de_Monty_Hall",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-12",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-12",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-paradoja-cumpleanos",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-12",
+   "level": 1,
+   "cat": "matematicas",
+   "sub": "Probabilidad",
+   "title": "Con solo 23 personas en una sala, es más probable que no que dos cumplan años el mismo día",
+   "desc": "Es la «paradoja del cumpleaños». Parece imposible, pero con 23 personas hay 253 parejas distintas que comparar.",
+   "body": "¿Cuántas personas tiene que haber en una sala para que sea más probable que no que dos de ellas cumplan años el mismo día? Mucha gente piensa que la probabilidad es baja y que hacen falta muchísimas más personas. La respuesta correcta es mucho menor: 23. Con 23 personas, la probabilidad es del 50,7 %.\n\nY sube muy deprisa: con 57 personas o más, la probabilidad supera el 99 %. No es una paradoja en sentido estricto, porque no hay ninguna contradicción lógica; se le llama así porque el resultado choca con nuestra intuición.",
+   "deep": "El truco está en que no se compara una persona con todas las demás, sino todas las parejas posibles. Con 23 personas hay 23 × 22 / 2 = 253 parejas distintas, y cada una tiene una pequeña posibilidad de compartir cumpleaños. Con tantas oportunidades, lo raro sería que no coincidiera ninguna. Nuestra mente tiende a pensar en «alguien que cumpla años el mismo día que yo», que sí es mucho menos probable, y no en cualquier pareja de la sala. Este problema tiene aplicaciones reales: en criptografía existe un tipo de ataque informático llamado ataque del cumpleaños, que aprovecha esta misma lógica para buscar coincidencias. La próxima vez que estés en un grupo grande, pregunta: es muy posible que haya una coincidencia.",
+   "sources": [
+    {
+     "t": "Wikipedia — Paradoja del cumpleaños",
+     "org": "Wikipedia en español",
+     "title": "Paradoja del cumpleaños",
+     "u": "https://es.wikipedia.org/wiki/Paradoja_del_cumplea%C3%B1os",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-12",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-12",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-ultimo-teorema-fermat",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-12",
+   "level": 2,
+   "cat": "matematicas",
+   "sub": "Grandes problemas",
+   "title": "Fermat escribió que tenía una demostración que no cabía en el margen, y hicieron falta 358 años para encontrar una",
+   "desc": "El último teorema de Fermat se enunció hacia 1637 y no se demostró hasta 1995, cuando lo logró Andrew Wiles con ayuda de Richard Taylor.",
+   "body": "Hacia 1637, el matemático francés Pierre de Fermat escribió una nota en el margen de un libro antiguo de matemáticas, la «Arithmetica» de Diofanto. Afirmaba que no existen números enteros positivos a, b y c que cumplan a^n + b^n = c^n cuando n es mayor que 2. Por ejemplo, ningún cubo puede ser la suma de dos cubos.\n\nFermat añadió una frase que se haría célebre: tenía una demostración maravillosa de ese hecho, pero el margen era demasiado pequeño para escribirla. Nunca se encontró esa demostración, y muchos dudan de que realmente la tuviera.",
+   "deep": "Durante más de tres siglos, generaciones de matemáticos intentaron demostrarlo sin éxito. La búsqueda no fue en vano: impulsó el desarrollo de la teoría algebraica de números en el siglo XIX. Finalmente, el matemático británico Andrew Wiles, ayudado por Richard Taylor, publicó la demostración en 1995. Su trabajo llevó además a demostrar el llamado teorema de la modularidad, un resultado profundo de las matemáticas del siglo XX que Fermat no podía conocer. Por eso, aunque el teorema lleva su nombre, la prueba que hoy conocemos no es la que Fermat decía tener. El teorema pasó a llamarse también teorema de Fermat-Wiles.",
+   "sources": [
+    {
+     "t": "Wikipedia — Último teorema de Fermat",
+     "org": "Wikipedia en español",
+     "title": "Último teorema de Fermat",
+     "u": "https://es.wikipedia.org/wiki/%C3%9Altimo_teorema_de_Fermat",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-12",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-12",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
+  },
+  {
+   "id": "c-cuatro-colores",
+   "type": "curiosidad",
+   "status": "publicado",
+   "date": "2026-12-12",
+   "level": 2,
+   "cat": "matematicas",
+   "sub": "Grandes problemas",
+   "title": "El primer gran teorema demostrado con ayuda de un ordenador trata sobre colorear mapas",
+   "desc": "Bastan cuatro colores para pintar cualquier mapa sin que dos regiones vecinas tengan el mismo color. Se demostró en 1976 con ayuda de una computadora.",
+   "body": "Imagina que quieres colorear un mapa de forma que dos países que comparten frontera nunca tengan el mismo color. ¿Cuántos colores necesitas como mínimo? El teorema de los cuatro colores afirma que, para cualquier mapa, bastan cuatro.\n\nEl problema lo planteó en 1852 un estudiante, Francis Guthrie, mientras coloreaba un mapa de los condados de Inglaterra, y se lo comunicó al matemático Augustus De Morgan. Durante más de un siglo aparecieron demostraciones falsas y contraejemplos erróneos. Ya en el siglo XIX se probó que cinco colores eran suficientes, pero bajar a cuatro resultó mucho más difícil.",
+   "deep": "Finalmente, en 1976, Kenneth Appel y Wolfgang Haken, de la Universidad de Illinois, anunciaron la demostración. Fue la primera vez que un gran teorema se demostró con ayuda de un ordenador. Su método redujo las infinitas posibilidades de mapas a 1.834 configuraciones, que después se rebajaron a 1.482, y usaron una computadora para comprobarlas una a una. La demostración causó una gran polémica: no todos los matemáticos aceptaban que una prueba que ningún humano podía revisar a mano fuera una demostración auténtica. Con el tiempo, el resultado se consolidó, y en 2005 Benjamin Werner y Georges Gonthier lo verificaron formalmente con un programa de comprobación de demostraciones llamado Coq.",
+   "sources": [
+    {
+     "t": "Wikipedia — Four color theorem",
+     "org": "Wikipedia en inglés",
+     "title": "Four color theorem",
+     "u": "https://en.wikipedia.org/wiki/Four_color_theorem",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-12",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    },
+    {
+     "t": "Wikipedia — Teorema de los cuatro colores",
+     "org": "Wikipedia en español",
+     "title": "Teorema de los cuatro colores",
+     "u": "https://es.wikipedia.org/wiki/Teorema_de_los_cuatro_colores",
+     "kind": "enciclopedia",
+     "accessed": "2026-12-12",
+     "note": "Obra de consulta colaborativa de edición continua (sin fecha única de publicación)."
+    }
+   ],
+   "verif": {
+    "status": "verificado",
+    "level": "enciclopedica",
+    "reviewed": "2026-12-12",
+    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+   },
+   "claim": "hecho",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "note": "Publicación, con datos verificados contra las fuentes"
+    }
+   ]
   }
  ],
  "questions": [
@@ -54048,7 +54699,7 @@ window.SQ_CONTENT = {
   },
   {
    "id": "q173",
-   "cat": "ciencia",
+   "cat": "medioambiente",
    "level": 2,
    "status": "publicado",
    "ref": "c-protocolo-montreal",
@@ -58489,7 +59140,7 @@ window.SQ_CONTENT = {
   },
   {
    "id": "q447",
-   "cat": "oceanos",
+   "cat": "medioambiente",
    "level": 1,
    "status": "publicado",
    "ref": "m-isla-plastico",
@@ -69046,6 +69697,262 @@ window.SQ_CONTENT = {
    ],
    "a": 0,
    "exp": "Solo se ha invocado una vez, tras el 11 de septiembre de 2001."
+  },
+  {
+   "id": "q1108",
+   "cat": "medioambiente",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-efecto-invernadero",
+   "q": "¿Por qué el efecto invernadero es necesario para la vida en la Tierra?",
+   "o": [
+    "Porque mantiene la temperatura del planeta mucho más alta que sin él",
+    "Porque produce oxígeno",
+    "Porque detiene los huracanes",
+    "No es necesario"
+   ],
+   "a": 0,
+   "exp": "El problema actual es su intensificación por las actividades humanas."
+  },
+  {
+   "id": "q1109",
+   "cat": "medioambiente",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-capa-ozono-descubrimiento",
+   "q": "¿Qué hace la capa de ozono?",
+   "o": [
+    "Absorbe la mayor parte de la radiación ultravioleta del Sol",
+    "Produce la lluvia",
+    "Genera el viento",
+    "Refleja la luz de la Luna"
+   ],
+   "a": 0,
+   "exp": "La descubrieron Fabry y Buisson en 1913."
+  },
+  {
+   "id": "q1110",
+   "cat": "medioambiente",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-microplasticos",
+   "q": "¿Qué tamaño tienen los microplásticos según la NOAA?",
+   "o": [
+    "Menos de 5 milímetros",
+    "Más de un metro",
+    "Exactamente 1 centímetro",
+    "Son invisibles al microscopio"
+   ],
+   "a": 0,
+   "exp": "No se biodegradan: se fragmentan en trozos cada vez más pequeños."
+  },
+  {
+   "id": "q1111",
+   "cat": "medioambiente",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-pez-leon-caribe",
+   "q": "¿Por qué el pez león es un problema en el Caribe?",
+   "o": [
+    "Es una especie invasora que devora peces jóvenes de los arrecifes",
+    "Porque es demasiado pequeño",
+    "Porque come algas",
+    "Porque desapareció"
+   ],
+   "a": 0,
+   "exp": "Puede liberar unos 2 millones de huevos al año."
+  },
+  {
+   "id": "q1112",
+   "cat": "medioambiente",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-manglares",
+   "q": "¿Cómo protegen los manglares a las costas?",
+   "o": [
+    "Frenan los vientos, las olas de los huracanes y la erosión",
+    "Atraen los huracanes",
+    "Producen arena nueva",
+    "No las protegen"
+   ],
+   "a": 0,
+   "exp": "Su nombre probablemente viene de una lengua indígena del Caribe."
+  },
+  {
+   "id": "q1113",
+   "cat": "medioambiente",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-sargazo-cinturon",
+   "q": "¿De dónde procede el sargazo que llega en masa a las playas del Caribe?",
+   "o": [
+    "De un gran cinturón de algas del Atlántico, no del mar de los Sargazos",
+    "Del océano Pacífico",
+    "De los ríos dominicanos",
+    "De la Antártida"
+   ],
+   "a": 0,
+   "exp": "Desde 2011 se forma casi cada verano."
+  },
+  {
+   "id": "q1114",
+   "cat": "medioambiente",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-huella-carbono-bp",
+   "q": "¿Qué empresa ayudó a popularizar la idea de la huella de carbono personal?",
+   "o": [
+    "La petrolera BP",
+    "Una empresa de coches eléctricos",
+    "La ONU",
+    "Una red social"
+   ],
+   "a": 0,
+   "exp": "Contrató a la agencia de publicidad Ogilvy."
+  },
+  {
+   "id": "q1115",
+   "cat": "matematicas",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-numero-pi",
+   "q": "¿Por qué nunca se llegará a la última cifra de pi?",
+   "o": [
+    "Porque es irracional: sus decimales no terminan ni se repiten",
+    "Porque está prohibido calcularla",
+    "Porque los ordenadores no pueden",
+    "Porque cambia cada año"
+   ],
+   "a": 0,
+   "exp": "Lambert lo demostró en 1768."
+  },
+  {
+   "id": "q1116",
+   "cat": "matematicas",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-teorema-pitagoras",
+   "q": "Si los catetos de un triángulo rectángulo miden 3 y 4, ¿cuánto mide la hipotenusa?",
+   "o": [
+    "5",
+    "7",
+    "6",
+    "12"
+   ],
+   "a": 0,
+   "exp": "3² + 4² = 9 + 16 = 25, y la raíz de 25 es 5."
+  },
+  {
+   "id": "q1117",
+   "cat": "matematicas",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-fibonacci",
+   "q": "¿Cuál es el siguiente número de la sucesión 1, 1, 2, 3, 5, 8, 13...?",
+   "o": [
+    "21",
+    "18",
+    "20",
+    "26"
+   ],
+   "a": 0,
+   "exp": "Cada número es la suma de los dos anteriores: 8 + 13 = 21."
+  },
+  {
+   "id": "q1118",
+   "cat": "matematicas",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-hotel-hilbert",
+   "q": "En el hotel de Hilbert, ¿cómo se hace sitio a un nuevo huésped si todo está lleno?",
+   "o": [
+    "Cada huésped se muda a la habitación siguiente",
+    "Se construye otra planta",
+    "Se echa a alguien",
+    "No hay solución"
+   ],
+   "a": 0,
+   "exp": "Ilustra ideas de Georg Cantor sobre el infinito."
+  },
+  {
+   "id": "q1119",
+   "cat": "matematicas",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-infinitos-primos",
+   "q": "¿Qué demostró Euclides sobre los números primos?",
+   "o": [
+    "Que hay infinitos",
+    "Que el mayor es el 97",
+    "Que todos son impares",
+    "Que son 100"
+   ],
+   "a": 0,
+   "exp": "Su demostración es una de las más elegantes de las matemáticas."
+  },
+  {
+   "id": "q1120",
+   "cat": "matematicas",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-monty-hall",
+   "q": "En el problema de Monty Hall, ¿qué conviene hacer?",
+   "o": [
+    "Cambiar de puerta",
+    "Quedarse con la primera puerta",
+    "Da igual",
+    "Elegir al azar otra vez"
+   ],
+   "a": 0,
+   "exp": "Cambiar gana dos de cada tres veces."
+  },
+  {
+   "id": "q1121",
+   "cat": "matematicas",
+   "level": 1,
+   "status": "publicado",
+   "ref": "c-paradoja-cumpleanos",
+   "q": "¿Cuántas personas hacen falta para que sea más probable que no que dos compartan cumpleaños?",
+   "o": [
+    "23",
+    "183",
+    "365",
+    "100"
+   ],
+   "a": 0,
+   "exp": "Con 23 personas hay 253 parejas posibles."
+  },
+  {
+   "id": "q1122",
+   "cat": "matematicas",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-ultimo-teorema-fermat",
+   "q": "¿Quién demostró finalmente el último teorema de Fermat?",
+   "o": [
+    "Andrew Wiles, con ayuda de Richard Taylor",
+    "El propio Fermat",
+    "Euclides",
+    "Isaac Newton"
+   ],
+   "a": 0,
+   "exp": "Lo hizo en 1995, unos 358 años después de que Fermat lo enunciara."
+  },
+  {
+   "id": "q1123",
+   "cat": "matematicas",
+   "level": 2,
+   "status": "publicado",
+   "ref": "c-cuatro-colores",
+   "q": "¿Cuántos colores bastan para pintar cualquier mapa sin que dos regiones vecinas coincidan?",
+   "o": [
+    "Cuatro",
+    "Tres",
+    "Cinco",
+    "Siete"
+   ],
+   "a": 0,
+   "exp": "Se demostró en 1976 con ayuda de un ordenador."
   }
  ],
  "series": [

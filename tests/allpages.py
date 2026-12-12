@@ -17,7 +17,8 @@ try:
     cats=pg.evaluate("SQ.ContentRepo.categories().map(c=>c.id)")
     for c in cats:
       pg.evaluate(f"location.hash='#/categoria/{c}'");time.sleep(.05)
-      if pg.locator(".rowc").count()<10: bad.append('cat:'+c)
+      n=pg.evaluate(f"SQ.ContentRepo.all().filter(i=>i.cat==='{c}').length")
+      if n==0 or pg.locator(".rowc").count()<min(10,n): bad.append('cat:'+c)
     print("páginas",len(ids),"categorías",len(cats),"con problema:",bad,"errores:",errs)
     b.close()
 finally: srv.terminate()

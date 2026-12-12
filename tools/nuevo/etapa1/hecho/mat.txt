@@ -1,0 +1,128 @@
+@c-numero-pi
+cat: matematicas
+type: curiosidad
+sub: Números
+level: 1
+claim: hecho
+title: Ya se conocen 100 billones de cifras de pi, y nunca se llegará a la última
+desc: Pi es la relación entre la circunferencia y su diámetro. Es irracional: sus decimales no terminan ni se repiten. Arquímedes ya lo acotó hace unos 2.250 años.
+b: El número pi, que se escribe con la letra griega π, es la relación entre la longitud de una circunferencia y su diámetro. Da igual el tamaño del círculo: si divides lo que mide su contorno entre lo que mide de lado a lado, siempre obtienes el mismo número, alrededor de 3,14159.
+b: Pi es un número irracional: no se puede escribir como una fracción exacta, y sus decimales siguen para siempre sin repetirse en ningún patrón. Lo demostró el matemático Johann Heinrich Lambert en 1768. En 1882, Ferdinand von Lindemann probó algo todavía más fuerte: que pi es trascendente, lo que significa que no es solución de ninguna ecuación con números enteros.
+d: Calcular pi ha sido un reto durante milenios. Hacia el año 250 antes de Cristo, Arquímedes dibujó polígonos de 96 lados dentro y fuera de un círculo y demostró que pi está entre 223/71 y 22/7, es decir, entre 3,1408 y 3,1429. El símbolo π para este número lo usó por primera vez el matemático galés William Jones en 1706, y lo popularizó Leonhard Euler. Hoy los ordenadores han calculado cifras sin parar: en 2022, Emma Haruka Iwao obtuvo 100 billones de decimales. Cada 14 de marzo se celebra el Día de Pi, porque en el formato de fecha estadounidense se escribe 3/14.
+src: https://en.wikipedia.org/wiki/Pi | Wikipedia en inglés | Pi
+src: https://es.wikipedia.org/wiki/N%C3%BAmero_%CF%80 | Wikipedia en español | Número π
+q: ¿Por qué nunca se llegará a la última cifra de pi? | Porque es irracional: sus decimales no terminan ni se repiten ; Porque está prohibido calcularla ; Porque los ordenadores no pueden ; Porque cambia cada año | 0 | Lambert lo demostró en 1768.
+
+@c-teorema-pitagoras
+cat: matematicas
+type: curiosidad
+sub: Geometría
+level: 1
+claim: hecho
+title: El teorema de Pitágoras es probablemente el que más demostraciones distintas tiene
+desc: En un triángulo rectángulo, el cuadrado de la hipotenusa es igual a la suma de los cuadrados de los catetos. Se ha demostrado de cientos de maneras.
+b: El teorema de Pitágoras es una relación entre los tres lados de un triángulo rectángulo, es decir, un triángulo con un ángulo de 90 grados. Dice que el área del cuadrado construido sobre el lado más largo, la hipotenusa, es igual a la suma de las áreas de los cuadrados construidos sobre los otros dos lados, los catetos. Se escribe así: a² + b² = c².
+b: Es la proposición con nombre propio más conocida de las matemáticas. Y tiene un récord curioso: se ha demostrado muchísimas veces, por métodos muy diferentes, posiblemente más que ningún otro teorema. Hay pruebas geométricas y algebraicas, y algunas se remontan a miles de años atrás.
+d: Lleva el nombre del griego Pitágoras, pero su historia es mucho más larga que la de un solo autor: se ha demostrado una y otra vez a lo largo de los siglos. Su utilidad práctica es enorme. Si un lado mide 3 metros y el otro 4, la diagonal mide 5, porque 9 + 16 = 25. Con esa idea, los constructores pueden comprobar si una esquina es realmente recta. El teorema se usa para calcular distancias en un mapa, en la navegación, en el diseño de pantallas y en los videojuegos, y se puede generalizar a más dimensiones y a otros tipos de geometría.
+src: https://es.wikipedia.org/wiki/Teorema_de_Pit%C3%A1goras | Wikipedia en español | Teorema de Pitágoras
+q: Si los catetos de un triángulo rectángulo miden 3 y 4, ¿cuánto mide la hipotenusa? | 5 ; 7 ; 6 ; 12 | 0 | 3² + 4² = 9 + 16 = 25, y la raíz de 25 es 5.
+
+
+@c-fibonacci
+cat: matematicas
+type: curiosidad
+sub: Números
+level: 1
+claim: hecho
+title: Una sucesión en la que cada número suma los dos anteriores aparece en las flores y las piñas
+desc: En la sucesión de Fibonacci, cada número es la suma de los dos anteriores: 1, 1, 2, 3, 5, 8, 13... Leonardo de Pisa la describió en Europa en el siglo XIII.
+b: La sucesión de Fibonacci es una serie de números en la que cada término es la suma de los dos anteriores: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144... La describió en Europa Leonardo de Pisa, un matemático italiano del siglo XIII también conocido como Fibonacci. Según la referencia, se puede empezar con 0 y 1 o con 1 y 1.
+b: La regla es tan sencilla que cualquiera puede continuarla con lápiz y papel: 55 + 89 = 144, 89 + 144 = 233, y así sin fin. Aun así, esta sucesión tiene numerosas aplicaciones en ciencias de la computación, en matemáticas y en teoría de juegos.
+d: Lo sorprendente es que estos números aparecen en la naturaleza. Se han descrito en la disposición de las hojas en el tallo, en las ramas de los árboles, en las flores de las alcachofas y los girasoles, en las inflorescencias del brócoli romanesco y en la configuración de las piñas de las coníferas. Además, si divides cada número entre el anterior, el resultado se acerca cada vez más al número áureo, alrededor de 1,618. Esa relación con el número áureo es una propiedad matemática exacta: cuanto más avanzas en la sucesión, más cerca quedas de él. Conviene, eso sí, leer con espíritu crítico las listas de lugares donde supuestamente aparece: no toda espiral de la naturaleza es una espiral de Fibonacci.
+src: https://es.wikipedia.org/wiki/Sucesi%C3%B3n_de_Fibonacci | Wikipedia en español | Sucesión de Fibonacci
+q: ¿Cuál es el siguiente número de la sucesión 1, 1, 2, 3, 5, 8, 13...? | 21 ; 18 ; 20 ; 26 | 0 | Cada número es la suma de los dos anteriores: 8 + 13 = 21.
+
+@c-hotel-hilbert
+cat: matematicas
+type: curiosidad
+sub: Infinito
+level: 2
+claim: hecho
+title: En un hotel con infinitas habitaciones, todas ocupadas, siempre cabe un huésped más
+desc: Es el hotel infinito de Hilbert, una historia que muestra lo extraño que es el infinito. Basta con mover a cada huésped a la habitación siguiente.
+b: El matemático alemán David Hilbert ideó una historia para explicar lo extraño que es el infinito. Imagina un hotel con infinitas habitaciones, numeradas 1, 2, 3 y así sin fin, y todas están ocupadas. Llega un nuevo huésped. En un hotel normal, no habría sitio. En el hotel de Hilbert, sí.
+b: La solución es sencilla: el recepcionista pide a cada huésped que se mude a la habitación con el número siguiente. El de la 1 pasa a la 2, el de la 2 a la 3, y así sucesivamente. Como las habitaciones no se acaban nunca, todos tienen sitio, y la habitación 1 queda libre para el recién llegado.
+d: La historia va más lejos. Si llega un autobús con infinitos pasajeros, también caben: basta con que cada huésped se mude a la habitación con el doble de su número, la 1 a la 2, la 2 a la 4, la 3 a la 6, y quedan libres todas las habitaciones impares, que son infinitas. Estas paradojas ilustran ideas del matemático Georg Cantor sobre los conjuntos infinitos: un conjunto infinito puede tener «el mismo tamaño» que una parte de sí mismo, algo imposible con cantidades finitas. Cantor demostró además que no todos los infinitos son iguales: hay infinitos más grandes que otros. Por ejemplo, hay más números reales que números enteros, aunque ambos sean infinitos.
+src: https://es.wikipedia.org/wiki/El_hotel_infinito_de_Hilbert | Wikipedia en español | El hotel infinito de Hilbert
+q: En el hotel de Hilbert, ¿cómo se hace sitio a un nuevo huésped si todo está lleno? | Cada huésped se muda a la habitación siguiente ; Se construye otra planta ; Se echa a alguien ; No hay solución | 0 | Ilustra ideas de Georg Cantor sobre el infinito.
+
+@c-infinitos-primos
+cat: matematicas
+type: curiosidad
+sub: Números
+level: 2
+claim: hecho
+title: Hace más de 2.000 años, Euclides demostró que los números primos nunca se acaban
+desc: Un primo solo se divide entre 1 y sí mismo. La demostración de Euclides de que hay infinitos es una de las más elegantes de las matemáticas.
+b: Un número primo es un número mayor que 1 que solo se puede dividir exactamente entre 1 y entre sí mismo, como 2, 3, 5, 7, 11 o 13. Son como los «átomos» de los números: cualquier número entero mayor que 1 se puede escribir como producto de primos.
+b: ¿Hay un primo más grande que todos los demás? El matemático griego Euclides respondió que no hace más de 2.000 años. El teorema que lleva su nombre afirma que existen infinitos números primos, y su demostración es una de las más famosas y elegantes de la historia de las matemáticas.
+d: El razonamiento es sencillo. Supongamos que solo existiera una lista finita de primos. Multiplicamos todos los de la lista y sumamos 1 al resultado. Ese nuevo número, al dividirlo entre cualquiera de los primos de la lista, siempre deja resto 1, así que no es divisible por ninguno. Entonces, o bien es primo, o bien es divisible por un primo que no estaba en la lista. En ambos casos, la lista estaba incompleta. Por tanto, no puede existir una lista finita: los primos son infinitos. Hoy los números primos son la base de la criptografía que protege las compras en internet, porque multiplicar dos primos grandes es fácil, pero averiguar cuáles se multiplicaron es extremadamente difícil.
+src: https://es.wikipedia.org/wiki/Teorema_de_Euclides | Wikipedia en español | Teorema de Euclides
+q: ¿Qué demostró Euclides sobre los números primos? | Que hay infinitos ; Que el mayor es el 97 ; Que todos son impares ; Que son 100 | 0 | Su demostración es una de las más elegantes de las matemáticas.
+
+@c-monty-hall
+cat: matematicas
+type: curiosidad
+sub: Probabilidad
+level: 2
+claim: hecho
+title: En el problema de Monty Hall, cambiar de puerta duplica tus probabilidades de ganar
+desc: Un acertijo basado en un concurso de televisión confundió incluso a matemáticos. La respuesta correcta, cambiar, gana dos de cada tres veces.
+b: El problema de Monty Hall se basa en un concurso de televisión estadounidense, «Let's Make a Deal», presentado por Monty Hall. Hay tres puertas: detrás de una hay un coche y detrás de las otras dos, cabras. Eliges una puerta. El presentador, que sabe dónde está el coche, abre otra de las puertas y muestra una cabra. Entonces te pregunta: ¿quieres quedarte con tu puerta o cambiar a la otra que queda cerrada?
+b: La intuición dice que da igual, que ahora es cincuenta y cincuenta. Pero no es así: si cambias, ganas el coche dos de cada tres veces; si te quedas, solo una de cada tres. El problema lo planteó y resolvió el estadístico Steve Selvin en 1975, y lo hizo famoso Marilyn vos Savant en la revista Parade en 1990.
+d: La respuesta de vos Savant era correcta, aunque a mucha gente le parezca increíble al principio. La clave está en que el presentador no abre una puerta al azar: siempre abre una con cabra. Al elegir al principio, tienes un tercio de probabilidad de acertar y dos tercios de fallar. Si fallaste, que es lo más probable, el presentador te deja como única alternativa justo la puerta del coche. Por eso cambiar gana en esos dos tercios de los casos. Una forma de verlo es imaginar cien puertas: eliges una, el presentador abre 98 con cabras y deja una cerrada. ¿Te quedarías con la tuya?
+src: https://es.wikipedia.org/wiki/Problema_de_Monty_Hall | Wikipedia en español | Problema de Monty Hall
+q: En el problema de Monty Hall, ¿qué conviene hacer? | Cambiar de puerta ; Quedarse con la primera puerta ; Da igual ; Elegir al azar otra vez | 0 | Cambiar gana dos de cada tres veces.
+
+@c-paradoja-cumpleanos
+cat: matematicas
+type: curiosidad
+sub: Probabilidad
+level: 1
+claim: hecho
+title: Con solo 23 personas en una sala, es más probable que no que dos cumplan años el mismo día
+desc: Es la «paradoja del cumpleaños». Parece imposible, pero con 23 personas hay 253 parejas distintas que comparar.
+b: ¿Cuántas personas tiene que haber en una sala para que sea más probable que no que dos de ellas cumplan años el mismo día? Mucha gente piensa que la probabilidad es baja y que hacen falta muchísimas más personas. La respuesta correcta es mucho menor: 23. Con 23 personas, la probabilidad es del 50,7 %.
+b: Y sube muy deprisa: con 57 personas o más, la probabilidad supera el 99 %. No es una paradoja en sentido estricto, porque no hay ninguna contradicción lógica; se le llama así porque el resultado choca con nuestra intuición.
+d: El truco está en que no se compara una persona con todas las demás, sino todas las parejas posibles. Con 23 personas hay 23 × 22 / 2 = 253 parejas distintas, y cada una tiene una pequeña posibilidad de compartir cumpleaños. Con tantas oportunidades, lo raro sería que no coincidiera ninguna. Nuestra mente tiende a pensar en «alguien que cumpla años el mismo día que yo», que sí es mucho menos probable, y no en cualquier pareja de la sala. Este problema tiene aplicaciones reales: en criptografía existe un tipo de ataque informático llamado ataque del cumpleaños, que aprovecha esta misma lógica para buscar coincidencias. La próxima vez que estés en un grupo grande, pregunta: es muy posible que haya una coincidencia.
+src: https://es.wikipedia.org/wiki/Paradoja_del_cumplea%C3%B1os | Wikipedia en español | Paradoja del cumpleaños
+q: ¿Cuántas personas hacen falta para que sea más probable que no que dos compartan cumpleaños? | 23 ; 183 ; 365 ; 100 | 0 | Con 23 personas hay 253 parejas posibles.
+
+@c-ultimo-teorema-fermat
+cat: matematicas
+type: curiosidad
+sub: Grandes problemas
+level: 2
+claim: hecho
+title: Fermat escribió que tenía una demostración que no cabía en el margen, y hicieron falta 358 años para encontrar una
+desc: El último teorema de Fermat se enunció hacia 1637 y no se demostró hasta 1995, cuando lo logró Andrew Wiles con ayuda de Richard Taylor.
+b: Hacia 1637, el matemático francés Pierre de Fermat escribió una nota en el margen de un libro antiguo de matemáticas, la «Arithmetica» de Diofanto. Afirmaba que no existen números enteros positivos a, b y c que cumplan a^n + b^n = c^n cuando n es mayor que 2. Por ejemplo, ningún cubo puede ser la suma de dos cubos.
+b: Fermat añadió una frase que se haría célebre: tenía una demostración maravillosa de ese hecho, pero el margen era demasiado pequeño para escribirla. Nunca se encontró esa demostración, y muchos dudan de que realmente la tuviera.
+d: Durante más de tres siglos, generaciones de matemáticos intentaron demostrarlo sin éxito. La búsqueda no fue en vano: impulsó el desarrollo de la teoría algebraica de números en el siglo XIX. Finalmente, el matemático británico Andrew Wiles, ayudado por Richard Taylor, publicó la demostración en 1995. Su trabajo llevó además a demostrar el llamado teorema de la modularidad, un resultado profundo de las matemáticas del siglo XX que Fermat no podía conocer. Por eso, aunque el teorema lleva su nombre, la prueba que hoy conocemos no es la que Fermat decía tener. El teorema pasó a llamarse también teorema de Fermat-Wiles.
+src: https://es.wikipedia.org/wiki/%C3%9Altimo_teorema_de_Fermat | Wikipedia en español | Último teorema de Fermat
+q: ¿Quién demostró finalmente el último teorema de Fermat? | Andrew Wiles, con ayuda de Richard Taylor ; El propio Fermat ; Euclides ; Isaac Newton | 0 | Lo hizo en 1995, unos 358 años después de que Fermat lo enunciara.
+
+@c-cuatro-colores
+cat: matematicas
+type: curiosidad
+sub: Grandes problemas
+level: 2
+claim: hecho
+title: El primer gran teorema demostrado con ayuda de un ordenador trata sobre colorear mapas
+desc: Bastan cuatro colores para pintar cualquier mapa sin que dos regiones vecinas tengan el mismo color. Se demostró en 1976 con ayuda de una computadora.
+b: Imagina que quieres colorear un mapa de forma que dos países que comparten frontera nunca tengan el mismo color. ¿Cuántos colores necesitas como mínimo? El teorema de los cuatro colores afirma que, para cualquier mapa, bastan cuatro.
+b: El problema lo planteó en 1852 un estudiante, Francis Guthrie, mientras coloreaba un mapa de los condados de Inglaterra, y se lo comunicó al matemático Augustus De Morgan. Durante más de un siglo aparecieron demostraciones falsas y contraejemplos erróneos. Ya en el siglo XIX se probó que cinco colores eran suficientes, pero bajar a cuatro resultó mucho más difícil.
+d: Finalmente, en 1976, Kenneth Appel y Wolfgang Haken, de la Universidad de Illinois, anunciaron la demostración. Fue la primera vez que un gran teorema se demostró con ayuda de un ordenador. Su método redujo las infinitas posibilidades de mapas a 1.834 configuraciones, que después se rebajaron a 1.482, y usaron una computadora para comprobarlas una a una. La demostración causó una gran polémica: no todos los matemáticos aceptaban que una prueba que ningún humano podía revisar a mano fuera una demostración auténtica. Con el tiempo, el resultado se consolidó, y en 2005 Benjamin Werner y Georges Gonthier lo verificaron formalmente con un programa de comprobación de demostraciones llamado Coq.
+src: https://en.wikipedia.org/wiki/Four_color_theorem | Wikipedia en inglés | Four color theorem
+src: https://es.wikipedia.org/wiki/Teorema_de_los_cuatro_colores | Wikipedia en español | Teorema de los cuatro colores
+q: ¿Cuántos colores bastan para pintar cualquier mapa sin que dos regiones vecinas coincidan? | Cuatro ; Tres ; Cinco ; Siete | 0 | Se demostró en 1976 con ayuda de un ordenador.
