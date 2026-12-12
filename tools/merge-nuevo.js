@@ -70,7 +70,7 @@ if (addCat && !C.categories.some(c => c.id === 'oceanos')) {
 C.items.push(...out); C.questions.push(...qs); C.updated = TODAY;
 const head = `/* Lumbrario — Base de contenido v${C.version} (${C.items.length} contenidos, ${C.questions.length} preguntas).
  * Cada contenido entra como «contrastado»: pasa a «verificado» solo tras una segunda revisión registrada.
- * Tipos: "articulo" | "curiosidad" | "mito". Estado: "publicado" | "borrador". Nivel: 1-3.
+ * Tipos: "articulo" | "curiosidad" | "mito". Estado: "borrador" | "revision" | "publicado". Nivel: 1 básico, 2 intermedio, 3 avanzado.
  * Este archivo lo puede regenerar el panel admin (admin.html → Publicar → Descargar content.js).
  */
 `;

@@ -1,6 +1,6 @@
-/* Lumbrario — Base de contenido v6 (1040 contenidos, 1122 preguntas).
- * Cada contenido tiene fuentes verificadas automáticamente contra el texto de la fuente.
- * Tipos: "articulo" | "curiosidad" | "mito". Estado: "publicado" | "borrador". Nivel: 1-3.
+/* Lumbrario — Base de contenido v6 (1040 contenidos, 1122 preguntas). Fuente única: el panel la edita y la acción de GitHub genera data/ a partir de ella.
+ * Verificación: "contrastado" (redactado y contrastado con las fuentes citadas) | "verificado" (con segunda revisión registrada en el historial).
+ * Tipos: "articulo" | "curiosidad" | "mito". Estado: "borrador" | "revision" | "publicado". Nivel: 1 básico, 2 intermedio, 3 avanzado.
  * Este archivo lo puede regenerar el panel admin (admin.html → Publicar → Descargar content.js).
  */
 window.SQ_CONTENT = {
