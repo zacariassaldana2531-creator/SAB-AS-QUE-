@@ -381,7 +381,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-26",
      "note": "Verificación de datos contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Fotografía del Sol"
   },
   {
    "id": "a-diamante-grafito",
@@ -480,7 +481,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-26",
      "note": "Verificación de datos contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Diagrama de ocho formas del carbono, entre ellas el diamante y el grafito"
   },
   {
    "id": "a-cleopatra-luna",
@@ -596,7 +598,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-26",
      "note": "Segunda fuente enciclopédica independiente (Encyclopaedia Britannica)"
     }
-   ]
+   ],
+   "imgAlt": "La Gran Pirámide de Guiza (pirámide de Keops)"
   },
   {
    "id": "a-guerra-zanzibar",
@@ -685,7 +688,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-26",
      "note": "Segunda fuente enciclopédica independiente (Encyclopaedia Britannica)"
     }
-   ]
+   ],
+   "imgAlt": "Fotografía de la guerra anglo-zanzibariana de 1896"
   },
   {
    "id": "a-dunning-kruger",
@@ -848,7 +852,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-26",
      "note": "Verificación de datos contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "El planeta Venus fotografiado por la sonda Mariner 10"
   },
   {
    "id": "a-luz-pasado",
@@ -961,7 +966,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-26",
      "note": "Segunda fuente enciclopédica independiente (Encyclopaedia Britannica)"
     }
-   ]
+   ],
+   "imgAlt": "Diagrama de la distancia entre la Tierra y el Sol (unidad astronómica)"
   },
   {
    "id": "a-primer-bug",
@@ -1067,7 +1073,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-26",
      "note": "Incorporación de fuentes institucionales o académicas"
     }
-   ]
+   ],
+   "imgAlt": "Página de un cuaderno de 1947 con una polilla pegada: el «primer bug» informático"
   },
   {
    "id": "a-chimborazo",
@@ -1151,7 +1158,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-26",
      "note": "Verificación de datos contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "El volcán Chimborazo, en Ecuador, visto desde el norte"
   },
   {
    "id": "a-huesos-bebe",
@@ -1250,7 +1258,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-26",
      "note": "Segunda fuente enciclopédica independiente (Encyclopaedia Britannica)"
     }
-   ]
+   ],
+   "imgAlt": "Esqueleto humano"
   },
   {
    "id": "a-pulpo",
@@ -1349,7 +1358,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-26",
      "note": "Segunda fuente enciclopédica independiente (Encyclopaedia Britannica)"
     }
-   ]
+   ],
+   "imgAlt": "Un pulpo"
   },
   {
    "id": "a-barco-teseo",
@@ -1434,7 +1444,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-26",
      "note": "Verificación de datos contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Ilustración del barco de Teseo"
   },
   {
    "id": "a-voynich",
@@ -1523,7 +1534,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-26",
      "note": "Incorporación de fuentes institucionales o académicas"
     }
-   ]
+   ],
+   "imgAlt": "Página ilustrada del manuscrito Voynich"
   },
   {
    "id": "a-wow-signal",
@@ -1612,7 +1624,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-26",
      "note": "Incorporación de fuentes institucionales o académicas"
     }
-   ]
+   ],
+   "imgAlt": "Copia impresa de la señal Wow! con el código «6EQUJ5»"
   },
   {
    "id": "a-monopoly",
@@ -1750,7 +1763,8 @@ window.SQ_CONTENT = {
       4
      ]
     }
-   ]
+   ],
+   "imgAlt": "Portada del juego de mesa «The Landlord's Game», antecesor del Monopoly"
   },
   {
    "id": "a-ano-cero",
@@ -1962,7 +1976,8 @@ window.SQ_CONTENT = {
       1
      ]
     }
-   ]
+   ],
+   "imgAlt": "Basílica Menor de Santa María, catedral de Santo Domingo"
   },
   {
    "id": "c-platano",
@@ -2028,7 +2043,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Un plátano"
   },
   {
    "id": "c-miel",
@@ -2097,7 +2113,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Ciencia: título exagerado: la miel «de miles de años» de las tumbas egipcias es un mito; la descripción contradecía al propio texto; retirada afirmación sin fuente; añadido dato verificado; añadido dato verificado; pregunta de quiz añadida"
     }
-   ]
+   ],
+   "imgAlt": "Miel cayendo de una cuchara"
   },
   {
    "id": "c-oxigeno-mar",
@@ -2271,7 +2288,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Geografía: crédito de imagen limpiado"
     }
-   ]
+   ],
+   "imgAlt": "Bandera de Australia"
   },
   {
    "id": "c-francia-husos",
@@ -2337,7 +2355,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Mapa de Francia y sus territorios de ultramar"
   },
   {
    "id": "c-desierto-antartida",
@@ -2419,7 +2438,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Geografía: eliminada cifra sin respaldo que contradecía los 14 millones de km² de la Antártida"
     }
-   ]
+   ],
+   "imgAlt": "La Antártida vista desde el espacio"
   },
   {
    "id": "c-tiburones-arboles",
@@ -2497,7 +2517,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Fotografía submarina de un arrecife"
   },
   {
    "id": "c-wombat",
@@ -2566,7 +2587,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Animales: matizado «único animal» (sin respaldo directo); sustituida afirmación sin respaldo por cifra verificada; presentado como explicación aceptada, no como hecho cerrado; matizada la función de la forma cúbica; crédito de imagen limpiado"
     }
-   ]
+   ],
+   "imgAlt": "Un wombat en el Parque Nacional de la Isla María, Australia"
   },
   {
    "id": "c-flamencos",
@@ -2632,7 +2654,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Flamencos en la Laguna Colorada"
   },
   {
    "id": "c-cornea",
@@ -2698,7 +2721,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Diagrama del ojo con la córnea señalada"
   },
   {
    "id": "c-estribo",
@@ -2764,7 +2788,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Ilustración del estribo, el hueso más pequeño del cuerpo"
   },
   {
    "id": "c-primer-sms",
@@ -2834,7 +2859,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Tecnología: frase repetida eliminada"
     }
-   ]
+   ],
+   "imgAlt": "Teléfono móvil con un mensaje de texto"
   },
   {
    "id": "c-youtube-zoo",
@@ -2975,7 +3001,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Escudo de la Universidad de Oxford"
   },
   {
    "id": "c-ojala",
@@ -3181,7 +3208,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Cultura: pregunta de quiz añadida"
     }
-   ]
+   ],
+   "imgAlt": "Bandera de la República Dominicana"
   },
   {
    "id": "c-pico-duarte",
@@ -3287,7 +3315,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Geografía: pregunta de quiz añadida"
     }
-   ]
+   ],
+   "imgAlt": "El lago Enriquillo, en la República Dominicana"
   },
   {
    "id": "c-larimar",
@@ -3340,7 +3369,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Piedra de larimar de color azul"
   },
   {
    "id": "c-mera-exposicion",
@@ -3520,7 +3550,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Economía: corregida cifra mal convertida («billones de billones» multiplicaba el dato por miles de millones); corregida conversión de la escala numérica (4 × 10²⁹)"
     }
-   ]
+   ],
+   "imgAlt": "Billete húngaro de 100 millones de pengő de 1946"
   },
   {
    "id": "c-zimbabue-billete",
@@ -3577,7 +3608,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Economía: las fuentes dan dos cifras distintas para el máximo; se indican ambas; crédito de imagen limpiado"
     }
-   ]
+   ],
+   "imgAlt": "Billetes de Zimbabue de la hiperinflación de 2008"
   },
   {
    "id": "c-caverna",
@@ -3650,7 +3682,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Grabado de 1604 que representa la alegoría de la caverna de Platón"
   },
   {
    "id": "c-arameo",
@@ -3774,7 +3807,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Ilustración de un cráneo humano con el cerebro en su interior"
   },
   {
    "id": "m-muralla",
@@ -3832,7 +3866,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Historia: pregunta de quiz añadida"
     }
-   ]
+   ],
+   "imgAlt": "La Gran Muralla China en Jinshanling"
   },
   {
    "id": "m-vikingos",
@@ -3920,7 +3955,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Casco vikingo de Gjermundbu, sin cuernos"
   },
   {
    "id": "m-rayo-dos-veces",
@@ -4040,7 +4076,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Cuerpo humano: pregunta de quiz añadida"
     }
-   ]
+   ],
+   "imgAlt": "Muestras de sangre venosa y arterial, ambas de color rojo"
   },
   {
    "id": "m-murcielagos",
@@ -4110,7 +4147,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Animales: precisión sobre qué murciélagos no ecolocalizan; dato de especies polinizadas; pregunta de quiz añadida"
     }
-   ]
+   ],
+   "imgAlt": "Murciélago orejudo de Townsend"
   },
   {
    "id": "m-toros-rojo",
@@ -4180,7 +4218,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Animales: pregunta de quiz añadida"
     }
-   ]
+   ],
+   "imgAlt": "Una vaca en un prado de montaña"
   },
   {
    "id": "m-chicle",
@@ -4252,7 +4291,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Cuerpo humano: pregunta de quiz añadida"
     }
-   ]
+   ],
+   "imgAlt": "Una tira de chicle"
   },
   {
    "id": "m-napoleon",
@@ -4380,7 +4420,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Animales: pregunta de quiz añadida"
     }
-   ]
+   ],
+   "imgAlt": "Avestruz en el Parque Nacional de Etosha"
   },
   {
    "id": "m-camaleon",
@@ -4450,7 +4491,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Animales: pregunta de quiz añadida"
     }
-   ]
+   ],
+   "imgAlt": "Camaleón pantera"
   },
   {
    "id": "c-hielo-flota",
@@ -4519,7 +4561,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Ciencia: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Bloque de hielo flotando en el agua"
   },
   {
    "id": "c-sonido-agua",
@@ -4630,7 +4673,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Fachada de un edificio con ventanas de vidrio"
   },
   {
    "id": "c-helio-sol",
@@ -4757,7 +4801,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Cebollas de distintas variedades"
   },
   {
    "id": "c-penicilina",
@@ -4831,7 +4876,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Estructura química del núcleo de la penicilina"
   },
   {
    "id": "c-arcoiris-circulo",
@@ -4961,7 +5007,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Ciencia: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Cielo azul con nubes doradas"
   },
   {
    "id": "c-guerra-emus",
@@ -5080,7 +5127,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Historia: superlativo sin respaldo: hubo conflictos europeos más largos; explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Ilustración de la batalla de Azincourt"
   },
   {
    "id": "c-onoda",
@@ -5355,7 +5403,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Grabado de Flammarion: un viajero asoma la cabeza más allá de la bóveda del cielo"
   },
   {
    "id": "a-asch",
@@ -5682,7 +5731,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Formación rocosa con forma de rostro en Dwejra, Gozo (Malta)"
   },
   {
    "id": "c-efecto-foco",
@@ -6078,7 +6128,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-26",
      "note": "Incorporación de fuentes institucionales o académicas"
     }
-   ]
+   ],
+   "imgAlt": "La cara oculta de la Luna"
   },
   {
    "id": "c-dia-marte",
@@ -6152,7 +6203,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "El planeta Marte"
   },
   {
    "id": "c-saturno-densidad",
@@ -6222,7 +6274,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Universo: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Saturno y sus anillos fotografiados por la sonda Cassini"
   },
   {
    "id": "c-olympus-mons",
@@ -6299,7 +6352,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Universo: añadido matiz: empata con Rheasilvia como montaña más alta; pregunta del quiz matizada; explicación del quiz corregida; título y texto matizados («uno de los mayores volcanes»); altura unificada en 21 km"
     }
-   ]
+   ],
+   "imgAlt": "El volcán Olympus Mons, en Marte, visto por la sonda Mars Express"
   },
   {
    "id": "c-voyager-1",
@@ -6386,7 +6440,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Universo: actualizado: hito del día luz alcanzado el 18 de noviembre de 2026; fuente añadida"
     }
-   ]
+   ],
+   "imgAlt": "Maqueta de la sonda espacial Voyager"
   },
   {
    "id": "c-masa-sol",
@@ -6452,7 +6507,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "El Sol fotografiado en luz blanca"
   },
   {
    "id": "c-ganimedes",
@@ -6517,7 +6573,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Ganímedes, la luna de Júpiter, fotografiada por la sonda Juno"
   },
   {
    "id": "m-lado-oscuro-luna",
@@ -6583,7 +6640,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "La cara oculta de la Luna, iluminada"
   },
   {
    "id": "a-primer-email",
@@ -6798,7 +6856,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Tecnología: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Logotipo de reCAPTCHA"
   },
   {
    "id": "c-bluetooth",
@@ -6868,7 +6927,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Tecnología: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Auricular inalámbrico Bluetooth"
   },
   {
    "id": "c-computadora-apolo",
@@ -7060,7 +7120,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Logotipo de Wi-Fi"
   },
   {
    "id": "c-qr-toyota",
@@ -7133,7 +7194,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Código QR"
   },
   {
    "id": "c-acido-estomago",
@@ -7203,7 +7265,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Cuerpo humano: eliminada comparación con otros animales sin respaldo (hay especies, como los buitres, con estómagos más ácidos)"
     }
-   ]
+   ],
+   "imgAlt": "Diagrama de cómo se regula la secreción de ácido en el estómago"
   },
   {
    "id": "c-huesos-manos-pies",
@@ -7318,7 +7381,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Cuerpo humano: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Diagrama de la rodilla con la rótula"
   },
   {
    "id": "m-mapa-lengua",
@@ -7384,7 +7448,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Diagrama de las papilas gustativas"
   },
   {
    "id": "m-cinco-sentidos",
@@ -7442,7 +7507,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Cuerpo humano: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Ilustración de los cinco sentidos"
   },
   {
    "id": "c-hipo-record",
@@ -7549,7 +7615,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Cuerpo humano: la descripción decía 60 años y el texto, más de cincuenta; eliminado año de publicación no verificado; explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Manos haciendo crujir los nudillos"
   },
   {
    "id": "c-bostezo-contagioso",
@@ -7675,7 +7742,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Imagen de satélite del estrecho de Bering con las islas Diómedes"
   },
   {
    "id": "c-baikal",
@@ -7740,7 +7808,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "El lago Baikal visto desde un satélite de la NASA"
   },
   {
    "id": "c-mar-muerto",
@@ -7809,7 +7878,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Geografía: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Playa del mar Muerto"
   },
   {
    "id": "c-vaticano",
@@ -7882,7 +7952,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Bandera de la Ciudad del Vaticano"
   },
   {
    "id": "c-mercator",
@@ -7947,7 +8018,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Mapamundi en proyección de Mercator"
   },
   {
    "id": "c-la-espanola",
@@ -8004,7 +8076,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Geografía: fecha alineada con el artículo de la Ciudad Colonial (las fuentes dan 1496 o 1498)"
     }
-   ]
+   ],
+   "imgAlt": "La República Dominicana vista desde la Estación Espacial Internacional"
   },
   {
    "id": "c-pacifico",
@@ -8073,7 +8146,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Geografía: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Mapa del océano Pacífico"
   },
   {
    "id": "c-punto-nemo",
@@ -8187,7 +8261,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Tardígrado visto al microscopio electrónico"
   },
   {
    "id": "c-medusa-inmortal",
@@ -8260,7 +8335,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Animales: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Medusa Turritopsis dohrnii, la «medusa inmortal»"
   },
   {
    "id": "c-jirafa-cuello",
@@ -8378,7 +8454,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Animales: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Un ajolote"
   },
   {
    "id": "c-pez-payaso",
@@ -8443,7 +8520,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Pez payaso entre los tentáculos de una anémona"
   },
   {
    "id": "m-vaca-estomagos",
@@ -8513,7 +8591,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Animales: crédito de imagen corregido (montaje)"
     }
-   ]
+   ],
+   "imgAlt": "Un rumiante"
   },
   {
    "id": "m-memoria-pez",
@@ -8567,7 +8646,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Pez dorado en un acuario"
   },
   {
    "id": "m-camello-agua",
@@ -8727,7 +8807,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-26",
      "note": "Incorporación de fuentes institucionales o académicas"
     }
-   ]
+   ],
+   "imgAlt": "Ilustración del dilema del tranvía"
   },
   {
    "id": "c-socrates-no-escribio",
@@ -9158,7 +9239,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Filosofía: explicación del quiz corregida; crédito de imagen limpiado"
     }
-   ]
+   ],
+   "imgAlt": "Página de una edición de 1558 de las «Meditaciones» de Marco Aurelio"
   },
   {
    "id": "c-regla-oro",
@@ -9366,7 +9448,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Misterios: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Líneas de Nazca vistas desde el aire, en Perú"
   },
   {
    "id": "c-anticitera",
@@ -9431,7 +9514,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Fragmento principal del mecanismo de Anticitera"
   },
   {
    "id": "c-dyatlov",
@@ -9614,7 +9698,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Misterios: actualizado con la datación por carbono publicada en 2024; explicación del quiz corregida; crédito de imagen limpiado"
     }
-   ]
+   ],
+   "imgAlt": "Tablilla con inscripciones en escritura rongorongo"
   },
   {
    "id": "c-mary-celeste",
@@ -9683,7 +9768,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Misterios: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Pintura del barco Mary Celeste cuando se llamaba Amazon, en 1861"
   },
   {
    "id": "c-lineal-a",
@@ -9761,7 +9847,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Misterios: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Copa con una inscripción en lineal A"
   },
   {
    "id": "m-triangulo-bermudas",
@@ -9951,7 +10038,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-26",
      "note": "Verificación de datos contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Gotas de agua brillando como diamantes"
   },
   {
    "id": "c-jiaozi",
@@ -10008,7 +10096,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Economía: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Reproducción de un billete jiaozi de la dinastía Song"
   },
   {
    "id": "c-tulipomania",
@@ -10077,7 +10166,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Economía: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "«Sátira de la tulipomanía», pintura de Jan Brueghel el Joven, hacia 1640"
   },
   {
    "id": "c-big-mac",
@@ -10142,7 +10232,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Mapa mundial del precio del Big Mac en 2022"
   },
   {
    "id": "c-piedras-yap",
@@ -10260,7 +10351,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Economía: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Gráfico de las transacciones mensuales de bitcoin"
   },
   {
    "id": "m-salario-sal",
@@ -10583,7 +10675,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Religión: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Biblia de Gutenberg en la Biblioteca Pública de Nueva York"
   },
   {
    "id": "c-navidad-336",
@@ -10640,7 +10733,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Religión: explicación del quiz corregida; crédito de imagen limpiado"
     }
-   ]
+   ],
+   "imgAlt": "Belén navideño iluminado"
   },
   {
    "id": "c-calendario-islamico",
@@ -10739,7 +10833,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Figura de Budai, el «Buda sonriente», en el Museo Británico"
   },
   {
    "id": "c-rigveda",
@@ -10816,7 +10911,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Religión: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Manuscrito del Rigveda"
   },
   {
    "id": "c-pascua-fecha",
@@ -10878,7 +10974,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Fresco de la Anástasis (la Resurrección) en la iglesia de Cora, Estambul"
   },
   {
    "id": "c-cemies",
@@ -10961,7 +11058,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Religión: explicación del quiz corregida; crédito de imagen limpiado"
     }
-   ]
+   ],
+   "imgAlt": "Cemí taíno, figura religiosa del Museo Metropolitano de Arte"
   },
   {
    "id": "c-aleluya",
@@ -11018,7 +11116,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Religión: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "La palabra «Aleluya» escrita en hebreo"
   },
   {
    "id": "c-ok-origen",
@@ -11087,7 +11186,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Primer plano del botón «OK» de un mando a distancia"
   },
   {
    "id": "c-mona-lisa-robo",
@@ -11140,7 +11240,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "La Mona Lisa, de Leonardo da Vinci"
   },
   {
    "id": "c-cervantes-shakespeare",
@@ -11271,7 +11372,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Lengua: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "La letra eñe en mayúscula y minúscula"
   },
   {
    "id": "c-guira",
@@ -11328,7 +11430,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Cultura: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Una güira dominicana"
   },
   {
    "id": "c-bachata-unesco",
@@ -11454,7 +11557,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Cultura: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Estadio Quisqueya, en Santo Domingo"
   },
   {
    "id": "c-faro-colon",
@@ -11507,7 +11611,8 @@ window.SQ_CONTENT = {
      "note": "Auditoría científica de Cultura: completado el texto de profundización, que estaba vacío"
     }
    ],
-   "deep": "El Faro a Colón se inauguró en 1992, para el quinto centenario del primer viaje de Colón. Sus planos los dibujó en 1931 el arquitecto escocés J. L. Gleave, que ganó un concurso internacional, y la construcción, retomada en 1986, la supervisó el arquitecto dominicano Teófilo Carbonell. Es una enorme estructura de hormigón con forma de cruz, de unos 210 metros de largo y 59 de ancho, cuyos haces de luz proyectan una cruz en el cielo nocturno que, según se dice, se ve desde Puerto Rico. Una vez al año, el Día de la Raza, se exhiben tras un cristal los restos que las autoridades dominicanas atribuyen a Colón. Los investigadores señalan que el resultado de Sevilla no descarta que algunos huesos de Santo Domingo también sean suyos."
+   "deep": "El Faro a Colón se inauguró en 1992, para el quinto centenario del primer viaje de Colón. Sus planos los dibujó en 1931 el arquitecto escocés J. L. Gleave, que ganó un concurso internacional, y la construcción, retomada en 1986, la supervisó el arquitecto dominicano Teófilo Carbonell. Es una enorme estructura de hormigón con forma de cruz, de unos 210 metros de largo y 59 de ancho, cuyos haces de luz proyectan una cruz en el cielo nocturno que, según se dice, se ve desde Puerto Rico. Una vez al año, el Día de la Raza, se exhiben tras un cristal los restos que las autoridades dominicanas atribuyen a Colón. Los investigadores señalan que el resultado de Sevilla no descarta que algunos huesos de Santo Domingo también sean suyos.",
+   "imgAlt": "El Faro a Colón, en Santo Domingo"
   },
   {
    "id": "c-sombrero-panama",
@@ -11637,7 +11742,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Cultura: completada la frase: faltaba la medalla artística de Hajós"
     }
-   ]
+   ],
+   "imgAlt": "Icono de un museo"
   },
   {
    "id": "a-marie-curie",
@@ -11868,7 +11974,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-26",
      "note": "Incorporación de fuentes institucionales o académicas"
     }
-   ]
+   ],
+   "imgAlt": "Vista aérea de las ruinas de Pompeya con el Vesubio al fondo"
   },
   {
    "id": "a-milgram",
@@ -11961,7 +12068,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Psicología: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Diagrama del experimento de Milgram"
   },
   {
    "id": "a-tunguska",
@@ -12064,7 +12172,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Misterios: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Árboles derribados por el evento de Tunguska"
   },
   {
    "id": "a-mansa-musa",
@@ -12233,7 +12342,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Ciencia: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Mercurio líquido vertiéndose"
   },
   {
    "id": "c-protocolo-montreal",
@@ -12298,7 +12408,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Mapa del agujero de la capa de ozono sobre la Antártida"
   },
   {
    "id": "m-newton-manzana",
@@ -12547,7 +12658,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Ciencia: explicación del quiz corregida; crédito de imagen limpiado"
     }
-   ]
+   ],
+   "imgAlt": "Termómetro comparativo de las escalas Celsius y Kelvin"
   },
   {
    "id": "c-efecto-mariposa",
@@ -12666,7 +12778,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Demostración de una jaula de Faraday"
   },
   {
    "id": "c-mongoles",
@@ -12837,7 +12950,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Máscara funeraria de Tutankamón, en el Museo Egipcio de El Cairo"
   },
   {
    "id": "c-carta-magna",
@@ -12906,7 +13020,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Historia: «por primera vez» no se sostiene: hubo cartas anteriores, como la de Enrique I en 1100; explicación del quiz corregida; crédito de imagen limpiado"
     }
-   ]
+   ],
+   "imgAlt": "Ejemplar de la Carta Magna en la Biblioteca Británica"
   },
   {
    "id": "c-revolucion-haitiana",
@@ -13020,7 +13135,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Historia: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Ilustración de la goleta Separación Dominicana"
   },
   {
    "id": "m-maria-antonieta",
@@ -13123,7 +13239,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Historia: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "El Coliseo de Roma"
   },
   {
    "id": "c-sesgo-confirmacion",
@@ -13483,7 +13600,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Gráfico de la curva del olvido"
   },
   {
    "id": "c-espectador",
@@ -13675,7 +13793,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Universo: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Retrorreflector láser dejado en la Luna por el Apolo 11"
   },
   {
    "id": "c-pluton",
@@ -13744,7 +13863,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Universo: explicación del quiz corregida; crédito de imagen limpiado"
     }
-   ]
+   ],
+   "imgAlt": "Plutón en color real fotografiado por la sonda New Horizons"
   },
   {
    "id": "c-andromeda-choque",
@@ -13858,7 +13978,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "El cometa Halley"
   },
   {
    "id": "c-gagarin",
@@ -14067,7 +14188,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Universo: explicación del quiz corregida; crédito de imagen limpiado"
     }
-   ]
+   ],
+   "imgAlt": "La galaxia Messier 87 vista por el telescopio Hubble"
   },
   {
    "id": "m-gravedad-iss",
@@ -14495,7 +14617,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Publicación en una red social con una etiqueta"
   },
   {
    "id": "c-gps-relatividad",
@@ -14564,7 +14687,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Tecnología: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Ilustración de un satélite GPS en órbita"
   },
   {
    "id": "c-engelbart-raton",
@@ -14699,7 +14823,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Tecnología: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Código de barras UPC"
   },
   {
    "id": "c-placebo",
@@ -14768,7 +14893,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Cuerpo humano: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Frasco de pastillas de placebo"
   },
   {
    "id": "c-ritmo-cardiaco",
@@ -14837,7 +14963,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Cuerpo humano: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Electrocardiograma normal"
   },
   {
    "id": "c-unas",
@@ -14894,7 +15021,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Cuerpo humano: eliminada cifra que contradecía el título (crecen alrededor del doble)"
     }
-   ]
+   ],
+   "imgAlt": "Ilustración de la anatomía de una uña"
   },
   {
    "id": "c-grupos-sanguineos",
@@ -15069,7 +15197,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Cuerpo humano: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Ilustración de un cráneo humano con el cerebro en su interior"
   },
   {
    "id": "c-punto-ciego",
@@ -15126,7 +15255,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Cuerpo humano: eliminada cifra sin respaldo en la fuente citada"
     }
-   ]
+   ],
+   "imgAlt": "Diagrama de la evolución del ojo"
   },
   {
    "id": "c-higado-regenera",
@@ -15240,7 +15370,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Geografía: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "El Salto Ángel, en Venezuela"
   },
   {
    "id": "c-atacama",
@@ -15309,7 +15440,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Geografía: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Imagen de satélite del desierto de Atacama"
   },
   {
    "id": "c-groenlandia",
@@ -15366,7 +15498,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Geografía: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Bandera de Groenlandia"
   },
   {
    "id": "c-amazonas-caudal",
@@ -15565,7 +15698,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Geografía: explicación del quiz corregida; crédito de imagen limpiado"
     }
-   ]
+   ],
+   "imgAlt": "Bandera de Nueva Zelanda"
   },
   {
    "id": "c-samana-ballenas",
@@ -15643,7 +15777,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Geografía: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Vista de la bahía de Samaná desde lo alto"
   },
   {
    "id": "c-nilo-paises",
@@ -15728,7 +15863,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Geografía: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Paisaje a orillas del río Nilo"
   },
   {
    "id": "c-koala-huellas",
@@ -15794,7 +15930,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Animales: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Koala trepando a un árbol"
   },
   {
    "id": "c-colibri-atras",
@@ -15863,7 +16000,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Animales: corregido: no son los únicos vertebrados que se mantienen suspendidos; retirado «boca abajo» (sin respaldo); cifras de aleteo precisadas; retirado detalle no verificado del mecanismo de la lengua; corregido: el torpor no es exclusivo de pocas aves; añadido dato verificado; explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Varios colibríes de Trinidad y Tobago"
   },
   {
    "id": "c-elefante-espejo",
@@ -15993,7 +16131,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Animales: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Cuervo de Nueva Caledonia"
   },
   {
    "id": "c-danza-abejas",
@@ -16071,7 +16210,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Animales: crédito de imagen corregido (decía «Own work»)"
     }
-   ]
+   ],
+   "imgAlt": "Diagrama de la danza de las abejas"
   },
   {
    "id": "c-ballena-azul",
@@ -16140,7 +16280,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Animales: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Ballena azul en la superficie del mar"
   },
   {
    "id": "c-nutria-piedras",
@@ -16209,7 +16350,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Animales: cifra de densidad del pelaje corregida (no supera el millón); matizado comportamiento poco documentado; corregido: la cifra de «el doble de diversidad» no se pudo verificar; sustituida por lo que respaldan las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Nutria marina flotando de espaldas"
   },
   {
    "id": "c-hormigas-hongos",
@@ -16278,7 +16420,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Animales: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Hormigas cortadoras de hojas transportando hojas"
   },
   {
    "id": "c-ornitorrinco",
@@ -16347,7 +16490,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Animales: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Un ornitorrinco"
   },
   {
    "id": "m-lemmings",
@@ -16413,7 +16557,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Lemming noruego"
   },
   {
    "id": "c-aristoteles-alejandro",
@@ -16730,7 +16875,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Manuscrito antiguo del Tao Te King hallado en Mawangdui"
   },
   {
    "id": "c-gato-schrodinger",
@@ -16795,7 +16941,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Ilustración del experimento mental del gato de Schrödinger"
   },
   {
    "id": "c-bentham-autoicono",
@@ -16990,7 +17137,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Stonehenge, en Inglaterra"
   },
   {
    "id": "c-moai-caminar",
@@ -17063,7 +17211,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Moáis del Ahu Tongariki, en la isla de Pascua"
   },
   {
    "id": "c-gobekli-tepe",
@@ -17132,7 +17281,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Misterios: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Pilares de piedra de Göbekli Tepe, en Turquía"
   },
   {
    "id": "c-rayo-globular",
@@ -17209,7 +17359,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Ilustración de un rayo globular"
   },
   {
    "id": "c-bloop",
@@ -17274,7 +17425,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Espectrograma del sonido submarino conocido como Bloop"
   },
   {
    "id": "c-disco-festo",
@@ -17343,7 +17495,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Misterios: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Cara A del disco de Festo"
   },
   {
    "id": "m-nessie-foto",
@@ -17410,7 +17563,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "La «fotografía del cirujano» del monstruo del lago Ness, de 1934"
   },
   {
    "id": "m-roswell",
@@ -17480,7 +17634,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Misterios: frase repetida eliminada"
     }
-   ]
+   ],
+   "imgAlt": "Portada del Roswell Daily Record del 8 de julio de 1947 sobre un «platillo volante»"
   },
   {
    "id": "c-primeras-monedas",
@@ -17558,7 +17713,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Economía: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Mapa del antiguo reino de Lidia"
   },
   {
    "id": "c-dolar-taler",
@@ -17672,7 +17828,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Economía: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "El signo de dólar en distintas tipografías"
   },
   {
    "id": "c-voc-acciones",
@@ -17741,7 +17898,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Economía: año corregido: la conquista de Lontor y la masacre de Banda fueron en 1621"
     }
-   ]
+   ],
+   "imgAlt": "Bandera de la Compañía Neerlandesa de las Indias Orientales"
   },
   {
    "id": "c-diners-club",
@@ -17924,7 +18082,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Economía: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Un automóvil de lujo Rolls-Royce Phantom"
   },
   {
    "id": "c-santa-sofia",
@@ -17989,7 +18148,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Santa Sofía, en Estambul"
   },
   {
    "id": "c-angkor-wat",
@@ -18091,7 +18251,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Religión: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Página de un manuscrito con el comienzo del Evangelio de Juan"
   },
   {
    "id": "c-san-nicolas",
@@ -18212,7 +18373,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Imagen de la Virgen de la Altagracia"
   },
   {
    "id": "c-langar",
@@ -18391,7 +18553,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Religión: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Símbolo faravahar en el templo del fuego de Yazd, Irán"
   },
   {
    "id": "c-ajedrez-india",
@@ -18467,7 +18630,8 @@ window.SQ_CONTENT = {
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
    ],
-   "claimNote": "El origen exacto del ajedrez se debate; la opinión más aceptada lo sitúa en la India hacia el siglo VI."
+   "claimNote": "El origen exacto del ajedrez se debate; la opinión más aceptada lo sitúa en la India hacia el siglo VI.",
+   "imgAlt": "Pintura india de Radha y Krishna jugando al ajedrez"
   },
   {
    "id": "c-sandwich",
@@ -18643,7 +18807,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Cultura: eliminado año no verificado; explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Tabletas de chocolate"
   },
   {
    "id": "c-tomate-venenoso",
@@ -19072,7 +19237,8 @@ window.SQ_CONTENT = {
       4
      ]
     }
-   ]
+   ],
+   "imgAlt": "Vacuna contra la viruela"
   },
   {
    "id": "a-semmelweis",
@@ -19184,7 +19350,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Medicina: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Manos lavándose con agua y jabón"
   },
   {
    "id": "a-anestesia",
@@ -19318,7 +19485,8 @@ window.SQ_CONTENT = {
       5
      ]
     }
-   ]
+   ],
+   "imgAlt": "El Ether Dome del Hospital General de Massachusetts"
   },
   {
    "id": "a-insulina",
@@ -19465,7 +19633,8 @@ window.SQ_CONTENT = {
       5
      ]
     }
-   ]
+   ],
+   "imgAlt": "Frasco de insulina"
   },
   {
    "id": "c-estetoscopio",
@@ -19557,7 +19726,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Un estetoscopio"
   },
   {
    "id": "c-harvey-circulacion",
@@ -19632,7 +19802,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Ilustración de las venas del brazo de William Harvey"
   },
   {
    "id": "c-aspirina-sauce",
@@ -19720,7 +19891,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Hojas de sauce blanco"
   },
   {
    "id": "c-foto-51",
@@ -19877,7 +20049,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Medicina: nombre repetido eliminado"
     }
-   ]
+   ],
+   "imgAlt": "Hospital Groote Schuur, en Ciudad del Cabo"
   },
   {
    "id": "c-juramento-hipocratico",
@@ -19943,7 +20116,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Manuscrito antiguo del juramento hipocrático"
   },
   {
    "id": "c-pasteur-rabia",
@@ -20012,7 +20186,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Medicina: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Virus de la rabia visto al microscopio electrónico"
   },
   {
    "id": "c-koch-tuberculosis",
@@ -20102,7 +20277,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Cultivo de la bacteria de la tuberculosis"
   },
   {
    "id": "c-lister-antisepsia",
@@ -20177,7 +20353,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Muestra de fenol"
   },
   {
    "id": "c-temperatura-37",
@@ -20261,7 +20438,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Termómetro clínico"
   },
   {
    "id": "c-nocebo",
@@ -20336,7 +20514,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Frasco de pastillas de placebo"
   },
   {
    "id": "c-vacunas-arnm",
@@ -20405,7 +20584,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Medicina: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Diagrama de cómo actúa una vacuna de ARN mensajero en la célula"
   },
   {
    "id": "c-cirugia-despierto",
@@ -20478,7 +20658,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Ilustración anatómica del cerebro"
   },
   {
    "id": "c-donante-universal",
@@ -20547,7 +20728,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Medicina: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Pictograma de la donación de sangre"
   },
   {
    "id": "c-polio",
@@ -20620,7 +20802,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Virus de la poliomielitis visto al microscopio electrónico"
   },
   {
    "id": "c-oms-1948",
@@ -20697,7 +20880,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Medicina: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Sede de la Organización Mundial de la Salud en Ginebra"
   },
   {
    "id": "c-cruz-roja",
@@ -20779,7 +20963,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Emblemas de la Cruz Roja, la Media Luna Roja y el Cristal Rojo"
   },
   {
    "id": "c-quinina",
@@ -20853,7 +21038,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Hojas y flores del árbol de la quina"
   },
   {
    "id": "c-malaria-mosquito",
@@ -20930,7 +21116,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Medicina: cifras anuales generalizadas: no se pudo comprobar la última actualización de la OMS; explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Mosquito Anopheles, transmisor de la malaria"
   },
   {
    "id": "c-microbiota",
@@ -21000,7 +21187,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Bacterias Escherichia coli vistas al microscopio"
   },
   {
    "id": "c-resonancia",
@@ -21065,7 +21253,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Equipo de resonancia magnética"
   },
   {
    "id": "c-resistencia-antibioticos",
@@ -21146,7 +21335,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Medicina: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Estructura química del núcleo de la penicilina"
   },
   {
    "id": "m-antibioticos-gripe",
@@ -21212,7 +21402,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Prueba de sensibilidad a antibióticos de la bacteria Staphylococcus aureus"
   },
   {
    "id": "m-vacunas-autismo",
@@ -21286,7 +21477,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Vacuna triple vírica (sarampión, paperas y rubéola)"
   },
   {
    "id": "m-frio-resfriado",
@@ -21360,7 +21552,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Modelo tridimensional de un rinovirus, causante del resfriado"
   },
   {
    "id": "m-vitamina-c",
@@ -21426,7 +21619,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Naranjas enteras, cortadas y en gajos"
   },
   {
    "id": "c-velocidad-luz",
@@ -21483,7 +21677,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Ciencia: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Diagrama de la distancia de la Tierra al Sol"
   },
   {
    "id": "c-118-elementos",
@@ -21569,7 +21764,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Ciencia: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Tabla periódica de los elementos"
   },
   {
    "id": "c-ebullicion-altura",
@@ -21626,7 +21822,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Ciencia: altura actualizada (medición oficial de 2020)"
     }
-   ]
+   ],
+   "imgAlt": "Tetera con agua hirviendo"
   },
   {
    "id": "m-esfinge-nariz",
@@ -21684,7 +21881,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Historia: descripción y texto daban fechas distintas sin explicar"
     }
-   ]
+   ],
+   "imgAlt": "La Gran Esfinge de Guiza con una pirámide al fondo"
   },
   {
    "id": "c-titanic",
@@ -21753,7 +21951,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Historia: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "El transatlántico Titanic"
   },
   {
    "id": "c-cadena-montaje",
@@ -21827,7 +22026,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Automóvil Ford Modelo T de 1925"
   },
   {
    "id": "c-efecto-pigmalion",
@@ -21897,7 +22097,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Psicología: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Pintura de Pigmalión y su estatua, de Jean Raoux"
   },
   {
    "id": "c-disonancia-cognitiva",
@@ -21950,7 +22151,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "La letra griega psi, símbolo de la psicología"
   },
   {
    "id": "c-sueno-rem",
@@ -22082,7 +22284,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Mapa de la constelación de la Osa Menor, con la estrella Polar"
   },
   {
    "id": "c-terremotos-luna",
@@ -22135,7 +22338,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Instrumentos científicos dejados en la Luna por el Apolo 12"
   },
   {
    "id": "c-iss-velocidad",
@@ -22192,7 +22396,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Universo: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "La Estación Espacial Internacional vista desde una nave Crew Dragon"
   },
   {
    "id": "c-eniac",
@@ -22261,7 +22466,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Tecnología: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "La computadora ENIAC"
   },
   {
    "id": "c-linux",
@@ -22327,7 +22533,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Tecnología: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Tux, el pingüino mascota de Linux"
   },
   {
    "id": "c-arpanet-lo",
@@ -22392,7 +22599,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Mapa lógico de la red ARPANET en marzo de 1977"
   },
   {
    "id": "c-everest-altura",
@@ -22449,7 +22657,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Geografía: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "El monte Everest visto desde Gokyo Ri"
   },
   {
    "id": "c-sahara-verde",
@@ -22526,7 +22735,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Geografía: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "El desierto del Sahara visto desde un satélite"
   },
   {
    "id": "c-monaco-densidad",
@@ -22583,7 +22793,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Geografía: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Bandera de Mónaco"
   },
   {
    "id": "c-delfines-duermen",
@@ -22717,7 +22928,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Animales: matizada afirmación sin fuente directa; corregido: faltaba el perezoso pigmeo, en peligro crítico; añadido contexto de longevidad; explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Un perezoso"
   },
   {
    "id": "c-pinguino-emperador",
@@ -22794,7 +23006,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Animales: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Pingüinos emperador, adultos y cría, en la Antártida"
   },
   {
    "id": "c-epicteto",
@@ -22863,7 +23076,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Filosofía: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Página de una edición de 1683 del «Enquiridión» de Epicteto"
   },
   {
    "id": "c-dios-ha-muerto",
@@ -22936,7 +23150,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Imagen ilustrativa sobre la obra de Friedrich Nietzsche"
   },
   {
    "id": "c-principe-maquiavelo",
@@ -23001,7 +23216,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Portada de una edición de 1550 de «El príncipe», de Maquiavelo"
   },
   {
    "id": "c-copiale",
@@ -23070,7 +23286,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Misterios: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Página del manuscrito cifrado Copiale"
   },
   {
    "id": "c-sabana-turin",
@@ -23140,7 +23357,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Misterios: eliminada distancia no verificada"
     }
-   ]
+   ],
+   "imgAlt": "La sábana santa de Turín en positivo y en negativo"
   },
   {
    "id": "c-banco-antiguo",
@@ -23193,7 +23411,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Palazzo Salimbeni, sede del Monte dei Paschi di Siena, en Siena"
   },
   {
    "id": "c-crack-1929",
@@ -23262,7 +23481,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Economía: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "La Bolsa de Nueva York"
   },
   {
    "id": "c-billetes-euro",
@@ -23315,7 +23535,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
     }
-   ]
+   ],
+   "imgAlt": "Billetes de euro de la serie Europa"
   },
   {
    "id": "c-mezquita-cordoba",
@@ -23372,7 +23593,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Religión: precisada la fecha: 1984 corresponde a la Mezquita y 1994 a la ampliación al centro histórico; explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Vista aérea de la Mezquita de Córdoba"
   },
   {
    "id": "c-borobudur",
@@ -23449,7 +23671,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Religión: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Peregrinos rodeando el templo de Borobudur, en Indonesia"
   },
   {
    "id": "c-coran-suras",
@@ -23507,7 +23730,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Religión: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Páginas del manuscrito coránico de Birmingham"
   },
   {
    "id": "c-don-quijote",
@@ -23568,7 +23792,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Lengua: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Portada de la primera edición del «Quijote»"
   },
   {
    "id": "c-tango-unesco",
@@ -23637,7 +23862,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Cultura: fecha simplificada: la inscripción formal fue en la sesión de otoño de 2009"
     }
-   ]
+   ],
+   "imgAlt": "Un bandoneón"
   },
   {
    "id": "c-dia-muertos",
@@ -23714,7 +23940,8 @@ window.SQ_CONTENT = {
      "date": "2026-11-27",
      "note": "Auditoría científica de Cultura: explicación del quiz corregida"
     }
-   ]
+   ],
+   "imgAlt": "Flores de cempasúchil"
   },
   {
    "id": "a-tectonica-placas",
@@ -25236,10 +25463,10 @@ window.SQ_CONTENT = {
    "status": "publicado",
    "date": "2026-11-26",
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-27",
-    "method": "Datos clave (cifras, fechas, nombres y ejemplos) comprobados contra el texto completo de las fuentes; revisión editorial de afirmaciones."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "history": [
     {
@@ -25249,6 +25476,10 @@ window.SQ_CONTENT = {
     {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -25290,10 +25521,10 @@ window.SQ_CONTENT = {
    "status": "publicado",
    "date": "2026-11-26",
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-27",
-    "method": "Datos clave (cifras, fechas, nombres y ejemplos) comprobados contra el texto completo de las fuentes; revisión editorial de afirmaciones."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "history": [
     {
@@ -25303,6 +25534,10 @@ window.SQ_CONTENT = {
     {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -25343,10 +25578,10 @@ window.SQ_CONTENT = {
    "status": "publicado",
    "date": "2026-11-26",
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-27",
-    "method": "Datos clave (cifras, fechas, nombres y ejemplos) comprobados contra el texto completo de las fuentes; revisión editorial de afirmaciones."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "history": [
     {
@@ -25356,6 +25591,10 @@ window.SQ_CONTENT = {
     {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -25397,10 +25636,10 @@ window.SQ_CONTENT = {
    "status": "publicado",
    "date": "2026-11-26",
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-27",
-    "method": "Datos clave (cifras, fechas, nombres y ejemplos) comprobados contra el texto completo de las fuentes; revisión editorial de afirmaciones."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "history": [
     {
@@ -25410,6 +25649,10 @@ window.SQ_CONTENT = {
     {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -25451,10 +25694,10 @@ window.SQ_CONTENT = {
    "status": "publicado",
    "date": "2026-11-26",
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-27",
-    "method": "Datos clave (cifras, fechas, nombres y ejemplos) comprobados contra el texto completo de las fuentes; revisión editorial de afirmaciones."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "history": [
     {
@@ -25464,6 +25707,10 @@ window.SQ_CONTENT = {
     {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -25569,10 +25816,10 @@ window.SQ_CONTENT = {
    "status": "publicado",
    "date": "2026-11-26",
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-27",
-    "method": "Datos clave comprobados contra el texto publicado por la RAE (consultado mediante su buscador y extractos oficiales); revisión editorial de afirmaciones."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "history": [
     {
@@ -25582,6 +25829,10 @@ window.SQ_CONTENT = {
     {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -25734,10 +25985,10 @@ window.SQ_CONTENT = {
    "status": "publicado",
    "date": "2026-11-26",
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-27",
-    "method": "Datos clave (cifras, fechas, nombres y ejemplos) comprobados contra el texto completo de las fuentes; revisión editorial de afirmaciones."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "history": [
     {
@@ -25747,6 +25998,10 @@ window.SQ_CONTENT = {
     {
      "date": "2026-11-27",
      "note": "Ampliación del texto y bloque «A fondo», verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26007,15 +26262,19 @@ window.SQ_CONTENT = {
    "status": "publicado",
    "date": "2026-11-26",
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-26",
-    "method": "Datos clave (cifras, fechas, nombres y ejemplos) comprobados contra el texto completo de las fuentes; revisión editorial de afirmaciones."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "history": [
     {
      "date": "2026-11-26",
      "note": "Publicación (nueva categoría Lengua y literatura)"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26078,16 +26337,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26149,16 +26412,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26219,16 +26486,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26290,16 +26561,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26360,16 +26635,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26397,16 +26676,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26434,16 +26717,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26471,16 +26758,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26508,16 +26799,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26545,16 +26840,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26582,16 +26881,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26619,16 +26922,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26656,16 +26963,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "misterio",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26693,16 +27004,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26730,16 +27045,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26767,16 +27086,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26804,16 +27127,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26841,16 +27168,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "misterio",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26878,16 +27209,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26915,16 +27250,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26952,16 +27291,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -26989,16 +27332,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27026,16 +27373,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27063,16 +27414,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27100,16 +27455,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27138,16 +27497,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27176,16 +27539,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27214,16 +27581,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27252,16 +27623,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27290,16 +27665,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27328,16 +27707,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27365,10 +27748,10 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hipotesis",
    "history": [
@@ -27379,6 +27762,10 @@ window.SQ_CONTENT = {
     {
      "date": "2026-11-28",
      "note": "Etiqueta corregida: «hipótesis» en lugar de «debate filosófico»"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27406,16 +27793,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27443,16 +27834,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27481,16 +27876,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27518,16 +27917,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27555,16 +27958,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27592,16 +27999,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27629,16 +28040,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27667,10 +28082,10 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
@@ -27681,6 +28096,10 @@ window.SQ_CONTENT = {
     {
      "date": "2026-11-28",
      "note": "Etiqueta corregida: se usaba «debate filosófico» en un contenido que no es de filosofía"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27708,16 +28127,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27745,16 +28168,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27783,16 +28210,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27820,16 +28251,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27857,16 +28292,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27894,16 +28333,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27931,16 +28374,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -27968,16 +28415,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28005,10 +28456,10 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
@@ -28019,6 +28470,10 @@ window.SQ_CONTENT = {
     {
      "date": "2026-11-28",
      "note": "Etiqueta corregida: se usaba «debate filosófico» en un contenido que no es de filosofía"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28046,16 +28501,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28083,16 +28542,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28121,10 +28584,10 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
@@ -28135,6 +28598,10 @@ window.SQ_CONTENT = {
     {
      "date": "2026-11-28",
      "note": "Etiqueta corregida: se usaba «debate filosófico» en un contenido que no es de filosofía"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28162,16 +28629,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28199,16 +28670,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28236,16 +28711,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28273,16 +28752,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28310,16 +28793,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "debate",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28347,16 +28834,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28384,16 +28875,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "misterio",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28421,16 +28916,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "misterio",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28458,16 +28957,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "misterio",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28495,16 +28998,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28532,16 +29039,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28569,10 +29080,10 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
@@ -28583,6 +29094,10 @@ window.SQ_CONTENT = {
     {
      "date": "2026-11-28",
      "note": "Etiqueta corregida: se usaba «debate filosófico» en un contenido que no es de filosofía"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28610,16 +29125,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28647,16 +29166,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28684,16 +29207,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28721,16 +29248,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28758,16 +29289,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28796,10 +29331,10 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "leyenda",
    "history": [
@@ -28810,6 +29345,10 @@ window.SQ_CONTENT = {
     {
      "date": "2026-11-28",
      "note": "Etiqueta corregida: se usaba «debate filosófico» en un contenido que no es de filosofía"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28837,16 +29376,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28874,16 +29417,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28911,16 +29458,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28948,16 +29499,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -28985,16 +29540,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -29022,16 +29581,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-27",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-27",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -29099,16 +29662,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-28",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-28",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -29188,16 +29755,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-28",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-28",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -29224,16 +29795,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-28",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-28",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -29260,16 +29835,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-28",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-28",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -29297,16 +29876,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-28",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-28",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -29343,16 +29926,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-28",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-28",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -29397,16 +29984,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-28",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-28",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -29443,16 +30034,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-28",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-28",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -29487,16 +30082,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-28",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-28",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -29531,16 +30130,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-28",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-28",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -29575,16 +30178,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-28",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-28",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -29628,16 +30235,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-28",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-28",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -29666,16 +30277,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-28",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-28",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -29703,16 +30318,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-28",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-28",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -29741,16 +30360,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-28",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-28",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -29817,16 +30440,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -29899,16 +30526,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -29966,16 +30597,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30049,16 +30684,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30138,16 +30777,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30213,16 +30856,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30250,16 +30897,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30287,16 +30938,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30324,16 +30979,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30369,16 +31028,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30406,16 +31069,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30443,16 +31110,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30480,16 +31151,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30526,16 +31201,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30563,16 +31242,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30600,16 +31283,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30637,16 +31324,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30674,16 +31365,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30711,16 +31406,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30748,16 +31447,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30785,16 +31488,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30822,16 +31529,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30859,16 +31570,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30896,16 +31611,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30933,16 +31652,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -30970,16 +31693,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31007,16 +31734,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31045,16 +31776,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31083,16 +31818,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31121,16 +31860,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31158,16 +31901,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31231,16 +31978,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31268,16 +32019,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31341,16 +32096,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31378,16 +32137,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31415,16 +32178,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31452,16 +32219,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31489,16 +32260,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31527,16 +32302,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "leyenda",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31564,16 +32343,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31637,16 +32420,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31674,16 +32461,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31711,16 +32502,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31748,16 +32543,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31785,16 +32584,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31830,16 +32633,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31867,16 +32674,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31905,16 +32716,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31942,16 +32757,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -31979,16 +32798,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32016,16 +32839,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32053,16 +32880,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32090,16 +32921,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32190,16 +33025,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32257,16 +33096,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32330,16 +33173,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32406,16 +33253,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32443,16 +33294,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32489,16 +33344,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32526,16 +33385,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32563,16 +33426,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32600,16 +33467,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32637,16 +33508,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32674,16 +33549,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32711,16 +33590,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32748,16 +33631,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32785,16 +33672,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32822,16 +33713,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32859,16 +33754,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32896,16 +33795,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32933,16 +33836,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -32970,16 +33877,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33007,16 +33918,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33044,16 +33959,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33081,16 +34000,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33118,16 +34041,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33155,16 +34082,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33192,16 +34123,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33229,16 +34164,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33266,16 +34205,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33303,16 +34246,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33340,16 +34287,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33377,16 +34328,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33423,16 +34378,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33460,16 +34419,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33497,16 +34460,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33544,16 +34511,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33581,16 +34552,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33618,16 +34593,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33656,16 +34635,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33703,16 +34686,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33740,16 +34727,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33777,16 +34768,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33814,16 +34809,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33851,16 +34850,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33889,16 +34892,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33927,16 +34934,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "leyenda",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -33964,16 +34975,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34001,16 +35016,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34038,16 +35057,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34075,16 +35098,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34112,16 +35139,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34149,16 +35180,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34186,16 +35221,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34223,16 +35262,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34260,16 +35303,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34297,16 +35344,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34334,16 +35385,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34371,16 +35426,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34408,16 +35467,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34445,16 +35508,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34482,16 +35549,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34519,16 +35590,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34556,16 +35631,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34593,16 +35672,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34630,16 +35713,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34667,16 +35754,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34704,16 +35795,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34741,16 +35836,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34778,16 +35877,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34815,16 +35918,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34852,16 +35959,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34889,16 +36000,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34926,16 +36041,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -34963,16 +36082,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35000,16 +36123,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35037,16 +36164,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35074,16 +36205,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35111,16 +36246,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35148,16 +36287,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35186,16 +36329,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35223,16 +36370,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35260,16 +36411,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35297,16 +36452,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35334,16 +36493,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35371,16 +36534,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35408,16 +36575,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35445,16 +36616,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35482,16 +36657,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35519,16 +36698,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35556,16 +36739,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35593,16 +36780,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35630,16 +36821,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35667,16 +36862,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35704,16 +36903,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35741,16 +36944,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35778,16 +36985,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35815,16 +37026,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35852,16 +37067,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35889,16 +37108,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35934,16 +37157,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "institucional",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -35980,16 +37207,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36017,16 +37248,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36054,16 +37289,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36091,16 +37330,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36128,16 +37371,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36165,16 +37412,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36202,16 +37453,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36239,16 +37494,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36276,16 +37535,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36313,16 +37576,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36350,16 +37617,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36387,16 +37658,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36424,16 +37699,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36461,16 +37740,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36498,16 +37781,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36535,16 +37822,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36572,16 +37863,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36609,16 +37904,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36646,16 +37945,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36683,16 +37986,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36720,16 +38027,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36757,16 +38068,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36794,16 +38109,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36831,16 +38150,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36868,16 +38191,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36905,16 +38232,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36943,16 +38274,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -36981,16 +38316,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37018,16 +38357,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37055,16 +38398,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37092,16 +38439,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37129,16 +38480,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37166,16 +38521,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37203,16 +38562,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37240,16 +38603,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37277,16 +38644,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37314,16 +38685,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37351,16 +38726,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37388,16 +38767,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37425,16 +38808,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37462,16 +38849,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37499,16 +38890,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37536,16 +38931,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37573,16 +38972,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37611,16 +39014,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37648,16 +39055,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37685,16 +39096,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37722,16 +39137,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37759,16 +39178,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37796,16 +39219,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37833,16 +39260,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37870,16 +39301,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37907,16 +39342,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37944,16 +39383,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -37981,16 +39424,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38018,16 +39465,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38055,16 +39506,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38092,16 +39547,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38129,16 +39588,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38166,16 +39629,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38203,16 +39670,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38240,16 +39711,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38277,16 +39752,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38314,16 +39793,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38351,16 +39834,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38388,16 +39875,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38425,16 +39916,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38462,16 +39957,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38499,16 +39998,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38536,16 +40039,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38573,16 +40080,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38610,16 +40121,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38647,16 +40162,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38684,16 +40203,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38721,16 +40244,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38758,16 +40285,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38795,16 +40326,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38832,16 +40367,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38869,16 +40408,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38906,16 +40449,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38943,16 +40490,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -38980,16 +40531,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39017,16 +40572,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39054,16 +40613,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39091,16 +40654,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39128,16 +40695,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39165,16 +40736,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39202,16 +40777,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39239,16 +40818,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39276,16 +40859,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39313,16 +40900,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39350,16 +40941,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39387,16 +40982,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39424,16 +41023,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39461,16 +41064,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39498,16 +41105,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39535,16 +41146,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39572,16 +41187,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39609,16 +41228,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39646,16 +41269,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39683,16 +41310,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39720,16 +41351,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39757,16 +41392,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39794,16 +41433,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39831,16 +41474,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39869,16 +41516,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39906,16 +41557,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39943,16 +41598,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -39980,16 +41639,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40017,16 +41680,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40054,16 +41721,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40091,16 +41762,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40128,16 +41803,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40165,16 +41844,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40202,16 +41885,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40239,16 +41926,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40276,16 +41967,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40313,16 +42008,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40350,16 +42049,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40387,16 +42090,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40424,16 +42131,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40461,16 +42172,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40498,16 +42213,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40535,16 +42254,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40572,16 +42295,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40609,16 +42336,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40646,16 +42377,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40683,16 +42418,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40720,16 +42459,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40757,16 +42500,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40794,16 +42541,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40831,16 +42582,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40868,16 +42623,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40905,16 +42664,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40942,16 +42705,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -40979,16 +42746,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41016,16 +42787,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41053,16 +42828,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41090,16 +42869,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41127,16 +42910,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41164,16 +42951,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41201,16 +42992,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41238,16 +43033,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41275,16 +43074,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41312,16 +43115,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41349,16 +43156,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41386,16 +43197,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41423,16 +43238,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41460,16 +43279,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41497,16 +43320,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41534,16 +43361,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41571,16 +43402,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41608,16 +43443,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41645,16 +43484,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41682,16 +43525,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41719,16 +43566,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41756,16 +43607,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41793,16 +43648,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41830,16 +43689,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41867,16 +43730,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41904,16 +43771,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41941,16 +43812,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -41978,16 +43853,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42015,16 +43894,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42052,16 +43935,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42089,16 +43976,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42126,16 +44017,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42163,16 +44058,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42209,16 +44108,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42246,16 +44149,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42283,16 +44190,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42320,16 +44231,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42357,16 +44272,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-29",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-29",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42394,16 +44313,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-30",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-30",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42431,16 +44354,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-30",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-30",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42468,16 +44395,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-30",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-30",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42505,16 +44436,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-30",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-30",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42542,16 +44477,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-30",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-30",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42579,16 +44518,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-30",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-30",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42616,16 +44559,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-30",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-30",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42653,16 +44600,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-30",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-30",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42690,16 +44641,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-30",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-30",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42727,16 +44682,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-30",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-30",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42765,16 +44724,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-30",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-30",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42802,16 +44765,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-30",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-30",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42839,16 +44806,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-30",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-30",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42876,16 +44847,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-30",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-30",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42913,16 +44888,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-30",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-30",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42950,16 +44929,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-30",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-30",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -42987,16 +44970,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-30",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-30",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43024,16 +45011,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-11-30",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-11-30",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43061,16 +45052,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43098,16 +45093,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43135,16 +45134,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43172,16 +45175,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43209,16 +45216,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43246,16 +45257,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43283,16 +45298,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43320,16 +45339,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43357,16 +45380,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43394,16 +45421,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43440,16 +45471,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43477,16 +45512,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43514,16 +45553,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43551,16 +45594,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43588,16 +45635,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43625,16 +45676,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43662,16 +45717,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43699,16 +45758,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43736,16 +45799,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43773,16 +45840,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43811,16 +45882,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "leyenda",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43848,16 +45923,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43885,16 +45964,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43922,16 +46005,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43959,16 +46046,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -43996,16 +46087,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44033,16 +46128,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44070,16 +46169,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44107,16 +46210,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44144,16 +46251,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44181,16 +46292,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44218,16 +46333,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44255,16 +46374,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44292,16 +46415,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44329,16 +46456,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44366,16 +46497,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44403,16 +46538,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44440,16 +46579,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44477,16 +46620,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44514,16 +46661,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44551,16 +46702,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44588,16 +46743,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44625,16 +46784,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44662,16 +46825,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44699,16 +46866,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44736,16 +46907,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44773,16 +46948,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44810,16 +46989,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44847,16 +47030,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44884,16 +47071,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44921,16 +47112,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44958,16 +47153,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -44995,16 +47194,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45032,16 +47235,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45069,16 +47276,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45106,16 +47317,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45143,16 +47358,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45181,16 +47400,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "leyenda",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45218,16 +47441,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45255,16 +47482,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45292,16 +47523,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45329,16 +47564,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45366,16 +47605,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45403,16 +47646,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45440,16 +47687,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45477,16 +47728,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45514,16 +47769,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45551,16 +47810,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45588,16 +47851,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45626,16 +47893,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "leyenda",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45663,16 +47934,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45701,16 +47976,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "leyenda",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45739,16 +48018,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "leyenda",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45777,16 +48060,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "leyenda",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45815,16 +48102,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "leyenda",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45852,16 +48143,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45889,16 +48184,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45926,16 +48225,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -45964,16 +48267,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "leyenda",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46001,16 +48308,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46038,16 +48349,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46075,16 +48390,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-03",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-03",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46112,16 +48431,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46149,16 +48472,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46186,16 +48513,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46223,16 +48554,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46260,16 +48595,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46297,16 +48636,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46334,16 +48677,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46371,16 +48718,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46408,16 +48759,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46445,16 +48800,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46482,16 +48841,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46519,16 +48882,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46556,16 +48923,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46593,16 +48964,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46630,16 +49005,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46667,16 +49046,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46704,16 +49087,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46741,16 +49128,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46778,16 +49169,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46815,16 +49210,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46852,16 +49251,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46889,16 +49292,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46926,16 +49333,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -46963,16 +49374,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47000,16 +49415,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47037,16 +49456,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47074,16 +49497,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47111,16 +49538,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47148,16 +49579,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47185,16 +49620,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47222,16 +49661,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47259,16 +49702,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47296,16 +49743,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47333,16 +49784,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47370,16 +49825,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47407,16 +49866,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47444,16 +49907,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47481,16 +49948,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47518,16 +49989,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47555,16 +50030,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47592,16 +50071,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47629,16 +50112,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47666,16 +50153,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47703,16 +50194,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47740,16 +50235,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47777,16 +50276,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47814,16 +50317,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47851,16 +50358,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47888,16 +50399,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47925,16 +50440,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47962,16 +50481,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -47999,16 +50522,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48036,16 +50563,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48073,16 +50604,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48110,16 +50645,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48147,16 +50686,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48184,16 +50727,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48221,16 +50768,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48258,16 +50809,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48295,16 +50850,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48332,16 +50891,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48369,16 +50932,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48406,16 +50973,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48443,16 +51014,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48480,16 +51055,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48517,16 +51096,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48554,16 +51137,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48591,16 +51178,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48628,16 +51219,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48665,16 +51260,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48702,16 +51301,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48739,16 +51342,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48776,16 +51383,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48813,16 +51424,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48850,16 +51465,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48887,16 +51506,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48924,16 +51547,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48961,16 +51588,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -48998,16 +51629,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49035,16 +51670,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49072,16 +51711,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49109,16 +51752,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49147,16 +51794,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "leyenda",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49184,16 +51835,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49221,16 +51876,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49258,16 +51917,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49295,16 +51958,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49332,16 +51999,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49369,16 +52040,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49406,16 +52081,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49443,16 +52122,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49480,16 +52163,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49517,16 +52204,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49554,16 +52245,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49591,16 +52286,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49628,16 +52327,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49665,16 +52368,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49702,16 +52409,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49739,16 +52450,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49776,16 +52491,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49813,16 +52532,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49850,16 +52573,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49887,16 +52614,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49924,16 +52655,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49961,16 +52696,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -49998,16 +52737,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50035,16 +52778,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50072,16 +52819,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50109,16 +52860,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50146,16 +52901,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50183,16 +52942,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50220,16 +52983,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50257,16 +53024,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50294,16 +53065,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50331,16 +53106,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50368,16 +53147,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50405,16 +53188,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50442,16 +53229,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50479,16 +53270,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50516,16 +53311,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50553,16 +53352,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50590,16 +53393,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50627,16 +53434,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50664,16 +53475,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50701,16 +53516,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50738,16 +53557,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50775,16 +53598,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50812,16 +53639,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50849,16 +53680,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50886,16 +53721,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50923,16 +53762,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50960,16 +53803,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -50997,16 +53844,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51034,16 +53885,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51071,16 +53926,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51108,16 +53967,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51145,16 +54008,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51182,16 +54049,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51219,16 +54090,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51256,16 +54131,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51293,16 +54172,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-09",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-09",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51330,16 +54213,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-12",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-12",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51367,16 +54254,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-12",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-12",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51404,16 +54295,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-12",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-12",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51450,16 +54345,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-12",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-12",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51487,16 +54386,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-12",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-12",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51533,16 +54436,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-12",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-12",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51579,16 +54486,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-12",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-12",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51625,16 +54536,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-12",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-12",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51662,16 +54577,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-12",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-12",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51699,16 +54618,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-12",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-12",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51736,16 +54659,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-12",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-12",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51773,16 +54700,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-12",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-12",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51810,16 +54741,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-12",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-12",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51847,16 +54782,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-12",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-12",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51884,16 +54823,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-12",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-12",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   },
@@ -51930,16 +54873,20 @@ window.SQ_CONTENT = {
     }
    ],
    "verif": {
-    "status": "verificado",
+    "status": "contrastado",
     "level": "enciclopedica",
     "reviewed": "2026-12-12",
-    "method": "Texto de elaboración propia: cada cifra, fecha y nombre se comprobó contra el texto de la fuente citada; lo dudoso o discutido se indica como tal."
+    "method": "Texto de elaboración propia redactado a partir de las fuentes citadas y contrastado con ellas al redactarlo. Pendiente de una segunda revisión independiente de datos."
    },
    "claim": "hecho",
    "history": [
     {
      "date": "2026-12-12",
      "note": "Publicación, con datos verificados contra las fuentes"
+    },
+    {
+     "date": "2026-12-12",
+     "note": "Recalificado como «contrastado con las fuentes»: falta una segunda revisión de datos registrada"
     }
    ]
   }

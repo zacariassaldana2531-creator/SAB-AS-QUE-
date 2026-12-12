@@ -34,6 +34,10 @@ const Storage = {
 const TYPE = { articulo: 'Artículo', curiosidad: 'Curiosidad', mito: 'Mito o realidad' };
 const LEVEL = { 1: 'Básico', 2: 'Intermedio', 3: 'Avanzado' };
 
+/* Niveles de verificación que pueden mostrarse al público:
+   verificado  = tuvo una segunda revisión de datos registrada en su historial;
+   contrastado = redactado y contrastado con las fuentes citadas, pendiente de segunda revisión. */
+const V_PUBLIC = v => !v || v.status === 'verificado' || v.status === 'contrastado';
 const ContentRepo = (() => {
   let src = window.SQ_CONTENT || { categories: [], items: [], questions: [] };
   let preview = false;
@@ -55,7 +59,7 @@ const ContentRepo = (() => {
       _title: norm(i.title)
     };
   };
-  const items = (src.items || []).filter(i => i.status === 'publicado' && (!i.verif || i.verif.status === 'verificado')).map(enrich)
+  const items = (src.items || []).filter(i => i.status === 'publicado' && V_PUBLIC(i.verif)).map(enrich)
     .sort((a, b) => (b.date || '').localeCompare(a.date || ''));
   const map = Object.fromEntries(items.map(i => [i.id, i]));
   const reco = (window.SQ_RECO || { build: () => () => [] }).build(items, src.series || []);
@@ -273,7 +277,7 @@ const featCard = i => `<a class="card feat" href="#/articulo/${i.id}">
   <div class="cover">${cover(i)}</div>
   <div class="in">${catChip(i)}<h3>${esc(i.title)}</h3><p>${esc(i.desc)}</p>${metaLine(i, `<span>${fmtDate(i.date)}</span>`)}</div></a>`;
 const emptyState = (ic, h, p, cta = '') => `<div class="empty"><div class="art-ic">${ic}</div><h3>${h}</h3><p>${p}</p>${cta}</div>`;
-const favBtn = (id, label = true) => { const on = UserRepo.isFav(id); return `<button class="btn sm" data-act="fav" data-id="${id}" aria-pressed="${on}">${on ? ICON.bookmarkFill : ICON.bookmark}${label ? `<span>${on ? 'Guardado' : 'Guardar'}</span>` : ''}</button>`; };
+const favBtn = (id, label = true) => { const on = UserRepo.isFav(id); return `<button class="btn sm" data-act="fav" data-id="${id}" aria-pressed="${on}"${label ? '' : ' aria-label="Guardar"'}>${on ? ICON.bookmarkFill : ICON.bookmark}${label ? `<span>${on ? 'Guardado' : 'Guardar'}</span>` : ''}</button>`; };
 /* Regla de veracidad: referencias completas, estado de verificación y tipo de afirmación */
 const fmtLong = d => { try { const x = new Date(d + 'T12:00:00'); return `${x.getDate()} de ${MONTHS[x.getMonth()]} de ${x.getFullYear()}`; } catch { return d; } };
 const SRC_KIND = { institucional: 'Institución oficial', academica: 'Fuente académica', enciclopedia: 'Enciclopedia', otra: 'Otra fuente' };
@@ -290,7 +294,7 @@ const CLAIMS = {
 };
 const claimBadge = i => { const c = CLAIMS[i.claim]; return c ? `<button class="claim-b" data-act="claims" style="--k:${c[1]}" aria-label="Tipo de afirmación: ${c[0]}. Ver qué significa"><i></i>${c[0]}</button>` : ''; };
 const claimNote = i => i.claimNote ? `<p class="claim-note"><b>Ten en cuenta:</b> ${esc(i.claimNote)}</p>` : '';
-const verifBox = i => { const v = i && i.verif; if (!v) return ''; return `<div class="verif"><span class="ok">${ICON.check} Verificado</span><span>Última revisión: ${fmtLong(v.reviewed)}</span><span>${v.level === 'institucional' ? 'Incluye fuentes institucionales o académicas' : 'Fuentes de consulta enciclopédica · incorporación de fuentes institucionales en curso'}</span></div>`; };
+const verifBox = i => { const v = i && i.verif; if (!v) return ''; const full = v.status === 'verificado'; return `<div class="verif"><span class="ok${full ? '' : ' part'}">${ICON.check} ${full ? 'Verificado' : 'Contrastado con las fuentes'}</span>${full ? '' : '<span>Redactado a partir de las fuentes citadas; pendiente de una segunda revisión independiente.</span>'}<span>Última revisión: ${fmtLong(v.reviewed)}</span><span>${v.level === 'institucional' ? 'Incluye fuentes institucionales o académicas' : 'Fuentes de consulta enciclopédica · incorporación de fuentes institucionales en curso'}</span></div>`; };
 const srcLine = (s, k) => `<li id="src-${k + 1}"><div><span class="sk">${SRC_KIND[s.kind] || 'Fuente'}</span><b>${esc(s.org || '')}</b>${s.org ? ' — ' : ''}<a href="${esc(s.u)}" target="_blank" rel="noopener noreferrer">«${esc(s.title || s.t)}»</a>${s.date ? ` (${esc(s.date)})` : ''}.${s.note ? ` <span class="faint">${esc(s.note)}</span>` : ''}${s.accessed ? ` <span class="faint">Consultado el ${fmtLong(s.accessed)}.</span>` : ''}</div></li>`;
 const sourcesBlock = (srcs, i) => (srcs && srcs.length) ? `<div class="sources"><h3>Fuentes y referencias</h3><ol>${srcs.map(srcLine).join('')}</ol>${verifBox(i)}</div>` : '';
 const firstSrc = x => x && x.sources && x.sources[0];
@@ -304,7 +308,7 @@ const LAUNCH = Date.UTC(2026, 10, 25);
 const edition = () => { const d = new Date(); return { n: Math.max(1, Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - LAUNCH) / 864e5) + 1), date: d.toLocaleDateString('es-DO', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }) }; };
 const apa = i => { const d = new Date((i.date || '2026-11-25') + 'T12:00:00'); return `Redacción Lumbrario (${d.getFullYear()}, ${d.getDate()} de ${MONTHS[d.getMonth()]}). ${i.title}. Lumbrario ${publicUrl(i)}`; };
 const readText = i => [i.title, i.subtitle || i.desc, i.intro, ...(i.sections || []).flatMap(s => [s.h, ...(s.p || []), s.example && 'Ejemplo. ' + s.example]), ...(i.timeline || []).map(e => `${typeof e.y === 'number' && e.y < 0 ? -e.y + ' antes de Cristo' : e.y}: ${e.t}`), i.facts && i.facts.length ? 'Datos complementarios. ' + i.facts.join(' ') : '', i.conclusion, ...String(i.body || '').split(/\n\s*\n/), i.deep && 'A fondo. ' + i.deep, i.lead, i.name_origin, i.history, i.where && 'Dónde está. ' + i.where, i.what !== i.desc && i.what, ...(i.functions || []), ...(Array.isArray(i.curious) ? i.curious : [i.curious]), i.uses && 'Para qué sirve. ' + i.uses.join('. '), i.disc, i.origin].filter(Boolean).join('. ').replace(/\.\./g, '.');
-const toolBtns = (id, extra = '') => `<div class="art-actions">${favBtn(id)}<button class="btn sm" data-act="share" data-id="${id}">${ICON.share}<span>Compartir</span></button><button class="btn sm" data-act="card" data-id="${id}">${ICON.image}<span>Imagen</span></button><button class="btn sm" data-act="listen" data-id="${id}">${ICON.sound}<span>Escuchar</span></button><button class="btn sm" data-act="cite" data-id="${id}">${ICON.quote}<span>Citar</span></button><button class="btn sm" data-act="reading" aria-label="Ajustes de lectura"><b class="aa">Aa</b><span>Lectura</span></button>${extra}</div>`;
+const toolBtns = (id, extra = '') => `<div class="art-actions">${favBtn(id)}<button class="btn sm" data-act="share" data-id="${id}">${ICON.share}<span>Compartir</span></button><button class="btn sm" data-act="card" data-id="${id}">${ICON.image}<span>Imagen</span></button><button class="btn sm" data-act="listen" data-id="${id}">${ICON.sound}<span>Escuchar</span></button><button class="btn sm" data-act="cite" data-id="${id}">${ICON.quote}<span>Citar</span></button><button class="btn sm" data-act="reading" title="Ajustes de lectura"><b class="aa" aria-hidden="true">Aa</b><span>Lectura</span></button>${extra}</div>`;
 /* Ajustes de lectura: letra, tamaño y fondo (se guardan en este navegador) */
 const Reading = {
   def: { font: 'sans', size: 2, theme: 'dark' },
@@ -419,7 +423,7 @@ Views.home = () => {
     <p>${total} descubrimientos con fuentes verificables. Sin anuncios, sin muros de pago: solo curiosidad.</p>
   </section>
 
-  <a class="searchbar home-search" href="#/buscar" style="margin-bottom:18px" aria-label="Buscar">${ICON.search}<span>Buscar artículos, curiosidades, mitos…</span></a>
+  <a class="searchbar home-search" href="#/buscar" style="margin-bottom:18px">${ICON.search}<span>Buscar artículos, curiosidades, mitos…</span></a>
 
   ${d ? `<article class="card daily">
     <div class="cover">${cover(d, { w: 900, h: 600 })}</div>
@@ -594,7 +598,7 @@ Views.fact = ([id]) => {
       ${rareBadge(i)}<h1>${esc(i.title)}</h1><p class="sub">${esc(i.desc)}</p>${metaLine(i)}
       <div class="claim-row">${claimBadge(i)}</div>${claimNote(i)}
     </header>
-    <div class="prose">${paras(i.body)}${deepBlock(i)}${refMarks(i.sources)}</div>
+    <div class="prose">${paras(i.body)}${deepBlock(i)}${conceptsHtml(i)}${refMarks(i.sources)}</div>
     ${i.cat === 'medicina' ? medNote() : ''}
     ${toolBtns(i.id, `<button class="btn sm" data-act="surprise">${ICON.shuffle}<span>Sorpréndeme</span></button>`)}
     ${sourcesBlock(i.sources, i)}
@@ -864,7 +868,7 @@ const Anatomy = {
   _all: null, _map: null,
   build() {
     const A = window.SQ_ANATOMY || { systems: [], organs: [] };
-    const okv = x => !x.verif || x.verif.status === 'verificado';
+    const okv = x => V_PUBLIC(x.verif);
     const sys = A.systems.filter(okv).map(s => ({ ...s, kind: 'sistema', type: 'anat', id: 'anat-' + s.id, slug: s.id, title: s.name, cat: 'cuerpo' }));
     const org = A.organs.filter(okv).map(o => ({ ...o, kind: 'organo', type: 'anat', id: 'anat-' + o.id, slug: o.id, title: o.name, cat: 'cuerpo', desc: o.desc || o.what }));
     this._all = [...sys, ...org];
@@ -965,7 +969,7 @@ const Chem = {
   },
   init(D) {
     D = D || { elements: [], lessons: [], families: [] };
-    const okv = x => !x.verif || x.verif.status === 'verificado';
+    const okv = x => V_PUBLIC(x.verif);
     this.famList = D.families; this.fams = Object.fromEntries(D.families.map(f => [f.id, f]));
     this.data = D.elements.filter(okv).map(e => ({ ...e, id: 'elem-' + e.slug, type: 'elem', title: `${e.name} (${e.sym})`, desc: e.what, cat: 'ciencia',
       _s: norm([e.name, e.sym, e.en, (this.fams[e.fam] || {}).name, e.what, ...e.uses].join(' ')) }));
@@ -1014,7 +1018,7 @@ const Chem = {
 const needChem = () => { Chem.load().then(() => render(true)).catch(() => toast('No se pudo cargar la química. Revisa tu conexión.')); return loadingView('Cargando la tabla periódica…'); };
 const fmtDec = (v, d = 2) => v == null || v === '' ? '—' : Number(v).toLocaleString('es-DO', { maximumFractionDigits: d });
 const kToC = k => k == null ? null : Math.round((k - 273.15) * 10) / 10;
-const elTile = (e, cls = 'pt-c') => `<a class="${cls}" href="#/quimica/elemento/${e.slug}" style="${e.col ? `grid-column:${e.col};grid-row:${e.period + 1}` : `grid-column:${e.fcol};grid-row:${e.period === 6 ? 10 : 11}`};--fc:${Chem.fam(e).color}" data-f="${e.fam}" data-s="${esc(norm(e.name + ' ' + e.sym))}" aria-label="${esc(e.name)}, número atómico ${e.z}"><i>${e.z}</i><b>${e.sym}</b><small>${esc(e.name)}</small></a>`;
+const elTile = (e, cls = 'pt-c') => `<a class="${cls}" href="#/quimica/elemento/${e.slug}" style="${e.col ? `grid-column:${e.col};grid-row:${e.period + 1}` : `grid-column:${e.fcol};grid-row:${e.period === 6 ? 10 : 11}`};--fc:${Chem.fam(e).color}" data-f="${e.fam}" data-s="${esc(norm(e.name + ' ' + e.sym))}" ><i><span class="sr">Número atómico </span>${e.z}</i><b>${e.sym}</b><small>${esc(e.name)}</small></a>`;
 const elMini = e => `<a class="el-mini" href="#/quimica/elemento/${e.slug}" style="--fc:${Chem.fam(e).color}"><span class="t"><i>${e.z}</i><b>${e.sym}</b></span><span><b>${esc(e.name)}</b><small>${esc(Chem.fam(e).short)}</small></span></a>`;
 const elRow = e => `<a class="rowc" href="#/quimica/elemento/${e.slug}"><div class="cover el-cover" style="--fc:${Chem.fam(e).color}"><i>${e.z}</i><b>${e.sym}</b></div><div><span class="kind" style="color:${Chem.fam(e).color}">Elemento · ${esc(Chem.fam(e).short)}${UserRepo.isSeen(e.id) ? ' · <span style="color:var(--ok)">✓ visto</span>' : ''}</span><h4>${esc(e.name)}</h4><div class="meta"><span>${esc(e.what.length > 95 ? e.what.slice(0, 92).replace(/\s+\S*$/, '') + '…' : e.what)}</span></div></div></a>`;
 const lessonRow = l => `<a class="rowc lesson-row" href="#/quimica/tema/${l.slug}"><div class="cover el-cover ls" style="--fc:${CHEM_COLOR}"><b>${String(l.n).padStart(2, '0')}</b></div><div><span class="kind" style="color:${CHEM_COLOR}">Fundamentos de química${UserRepo.isSeen(l.id) ? ' · <span style="color:var(--ok)">✓ visto</span>' : ''}</span><h4>${esc(l.title)}</h4><div class="meta"><span>${esc(l.sub)}</span></div></div></a>`;
@@ -1157,7 +1161,7 @@ const Gov = {
   },
   init(D) {
     D = D || { rulers: [] };
-    this.data = D.rulers.filter(r => !r.verif || r.verif.status === 'verificado').map((r, k) => {
+    this.data = D.rulers.filter(r => V_PUBLIC(r.verif)).map((r, k) => {
       const ys = r.timeline.map(e => e.y).filter(y => y <= r.y + 90);
       const from = Math.min(r.y, ...ys), to = Math.max(r.y, ...ys);
       return { ...r, role: r.title, title: r.name, n: k, id: 'gob-' + r.slug, type: 'gob', desc: r.lead, intro: r.lead, subtitle: r.title, cat: 'historia', cont: govCont(r), from, to, _k: norm([r.name, r.alt, r.title, r.civ, r.realm, r.region, GOV_KINDS[r.kind], ...r.sections.map(s => s.h), ...r.timeline.map(e => e.t)].join(' ')),
@@ -1418,10 +1422,10 @@ Views.method = () => {
   return `<article class="art">
   <button class="back" data-act="back">${ICON.back} Volver</button>
   <header class="art-head"><span class="chip" style="color:var(--ac2)"><span class="dot"></span>Transparencia</span><h1 style="margin-top:12px">Cómo verificamos</h1><p class="sub">Nuestra regla fundamental: todo lo que publicamos debe ser verídico, contrastable y estar respaldado por fuentes que cualquiera pueda consultar. Preferimos menos contenido y más confianza.</p></header>
-  <div class="kvs"><div class="kv"><span>Contenidos verificados</span><b>${all.length}</b></div><div class="kv"><span>Fuentes enlazadas</span><b>${uniq.size}</b></div><div class="kv"><span>Correcciones publicadas</span><b>${ContentRepo.corrections().length}</b></div></div>
+  <div class="kvs"><div class="kv"><span>Con segunda revisión</span><b>${all.filter(i => !i.verif || i.verif.status === 'verificado').length}</b></div><div class="kv"><span>Contrastados, pendientes de revisión</span><b>${all.filter(i => i.verif && i.verif.status === 'contrastado').length}</b></div><div class="kv"><span>Fuentes enlazadas</span><b>${uniq.size}</b></div><div class="kv"><span>Correcciones publicadas</span><b>${ContentRepo.corrections().length}</b></div></div>
   <div class="prose">
     <h2><span class="n">01</span>Toda afirmación tiene fuente</h2><p>Cada artículo, curiosidad, mito, ficha del atlas y pregunta del quiz enlaza las fuentes en las que se basa. La sección «Fuentes y referencias» indica la institución o el autor, el título, la fecha de publicación cuando existe y la fecha en que la consultamos. El panel editorial impide publicar un contenido sin fuentes verificadas.</p>
-    <h2><span class="n">02</span>Verificación contra el texto original</h2><p>Antes de publicar, descargamos el texto completo de cada fuente y comprobamos que los datos clave (cifras, fechas y nombres) aparecen realmente en ella. Además revisamos las afirmaciones que una búsqueda automática no cubre. Lo que no se puede comprobar no se presenta como hecho: se corrige, se matiza o se elimina. No inventamos investigaciones, autores, estadísticas, fechas, citas ni enlaces.</p>
+    <h2><span class="n">02</span>Dos niveles de verificación</h2><p>Todo contenido se redacta a partir de sus fuentes y se contrasta con ellas antes de publicarse: así aparece como <b>«Contrastado con las fuentes»</b>. Solo lo marcamos como <b>«Verificado»</b> cuando ha pasado además una segunda revisión de datos (cifras, fechas y nombres comprobados contra el texto de las fuentes), y esa revisión queda anotada en su historial. Preferimos decir con claridad qué falta antes que presentar como verificado lo que no lo está. Lo que no se puede comprobar no se presenta como hecho: se corrige, se matiza o se elimina. No inventamos investigaciones, autores, estadísticas, fechas, citas ni enlaces.</p>
     <h2><span class="n">03</span>Hechos, teorías y creencias, por separado</h2><p>Cada contenido indica qué tipo de afirmación hace:</p>
     <dl class="claims-dl">${Object.values(CLAIMS).map(([n, c, d]) => `<dt style="--k:${c}"><i></i>${n}</dt><dd>${d}</dd>`).join('')}</dl>
     <p>Cuando un contenido mezcla tipos (por ejemplo, un dato histórico sobre una creencia religiosa), lo explicamos con una nota «Ten en cuenta».</p>
@@ -1785,5 +1789,11 @@ if (ContentRepo.preview) {
 }
 renderAvatar();
 render();
+/* Lectura sin conexión (sw.js): solo en el sitio servido por HTTPS o en localhost */
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+}
+window.addEventListener('offline', () => toast('Sin conexión: puedes seguir leyendo lo que ya está guardado en este dispositivo'));
+window.addEventListener('online', () => toast('Conexión recuperada'));
 window.SQ = { ContentRepo, UserRepo, Services }; // útil para depurar y para pruebas
 })();

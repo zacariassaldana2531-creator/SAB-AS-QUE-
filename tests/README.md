@@ -25,3 +25,7 @@ Notas:
   Wikipedia limita las peticiones (error 429). No indica un fallo de la app.
 - Si se cambia el script en línea de `index.html`, hay que actualizar su huella (`sha256-…`) en la
   CSP de `vercel.json`, o el navegador lo bloqueará.
+
+## Nuevas en la Etapa 1
+- `a11y.py` — auditoría automática de accesibilidad con axe-core (WCAG 2.0/2.1/2.2, A y AA) en 14 rutas. Requiere `npm i axe-core@4` en `/tmp/axe`. No sustituye una revisión manual (lector de pantalla, teclado).
+- `offline.py` — instala el service worker, corta la red y comprueba inicio, artículo, búsqueda y páginas estáticas sin conexión.
