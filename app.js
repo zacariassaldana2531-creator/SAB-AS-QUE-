@@ -487,7 +487,7 @@ Views.explore = (p, q) => {
   <a class="searchbar" href="#/buscar" style="margin-bottom:14px">${ICON.search}<span>Buscar en todo el catálogo…</span></a>
   ${typeSeg(tipo, '#/explorar')}
   ${list ? `<div class="sec"><div><h2>${TYPE[tipo]}${tipo === 'mito' ? '' : 's'}</h2><p>${plural(list.length, 'resultado', 'resultados')}</p></div></div><div class="list two">${list.map(rowCard).join('')}</div>`
-      : `<div class="banners" style="margin-top:16px">${govBanner()}${chemBanner()}${anatomyBanner()}${countriesBanner()}</div><div style="margin-top:12px">${catsGrid()}</div>`}`;
+      : `<div class="banners" style="margin-top:16px">${govBanner()}${chemBanner()}${anatomyBanner()}${countriesBanner()}</div><div style="margin-top:12px">${catsGrid()}</div>${collectionsStrip()}`}`;
 };
 
 Views.category = ([id], q) => {
@@ -1376,6 +1376,12 @@ const rareHome = () => {
   return `<section class="rare-home"><div class="sec"><div><h2><span class="rare-mark">✦</span> ${esc(x.title)}</h2><p>${esc(x.desc)}</p></div><a class="more" href="#/lo-que-pocos-saben">Ver la colección</a></div>
   <div class="list two">${pick.map(rowCard).join('')}</div></section>`;
 };
+const collectionsStrip = () => {
+  const xs = ContentRepo.collections();
+  if (!xs.length) return '';
+  return `<div class="sec" style="margin-top:22px"><div><h2>Colecciones</h2><p>Lecturas que cruzan varias categorías.</p></div></div>
+  <div class="list two">${xs.map(x => `<a class="rowc" href="#/coleccion/${x.id}"><div class="cover">${cover(x.items.find(i => i.img) || x.items[0], { w: 300, h: 300 })}</div><div><span class="kind" style="color:var(--ac2)">Colección · ${plural(x.items.length, 'pieza', 'piezas')}</span><h4>${esc(x.title)}</h4><div class="meta"><span>${esc(x.desc)}</span></div></div></a>`).join('')}</div>`;
+};
 Views.collection = ([id]) => {
   const x = ContentRepo.collections().find(c => c.id === (id || RARE));
   if (!x) return Views.notFound();
@@ -1383,7 +1389,7 @@ Views.collection = ([id]) => {
   return `
   <button class="back" data-act="back">${ICON.back} Volver</button>
   <header class="cat-hero rare-hero" style="--cc:#d8b45a"><div class="gl">✦</div><span class="eyebrow" style="color:#e8c873">Colección editorial</span><h1 class="h1">${esc(x.title)}</h1><p>${esc(x.intro || x.desc)}</p><div class="meta"><span>${plural(x.items.length, 'pieza', 'piezas')}</span><span>${plural(groups.length, 'categoría', 'categorías')}</span></div></header>
-  <p class="faint" style="font-size:13.5px;margin:4px 0 6px">Cada pieza tiene fuentes verificables. Lo «poco conocido» no es lo dudoso: es lo documentado que casi nadie cuenta.</p>
+  ${x.id === RARE ? `<p class="faint" style="font-size:13.5px;margin:4px 0 6px">Cada pieza tiene fuentes verificables. Lo «poco conocido» no es lo dudoso: es lo documentado que casi nadie cuenta.</p>` : `<p class="faint" style="font-size:13.5px;margin:4px 0 6px">${plural(x.items.length, 'pieza', 'piezas')}, agrupadas por categoría. Cada una tiene sus fuentes.</p>`}
   ${groups.map(g => `<div class="sec"><div><h2>${g.c.icon} ${esc(g.c.name)}</h2></div></div><div class="list two">${g.xs.map(rowCard).join('')}</div>`).join('')}
   ${footNote()}`;
 };
