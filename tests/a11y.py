@@ -5,7 +5,7 @@ import os, sys, subprocess, time, json
 from playwright.sync_api import sync_playwright
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 AXE = sys.argv[1] if len(sys.argv) > 1 else "/tmp/axe/node_modules/axe-core/axe.min.js"
-ROUTES = ["#/", "#/explorar", "#/categoria/matematicas", "#/articulo/a-rayo-sol", "#/dato/c-pez-leon-caribe", "#/quiz", "#/buscar", "#/guardados", "#/paises", "#/metodologia", "#/anatomia", "#/quimica", "#/gobernantes", "#/coleccion/sociedad"]
+ROUTES = ["#/", "#/academia", "#/academia/rd-america", "#/explorar", "#/categoria/matematicas", "#/articulo/a-rayo-sol", "#/dato/c-pez-leon-caribe", "#/quiz", "#/buscar", "#/guardados", "#/paises", "#/metodologia", "#/anatomia", "#/quimica", "#/gobernantes", "#/coleccion/sociedad"]
 AXE_SRC = open(AXE).read()
 srv = subprocess.Popen(["python3", os.path.join(REPO, "tests", "serve.py"), "8771", REPO], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL); time.sleep(1)
 total = {}

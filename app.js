@@ -102,6 +102,7 @@ const ContentRepo = (() => {
     /* Colecciones editoriales transversales (no son categorías): p. ej. «Lo que pocos saben» */
     collections: () => (src.collections || []).map(x => ({ ...x, items: (x.ids || []).map(id => map[id]).filter(Boolean) })).filter(x => x.items.length),
     inCollection: (cid, id) => ((src.collections || []).find(x => x.id === cid) || { ids: [] }).ids.includes(id),
+    courses: () => (src.courses || []).filter(c => c.status === 'publicado').map(c => ({ ...c, modules: c.modules.map(m => ({ ...m, items: m.items.map(id => map[id]).filter(Boolean) })) })),
     hasDetail: i => !i || !i._lazy,
     ensure: i => (!i || !i._lazy) ? Promise.resolve(i) : loadCat(i.cat).then(() => i),
     searchReady: () => searchOk,
@@ -130,12 +131,42 @@ const UserRepo = (() => {
     favs: [], read: {}, seen: {}, days: {},
     streak: { cur: 0, best: 0, last: null },
     quiz: { played: 0, answered: 0, correct: 0, best: {}, qSeen: {} },
-    bag: [], recent: []
+    bag: [], recent: [],
+    courses: {}, favsAt: 0, resetAt: 0
   });
   const base = fresh();
   const stored = Storage.get(K, {}) || {};
   let u = { ...base, ...stored, streak: { ...base.streak, ...(stored.streak || {}) }, quiz: { ...base.quiz, ...(stored.quiz || {}) } };
-  const save = () => Storage.set(K, u);
+  /* Si hay cuenta (sync.js), cada cambio se copia en la nube unos segundos después.
+     «bag» y «recent» son del dispositivo y no viajan. */
+  const cloudData = () => { const { bag, recent, ...d } = u; return d; };
+  let courseRows = () => [];
+  const save = () => { Storage.set(K, u); if (window.SQ_SYNC) SQ_SYNC.schedule(cloudData, () => courseRows()); };
+  const maxObj = (a = {}, b = {}) => { const o = { ...a }; for (const [k, v] of Object.entries(b)) o[k] = Math.max(o[k] || 0, v || 0); return o; };
+  const minTs = (a = {}, b = {}) => { const o = { ...a }; for (const [k, v] of Object.entries(b)) o[k] = o[k] ? Math.min(o[k], v) : v; return o; };
+  /* Une el progreso de la nube con el del dispositivo sin perder nada de ninguno de los dos */
+  const merge = r => {
+    if (!r || typeof r !== 'object') return;
+    let L = u;
+    if ((r.resetAt || 0) > (L.resetAt || 0)) L = { ...fresh(), name: L.name, bag: L.bag, recent: L.recent, resetAt: r.resetAt };
+    const rq = r.quiz || {}, lq = L.quiz;
+    const courses = { ...(r.courses || {}) };
+    for (const [cid, c] of Object.entries(L.courses || {})) {
+      const o = courses[cid] || {};
+      courses[cid] = { started: Math.min(o.started || Infinity, c.started || Infinity), quiz: maxObj(o.quiz, c.quiz), done: o.done && c.done ? Math.min(o.done, c.done) : (o.done || c.done || 0) };
+    }
+    const favs = (r.favsAt || 0) > (L.favsAt || 0) ? (r.favs || []) : (L.favsAt || r.favsAt) ? L.favs : [...new Set([...L.favs, ...(r.favs || [])])];
+    const rs = r.streak || {}, ls = L.streak;
+    const streak = (rs.last || 0) > (ls.last || 0) ? { ...ls, ...rs } : { ...ls };
+    streak.best = Math.max(ls.best || 0, rs.best || 0);
+    u = { ...L, name: L.name || r.name || '', created: Math.min(L.created || Date.now(), r.created || Date.now()), xp: Math.max(L.xp || 0, r.xp || 0),
+      favs, favsAt: Math.max(L.favsAt || 0, r.favsAt || 0), resetAt: Math.max(L.resetAt || 0, r.resetAt || 0),
+      read: minTs(L.read, r.read), seen: minTs(L.seen, r.seen), days: { ...(r.days || {}), ...L.days }, streak,
+      quiz: { played: Math.max(lq.played || 0, rq.played || 0), answered: Math.max(lq.answered || 0, rq.answered || 0), correct: Math.max(lq.correct || 0, rq.correct || 0), best: maxObj(lq.best, rq.best), qSeen: minTs(lq.qSeen, rq.qSeen) },
+      courses };
+    for (const c of Object.values(u.courses)) if (c.started === Infinity) delete c.started;
+    Storage.set(K, u);
+  };
   const activity = () => {
     const t = dayKey();
     if (u.streak.last === t) return;
@@ -148,7 +179,7 @@ const UserRepo = (() => {
     name: () => u.name || '',
     setName(n) { u.name = String(n || '').trim().slice(0, 30); save(); },
     isFav: id => u.favs.includes(id),
-    toggleFav(id) { const on = !u.favs.includes(id); u.favs = on ? [id, ...u.favs] : u.favs.filter(x => x !== id); save(); return on; },
+    toggleFav(id) { const on = !u.favs.includes(id); u.favs = on ? [id, ...u.favs] : u.favs.filter(x => x !== id); u.favsAt = Date.now(); save(); return on; },
     isRead: id => !!u.read[id],
     markRead(id) { if (u.read[id]) return false; u.read[id] = Date.now(); u.xp += 20; activity(); save(); return true; },
     isSeen: id => !!u.seen[id],
@@ -166,7 +197,21 @@ const UserRepo = (() => {
     bag: () => u.bag, setBag(b) { u.bag = b; save(); },
     pushRecent(q) { q = q.trim(); if (!q) return; u.recent = [q, ...u.recent.filter(x => x !== q)].slice(0, 6); save(); },
     recent: () => u.recent,
-    reset() { u = fresh(); save(); }
+    reset() { u = { ...fresh(), resetAt: Date.now() }; save(); },
+    /* Academia */
+    course: cid => (u.courses || {})[cid] || null,
+    startCourse(cid) { u.courses = u.courses || {}; if (!u.courses[cid]) { u.courses[cid] = { started: Date.now(), quiz: {} }; save(); } },
+    courseQuiz(cid, mid, pct) { this.startCourse(cid); const c = u.courses[cid]; c.quiz[mid] = Math.max(c.quiz[mid] || 0, pct); save(); },
+    courseDone(cid) { const c = u.courses[cid]; if (c && !c.done) { c.done = Date.now(); u.xp += 100; activity(); save(); return true; } return false; },
+    setCourseRows(fn) { courseRows = fn; },
+    /* Cuenta: une lo de la nube y vuelve a subir el resultado */
+    async syncNow() {
+      if (!window.SQ_SYNC || !SQ_SYNC.session()) return false;
+      merge(await SQ_SYNC.pull());
+      await SQ_SYNC.push(cloudData());
+      await SQ_SYNC.pushCourses(courseRows()).catch(() => {});
+      return true;
+    }
   };
 })();
 
@@ -483,6 +528,7 @@ Views.home = () => {
 
   <div class="sec"><div><h2>Explorar categorías</h2><p>${ContentRepo.categories().length} áreas del conocimiento</p></div><a class="more" href="#/explorar">Ver todo</a></div>
   ${catsGrid()}
+  ${academyBanner()}
   <div class="banners">${govBanner()}${chemBanner()}${anatomyBanner()}${countriesBanner()}</div>
 
   ${series.length ? `<div class="sec"><div><h2>Dosieres</h2><p>Series temáticas para leer de principio a fin</p></div><a class="more" href="#/dosieres">Ver todos</a></div>
@@ -521,7 +567,7 @@ Views.explore = (p, q) => {
   <a class="searchbar" href="#/buscar" style="margin-bottom:14px">${ICON.search}<span>Buscar en todo el catálogo…</span></a>
   ${typeSeg(tipo, '#/explorar')}
   ${list ? `<div class="sec"><div><h2>${TYPE[tipo]}${tipo === 'mito' ? '' : 's'}</h2><p>${plural(list.length, 'resultado', 'resultados')}</p></div></div><div class="list two">${list.map(rowCard).join('')}</div>`
-      : `<div class="banners" style="margin-top:16px">${govBanner()}${chemBanner()}${anatomyBanner()}${countriesBanner()}</div><div style="margin-top:12px">${catsGrid()}</div>${collectionsStrip()}`}`;
+      : `<div style="margin-top:16px">${academyBanner()}</div><div class="banners" style="margin-top:16px">${govBanner()}${chemBanner()}${anatomyBanner()}${countriesBanner()}</div><div style="margin-top:12px">${catsGrid()}</div>${collectionsStrip()}`}`;
 };
 
 Views.category = ([id], q) => {
@@ -685,7 +731,7 @@ function quizQuestion() {
   const q = Quiz.list[Quiz.i], n = Quiz.list.length;
   return `<div class="quiz-wrap">
     <div class="qbar"><button class="icon-btn" data-act="q-quit" aria-label="Salir del quiz">${ICON.close}</button><div class="track"><i style="width:${Quiz.i / n * 100}%"></i></div><span>${Quiz.i + 1}/${n}</span></div>
-    <div class="card qcard">${q.cat === 'paises' ? '<span class="chip" style="color:var(--ac2)"><span class="dot"></span>Países</span>' : q.cat === 'quimica' ? `<span class="chip" style="color:${CHEM_COLOR}"><span class="dot"></span>Química</span>` : q.cat === 'gobernantes' ? `<span class="chip" style="color:${GOV_COLOR}"><span class="dot"></span>Reyes y emperadores</span>` : catChip(q)} <span class="chip">${LEVEL[q.level]}</span><h2>${esc(q.q)}</h2>${q.img ? `<img class="qflag" src="${q.img}" alt="Bandera para adivinar">` : ''}</div>
+    ${Quiz.course ? `<p class="eyebrow" style="margin:4px 0 10px">Test del módulo · ${esc(Quiz.course.title)}</p>` : ''}<div class="card qcard">${q.cat === 'paises' ? '<span class="chip" style="color:var(--ac2)"><span class="dot"></span>Países</span>' : q.cat === 'quimica' ? `<span class="chip" style="color:${CHEM_COLOR}"><span class="dot"></span>Química</span>` : q.cat === 'gobernantes' ? `<span class="chip" style="color:${GOV_COLOR}"><span class="dot"></span>Reyes y emperadores</span>` : catChip(q)} <span class="chip">${LEVEL[q.level]}</span><h2>${esc(q.q)}</h2>${q.img ? `<img class="qflag" src="${q.img}" alt="Bandera para adivinar">` : ''}</div>
     <div id="answers">${q.opts.map((o, k) => `<button class="ans" data-act="q-ans" data-i="${k}"><span class="k">${'ABCD'[k]}</span><span>${esc(o.t)}</span></button>`).join('')}</div>
     <div id="fb"></div>
   </div>`;
@@ -710,7 +756,7 @@ function quizAnswer(k) {
 }
 function quizResult() {
   const n = Quiz.list.length, pct = Math.round(Quiz.correct / n * 100);
-  if (!Quiz.saved) { Quiz.isBest = UserRepo.quizDone({ total: n, correct: Quiz.correct, xp: Quiz.xp, level: Quiz.level }); Quiz.saved = true; }
+  if (!Quiz.saved) { Quiz.isBest = UserRepo.quizDone({ total: n, correct: Quiz.correct, xp: Quiz.xp, level: Quiz.course ? 'curso' : Quiz.level }); if (Quiz.course) UserRepo.courseQuiz(Quiz.course.c, Quiz.course.m, pct); Quiz.saved = true; }
   const msg = pct === 100 ? 'Perfecto. Impresionante.' : pct >= 70 ? 'Muy bien. Sabes más que la mayoría.' : pct >= 40 ? 'Nada mal. Cada error es algo nuevo que ahora sabes.' : 'Hoy aprendiste mucho. Repasa y vuelve a intentarlo.';
   const C = 2 * Math.PI * 64;
   return `<div class="quiz-wrap" style="text-align:center">
@@ -718,7 +764,7 @@ function quizResult() {
     <div class="score-ring"><svg viewBox="0 0 150 150"><circle cx="75" cy="75" r="64" fill="none" stroke="var(--g3)" stroke-width="10"/><circle cx="75" cy="75" r="64" fill="none" stroke="var(--ac)" stroke-width="10" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - pct / 100)}"/></svg><div class="v">${Quiz.correct}/${n}</div></div>
     <h2 class="h2">${msg}</h2>
     <p class="muted" style="margin-top:6px">+${Quiz.xp} XP${Quiz.isBest ? ' · ¡Nuevo récord en este nivel!' : ''}</p>
-    <div style="display:flex;gap:10px;justify-content:center;margin-top:20px;flex-wrap:wrap"><button class="btn ac" data-act="q-start">Jugar otra vez</button><button class="btn" data-act="q-quit">Cambiar ajustes</button></div>
+    <div style="display:flex;gap:10px;justify-content:center;margin-top:20px;flex-wrap:wrap">${Quiz.course ? `<a class="btn ac" href="#/academia/${Quiz.course.c}" data-act="q-course-back">${pct >= PASS ? 'Volver al curso' : 'Repasar las lecturas'}</a><button class="btn" data-act="course-quiz" data-c="${Quiz.course.c}" data-m="${Quiz.course.m}">Repetir el test</button>` : `<button class="btn ac" data-act="q-start">Jugar otra vez</button><button class="btn" data-act="q-quit">Cambiar ajustes</button>`}</div>
     ${Quiz.wrong.length ? `<div style="text-align:left"><div class="sec"><div><h2>Para repasar</h2><p>Las que fallaste, con su respuesta correcta</p></div></div>
       <div class="list">${Quiz.wrong.map(q => `<div class="card" style="padding:16px 18px"><div class="faint" style="font-size:13px">${esc(q.q)}</div><div style="font-weight:700;margin:6px 0;color:var(--ok)">${esc(q.o[q.a])}</div><div class="muted" style="font-size:14.5px">${esc(q.exp)}</div></div>`).join('')}</div></div>` : ''}
   </div>`;
@@ -727,9 +773,95 @@ function quizStart() {
   if (Quiz.cat === 'paises' && !Countries.data) { $('#view').innerHTML = loadingView('Preparando banderas…'); Countries.load().then(quizStart).catch(() => { toast('No se pudieron cargar los países'); render(); }); return; }
   if (Quiz.cat === 'quimica' && !Chem.data) { $('#view').innerHTML = loadingView('Preparando la tabla periódica…'); Chem.load().then(quizStart).catch(() => { toast('No se pudo cargar la química'); render(); }); return; }
   if (Quiz.cat === 'gobernantes' && !Gov.data) { $('#view').innerHTML = loadingView('Preparando el quiz de gobernantes…'); Gov.load().then(quizStart).catch(() => { toast('No se pudo cargar la sección'); render(); }); return; }
+  Quiz.course = null;
   Object.assign(Quiz, { list: Quiz.cat === 'paises' ? Countries.buildQuiz(Quiz.level, 10) : Quiz.cat === 'quimica' ? Chem.buildQuiz(Quiz.level, 10) : Quiz.cat === 'gobernantes' ? Gov.buildQuiz(Quiz.level, 10) : Services.buildQuiz(Quiz.level, Quiz.cat, 10), i: 0, correct: 0, xp: 0, wrong: [], answered: false, saved: false, isBest: false });
   render();
 }
+
+/* ----- Academia: cursos gratuitos hechos con contenidos de la biblioteca -----
+ * Un curso son 4 módulos de lecturas ya publicadas (con sus fuentes) y un test por módulo con sus preguntas.
+ * Se completa al leer todas las piezas y sacar al menos un 70 % en cada test. El progreso se guarda en el
+ * dispositivo y, si hay cuenta, también en la nube. */
+const PASS = 70;
+const Academy = {
+  progress(c) {
+    const items = c.modules.flatMap(m => m.items);
+    const done = items.filter(i => UserRepo.isRead(i.id) || UserRepo.isSeen(i.id)).length;
+    const p = UserRepo.course(c.id) || {}, q = p.quiz || {};
+    const passed = c.modules.filter(m => (q[m.id] || 0) >= PASS).length;
+    const steps = items.length + c.modules.length, got = done + passed;
+    return { done, total: items.length, passed, mods: c.modules.length, pct: Math.round(got / steps * 100), complete: done === items.length && passed === c.modules.length, started: !!p.started || done > 0, finished: p.done || 0, quiz: q };
+  },
+  questions(m) { const ids = new Set(m.items.map(i => i.id)); return ContentRepo.questions().filter(q => ids.has(q.ref)); },
+  rows() { return ContentRepo.courses().map(c => { const p = this.progress(c); return { course_id: c.id, done_items: p.done, total_items: p.total, quiz: p.quiz, completed_at: p.finished ? new Date(p.finished).toISOString() : null }; }).filter(r => r.done_items || Object.keys(r.quiz).length); }
+};
+UserRepo.setCourseRows(() => Academy.rows());
+const bar = (pct, color = 'var(--ac)') => `<div class="cbar" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso"><i style="width:${pct}%;background:${color}"></i></div>`;
+const academyBanner = () => { const n = ContentRepo.courses().length; return n ? `<a class="dict-banner acad-banner" href="#/academia"><span class="gl">🎓</span><span><b>Academia</b><small>${n} cursos gratuitos para aprender paso a paso, con lecturas que citan sus fuentes y un test por módulo.</small></span><span class="arr">${ICON.arrow}</span></a>` : ''; };
+const courseCard = c => { const p = Academy.progress(c); return `<a class="card ccard" href="#/academia/${c.id}" style="--cc:${c.color}"><span class="gl" aria-hidden="true">${c.icon}</span><div><b>${esc(c.title)}</b><p>${esc(c.desc)}</p><small class="faint">${c.modules.length} módulos · ${p.total} lecturas${p.complete ? ' · <span style="color:var(--ok)">✓ Completado</span>' : p.started ? ` · ${p.pct} %` : ''}</small>${p.started ? bar(p.pct, c.color) : ''}</div></a>`; };
+Views.academy = () => {
+  const cs = ContentRepo.courses();
+  return `<header class="art-head" style="margin-top:8px"><span class="eyebrow">Gratis · sin cuenta obligatoria</span><h1 class="h1" style="margin-top:6px">Academia</h1>
+    <p class="sub">Cursos cortos para aprender un tema de principio a fin. Cada lectura es un contenido de la biblioteca con sus fuentes, y cada módulo termina con un test. Tu progreso se guarda en este dispositivo${window.SQ_SYNC ? ', y en todos los tuyos si <a href="#/perfil">creas una cuenta</a>' : ''}.</p></header>
+  <div class="list two" style="margin-top:14px">${cs.map(courseCard).join('')}</div>${footNote()}`;
+};
+Views.course = ([id]) => {
+  const c = ContentRepo.courses().find(x => x.id === id);
+  if (!c) return Views.notFound();
+  const p = Academy.progress(c);
+  if (p.complete && UserRepo.courseDone(c.id)) setTimeout(() => { toast('¡Curso completado! · +100 XP'); renderAvatar(); }, 50);
+  const review = c.review && c.review.status !== 'revisado' ? `<p class="faint" style="font-size:13px;margin-top:8px">En revisión editorial: ${esc(c.review.note || '')}</p>` : '';
+  return `<article class="art">
+    <div class="art-top"><a class="back" href="#/academia">${ICON.back} Academia</a></div>
+    <header class="art-head" style="--cc:${c.color}"><span class="eyebrow" style="color:${c.color}">Curso · ${c.modules.length} módulos</span><h1 style="margin-top:8px"><span aria-hidden="true">${c.icon}</span> ${esc(c.title)}</h1><p class="sub">${esc(c.desc)}</p>
+      <div style="margin-top:14px">${bar(p.pct, c.color)}<p class="faint" style="font-size:13.5px;margin-top:6px">${p.complete ? '✓ Curso completado' : `${p.done} de ${p.total} lecturas · ${p.passed} de ${p.mods} tests superados (${PASS} % o más)`}</p></div>${review}</header>
+    ${c.modules.map((m, k) => { const best = p.quiz[m.id]; const qn = Academy.questions(m).length; return `<section class="cmod"><h2><span class="n">MÓDULO ${k + 1}</span>${esc(m.title)}</h2>
+      <div class="list">${m.items.map(i => { const ok = UserRepo.isRead(i.id) || UserRepo.isSeen(i.id); return `<a class="crow${ok ? ' ok' : ''}" href="${href(i)}"><span class="ck" aria-hidden="true">${ok ? '✓' : ''}</span><span><b>${esc(i.title)}</b><small>${TYPE[i.type]} · ${i.read} min${ok ? ' · leído' : ''}</small></span></a>`; }).join('')}</div>
+      ${qn ? `<button class="btn${best >= PASS ? '' : ' ac'} sm" style="margin-top:10px" data-act="course-quiz" data-c="${c.id}" data-m="${m.id}">${best >= PASS ? `✓ Test superado (${best} %) · Repetir` : best ? `Test del módulo · mejor resultado ${best} % · Reintentar` : `Hacer el test del módulo (${qn} preguntas)`}</button>` : ''}
+    </section>`; }).join('')}
+  </article>`;
+};
+
+/* ----- Cuenta (opcional): sync.js + Supabase ----- */
+const Acct = { sent: '', busy: false };
+const ago = ts => { const m = Math.round((Date.now() - ts) / 60000); return m < 1 ? 'hace un momento' : m < 60 ? `hace ${m} min` : `hace ${Math.round(m / 60)} h`; };
+const accountCard = () => {
+  const S = window.SQ_SYNC; if (!S) return '';
+  const user = S.user(), sess = S.session();
+  if (sess) return `<section class="card acct" aria-labelledby="acct-h"><h2 id="acct-h">Tu cuenta</h2>
+    <p>${user ? `Conectada como <b>${esc(user.email)}</b>.` : 'Sesión iniciada.'} Tu progreso se guarda también en la nube y se une con el de tus otros dispositivos.</p>
+    <p class="faint" style="font-size:13px">${S.lastError() ? `<span style="color:var(--bad)">No se pudo sincronizar: ${esc(S.lastError())}</span>` : S.lastSync() ? `Sincronizado ${ago(S.lastSync())}.` : 'Pendiente de sincronizar.'}</p>
+    <div class="row"><button class="btn sm ac" data-act="acct-sync">Sincronizar ahora</button><button class="btn sm" data-act="acct-out">Cerrar sesión</button><button class="btn sm" data-act="acct-del">Eliminar mi cuenta</button></div></section>`;
+  return `<section class="card acct" aria-labelledby="acct-h"><h2 id="acct-h">Guarda tu progreso en la nube</h2>
+    <p>Opcional y gratis. Sin cuenta todo sigue funcionando en este dispositivo. Con cuenta, tus guardados, lecturas, quizzes y cursos te siguen a cualquier dispositivo. Solo guardamos tu correo y tu progreso. Si eres menor de edad, pide permiso a tu madre, padre o tutor.</p>
+    ${Acct.sent ? `<p class="ok-line" role="status">Te enviamos un correo a ${esc(Acct.sent)}.</p><p>Abre el enlace del correo en este dispositivo o escribe aquí el código que trae.</p>
+      <form data-form="acct-code"><label class="sr" for="acode">Código</label><input id="acode" name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="10" placeholder="Código del correo" required><button class="btn ac" type="submit"${Acct.busy ? ' disabled' : ''}>Entrar</button></form>
+      <div class="row"><button class="btn sm" data-act="acct-reset">Usar otro correo</button></div>`
+    : `<form data-form="acct-email"><label class="sr" for="aemail">Correo electrónico</label><input id="aemail" name="email" type="email" autocomplete="email" placeholder="tu@correo.com" required><button class="btn ac" type="submit"${Acct.busy ? ' disabled' : ''}>Enviarme el acceso</button></form>
+      <p class="faint" style="font-size:13px">Sin contraseña: te llega un enlace de acceso por correo.</p>`}
+  </section>`;
+};
+const afterLogin = async () => {
+  try { await UserRepo.syncNow(); toast('Sesión iniciada · progreso sincronizado'); }
+  catch (e) { toast('Sesión iniciada, pero no se pudo sincronizar: ' + e.message); }
+  renderAvatar(); render(true);
+};
+document.addEventListener('submit', async e => {
+  const f = e.target.closest('[data-form^="acct-"]'); if (!f || !window.SQ_SYNC) return;
+  e.preventDefault(); if (Acct.busy) return;
+  Acct.busy = true;
+  try {
+    if (f.dataset.form === 'acct-email') {
+      const email = f.email.value.trim();
+      await SQ_SYNC.sendLink(email); Acct.sent = email;
+    } else {
+      await SQ_SYNC.verifyCode(Acct.sent, f.code.value); Acct.sent = '';
+      Acct.busy = false; await afterLogin(); return;
+    }
+  } catch (err) { toast(/rate|seconds|límite/i.test(err.message) ? 'Espera un poco antes de pedir otro correo' : 'No se pudo: ' + err.message); }
+  Acct.busy = false; render(true);
+});
+if (window.SQ_SYNC) SQ_SYNC.onChange(() => { if (current && current.name === 'profile') render(true); });
 
 /* ----- Perfil ----- */
 Views.profile = () => {
@@ -752,6 +884,7 @@ Views.profile = () => {
     </div>
   </div>
   <div class="streak"><span class="fire">🔥</span><div><b>${plural(st.cur, 'día', 'días')}</b><div class="faint" style="font-size:13px">Racha actual · récord ${st.best}${st.today ? '' : ' · aprende algo hoy para mantenerla'}</div></div><div class="week" aria-label="Actividad de los últimos 7 días">${week.map(w => `<i class="${w}"></i>`).join('')}</div></div>
+  ${accountCard()}
   <div class="stats">
     <div class="stat"><b>${readN}<span class="faint" style="font-size:16px">/${arts.length}</span></b><span>Artículos leídos</span></div>
     <div class="stat"><b>${seenN}</b><span>Datos descubiertos</span></div>
@@ -1642,6 +1775,8 @@ const ROUTES = [
   [/^\/metodologia$/, 'method', Views.method, ''],
   [/^\/erratas$/, 'errata', Views.errata, ''],
   [/^\/quiz$/, 'quiz', Views.quiz, 'quiz'],
+  [/^\/academia$/, 'academy', Views.academy, 'academia'],
+  [/^\/academia\/([\w-]+)$/, 'course', Views.course, 'academia'],
   [/^\/guardados$/, 'saved', Views.saved, 'guardados'],
   [/^\/perfil$/, 'profile', Views.profile, 'perfil']
 ];
@@ -1793,6 +1928,10 @@ document.addEventListener('click', e => {
     case 'q-level': Quiz.level = +el.dataset.v; render(); break;
     case 'q-cat': Quiz.cat = el.dataset.v; render(); break;
     case 'q-start': quizStart(); break;
+    case 'acct-reset': Acct.sent = ''; render(true); break;
+    case 'acct-sync': UserRepo.syncNow().then(() => { toast('Progreso sincronizado'); render(true); }).catch(err => toast('No se pudo sincronizar: ' + err.message)); break;
+    case 'acct-out': if (confirm('¿Cerrar sesión? Tu progreso se queda en este dispositivo y en la nube.')) SQ_SYNC.signOut().then(() => { toast('Sesión cerrada'); render(true); }); break;
+    case 'acct-del': if (confirm('¿Eliminar tu cuenta? Se borrarán tu correo y todo tu progreso guardado en la nube. El de este dispositivo se conserva. No se puede deshacer.')) SQ_SYNC.deleteAccount().then(() => { toast('Cuenta eliminada'); render(true); }).catch(err => toast('No se pudo eliminar: ' + err.message)); break;
     case 'q-gov': Quiz.cat = 'gobernantes'; Quiz.level = 0; Quiz.list = []; location.hash = '#/quiz'; setTimeout(quizStart, 0); break;
     case 'gov-ev': { const box = el.nextElementSibling, open = el.getAttribute('aria-expanded') === 'true'; $$('.gev-b[aria-expanded="true"]').forEach(b => { b.setAttribute('aria-expanded', 'false'); b.nextElementSibling.hidden = true; }); if (!open) { box.innerHTML = govEvDetail(el.dataset.k); box.hidden = false; el.setAttribute('aria-expanded', 'true'); } break; }
     case 'q-chem': Quiz.cat = 'quimica'; Quiz.level = 0; Quiz.list = []; location.hash = '#/quiz'; setTimeout(quizStart, 0); break;
@@ -1800,7 +1939,17 @@ document.addEventListener('click', e => {
     case 'q-anat': Quiz.cat = 'cuerpo'; Quiz.level = 0; Quiz.list = []; if (current.name === 'quiz') quizStart(); else { Object.assign(Quiz, { list: Services.buildQuiz(0, 'cuerpo', 10), i: 0, correct: 0, xp: 0, wrong: [], answered: false, saved: false, isBest: false }); location.hash = '#/quiz'; } break;
     case 'q-ans': quizAnswer(+el.dataset.i); break;
     case 'q-next': Quiz.i++; Quiz.answered = false; render(); window.scrollTo(0, 0); break;
-    case 'q-quit': Quiz.list = []; render(); break;
+    case 'q-quit': { const back = Quiz.course; Quiz.list = []; Quiz.course = null; if (back) location.hash = '#/academia/' + back.c; else render(); break; }
+    case 'q-course-back': { e.preventDefault(); const c = Quiz.course; Quiz.list = []; Quiz.course = null; location.hash = '#/academia/' + (c ? c.c : ''); break; }
+    case 'course-quiz': {
+      const c = ContentRepo.courses().find(x => x.id === el.dataset.c), m = c && c.modules.find(x => x.id === el.dataset.m);
+      if (!m) break;
+      const list = shuffle(Academy.questions(m)).map(q => ({ ...q, opts: shuffle(q.o.map((t, k) => ({ t, ok: k === q.a }))) }));
+      UserRepo.startCourse(c.id);
+      Object.assign(Quiz, { list, i: 0, correct: 0, xp: 0, wrong: [], answered: false, saved: false, isBest: false, course: { c: c.id, m: m.id, title: m.title } });
+      if (current.name === 'quiz') render(); else location.hash = '#/quiz';
+      break;
+    }
     case 'reset':
       $('#resetbox').innerHTML = '<p style="margin-bottom:10px;color:var(--tx)">¿Seguro? Se borrarán favoritos, estadísticas y rachas. No se puede deshacer.</p><button class="btn sm" data-act="reset-yes" style="border-color:rgba(255,111,111,.5);color:#ff9a9a">Sí, borrar todo</button> <button class="btn sm ghost" data-act="reset-no">Cancelar</button>';
       break;
@@ -1828,6 +1977,13 @@ if (ContentRepo.preview) {
 }
 renderAvatar();
 render();
+/* Cuenta: vuelta desde el enlace del correo, o sincronización al abrir la app */
+if (window.SQ_SYNC) {
+  const l = SQ_SYNC.landing();
+  if (l && l.ok) afterLogin();
+  else if (l) toast('No se pudo iniciar sesión: ' + l.msg);
+  else if (SQ_SYNC.session()) UserRepo.syncNow().then(() => { renderAvatar(); if (['profile', 'academy', 'course', 'saved'].includes(current.name)) render(true); }).catch(() => {});
+}
 /* Lectura sin conexión (sw.js): solo en el sitio servido por HTTPS o en localhost */
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
   window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));

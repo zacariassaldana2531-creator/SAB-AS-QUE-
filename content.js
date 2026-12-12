@@ -73819,5 +73819,470 @@ window.SQ_CONTENT = {
     "c-polarizacion"
    ]
   }
+ ],
+ "courses": [
+  {
+   "id": "rd-america",
+   "title": "República Dominicana y América",
+   "desc": "Taínos, historia, naturaleza y cultura de La Española, y las grandes civilizaciones de América.",
+   "icon": "🇩🇴",
+   "color": "#4a8af0",
+   "status": "publicado",
+   "review": {
+    "status": "pendiente",
+    "note": "Selección y orden de lecturas preparados a partir de contenidos ya publicados; pendiente de revisión por un editor humano."
+   },
+   "modules": [
+    {
+     "id": "m1",
+     "title": "Taínos y América antigua",
+     "items": [
+      "c-taino",
+      "c-cemies",
+      "c-tenochtitlan",
+      "c-quipu",
+      "c-numeracion-maya"
+     ]
+    },
+    {
+     "id": "m2",
+     "title": "Historia dominicana",
+     "items": [
+      "a-ciudad-colonial",
+      "c-independencia-rd",
+      "c-guerra-restauracion",
+      "c-himno-dominicano",
+      "c-guerra-civil-1965"
+     ]
+    },
+    {
+     "id": "m3",
+     "title": "La naturaleza de La Española",
+     "items": [
+      "c-pico-duarte",
+      "c-enriquillo",
+      "c-solenodonte",
+      "c-cigua-palmera",
+      "c-samana-ballenas"
+     ]
+    },
+    {
+     "id": "m4",
+     "title": "Cultura dominicana",
+     "items": [
+      "c-merengue",
+      "c-bachata-unesco",
+      "c-guira",
+      "c-carnaval-vega",
+      "c-larimar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "historia-universal",
+   "title": "Historia universal",
+   "desc": "De Pompeya al Muro de Berlín: los grandes momentos de la historia contados con sus fuentes.",
+   "icon": "🏛️",
+   "color": "#c08a3e",
+   "status": "publicado",
+   "review": {
+    "status": "pendiente",
+    "note": "Selección y orden de lecturas preparados a partir de contenidos ya publicados; pendiente de revisión por un editor humano."
+   },
+   "modules": [
+    {
+     "id": "m1",
+     "title": "La Antigüedad",
+     "items": [
+      "a-pompeya",
+      "a-cleopatra-luna",
+      "c-tutankamon",
+      "c-coliseo",
+      "m-biblioteca-alejandria"
+     ]
+    },
+    {
+     "id": "m2",
+     "title": "La Edad Media",
+     "items": [
+      "m-vikingos",
+      "m-tierra-plana-medieval",
+      "c-peste-negra",
+      "c-marco-polo",
+      "c-juana-de-arco"
+     ]
+    },
+    {
+     "id": "m3",
+     "title": "Exploraciones y revoluciones",
+     "items": [
+      "m-maria-antonieta",
+      "c-primera-vuelta-mundo",
+      "c-incendio-londres",
+      "c-ferrocarril-1825",
+      "c-barco-vasa"
+     ]
+    },
+    {
+     "id": "m4",
+     "title": "El mundo contemporáneo",
+     "items": [
+      "c-guerra-emus",
+      "c-muro-berlin",
+      "c-titanic",
+      "c-voto-mujer-nueva-zelanda",
+      "c-fiebre-oro-california"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "universo",
+   "title": "El universo",
+   "desc": "Del Sol y sus planetas a las galaxias lejanas y la exploración espacial.",
+   "icon": "🔭",
+   "color": "#5b7cfa",
+   "status": "publicado",
+   "review": {
+    "status": "pendiente",
+    "note": "Selección y orden de lecturas preparados a partir de contenidos ya publicados; pendiente de revisión por un editor humano."
+   },
+   "modules": [
+    {
+     "id": "m1",
+     "title": "El sistema solar",
+     "items": [
+      "c-olympus-mons",
+      "c-masa-sol",
+      "c-pluton",
+      "r-carrington",
+      "c-gran-mancha-roja"
+     ]
+    },
+    {
+     "id": "m2",
+     "title": "La Luna y otras lunas",
+     "items": [
+      "m-lado-oscuro-luna",
+      "c-chandrayaan-3",
+      "c-change-6",
+      "c-artemis-ii",
+      "c-fobos-caera"
+     ]
+    },
+    {
+     "id": "m3",
+     "title": "Estrellas, galaxias y cosmos",
+     "items": [
+      "m-estrella-polar",
+      "r-nieve-tv",
+      "c-betelgeuse",
+      "c-proxima-centauri",
+      "c-astrofisica-espectros"
+     ]
+    },
+    {
+     "id": "m4",
+     "title": "La exploración espacial",
+     "items": [
+      "c-gagarin",
+      "c-hubble-espejo",
+      "c-james-webb",
+      "c-tereshkova",
+      "c-apolo-13"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cuerpo-salud",
+   "title": "El cuerpo humano y la salud",
+   "desc": "Huesos, cerebro, sangre y defensas: cómo funciona tu cuerpo y cómo lo protegen las vacunas.",
+   "icon": "🫀",
+   "color": "#ff7a6b",
+   "status": "publicado",
+   "review": {
+    "status": "pendiente",
+    "note": "Selección y orden de lecturas preparados a partir de contenidos ya publicados; pendiente de revisión por un editor humano."
+   },
+   "modules": [
+    {
+     "id": "m1",
+     "title": "Huesos y movimiento",
+     "items": [
+      "a-huesos-bebe",
+      "c-estribo",
+      "c-huesos-manos-pies",
+      "m-nudillos",
+      "c-rotula-bebes"
+     ]
+    },
+    {
+     "id": "m2",
+     "title": "Cerebro y sentidos",
+     "items": [
+      "a-sueno",
+      "m-cerebro-10",
+      "m-mapa-lengua",
+      "c-cerebro-energia",
+      "c-cosquillas"
+     ]
+    },
+    {
+     "id": "m3",
+     "title": "Sangre, corazón y digestión",
+     "items": [
+      "m-sangre-azul",
+      "m-chicle",
+      "c-ritmo-cardiaco",
+      "c-adn-dos-metros",
+      "c-acido-estomago"
+     ]
+    },
+    {
+     "id": "m4",
+     "title": "Vacunas e infecciones",
+     "items": [
+      "c-sistema-inmunitario",
+      "c-pasteur-rabia",
+      "c-koch-tuberculosis",
+      "c-vacunas-arnm",
+      "c-polio"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mente",
+   "title": "Cómo funciona la mente",
+   "desc": "Memoria, sesgos, presión del grupo y atención: por qué pensamos como pensamos.",
+   "icon": "🧠",
+   "color": "#b36bff",
+   "status": "publicado",
+   "review": {
+    "status": "pendiente",
+    "note": "Selección y orden de lecturas preparados a partir de contenidos ya publicados; pendiente de revisión por un editor humano."
+   },
+   "modules": [
+    {
+     "id": "m1",
+     "title": "La memoria",
+     "items": [
+      "c-deja-vu",
+      "c-numero-siete",
+      "c-memorias-falsas",
+      "c-curva-olvido",
+      "m-memoria-fotografica"
+     ]
+    },
+    {
+     "id": "m2",
+     "title": "Sesgos y decisiones",
+     "items": [
+      "c-efecto-ikea",
+      "c-sesgo-confirmacion",
+      "c-sesgos-cognitivos",
+      "c-automaticidad",
+      "a-dunning-kruger"
+     ]
+    },
+    {
+     "id": "m3",
+     "title": "La mente en grupo",
+     "items": [
+      "c-prueba-social",
+      "a-milgram",
+      "a-asch",
+      "c-espectador"
+     ]
+    },
+    {
+     "id": "m4",
+     "title": "Atención y percepción",
+     "items": [
+      "c-ilusion-frecuencia",
+      "c-gorila-invisible",
+      "c-pareidolia",
+      "c-efecto-stroop",
+      "c-efecto-mcgurk"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ciencia-cotidiana",
+   "title": "Ciencia de todos los días",
+   "desc": "La física y la química que tienes en la cocina, la biología de la herencia y quién hizo la ciencia.",
+   "icon": "⚗️",
+   "color": "#2bb3a3",
+   "status": "publicado",
+   "review": {
+    "status": "pendiente",
+    "note": "Selección y orden de lecturas preparados a partir de contenidos ya publicados; pendiente de revisión por un editor humano."
+   },
+   "modules": [
+    {
+     "id": "m1",
+     "title": "Física",
+     "items": [
+      "c-platano",
+      "c-microondas",
+      "c-metro-meridiano",
+      "c-celsius-al-reves",
+      "c-fahrenheit"
+     ]
+    },
+    {
+     "id": "m2",
+     "title": "Química",
+     "items": [
+      "c-miel",
+      "c-hielo-flota",
+      "c-cebolla",
+      "c-mercurio-liquido",
+      "c-petricor"
+     ]
+    },
+    {
+     "id": "m3",
+     "title": "Biología",
+     "items": [
+      "c-mendel-guisantes",
+      "c-leeuwenhoek",
+      "c-oveja-dolly",
+      "c-origen-especies-wallace",
+      "c-phineas-gage"
+     ]
+    },
+    {
+     "id": "m4",
+     "title": "Quién hizo la ciencia",
+     "items": [
+      "m-newton-manzana",
+      "m-galileo-pisa",
+      "m-arquimedes-eureka",
+      "c-tycho-nariz",
+      "c-mary-anning"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "economia",
+   "title": "Economía para entender el mundo",
+   "desc": "Del primer billete a la inflación: las ideas básicas para entender el dinero y las noticias.",
+   "icon": "💱",
+   "color": "#d1a72c",
+   "status": "publicado",
+   "review": {
+    "status": "pendiente",
+    "note": "Selección y orden de lecturas preparados a partir de contenidos ya publicados; pendiente de revisión por un editor humano."
+   },
+   "modules": [
+    {
+     "id": "m1",
+     "title": "El dinero y su historia",
+     "items": [
+      "c-pizza-bitcoin",
+      "c-diners-club",
+      "c-jiaozi",
+      "c-piedras-yap",
+      "c-primeras-monedas"
+     ]
+    },
+    {
+     "id": "m2",
+     "title": "Inflación, burbujas y crisis",
+     "items": [
+      "c-crack-1929",
+      "c-zimbabue-billete",
+      "c-tulipomania",
+      "c-weimar",
+      "c-deflacion"
+     ]
+    },
+    {
+     "id": "m3",
+     "title": "Ideas económicas",
+     "items": [
+      "c-micro-macro",
+      "c-oferta-demanda",
+      "c-coste-oportunidad",
+      "c-economia-informal",
+      "c-escasez"
+     ]
+    },
+    {
+     "id": "m4",
+     "title": "Medir y decidir",
+     "items": [
+      "c-big-mac",
+      "c-impuesto-ventanas",
+      "c-pib-kuznets",
+      "c-indice-desarrollo-humano",
+      "c-coeficiente-gini"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inventos",
+   "title": "Inventos y descubrimientos",
+   "desc": "Lo que se descubrió por accidente, cómo nacieron la comunicación y la era digital, y los mitos sobre inventores.",
+   "icon": "💡",
+   "color": "#f0a030",
+   "status": "publicado",
+   "review": {
+    "status": "pendiente",
+    "note": "Selección y orden de lecturas preparados a partir de contenidos ya publicados; pendiente de revisión por un editor humano."
+   },
+   "modules": [
+    {
+     "id": "m1",
+     "title": "Descubrimientos por accidente",
+     "items": [
+      "c-penicilina",
+      "c-teflon",
+      "c-velcro",
+      "c-becquerel",
+      "c-fosforo-orina"
+     ]
+    },
+    {
+     "id": "m2",
+     "title": "Comunicar a distancia",
+     "items": [
+      "c-telefono-mismo-dia",
+      "c-marconi-silencio",
+      "c-baird-television",
+      "c-primera-fotografia",
+      "c-lumiere-cine"
+     ]
+    },
+    {
+     "id": "m3",
+     "title": "La era digital",
+     "items": [
+      "a-transistor",
+      "c-kilby-chip",
+      "c-engelbart-raton",
+      "c-codigo-barras",
+      "c-qr-toyota"
+     ]
+    },
+    {
+     "id": "m4",
+     "title": "Mitos y rivalidades",
+     "items": [
+      "m-edison-bombilla",
+      "c-guerra-corrientes",
+      "c-teclado-qwerty",
+      "m-pizza-margarita",
+      "c-alfred-nobel"
+     ]
+    }
+   ]
+  }
  ]
 };

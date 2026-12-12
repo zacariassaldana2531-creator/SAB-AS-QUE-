@@ -7,8 +7,8 @@
  *   (las imágenes de otro dominio ocupan mucho espacio en la caché del navegador).
  * Para forzar que todos los usuarios descarguen de nuevo la app básica, sube VERSION.
  */
-const VERSION = 'lumbrario-v2';
-const CORE = ['/', '/index.html', '/styles.css', '/app.js', '/data/index.js', '/anatomy.js', '/reco.js', '/dict.js', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png', '/og-default.png'];
+const VERSION = 'lumbrario-v3';
+const CORE = ['/', '/index.html', '/styles.css', '/app.js', '/data/index.js', '/anatomy.js', '/reco.js', '/sync.js', '/dict.js', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png', '/og-default.png'];
 
 self.addEventListener('install', e => {
   /* App básica + texto completo de todas las categorías y la búsqueda (lista en data/files.json) */

@@ -30,3 +30,6 @@ Notas:
 - `a11y.py` — auditoría automática de accesibilidad con axe-core (WCAG 2.0/2.1/2.2, A y AA) en 14 rutas. Requiere `npm i axe-core@4` en `/tmp/axe`. No sustituye una revisión manual (lector de pantalla, teclado).
 - `offline.py` — instala el service worker, corta la red y comprueba inicio, artículo, búsqueda y páginas estáticas sin conexión.
 - `split_parity.py` — compara la app con `content.js` completo y con el catálogo dividido (`data/`): mismo texto en 60 contenidos al azar, misma búsqueda y mismas cifras de «Cómo verificamos».
+- `academy.py` — Academia: 8 cursos, página de curso, test de módulo aprobado y suspendido, curso completado y persistencia.
+- `account.py` — cuentas y sincronización contra el Supabase real en dos «dispositivos». Necesita `LUMB_TEST_EMAIL` y `LUMB_TEST_PASSWORD` de un usuario de prueba con contraseña; al final elimina esa cuenta desde la app.
+- `../supabase/tests/rls.sql` — prueba de permisos por fila en la base de datos.
