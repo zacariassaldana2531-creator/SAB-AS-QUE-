@@ -4,6 +4,7 @@
  * Uso:  node tools/build-pages.js            (desde la carpeta del proyecto)
  * Vuelve a ejecutarlo cada vez que cambie content.js, countries.js, anatomy.js, chemistry.js o rulers.js.
  */
+require('./build-data.js'); // primero, el catálogo dividido (data/)
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const SITE = (process.env.SITE || 'https://cultura-khaki.vercel.app').replace(/\/$/, '');

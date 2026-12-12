@@ -48,13 +48,15 @@ const ContentRepo = (() => {
   const cats = src.categories || [];
   const catMap = Object.fromEntries(cats.map(c => [c.id, c]));
   const textOf = i => [i.intro, ...(i.sections || []).flatMap(s => [s.h, ...(s.p || []), s.example]), ...(i.timeline || []).map(e => e.y + ' ' + e.t), ...(i.concepts || []).map(c => c.t + ' ' + (c.d || '')), ...(i.facts || []), i.conclusion, i.desc, i.body, i.deep].filter(Boolean).join(' ');
+  /* Catálogo dividido (data/index.js): los contenidos llegan sin su texto completo (_lazy) y este se
+     descarga por categoría al abrirlos (data/c/<cat>.js). Las palabras para buscar están en data/search.js.
+     En la vista previa del panel llega el contenido completo y no hace falta descargar nada. */
   const enrich = i => {
-    const text = textOf(i);
-    const words = text.split(/\s+/).filter(Boolean).length;
+    const text = i._lazy ? (i.desc || '') : textOf(i);
     const cat = catMap[i.cat];
     return {
       ...i,
-      read: i.read || Math.max(1, Math.ceil(words / 180)),
+      read: i.read || Math.max(1, Math.ceil(text.split(/\s+/).filter(Boolean).length / 180)),
       _search: norm([i.title, i.subtitle, i.sub, cat && cat.name, TYPE[i.type], text].join(' ')),
       _title: norm(i.title)
     };
@@ -64,6 +66,28 @@ const ContentRepo = (() => {
   const map = Object.fromEntries(items.map(i => [i.id, i]));
   const reco = (window.SQ_RECO || { build: () => () => [] }).build(items, src.series || []);
   const questions = (src.questions || []).filter(q => q.status !== 'borrador' && Array.isArray(q.o) && q.o.length >= 2);
+  const ver = src.build ? '?v=' + src.build : '';
+  const addScript = (url, ok, bad) => { const s = document.createElement('script'); s.src = url; s.async = true; s.onload = ok; s.onerror = () => { s.remove(); bad(); }; document.head.appendChild(s); };
+  /* Texto completo por categoría */
+  const catLoad = {};
+  const applyDetail = () => (window.SQ_DETAIL_Q || []).splice(0).forEach(([, , m]) => {
+    for (const [id, d] of Object.entries(m)) {
+      const it = map[id]; if (!it) continue;
+      const { vmethod, ...rest } = d;
+      Object.assign(it, rest);
+      if (vmethod && it.verif) it.verif = { ...it.verif, method: vmethod };
+      it._lazy = 0;
+    }
+  });
+  window.SQ_DETAIL = applyDetail; applyDetail();
+  const loadCat = cat => catLoad[cat] || (catLoad[cat] = new Promise((res, rej) => addScript(`data/c/${encodeURIComponent(cat)}.js${ver}`, () => { applyDetail(); res(); }, () => { delete catLoad[cat]; rej(new Error('No se pudo cargar')); })));
+  /* Palabras para la búsqueda de texto completo */
+  let searchP = null, searchOk = !items.some(i => i._lazy);
+  const loadSearch = () => searchOk ? Promise.resolve() : searchP || (searchP = new Promise((res, rej) => addScript(`data/search.js${ver}`, () => {
+    const W = window.SQ_WORDS || {};
+    items.forEach(i => { if (W[i.id]) i._search += ' ' + W[i.id]; });
+    searchOk = true; res();
+  }, () => { searchP = null; rej(new Error('No se pudo cargar')); })));
 
   return {
     preview,
@@ -78,6 +102,11 @@ const ContentRepo = (() => {
     /* Colecciones editoriales transversales (no son categorías): p. ej. «Lo que pocos saben» */
     collections: () => (src.collections || []).map(x => ({ ...x, items: (x.ids || []).map(id => map[id]).filter(Boolean) })).filter(x => x.items.length),
     inCollection: (cid, id) => ((src.collections || []).find(x => x.id === cid) || { ids: [] }).ids.includes(id),
+    hasDetail: i => !i || !i._lazy,
+    ensure: i => (!i || !i._lazy) ? Promise.resolve(i) : loadCat(i.cat).then(() => i),
+    searchReady: () => searchOk,
+    loadSearch,
+    stats: () => src.stats || null,
     corrections: () => (src.corrections || []).slice().sort((a, b) => (b.date || '').localeCompare(a.date || '')),
     catImage: id => (catMap[id] || {}).img || null,
     /* Recomendaciones: motor compartido en reco.js (también lo usan las páginas estáticas) */
@@ -347,6 +376,7 @@ const Sheet = {
   el: null, lastFocus: null,
   open(i, { surprise = false } = {}) {
     if (!i) return;
+    if (ContentRepo.hasDetail && !ContentRepo.hasDetail(i)) { ContentRepo.ensure(i).then(() => this.open(i, { surprise })).catch(() => toast('No se pudo cargar el texto. Revisa tu conexión.')); return; }
     this.lastFocus = document.activeElement;
     const c = ContentRepo.cat(i.cat) || {};
     const isArt = i.type === 'articulo';
@@ -525,6 +555,7 @@ function searchResults(term) {
       <div class="seg" style="flex-wrap:wrap">${(rec.length ? rec : sug).map(s => `<button data-act="search-term" data-v="${esc(s)}">${esc(s)}</button>`).join('')}</div>
       <div class="sec"><div><h2>Explora por tema</h2></div></div>${catsGrid()}`;
   }
+  if (!ContentRepo.searchReady()) ContentRepo.loadSearch().then(() => { const el = $('#results'), q = $('#q'); if (el && q && q.value.trim()) el.innerHTML = searchResults(q.value); }).catch(() => {});
   const r = ContentRepo.search(term);
   const pc = Countries.search(term).slice(0, 8);
   const an = Anatomy.search(term).slice(0, 6);
@@ -546,9 +577,12 @@ const conceptsHtml = i => {
   return `<aside class="box concepts"><h3>Conceptos relacionados</h3><dl>${cs.map(c => { const x = c.id && ContentRepo.get(c.id); return `<div><dt>${x ? `<a href="${href(x)}">${esc(c.t)}</a>` : esc(c.t)}</dt><dd>${esc(c.d || '')}</dd></div>`; }).join('')}</dl></aside>`;
 };
 const recoBlock = list => list.length ? `<section class="reco" aria-label="Te recomendamos"><div class="sec"><div><h2>Sigue leyendo</h2><p>Tres contenidos relacionados de la biblioteca</p></div></div><div class="list">${list.map(rowCard).join('')}</div></section>` : '';
+/* Si el texto completo aún no está en el dispositivo, se descarga su categoría y se vuelve a pintar */
+const needDetail = i => { ContentRepo.ensure(i).then(() => render(true)).catch(() => toast('No se pudo cargar el texto. Revisa tu conexión.')); return loadingView('Cargando…'); };
 Views.article = ([id]) => {
   const i = ContentRepo.get(id);
   if (!i) return Views.notFound();
+  if (!ContentRepo.hasDetail(i)) return needDetail(i);
   if (i.type !== 'articulo') return Views.fact([id]);
   const c = ContentRepo.cat(i.cat) || {};
   const related = ContentRepo.recommend(i, 3);
@@ -587,6 +621,7 @@ Views.article = ([id]) => {
 Views.fact = ([id]) => {
   const i = ContentRepo.get(id);
   if (!i) return Views.notFound();
+  if (!ContentRepo.hasDetail(i)) return needDetail(i);
   if (i.type === 'articulo') return Views.article([id]);
   if (UserRepo.markSeen(i.id)) renderAvatar();
   const related = ContentRepo.recommend(i, 3);
@@ -1415,14 +1450,17 @@ Views.dossier = ([id]) => {
 
 /* Cómo verificamos */
 Views.method = () => {
-  const all = [...ContentRepo.all(), ...Anatomy.all()], srcs = all.flatMap(i => i.sources);
-  const uniq = new Set(srcs.map(s => s.u)), inst = all.filter(i => i.verif && i.verif.level === 'institucional').length;
-  const kinds = srcs.reduce((m, s) => (m[s.kind || 'otra'] = (m[s.kind || 'otra'] || 0) + 1, m), {});
-  const pct = n => Math.round(n / srcs.length * 100) + '%';
+  /* Con el catálogo dividido, las fuentes de los contenidos vienen resumidas en data/index.js (stats) */
+  const st = ContentRepo.stats();
+  const all = [...ContentRepo.all(), ...Anatomy.all()], srcs = st ? [] : all.flatMap(i => i.sources || []);
+  const uniqN = st ? st.urls : new Set(srcs.map(s => s.u)).size, inst = all.filter(i => i.verif && i.verif.level === 'institucional').length;
+  const kinds = st ? st.kinds : srcs.reduce((m, s) => (m[s.kind || 'otra'] = (m[s.kind || 'otra'] || 0) + 1, m), {});
+  const nSrc = st ? st.sources : srcs.length;
+  const pct = n => Math.round(n / nSrc * 100) + '%';
   return `<article class="art">
   <button class="back" data-act="back">${ICON.back} Volver</button>
   <header class="art-head"><span class="chip" style="color:var(--ac2)"><span class="dot"></span>Transparencia</span><h1 style="margin-top:12px">Cómo verificamos</h1><p class="sub">Nuestra regla fundamental: todo lo que publicamos debe ser verídico, contrastable y estar respaldado por fuentes que cualquiera pueda consultar. Preferimos menos contenido y más confianza.</p></header>
-  <div class="kvs"><div class="kv"><span>Con segunda revisión</span><b>${all.filter(i => !i.verif || i.verif.status === 'verificado').length}</b></div><div class="kv"><span>Contrastados, pendientes de revisión</span><b>${all.filter(i => i.verif && i.verif.status === 'contrastado').length}</b></div><div class="kv"><span>Fuentes enlazadas</span><b>${uniq.size}</b></div><div class="kv"><span>Correcciones publicadas</span><b>${ContentRepo.corrections().length}</b></div></div>
+  <div class="kvs"><div class="kv"><span>Con segunda revisión</span><b>${all.filter(i => !i.verif || i.verif.status === 'verificado').length}</b></div><div class="kv"><span>Contrastados, pendientes de revisión</span><b>${all.filter(i => i.verif && i.verif.status === 'contrastado').length}</b></div><div class="kv"><span>Fuentes enlazadas</span><b>${uniqN}</b></div><div class="kv"><span>Correcciones publicadas</span><b>${ContentRepo.corrections().length}</b></div></div>
   <div class="prose">
     <h2><span class="n">01</span>Toda afirmación tiene fuente</h2><p>Cada artículo, curiosidad, mito, ficha del atlas y pregunta del quiz enlaza las fuentes en las que se basa. La sección «Fuentes y referencias» indica la institución o el autor, el título, la fecha de publicación cuando existe y la fecha en que la consultamos. El panel editorial impide publicar un contenido sin fuentes verificadas.</p>
     <h2><span class="n">02</span>Dos niveles de verificación</h2><p>Todo contenido se redacta a partir de sus fuentes y se contrasta con ellas antes de publicarse: así aparece como <b>«Contrastado con las fuentes»</b>. Solo lo marcamos como <b>«Verificado»</b> cuando ha pasado además una segunda revisión de datos (cifras, fechas y nombres comprobados contra el texto de las fuentes), y esa revisión queda anotada en su historial. Preferimos decir con claridad qué falta antes que presentar como verificado lo que no lo está. Lo que no se puede comprobar no se presenta como hecho: se corrige, se matiza o se elimina. No inventamos investigaciones, autores, estadísticas, fechas, citas ni enlaces.</p>
@@ -1494,6 +1532,7 @@ const Speech = {
   },
   start(i) {
     if (!this.supported()) return toast('Tu navegador no puede leer en voz alta');
+    if (i && i._lazy) { ContentRepo.ensure(i).then(() => this.start(i)).catch(() => toast('No se pudo cargar el texto. Revisa tu conexión.')); return; }
     speechSynthesis.cancel();
     const voice = this.pick(), run = ++this.run;
     // Cola de frases, cada una con su pausa: más corta entre frases, más larga entre párrafos y apartados.
